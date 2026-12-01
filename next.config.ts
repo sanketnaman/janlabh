@@ -47,6 +47,16 @@ const nextConfig: NextConfig = {
         destination: '/hi/schemes/senior-citizen-ayushman-card-70-plus',
         permanent: true,
       },
+      {
+        source: '/updates/pm-kisan-24th-installment-released-25th-status',
+        destination: '/updates/pm-kisan-installment-status',
+        permanent: true,
+      },
+      {
+        source: '/hi/updates/pm-kisan-24th-installment-released-25th-status',
+        destination: '/hi/updates/pm-kisan-installment-status',
+        permanent: true,
+      },
     ];
   },
   webpack: (config, {dev}) => {

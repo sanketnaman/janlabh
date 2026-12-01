@@ -4,15 +4,24 @@ import { STATES, CATEGORIES } from '@/data/categories';
 import { UPDATES } from '@/data/updates';
 import { ARTICLES } from '@/data/articles';
 
+const SITE_CONTENT_DATE = '2026-12-01';
+
+function toIsoDate(dateStr?: string): string {
+  if (!dateStr) return SITE_CONTENT_DATE;
+  const parsed = Date.parse(`${dateStr} UTC`);
+  return Number.isNaN(parsed) ? SITE_CONTENT_DATE : new Date(parsed).toISOString().split('T')[0];
+}
+
+function maxDate(dates: string[]): string {
+  return dates.reduce((max, d) => (d > max ? d : max), '1970-01-01');
+}
+
 export async function GET() {
   const baseUrl = 'https://janlabh.in';
-  const today = new Date().toISOString().split('T')[0];
 
   // Static dates for pages that don't change on every request.
   // Update these manually whenever you make a significant edit to that section.
   const DATES = {
-    // Core aggregation pages (schemes listing, homepage) genuinely change daily
-    // as new content is added — keep 'today' for these.
     // State hubs: last significantly updated 2026-11-17 (e-governance revamp)
     stateHub: '2026-11-17',
     // Category hubs: stable since launch, minor tweaks 2026-11-10
@@ -20,6 +29,23 @@ export async function GET() {
     // Legal/trust pages: rarely edited
     legal: '2026-11-05',
   };
+
+  const newestSchemeDate = SCHEMES.length
+    ? maxDate(SCHEMES.map((s) => toIsoDate(s.lastVerified)))
+    : SITE_CONTENT_DATE;
+  const newestUpdateDate = UPDATES.length
+    ? maxDate(UPDATES.map((u) => toIsoDate(u.updatedDate)))
+    : SITE_CONTENT_DATE;
+  const newestArticleDate = ARTICLES.length
+    ? maxDate(ARTICLES.map((a) => toIsoDate(a.updatedDate)))
+    : SITE_CONTENT_DATE;
+  const newestHomeDate = maxDate([
+    newestSchemeDate,
+    newestUpdateDate,
+    newestArticleDate,
+    DATES.stateHub,
+    DATES.categoryHub,
+  ]);
 
   interface SitemapEntry {
     loc: string;
@@ -30,28 +56,28 @@ export async function GET() {
 
   const entries: SitemapEntry[] = [];
 
-  // 1. Core Pillar Pages (EN & HI) — aggregation pages, genuinely daily
+  // 1. Core Pillar Pages (EN & HI)
   const corePillars = [
-    { path: '', priority: '1.0', freq: 'daily' as const },
-    { path: '/schemes', priority: '0.9', freq: 'daily' as const },
-    { path: '/states', priority: '0.9', freq: 'weekly' as const },
-    { path: '/categories', priority: '0.9', freq: 'weekly' as const },
-    { path: '/finder', priority: '0.8', freq: 'weekly' as const },
-    { path: '/checker', priority: '0.8', freq: 'weekly' as const },
-    { path: '/articles', priority: '0.9', freq: 'daily' as const },
-    { path: '/updates', priority: '0.9', freq: 'daily' as const },
+    { path: '', priority: '1.0', freq: 'daily' as const, lastmod: newestHomeDate },
+    { path: '/schemes', priority: '0.9', freq: 'daily' as const, lastmod: newestSchemeDate },
+    { path: '/states', priority: '0.9', freq: 'weekly' as const, lastmod: DATES.stateHub },
+    { path: '/categories', priority: '0.9', freq: 'weekly' as const, lastmod: DATES.categoryHub },
+    { path: '/finder', priority: '0.8', freq: 'weekly' as const, lastmod: SITE_CONTENT_DATE },
+    { path: '/checker', priority: '0.8', freq: 'weekly' as const, lastmod: SITE_CONTENT_DATE },
+    { path: '/articles', priority: '0.9', freq: 'daily' as const, lastmod: newestArticleDate },
+    { path: '/updates', priority: '0.9', freq: 'daily' as const, lastmod: newestUpdateDate },
   ];
 
   corePillars.forEach((p) => {
     entries.push({
       loc: `${baseUrl}${p.path}`,
-      lastmod: today,
+      lastmod: p.lastmod,
       changefreq: p.freq,
       priority: p.priority,
     });
     entries.push({
       loc: `${baseUrl}/hi${p.path}`,
-      lastmod: today,
+      lastmod: p.lastmod,
       changefreq: p.freq,
       priority: p.priority,
     });
@@ -81,9 +107,7 @@ export async function GET() {
 
   // 3. Dynamic Scheme Detail Pages (EN & HI)
   SCHEMES.forEach((scheme) => {
-    const schemeDate = scheme.lastVerified
-      ? new Date(scheme.lastVerified).toISOString().split('T')[0]
-      : today;
+    const schemeDate = toIsoDate(scheme.lastVerified);
 
     // EN scheme
     entries.push({
@@ -138,9 +162,7 @@ export async function GET() {
 
   // 6. Dynamic Updates & Notice Articles (EN & HI)
   UPDATES.forEach((up) => {
-    const updateDate = up.updatedDate
-      ? new Date(up.updatedDate).toISOString().split('T')[0]
-      : today;
+    const updateDate = toIsoDate(up.updatedDate);
 
     // EN update
     entries.push({
@@ -161,9 +183,7 @@ export async function GET() {
 
   // 7. Dynamic Citizen Guides & Problem Solving Articles (EN & HI)
   ARTICLES.forEach((art) => {
-    const artDate = art.updatedDate
-      ? new Date(art.updatedDate).toISOString().split('T')[0]
-      : today;
+    const artDate = toIsoDate(art.updatedDate);
 
     // EN article
     entries.push({

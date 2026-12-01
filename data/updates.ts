@@ -58,26 +58,26 @@ export const UPDATES: UpdateArticle[] = [
     bannerImage: '/images/updates/ladli-behna-installment-status-banner.webp'
   },
   {
-    id: 'pm-kisan-24th-installment-released-25th-status',
-    slug: 'pm-kisan-24th-installment-released-25th-status',
-    title_en: 'PM Kisan 25th Installment Date 2026: 24th Release Status, Registration Number & Land Seeding Fix',
-    title_hi: 'पीएम किसान 25वीं किस्त कब आएगी 2026: 24वीं किस्त स्टेटस, रजिस्ट्रेशन नंबर कैसे निकालें व लैंड सीडिंग सुधार',
-    metaDescription_en: 'PM Kisan 25th installment date 2026 expected schedule, ₹2,000 DBT release status, how to find registration number by mobile/Aadhaar, and Land Seeding YES solution.',
-    metaDescription_hi: 'पीएम किसान 25वीं किस्त 2026 कब आएगी, 24वीं किस्त का स्टेटस, मोबाइल व आधार से रजिस्ट्रेशन नंबर कैसे निकालें और लैंड सीडिंग NO को YES करने का पक्का समाधान।',
+    id: 'pm-kisan-installment-status',
+    slug: 'pm-kisan-installment-status',
+    title_en: 'PM Kisan 25th Installment Date 2026-27: Status Check, e-KYC & Land Seeding Fix',
+    title_hi: 'पीएम किसान 25वीं किस्त कब आएगी 2026-27: स्टेटस चेक, e-KYC और लैंड सीडिंग',
+    metaDescription_en: 'PM Kisan 25th installment expected Dec 2026–Mar 2027. Check ₹2,000 DBT status, find Registration Number, and fix Land Seeding NO & e-KYC online.',
+    metaDescription_hi: 'पीएम किसान 25वीं किस्त दिसंबर 2026–मार्च 2027 में संभावित। ₹2,000 स्टेटस चेक करें, रजिस्ट्रेशन नंबर निकालें और लैंड सीडिंग व e-KYC सुधारें।',
     category: 'scheme-update',
     publishedDate: 'November 09, 2026',
-    updatedDate: 'November 21, 2026',
-    lastVerified: 'November 21, 2026',
+    updatedDate: 'December 01, 2026',
+    lastVerified: 'December 01, 2026',
     bannerImage: '/images/updates/pm-kisan-24th-installment-released-25th-status-banner.webp',
     summary_en: 'Prime Minister Narendra Modi released the 24th installment of PM-KISAN on 30 October 2026 from Banaskantha, Gujarat, transferring over ₹18,690 crore directly into the bank accounts of 9.34+ crore eligible farmers. With the 24th tranche successfully disbursed, farmers are tracking the expected release window for the 25th installment (scheduled between December 2026 and March 2027). If your ₹2,000 was not credited, follow our step-by-step guide to retrieve your Registration Number by mobile/Aadhaar, convert Land Seeding: NO to YES with your local Patwari, complete Face e-KYC on mobile, and ensure Aadhaar-NPCI bank mapping.',
-    summary_hi: 'प्रधानमंत्री नरेंद्र मोदी ने 30 अक्टूबर 2026 को बनासकांठा (गुजरात) से पीएम-किसान की 24वीं किस्त जारी कर दी है, जिसके तहत 9.34 करोड़ से अधिक पात्र किसानों को ₹18,690 करोड़ से ज्यादा की राशि सीधे डीबीटी द्वारा उनके बैंक खातों में ट्रांसफर की गई। 24वीं किस्त के बाद अब किसान 25वीं किस्त की संभावित तारीख (दिसंबर 2026 – मार्च 2027 चक्र) का इंतजार कर रहे हैं। यदि आपकी 24वीं किस्त का ₹2,000 रुका हुआ है, तो मोबाइल या आधार से अपना रजिस्ट्रेशन नंबर निकालें और लैंड सीडिंग (NO) को YES करवाने तथा फेस e-KYC पूरा करने का पक्का समाधान नीचे देखें।',
+    summary_hi: 'प्रधानमंत्री नरेंद्र मोदी ने 30 अक्टूबर 2026 को बनासकांठा (गुजरात) से पीएम-किसान की 24वीं किस्त जारी कर दी है, जिसके तहत 9.34 करोड़ से अधिक पात्र किसानों को ₹18,690 करोड़ से ज्यादा की राशि सीधे डीबीटी द्वारा उनके बैंक खातों में ट्रांसफर की गई। 24वीं किस्त के बाद अब किसान 25वीं किस्त की संभावित तारीख (दिसंबर 2026 – मार्च 2027 चक्र) का इंतजार कर रहे हैं। यदि आपकी 24वीं किस्त का ₹2,000 रुका हुआ है, तो मोबाइल या आधार से अपना रजिस्ट्रेशन नंबर निकालें और लैंड सीडिंग (NO) को YES करवाने तथा फेस e-KYC पूरा करने के आसान विकल्प नीचे देखें।',
     keyFacts_en: [
       '24th installment was released on 30 October 2026 from Banaskantha, Gujarat, disbursing over ₹18,690 crore directly to 9.34+ crore farmers.',
       'Cumulative disbursals under PM-KISAN have officially crossed ₹4.64 lakh crore across 24 installments since inception in 2019.',
       '25th installment date is expected between December 2026 and March 2027 based on the standard 4-month DBT disbursement calendar.',
       'Mandatory 3 Green Signals: To receive ₹2,000, your portal status must show e-KYC: YES, Land Seeding: YES, and Aadhaar Bank Account Seeding: YES.',
       'Lost Registration Number? Farmers can retrieve their unique Registration Number (e.g. UPXXXXXXXX, JHXXXXXXXX) in 60 seconds on pmkisan.gov.in using Aadhaar number or registered mobile.',
-      'Fastest Fix for Inactive Bank NPCI: Opening a DBT-enabled Digital Savings Account at your local India Post Payments Bank (IPPB) automatically links to NPCI within 24 hours.'
+      'Fix for Inactive Bank NPCI: Opening a DBT-enabled Digital Savings Account at your local India Post Payments Bank (IPPB) usually links within 1-3 working days.'
     ],
     keyFacts_hi: [
       '24वीं किस्त 30 अक्टूबर 2026 को बनासकांठा (गुजरात) से जारी हुई, जिसमें 9.34 करोड़ से अधिक किसानों को ₹18,690 करोड़ से अधिक सीधे बैंक खाते में भेजे गए।',
@@ -85,7 +85,7 @@ export const UPDATES: UpdateArticle[] = [
       '25वीं किस्त की संभावित तिथि: 4 महीने के नियमित चक्र अनुसार दिसंबर 2026 से मार्च 2027 के बीच ₹2,000 की अगली किस्त जारी होगी।',
       '3 अनिवार्य ग्रीन सिग्नल: ₹2,000 पाने के लिए स्टेटस में e-KYC: YES, Land Seeding: YES, और Aadhaar Bank Account Seeding: YES होना अनिवार्य है।',
       'रजिस्ट्रेशन नंबर भूल गए? किसान pmkisan.gov.in पर अपने आधार नंबर या रजिस्टर्ड मोबाइल से सिर्फ 1 मिनट में अपना रजिस्ट्रेशन नंबर निकाल सकते हैं।',
-      'बैंक में NPCI लिंक न होने का सबसे तेज़ समाधान: नजदीकी डाकघर (Post Office) जाकर IPPB में नया डीबीटी बचत खाता खुलवाएं, जो 24 घंटे में स्वतः लिंक हो जाता है।'
+      'बैंक में NPCI लिंक न होने का आसान विकल्प: नजदीकी डाकघर (Post Office) जाकर IPPB में नया डीबीटी बचत खाता खुलवाएं, जो आमतौर पर 1-3 कार्य दिवसों में लिंक हो जाता है।'
     ],
     importantDates_en: [
       '24th Installment Release Date: 30 October 2026 (Successfully disbursed to 9.34 Cr farmers nationwide)',
@@ -144,7 +144,7 @@ export const UPDATES: UpdateArticle[] = [
       },
       {
         q: 'What is the fastest way to solve Aadhaar Bank Account Seeding / NPCI inactive problem?',
-        a: 'The fastest, foolproof solution is visiting your nearest Post Office or contacting your local Gramin Dak Sevak (GDS) to open a paperless Digital Savings Account with India Post Payments Bank (IPPB). While opening the account, choose the option "Link Aadhaar for receiving DBT benefits". IPPB accounts are automatically mapped with NPCI within 24 hours, guaranteeing uninterrupted PM-KISAN installment credits.'
+        a: 'A convenient option is visiting your nearest Post Office or contacting your local Gramin Dak Sevak (GDS) to open a paperless Digital Savings Account with India Post Payments Bank (IPPB). While opening the account, choose the option "Link Aadhaar for receiving DBT benefits". IPPB accounts usually link within 1-3 working days, which usually helps restore PM-KISAN installment credits.'
       }
     ],
     faqs_hi: [
@@ -173,15 +173,15 @@ export const UPDATES: UpdateArticle[] = [
         a: 'नहीं। पीएम किसान योजना के नियमों के अनुसार "किसान परिवार" (पति, पत्नी और नाबालिग बच्चे) को एक इकाई माना जाता है। परिवार में से केवल किसी एक सदस्य (जिसके नाम पर जमीन दर्ज है) को ही ₹6,000 सालाना का लाभ मिल सकता है। यदि दोनों लेते हैं तो इसे अपात्र मानकर रिकवरी की जा सकती है।'
       },
       {
-        q: 'बैंक खाते में आधार सीडिंग / NPCI लिंक न होने का सबसे तेज़ व पक्का उपाय क्या है?',
-        a: 'सबसे आसान और 100% पक्का उपाय यह है कि आप अपने नजदीकी डाकघर (Post Office) जाएं या डाकिया (डाक सेवक) से मिलकर इंडिया पोस्ट पेमेंट्स बैंक (IPPB) में नया डीबीटी बचत खाता खुलवाएं। खाता खोलते समय डीबीटी सहमति (DBT Mandate) पर टिक करें। IPPB खाता 24 घंटे के भीतर स्वतः NPCI से मैप हो जाता है और रुकी हुई किस्तें इसी खाते में आ जाती हैं।'
+        q: 'बैंक खाते में आधार सीडिंग / NPCI लिंक न होने का आसान विकल्प क्या है?',
+        a: 'आसान विकल्प यह है कि आप अपने नजदीकी डाकघर (Post Office) जाएं या डाकिया (डाक सेवक) से मिलकर इंडिया पोस्ट पेमेंट्स बैंक (IPPB) में नया डीबीटी बचत खाता खुलवाएं। खाता खोलते समय डीबीटी सहमति (DBT Mandate) पर टिक करें। IPPB खाता आमतौर पर 1-3 कार्य दिवसों में NPCI से मैप हो जाता है और रुकी हुई किस्तें इसी खाते में आने लगती हैं।'
       }
     ],
     officialSource: {
       name: 'PIB Press Release: PM releases 24th instalment of PM-KISAN from Banaskantha, Gujarat (PRID 2330171)',
       authority: 'Press Information Bureau, Government of India',
       url: 'https://www.pib.gov.in/PressReleasePage.aspx?PRID=2330171',
-      verificationDate: 'November 21, 2026'
+      verificationDate: 'December 01, 2026'
     },
     relatedSchemeSlug: 'pm-kisan-samman-nidhi'
   },

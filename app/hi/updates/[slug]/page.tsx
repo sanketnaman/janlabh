@@ -70,6 +70,11 @@ export async function generateMetadata({ params }: HindiUpdatePageProps): Promis
   };
 }
 
+function toIsoDate(dateStr: string): string {
+  const parsed = Date.parse(`${dateStr} UTC`);
+  return Number.isNaN(parsed) ? dateStr : new Date(parsed).toISOString().split('T')[0];
+}
+
 export default async function HindiUpdatePage({ params }: HindiUpdatePageProps) {
   const { slug } = await params;
   const update = UPDATES.find((u) => u.slug === slug);
@@ -109,12 +114,16 @@ export default async function HindiUpdatePage({ params }: HindiUpdatePageProps) 
         ],
       },
       {
-        '@type': 'NewsArticle',
+        '@type': 'Article',
         'headline': update.title_hi,
         'description': update.summary_hi,
         'url': `https://janlabh.in/hi/updates/${update.slug}`,
-        'datePublished': update.publishedDate,
-        'dateModified': update.updatedDate || update.publishedDate,
+        'datePublished': toIsoDate(update.publishedDate),
+        'dateModified': toIsoDate(update.updatedDate || update.publishedDate),
+        'author': {
+          '@type': 'Person',
+          'name': 'Sanket Sinha',
+        },
         'publisher': {
           '@type': 'Organization',
           'name': 'JanLabh',
