@@ -24,9 +24,14 @@ export async function generateMetadata({ params }: HindiSchemePageProps): Promis
     };
   }
 
-  const pageTitle = scheme.title_hi.includes('JanLabh')
-    ? scheme.title_hi
-    : `${scheme.title_hi} | JanLabh`;
+  const pageTitle = scheme.seoTitle_hi
+    ? scheme.seoTitle_hi
+    : scheme.title_hi.includes('JanLabh')
+      ? scheme.title_hi
+      : `${scheme.title_hi} | JanLabh`;
+  const ogTitle = scheme.seoTitle_hi
+    ? scheme.seoTitle_hi
+    : `${scheme.shortTitle_hi} – पात्रता, लाभ और ऑनलाइन आवेदन | JanLabh`;
   const pageDescription = scheme.metaDescription_hi || scheme.benefitSummary_hi;
   const bannerImgUrl = scheme.bannerImage || '/images/schemes/default-banner.svg';
   const fullImgUrl = bannerImgUrl.startsWith('http') ? bannerImgUrl : `https://janlabh.in${bannerImgUrl}`;
@@ -44,7 +49,7 @@ export async function generateMetadata({ params }: HindiSchemePageProps): Promis
       },
     },
     openGraph: {
-      title: `${scheme.shortTitle_hi} – पात्रता, लाभ और ऑनलाइन आवेदन | JanLabh`,
+      title: ogTitle,
       description: pageDescription,
       url: `https://janlabh.in/hi/schemes/${scheme.slug}`,
       siteName: 'JanLabh India',
@@ -61,7 +66,7 @@ export async function generateMetadata({ params }: HindiSchemePageProps): Promis
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${scheme.shortTitle_hi} – पात्रता, लाभ और ऑनलाइन आवेदन | JanLabh`,
+      title: ogTitle,
       description: pageDescription,
       images: [fullImgUrl],
     },
@@ -137,7 +142,7 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
         'description': scheme.benefitSummary_hi,
         'image': scheme.bannerImage ? `https://janlabh.in${scheme.bannerImage}` : 'https://janlabh.in/images/schemes/default-banner.svg',
         'datePublished': '2026-01-01',
-        'dateModified': scheme.lastVerified ? new Date(scheme.lastVerified).toISOString().split('T')[0] : '2026-11-01',
+        'dateModified': scheme.lastVerified ? new Date(`${scheme.lastVerified} UTC`).toISOString().split('T')[0] : '2026-11-01',
         'mainEntityOfPage': `https://janlabh.in/hi/schemes/${scheme.slug}`,
         'author': {
           '@type': 'Person',
@@ -159,12 +164,25 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
         '@type': 'HowTo',
         'name': `${scheme.shortTitle_hi} के लिए ऑनलाइन व ऑफलाइन आवेदन कैसे करें?`,
         'description': `${scheme.shortTitle_hi} हेतु संपूर्ण चरणबद्ध आवेदन प्रक्रिया और नियम।`,
-        'step': scheme.howToApply_hi.map((stepText, idx) => ({
-          '@type': 'HowToStep',
-          'position': idx + 1,
-          'name': `चरण ${idx + 1}: ${stepText.slice(0, 50)}...`,
-          'text': stepText,
-        })),
+        'step': scheme.howToApply_hi.map((stepText, idx) => {
+          if (scheme.slug === 'bihar-student-credit-card-yojana') {
+            const m = stepText.match(/^(चरण\s+\d+\.\s+[^।]+।)\s+([\s\S]+)$/);
+            if (m) {
+              return {
+                '@type': 'HowToStep',
+                'position': idx + 1,
+                'name': m[1],
+                'text': m[2],
+              };
+            }
+          }
+          return {
+            '@type': 'HowToStep',
+            'position': idx + 1,
+            'name': `चरण ${idx + 1}: ${stepText.slice(0, 50)}...`,
+            'text': stepText,
+          };
+        }),
       },
     ],
   };

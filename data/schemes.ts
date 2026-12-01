@@ -1871,8 +1871,10 @@ export const SCHEMES: Scheme[] = [
   {
     id: 'bihar-student-credit-card',
     slug: 'bihar-student-credit-card-yojana',
-    title_en: 'Bihar Student Credit Card (MNSSBY) 2026: Scheme Benefits, 1% Interest Rate, Eligible Courses, DRCC Apply & Status Check',
-    title_hi: 'बिहार छात्र क्रेडिट कार्ड योजना 2026: फायदे (Benefits), ऑनलाइन आवेदन, पात्रता, 1% ब्याज दर व ₹4 लाख शिक्षा ऋण गाइड',
+    title_en: 'Bihar Student Credit Card: ₹4 Lakh Interest-Free Education Loan',
+    title_hi: 'बिहार स्टूडेंट क्रेडिट कार्ड: ₹4 लाख का ब्याज मुक्त शिक्षा ऋण',
+    seoTitle_en: 'Bihar Student Credit Card: ₹4 Lakh Interest-Free Loan',
+    seoTitle_hi: 'बिहार स्टूडेंट क्रेडिट कार्ड: ₹4 लाख ब्याज मुक्त लोन',
     shortTitle_en: 'Bihar Student Credit Card',
     shortTitle_hi: 'बिहार छात्र क्रेडिट कार्ड',
     category: 'students',
@@ -1880,321 +1882,219 @@ export const SCHEMES: Scheme[] = [
     stateLabel_en: 'Bihar State',
     stateLabel_hi: 'बिहार राज्य',
     status: 'Active',
-    lastVerified: 'November 25, 2026',
-    
-    benefitSummary_en: 'State government-guaranteed education loan up to ₹4,00,000 for 12th pass students pursuing 42+ technical, medical, and professional degree courses (B.Tech, MBBS, B.Sc Nursing, GNM, Polytechnic) across India. Subsidized simple interest rate of just 1% for female, transgender, and PwD students, and 4% for male students, with ₹35,000 laptop allowance, hostel mess coverage, and zero EMI moratorium during the entire course plus 1 year post-completion.',
-    benefitSummary_hi: '12वीं पास छात्रों को बी.टेक, एमबीबीएस, बी.एससी नर्सिंग, जीएनएम, फार्मेसी, पॉलिटेक्निक और 42+ उच्च शिक्षण पाठ्यक्रमों हेतु ₹4,00,000 तक का 100% सरकारी गारंटी पर शिक्षा ऋण। छात्राओं, दिव्यांगों व थर्ड जेंडर हेतु मात्र 1% और छात्रों हेतु 4% साधारण ब्याज, ₹35,000 का समर्पित लैपटॉप क्रय अनुदान, हॉस्टल मेस खर्च और पढ़ाई पूरी होने के 1 साल बाद तक 0 ईएमआई मोराटोरियम लाभ।',
-    benefitAmount_en: 'Up to ₹4,00,000 (Tuition fees + Hostel Mess + ₹35,000 Laptop + Books)',
-    benefitAmount_hi: '₹4,00,000 तक शिक्षा ऋण (कॉलेज फीस + हॉस्टल मेस + ₹35,000 लैपटॉप + किताबें)',
-    whoCanApply_en: '12th pass (Intermediate) or Polytechnic Diploma holders permanently resident in Bihar, aged up to 25 years for UG/Diploma (up to 30 years for PG/M.Tech/MBA), enrolled in approved institutions across India.',
-    whoCanApply_hi: 'बिहार के 12वीं या पॉलिटेक्निक पास स्थायी निवासी छात्र, जिनकी आयु यूजी/डिप्लोमा हेतु अधिकतम 25 वर्ष (पीजी/एमटेक/एमबीए हेतु 30 वर्ष) हो और जो मान्यता प्राप्त संस्थानों में नामांकित हों।',
-    applicationMode: 'Online (7nishchay-yuvaupmission.bihar.gov.in) + DRCC Physical Verification',
+    lastVerified: 'December 02, 2026',
+
+    benefitSummary_en: 'Bihar Student Credit Card gives students from Bihar up to ₹4,00,000 to pay for higher studies. Under the revised scheme, the loan is interest-free for every student. You repay only what you borrowed, and repayment starts one year after your course ends.',
+    benefitSummary_hi: 'बिहार स्टूडेंट क्रेडिट कार्ड से बिहार के छात्रों को उच्च शिक्षा के लिए ₹4,00,000 तक मिलते हैं। संशोधित योजना में यह ऋण हर छात्र के लिए ब्याज मुक्त है। आपने जितना लिया, उतना ही लौटाना है, और लौटाना कोर्स खत्म होने के एक साल बाद शुरू होता है।',
+    benefitAmount_en: '₹4,00,000 in total for the whole course',
+    benefitAmount_hi: 'पूरे कोर्स के लिए कुल ₹4,00,000',
+    whoCanApply_en: 'Residents of Bihar who passed Class 12 (or Class 10 for Polytechnic), up to 25 years old (30 years for postgraduate courses needing a degree to enter), enrolled in one of 42 approved courses.',
+    whoCanApply_hi: 'बिहार के निवासी जिन्होंने 12वीं (पॉलिटेक्निक के लिए 10वीं) पास की है, उम्र 25 वर्ष तक (स्नातक प्रवेश योग्यता वाले स्नातकोत्तर कोर्स हेतु 30 वर्ष), और 42 स्वीकृत पाठ्यक्रमों में नामांकित हैं।',
+    applicationMode: 'Online (7nishchay-yuvaupmission.bihar.gov.in) + DRCC',
     bannerImage: '/images/schemes/bihar-student-credit-card.webp',
-    
-    whatIsThis_en: 'Bihar Student Credit Card Scheme (BSCC / MNSSBY) is a landmark higher education financial assistance scheme launched under Chief Minister Nitish Kumar’s "Saat Nischay" initiative (Aarthik Hal, Yuvaon Ko Bal), managed by the Bihar State Education Finance Corporation (BSEFC). The scheme provides collateral-free, third-party-guarantee-free education loans up to ₹4,00,000 to ensure that lack of funds never stops talented 12th-pass youth from pursuing higher education in Bihar or in top NAAC/NBA accredited institutions anywhere in India. The loan covers college tuition fees, living expenses, food mess, and a personal laptop, with repayment starting only 1 year after completing the course.',
-    whatIsThis_hi: 'बिहार छात्र क्रेडिट कार्ड योजना (BSCC / MNSSBY) मुख्यमंत्री नीतीश कुमार के "सात निश्चय" (आर्थिक हल, युवाओं को बल) कार्यक्रम के तहत संचालित एक ऐतिहासिक उच्च शिक्षा वित्तीय सहायता योजना है। इसका संचालन शिक्षा विभाग के अधीन बिहार राज्य शिक्षा वित्त निगम (BSEFC) द्वारा किया जाता है। इसके तहत गरीब और मध्यमवर्गीय परिवारों के मेधावी 12वीं पास छात्र-छात्राओं को बिना किसी बैंक गारंटी, गिरवी या बंधक के ₹4 लाख तक का शिक्षा ऋण 100% सरकारी गारंटी पर उपलब्ध कराया जाता है। यह ऋण कॉलेज की पूरी ट्यूशन फीस के साथ-साथ हॉस्टल, मेस, किताबें और पर्सनल लैपटॉप खरीदने का खर्च भी कवर करता है, जिसकी वापसी पढ़ाई पूरी होने के 1 साल बाद शुरू होती है।',
-    
+
+    whatIsThis_en: 'It is an education loan scheme run by the Education Department, Government of Bihar, under the Saat Nischay programme. The state set it up because only about 14.3 per cent of young people in Bihar go on to higher education, against roughly 24 per cent nationally, and money is the most common reason students stop after Class 12.',
+    whatIsThis_hi: 'यह बिहार सरकार के शिक्षा विभाग की शिक्षा ऋण योजना है, जो सात निश्चय कार्यक्रम के तहत चलती है। बिहार में उच्च शिक्षा में नामांकन का अनुपात (GER) करीब 14.3 प्रतिशत है, जबकि राष्ट्रीय स्तर पर यह लगभग 24 प्रतिशत है। 12वीं के बाद पढ़ाई छूटने की सबसे आम वजह पैसा ही है, और इसी को दूर करने के लिए यह योजना बनी।',
+
     benefitsList_en: [
-      'Collateral-free, zero third-party-guarantee education loan up to ₹4,00,000 backed 100% by the State Government of Bihar.',
-      'Ultra-subsidized simple interest rate: Just 1% per annum simple interest for female, transgender, and PwD students; 4% simple interest for male students.',
-      'Generous Moratorium Period (Zero EMI): Zero EMI and zero repayment burden during the entire course duration plus 1 full year after course completion (or 6 months after securing employment).',
-      'Dedicated ₹35,000 Laptop Allowance: In addition to college tuition fees, students receive direct cash disbursement for buying a personal laptop/computer, textbooks, and stationery.',
-      'Hostel & Food Mess Allowance: Living expenses and mess fees are disbursed directly into the student’s savings bank account via DBT semester-by-semester.',
-      'Coverage for 42+ recognized courses: Engineering (B.Tech), Medicine (MBBS, BDS, BAMS), B.Sc Nursing, GNM, Pharmacy (B.Pharm, D.Pharm), Polytechnic Diploma, Management (BBA, MBA), Computer Applications (BCA, MCA), Agriculture, Hotel Management, and Law (LLB).',
-      'Valid for Top Colleges Outside Bihar: Eligible for institutions outside Bihar holding NAAC "A" rating, NBA accreditation, or NIRF top-ranking (e.g. colleges in Karnataka, Odisha, Rajasthan, Punjab).',
-      'Subsequent Year Payment Facility: Release of 2nd, 3rd, and 4th-year fees online through the Subsequent Payment Form PDF upload without needing to re-apply or re-visit DRCC.',
-      'Toll-Free Helpline Assistance: Free citizen support and discrepancy redressal at 1800-345-6444.'
+      'Your course fee and other fees charged by the institution, sent straight to the institution by RTGS or NEFT.',
+      "Your living costs, if you do not stay in the institution's hostel. This money comes to your own bank account."
     ],
     benefitsList_hi: [
-      'छात्र क्रेडिट कार्ड के मुख्य फायदे: बिना किसी बैंक गारंटी, गिरवी या बंधक के ₹4,00,000 तक का शिक्षा ऋण, जिसकी 100% गारंटी बिहार सरकार स्वयं लेती है।',
-      'अत्यंत रियायती 1% साधारण ब्याज: छात्राओं, दिव्यांगों और थर्ड जेंडर हेतु मात्र 1% वार्षिक साधारण ब्याज; छात्रों हेतु मात्र 4% सरल ब्याज (कोई चक्रवृद्धि ब्याज नहीं)।',
-      'मोराटोरियम का बड़ा लाभ (0 ईएमआई अवधि): पूरी पढ़ाई के दौरान और कोर्स पूरा होने के 1 साल बाद (या नौकरी मिलने के 6 महीने बाद) तक कोई ईएमआई या ब्याज नहीं भरना होता।',
-      '₹35,000 का समर्पित लैपटॉप भत्ता: कॉलेज ट्यूशन फीस के अतिरिक्त छात्र के बैंक खाते में पर्सनल लैपटॉप/कंप्यूटर खरीदने हेतु ₹35,000 तक की सहायता राशि डीबीटी द्वारा।',
-      'हॉस्टल व मेस भोजन खर्च की प्रतिपूर्ति: रहने और खाने का खर्च सीधे छात्र के आधार-लिंक्ड बैंक खाते में प्रति सेमेस्टर सीधे ट्रांसफर किया जाता है।',
-      '42 से अधिक प्रमुख पाठ्यक्रमों में मान्य: बी.टेक (B.Tech), एमबीबीएस (MBBS), बी.एससी नर्सिंग (B.Sc Nursing), जीएनएम (GNM), बी.फार्मा, डी.फार्मा, पॉलिटेक्निक डिप्लोमा, बीसीए, बीबीए, कृषि, होटल मैनेजमेंट और लॉ (LLB)।',
-      'बिहार के बाहर के संस्थानों में भी मान्य: बिहार के बाहर NAAC "A" ग्रेड, NBA मान्यता अथवा NIRF शीर्ष संस्थानों (जैसे बैंगलोर, भुवनेश्वर, जयपुर) में पढ़ने वाले छात्रों को भी पूरा लाभ।',
-      'सबसीक्वेंट पेमेंट (Subsequent Payment) की आसान सुविधा: दूसरे, तीसरे और चौथे साल की फीस पाने के लिए दोबारा आवेदन नहीं करना पड़ता, केवल सबसीक्वेंट पेमेंट फॉर्म PDF और मार्कशीट अपलोड करनी होती है।',
-      'टोल-फ्री हेल्पलाइन (Toll-Free Support): किसी भी तकनीकी समस्या या स्टेटस जांच हेतु 1800-345-6444 पर निःशुल्क सहायता उपलब्ध।'
+      'आपकी कोर्स फीस और संस्थान का अन्य शुल्क, जो RTGS या NEFT से सीधे संस्थान को जाता है।',
+      'रहने का खर्च, अगर आप संस्थान के हॉस्टल में नहीं रहते। यह पैसा आपके अपने बैंक खाते में आता है।'
     ],
-    
+
     eligibility: {
       eligibleIf_en: [
-        'Applicant must be a permanent resident of Bihar state with a valid Residential Certificate (Niwas Praman Patra).',
-        'Must have passed Intermediate (12th grade) from a recognized board in Bihar (BSEB, CBSE, ICSE) or Polytechnic Diploma from SBTE Bihar.',
-        'Age Limit: Age must not exceed 25 years on the application date for undergraduate/diploma courses (relaxed up to 30 years for postgraduate courses like M.Tech, MBA, MCA).',
-        'Admission must be confirmed in a recognized college/university listed on the official BSEFC portal (out-of-state institutes must hold NAAC "A" rating, NBA accreditation, or NIRF ranking).',
-        'A co-applicant (Father, Mother, Husband, or legal guardian) is mandatory.'
+        'You are a resident of Bihar.',
+        'You passed Class 12 (or Class 10 for Polytechnic) from an institution recognised in Bihar. Students from Bihar who passed from a school or board in the bordering blocks of Jharkhand, Uttar Pradesh or West Bengal also qualify.',
+        'You have taken admission, or been selected for admission, in an institution recognised by the regulatory agency of Bihar, another state or the central government.',
+        'Your course is in the list of 42 approved courses.',
+        'You are not more than 25 years old on the date you apply. For postgraduate courses that need a degree to enter, the limit is 30 years.'
       ],
       eligibleIf_hi: [
-        'आवेदक बिहार राज्य का स्थायी निवासी होना चाहिए और उसके पास सक्षम प्राधिकारी द्वारा निर्गत निवास प्रमाण पत्र हो।',
-        'बिहार में स्थित मान्यता प्राप्त बोर्ड (BSEB, CBSE, ICSE) से 12वीं (इंटरमीडिएट) अथवा SBTE से 3-वर्षीय पॉलिटेक्निक डिप्लोमा उत्तीर्ण किया हो।',
-        'आयु सीमा (Age Limit): स्नातक/डिप्लोमा कोर्स हेतु आवेदन तिथि को छात्र की आयु अधिकतम 25 वर्ष हो (पीजी कोर्स जैसे एमबीए, एमसीए, एमटेक हेतु अधिकतम 30 वर्ष)।',
-        'बिहार राज्य शिक्षा वित्त निगम (BSEFC) द्वारा अनुमोदित कॉलेज में प्रवेश (Admission) सुनिश्चित हो चुका हो (बिहार से बाहर वाले कॉलेजों के पास NAAC "A" ग्रेड या NBA मान्यता अनिवार्य है)।',
-        'सह-आवेदक (माता/पिता/पति/अभिभावक) का होना अनिवार्य है।'
+        'आप बिहार के निवासी हैं।',
+        'आपने बिहार में मान्यता प्राप्त संस्थान से 12वीं (पॉलिटेक्निक के लिए 10वीं) पास की है। झारखंड, उत्तर प्रदेश या पश्चिम बंगाल के सीमावर्ती प्रखंडों के विद्यालय या बोर्ड से पास बिहार के मूल निवासी छात्र भी पात्र हैं।',
+        'आपने बिहार, किसी अन्य राज्य या केंद्र सरकार की संबंधित नियामक एजेंसी से मान्यता प्राप्त संस्थान में नामांकन ले लिया है, या नामांकन के लिए चयनित हैं।',
+        'आपका कोर्स 42 स्वीकृत पाठ्यक्रमों की सूची में है।',
+        'आवेदन की तारीख को आपकी उम्र 25 वर्ष से ज़्यादा नहीं है। जिन स्नातकोत्तर कोर्स में दाखिले के लिए स्नातक होना ज़रूरी है, उनके लिए यह सीमा 30 वर्ष है।'
       ],
       notEligibleIf_en: [
-        'Students taking admission in non-accredited, unapproved, or blacklisted private institutes not listed on the MNSSBY portal.',
-        'Applicants already availing another commercial bank education loan or full central government scholarship for the same course.',
-        'Students who have completed graduation and are re-applying for an equivalent level bachelor degree.',
-        'Age exceeding the stipulated limits (25 years for UG, 30 years for PG) on the date of applying.'
+        'You already hold a degree at the same level. Someone with a B.Sc. cannot use the scheme for a B.A. or B.Com. This restriction does not apply to technical or management courses, so a B.Sc., B.A. or B.Com. graduate can still use it for an MBA or MCA.',
+        'You stop attending your course. The remaining instalments are not released once you leave.'
       ],
       notEligibleIf_hi: [
-        'गैर-मान्यता प्राप्त, ब्लैकलिस्टेड या MNSSBY पोर्टल पर गैर-अनुमोदित निजी संस्थानों में पढ़ने वाले छात्र।',
-        'उसी कोर्स हेतु पहले से किसी बैंक से शिक्षा ऋण या सरकारी स्कॉलरशिप से पूरी फीस प्राप्त कर रहे छात्र।',
-        'एक बार स्नातक की डिग्री पूरी करने के बाद दोबारा उसी स्तर की दूसरी स्नातक डिग्री हेतु आवेदन करने वाले।',
-        'आवेदन के समय निर्धारित आयु सीमा (यूजी हेतु 25 वर्ष, पीजी हेतु 30 वर्ष) पार कर चुके छात्र।'
+        'आपके पास पहले से उसी स्तर की डिग्री है। बी.एससी. वाला छात्र बी.ए. या बी.कॉम. के लिए इस योजना का लाभ नहीं ले सकता। यह रोक तकनीकी और प्रबंधकीय कोर्स पर लागू नहीं होती, यानी बी.एससी., बी.ए. या बी.कॉम. के बाद एमबीए या एमसीए के लिए लाभ मिलेगा।',
+        'आप पढ़ाई बीच में छोड़ देते हैं। छोड़ने के बाद बची हुई किस्तें जारी नहीं होतीं।'
       ]
     },
-    
+
     requiredDocuments_en: [
-      '10th and 12th Board Marksheets and Passing Certificates (Original + 2 self-attested photocopies)',
-      'Proof of Admission (Admission Letter / Allotment Order / College ID Card)',
-      'Official Fee Structure & Bonafide Certificate on College Letterhead with authorized seal and signature',
-      'Permanent Residential Certificate (Niwas Praman Patra) of Bihar issued by Circle Officer (CO) / SDO',
-      'Aadhaar Card of the Student and Co-applicant (Father/Mother/Guardian)',
-      'PAN Card of the Student and Co-applicant',
-      'Bank Account Passbook / Cancelled Cheque of Student and Co-applicant (Aadhaar-seeded savings account)',
-      'Two recent passport-size color photographs of Student and Co-applicant',
-      'Family Income Affidavit / Income Certificate (if applicable for interest subsidy records)'
+      'Aadhaar card of the student and the co-applicant.',
+      'Matric and +2 marksheets and certificates (Class 10 for Polytechnic), plus the marksheet of your last passed exam.',
+      'Certificate of any scholarship or free education you receive, if that applies to you.',
+      'Photocopy of your bank passbook showing the branch name, account number and IFSC code.',
+      'Proof of admission from the institution showing the course duration. For an institution outside Bihar, the course prospectus.',
+      'The fee structure issued by the institution.',
+      'Two passport-size photographs each of the student and the co-applicant. The co-applicant is your mother, father, husband or a blood-relation guardian.',
+      'Address proof: a residential certificate, or the first page of your bank passbook with a clear address, or an electricity bill, telephone bill, passport, driving licence or voter ID card.'
     ],
     requiredDocuments_hi: [
-      '10वीं और 12वीं बोर्ड की मूल अंकतालिका और उत्तीर्ण प्रमाण पत्र (Original + 2 स्व-हस्ताक्षरित फोटोकॉपी)',
-      'कॉलेज का आधिकारिक एडमिशन लेटर / सीट अलॉटमेंट लेटर / कॉलेज आईडी कार्ड',
-      'कॉलेज लेटरहेड पर मुहर व हस्ताक्षर युक्त बोनाफाइड सर्टिफिकेट और पूरा फीस स्ट्रक्चर (ट्यूशन, हॉस्टल व अन्य खर्च)',
-      'अंचलाधिकारी (CO) अथवा अनुमंडल पदाधिकारी (SDO) द्वारा निर्गत बिहार का स्थायी निवास प्रमाण पत्र',
-      'छात्र एवं सह-आवेदक (माता/पिता/अभिभावक) का आधार कार्ड',
-      'छात्र एवं सह-आवेदक का पैन कार्ड (PAN Card)',
-      'छात्र व सह-आवेदक का बैंक पासबुक अथवा रद्द चेक (आधार से लिंक बचत खाता)',
-      'छात्र और सह-आवेदक के 2-2 पासपोर्ट साइज रंगीन फोटोग्राफ',
-      'अभिभावक का आय प्रमाण पत्र / आय स्व-घोषणा पत्र'
+      'छात्र और सह-आवेदक का आधार कार्ड।',
+      'मैट्रिक और +2 का अंक-पत्र व प्रमाण-पत्र (पॉलिटेक्निक के लिए 10वीं), और अंतिम उत्तीर्ण परीक्षा का अंक-पत्र।',
+      'मिल रही छात्रवृत्ति या नि:शुल्क शिक्षा का प्रमाण-पत्र, अगर लागू हो।',
+      'बैंक पासबुक की छायाप्रति, जिसमें शाखा का नाम, खाता संख्या और IFSC कोड दिखे।',
+      'संस्थान में नामांकन का प्रमाण-पत्र, जिसमें पाठ्यक्रम की अवधि लिखी हो। बिहार से बाहर के संस्थान के लिए पाठ्यक्रम विवरणिका।',
+      'संस्थान से मिली पाठ्यक्रम शुल्क की विवरणी।',
+      'छात्र और सह-आवेदक के दो-दो पासपोर्ट साइज फोटो। सह-आवेदक माता, पिता, पति या रक्त संबंधी अभिभावक होते हैं।',
+      'पते का प्रमाण: आवासीय प्रमाण पत्र, या बैंक पासबुक का पहला पन्ना जिसमें पता साफ लिखा हो, या बिजली बिल, टेलीफोन बिल, पासपोर्ट, ड्राइविंग लाइसेंस या वोटर आई.डी. कार्ड।'
     ],
-    
+
     howToApply_en: [
-      'Step 1: Online Registration on MNSSBY Portal\nVisit the official 7 Nischay portal at 7nishchay-yuvaupmission.bihar.gov.in and click on "New Applicant Registration". Enter your name, mobile number, email ID, and Aadhaar number. Verify via OTP to receive your login credentials.',
-      'Step 2: Fill Bihar Student Credit Card (BSCC) Application\nLog in to the portal, select "Bihar Student Credit Card" under scheme options, and enter your personal details, academic qualifications (10th/12th roll code and roll number), co-applicant details, approved college name, course, and loan amount requested (tuition fee + hostel mess + laptop allowance).',
-      'Step 3: Book DRCC Appointment Slot\nSelect your home district and choose a convenient appointment date and time slot to visit your District Registration and Counseling Centre (DRCC). Download and print the Appointment Confirmation Receipt.',
-      'Step 4: Physical Verification at DRCC\nVisit your designated DRCC on the scheduled appointment date along with your co-applicant (parent/guardian). Carry all original documents and two sets of self-attested photocopies. DRCC officials verify documents, capture biometrics, and provide an Acknowledgement Slip (पावती रसीद).',
-      'Step 5: TPA Verification & BSEFC Sanction Order\nA Nominated Third-Party Agency (TPA) conducts field verification of your admission with the college administration. Upon approval, Bihar State Education Finance Corporation (BSEFC) issues an official Loan Sanction Letter.',
-      'Step 6: Agreement Signing & Fund Disbursement\nVisit the DRCC to sign the tripartite loan agreement. Tuition fees are transferred directly to the College bank account semester/annual-wise, while hostel and book/laptop allowances are credited directly to the student’s bank account.'
+      'Step 1. Apply online. Go to the MNSSBY portal or the mobile app and fill in your basic details. You get an OTP on your mobile and email. Enter the OTP, fill in your personal details, then choose the Bihar Student Credit Card form and complete it.',
+      'Step 2. Save your registration number. After you submit, a unique registration number comes to you by SMS and email. A PDF of your application is created, and it lists the documents you have to bring.',
+      'Step 3. Do not upload documents online. Nothing is attached at the online stage. You carry the papers to the centre.',
+      'Step 4. Go to your DRCC. The centre sends you a date and time by SMS and email. You may also go on a working day that suits you and submit the hard copy. Sign the PDF of your application, paste passport-size photographs of yourself and your co-applicant, and attach self-attested copies of the documents. Carry the originals too.',
+      'Step 5. Get your token. At the entrance you get a token number. Your number appears on the display board. When it is called, go to the counter with the originals, the copies and your signed application.',
+      'Step 6. Verification at the counter. Your Aadhaar is authenticated. Originals are scanned and handed back to you. The copies are kept. You get a receipt. If something is wrong in the application, the Multi Purpose Assistant corrects it right there.',
+      'Step 7. Verification and sanction. The Assistant Manager checks the file and sends it to the Third Party Verification Agency (TPVA). After the TPVA report, the nodal officer recommends sanction and BSEFC issues the sanction letter.',
+      "Step 8. Agreement and payment. BSEFC's district office calls you back to the DRCC by SMS and email to sign the agreement. After that, the fee goes to your institution and the living expenses to your account."
     ],
     howToApply_hi: [
-      'चरण 1: MNSSBY पोर्टल पर नया ऑनलाइन पंजीकरण\nआधिकारिक पोर्टल 7nishchay-yuvaupmission.bihar.gov.in पर जाएं और "New Applicant Registration" पर क्लिक करें। अपना नाम, मोबाइल नंबर, ईमेल और आधार नंबर दर्ज करें। ओटीपी सत्यापन के बाद यूजरनेम व पासवर्ड प्राप्त करें।',
-      'चरण 2: स्टूडेंट क्रेडिट कार्ड आवेदन फॉर्म भरना\nपोर्टल पर लॉगिन कर "Bihar Student Credit Card" योजना चुनें। अपनी व्यक्तिगत जानकारी, 10वीं/12वीं का रोल कोड व रोल नंबर, सह-आवेदक का विवरण, अनुमोदित कॉलेज, कोर्स और आवश्यक लोन राशि (ट्यूशन फीस + हॉस्टल + लैपटॉप) भरें।',
-      'चरण 3: डीआरसीसी (DRCC) अपॉइंटमेंट स्लॉट बुक करना\nफॉर्म सबमिट करने के बाद अपने गृह जिले के जिला निबंधन एवं परामर्श केंद्र (DRCC) की सुविधाजनक तारीख और समय स्लॉट चुनें। अपॉइंटमेंट रसीद डाउनलोड कर प्रिंट निकालें।',
-      'चरण 4: DRCC केंद्र पर मूल दस्तावेजों का भौतिक सत्यापन\nनिर्धारित तिथि पर अपने सह-आवेदक (माता/पिता) के साथ सभी मूल कागजात और 2-2 फोटोकॉपी लेकर डीआरसीसी केंद्र जाएं। वहां अधिकारियों द्वारा दस्तावेजों की जांच, फोटो व बायोमेट्रिक स्कैन किया जाएगा और पावती रसीद दी जाएगी।',
-      'चरण 5: थर्ड पार्टी (TPA) कॉलेज सत्यापन व ऋण स्वीकृति आदेश\nथर्ड पार्टी एजेंसी (TPA) द्वारा कॉलेज प्रशासन से आपके एडमिशन का सत्यापन किया जाता है। सत्यापन सफल होते ही बिहार राज्य शिक्षा वित्त निगम (BSEFC) द्वारा ऋण स्वीकृति पत्र (Sanction Letter) जारी किया जाता है।',
-      'चरण 6: एग्रीमेंट साइन व खाते में राशि का अंतरण\nस्वीकृति के बाद डीआरसीसी जाकर 3-पक्षीय अनुबंध (Agreement) साइन करें। इसके बाद कॉलेज की ट्यूशन फीस सीधे कॉलेज के बैंक खाते में और हॉस्टल/लैपटॉप खर्च सीधे छात्र के बैंक खाते में ट्रांसफर कर दिया जाता है।'
+      'चरण 1. ऑनलाइन आवेदन करें। MNSSBY पोर्टल या मोबाइल ऐप पर अपनी सामान्य जानकारी भरें। आपके मोबाइल और ई-मेल पर OTP आएगा। OTP डालने के बाद व्यक्तिगत विवरण भरें, फिर बिहार स्टूडेंट क्रेडिट कार्ड का फॉर्म चुनकर पूरा भरें।',
+      'चरण 2. रजिस्ट्रेशन नंबर संभालकर रखें। फॉर्म जमा करते ही यूनिक रजिस्ट्रेशन नंबर SMS और ई-मेल से आ जाता है। साथ ही आवेदन की एक PDF बनती है, जिसमें लिखा होता है कि केंद्र पर कौन-कौन से कागज़ लाने हैं।',
+      'चरण 3. ऑनलाइन कोई कागज़ अपलोड नहीं करना है। ऑनलाइन चरण में कुछ भी संलग्न नहीं करना होता। कागज़ केंद्र पर ले जाने हैं।',
+      'चरण 4. DRCC जाएँ। केंद्र आपको SMS और ई-मेल से तारीख और समय भेजता है। आप अपनी सुविधा के अनुसार किसी कार्यदिवस पर जाकर भी हार्ड कॉपी जमा कर सकते हैं। आवेदन की PDF पर खुद हस्ताक्षर करें, अपना और सह-आवेदक का पासपोर्ट साइज फोटो लगाएँ, और कागज़ों की स्व-अभिप्रमाणित छायाप्रति साथ लगाएँ। मूल कागज़ भी साथ रखें।',
+      'चरण 5. टोकन लें। प्रवेश द्वार पर आपको टोकन नंबर मिलेगा। आपका नंबर इलेक्ट्रॉनिक डिस्प्ले बोर्ड पर दिखेगा। नंबर आने पर मूल प्रमाण पत्र, छायाप्रति और हस्ताक्षरित आवेदन लेकर काउंटर पर जाएँ।',
+      'चरण 6. काउंटर पर सत्यापन। आपके आधार का प्रमाणीकरण होगा। मूल प्रमाण पत्र स्कैन करके आपको वापस कर दिए जाएँगे, छायाप्रति जमा हो जाएगी, और आपको प्राप्ति रसीद मिलेगी। आवेदन में कोई गलत प्रविष्टि हो तो मल्टी पर्पज असिस्टेंट (MPA) उसी समय सुधार देता है।',
+      'चरण 7. जाँच और स्वीकृति। सहायक प्रबंधक फाइल देखकर उसे थर्ड पार्टी वेरिफिकेशन एजेंसी (TPVA) को भेजते हैं। TPVA की रिपोर्ट के बाद नोडल पदाधिकारी ऋण स्वीकृति की अनुशंसा करते हैं और BSEFC स्वीकृति पत्र जारी करता है।',
+      'चरण 8. एकरारनामा और भुगतान। BSEFC का जिला कार्यालय SMS और ई-मेल से आपको एकरारनामे पर हस्ताक्षर के लिए DRCC बुलाता है। उसके बाद फीस संस्थान को और रहने का खर्च आपके खाते में भेज दिया जाता है।'
     ],
-    
-    statusCheckGuide_en: `Step 1: Track Online Application Status on MNSSBY Portal\nVisit the official portal at 7nishchay-yuvaupmission.bihar.gov.in and click on "Track Application Status". Enter your Registration ID (BSCC Registration Number) or 12-digit Aadhaar Number, Date of Birth, and the Captcha code to view your real-time processing stage.\n\nStep 2: Understand the 5 Key Application Processing Stages\nYour status progress moves through 5 distinct checkpoints: 1) Application Submitted, 2) DRCC Document Verification Completed, 3) Field Verification by Third-Party Agency (TPA) Pending/Completed, 4) BSEFC Assistant Manager / DPM Sanction Approval, and 5) Disbursement Advice Issued.\n\nStep 3: DRCC Helpdesk & Discrepancy Resolution\nIf your status shows "Discrepancy at DRCC" or "TPA Verification Pending for over 30 days", contact your district DRCC manager or call the toll-free helpline at 1800-345-6444. Often, out-of-state colleges delay replying to the official verification email sent by BSEFC, which can be resolved by asking your college registrar/scholarship cell to reply to the state portal query.\n\nStep 4: Subsequent Year Payment Status (2nd, 3rd & 4th Year)\nFor multi-year degree courses, second and third-year fee installments are released only after you upload the Subsequent Payment Request Form PDF along with your latest passed semester/annual marksheet and updated college fee demand letter on the portal. Track your subsequent disbursement under the student dashboard login.`,
-    statusCheckGuide_hi: `चरण 1: MNSSBY पोर्टल पर ऑनलाइन स्टेटस चेक करें\nआधिकारिक पोर्टल 7nishchay-yuvaupmission.bihar.gov.in पर जाएं और "Track Application Status" लिंक पर क्लिक करें। अपना रजिस्ट्रेशन नंबर (BSCC Registration ID) अथवा 12 अंकों का आधार कार्ड नंबर, जन्मतिथि और कैप्चा कोड दर्ज करें। सबमिट करते ही आपकी फाइल की लाइव स्थिति स्क्रीन पर दिखाई देगी।\n\nचरण 2: आवेदन के 5 प्रमुख चरणों (Stages) को समझें\nआपका आवेदन 5 चरणों से गुजरता है: 1) फॉर्म ऑनलाइन सबमिट, 2) डीआरसीसी (DRCC) भौतिक सत्यापन पूर्ण, 3) थर्ड पार्टी एजेंसी (TPA) कॉलेज सत्यापन, 4) बिहार राज्य शिक्षा वित्त निगम (BSEFC) द्वारा ऋण स्वीकृति (Sanction Order), और 5) कॉलेज व छात्र खाते में राशि का भुगतान (Disbursement)।\n\nचरण 3: डीआरसीसी हेल्पडेस्क व समस्या का निवारण\nयदि स्टेटस में "TPA Verification Pending" या "College Record Not Verified" 30 दिनों से अधिक समय से दिख रहा है, तो अपने कॉलेज के रजिस्ट्रार या स्कॉलरशिप सेल से संपर्क करें। कई बार बाहर के कॉलेज बिहार सरकार की वेरिफिकेशन ईमेल का जवाब नहीं देते हैं। कॉलेज से रिप्लाई करवाते ही स्टेटस क्लियर हो जाता है। किसी भी सहायता के लिए टोल-फ्री नंबर 1800-345-6444 पर कॉल कर सकते हैं।\n\nचरण 4: दूसरे, तीसरे व चौथे वर्ष की फीस का स्टेटस (Subsequent Payment)\nपहले साल का लोन मिलने के बाद अगले साल की फीस स्वतः नहीं आती। छात्र को MNSSBY लॉगिन में जाकर "Subsequent Payment Request Form PDF" डाउनलोड करना होता है, उस पर कॉलेज से पासिंग मार्कशीट और अगले साल का फीस डिमांड लेटर लगाकर पोर्टल पर अपलोड करना होता है।`,
+
+    statusCheckGuide_en: `Open the MNSSBY portal and go to the status page. Enter your registration number or Aadhaar number with your date of birth, then the captcha. You will see which stage your file is at: counter verification, TPVA verification, nodal officer recommendation, BSEFC sanction, agreement, or release of funds. Every stage also reaches you by SMS and email. If your file is stuck at TPVA, the agency is usually waiting for your institution to confirm your admission. Meet the office or scholarship section of your college and ask them to reply. For anything else, call the state call centre on 1800-345-6444, or ask at the "May I Help You" counter at your DRCC.`,
+    statusCheckGuide_hi: `MNSSBY पोर्टल पर स्टेटस वाले पेज पर जाएँ। अपना रजिस्ट्रेशन नंबर या आधार नंबर, जन्मतिथि और कैप्चा डालें। आपको दिखेगा कि फाइल किस चरण पर है: काउंटर सत्यापन, TPVA जाँच, नोडल पदाधिकारी की अनुशंसा, BSEFC की स्वीकृति, एकरारनामा, या राशि का भुगतान। हर चरण की सूचना SMS और ई-मेल से भी मिलती है। अगर फाइल TPVA पर अटकी है, तो आम तौर पर एजेंसी आपके संस्थान से नामांकन की पुष्टि का इंतज़ार कर रही होती है। कॉलेज के कार्यालय या स्कॉलरशिप सेक्शन से मिलकर जवाब भिजवाएँ। बाकी किसी भी दिक्कत के लिए राज्य स्तरीय कॉल सेंटर के टोल-फ्री नंबर 1800-345-6444 पर बात करें, या DRCC के "May I Help You" काउंटर पर पूछें।`,
     officialStatusUrl: 'https://www.7nishchay-yuvaupmission.bihar.gov.in',
-    
-    commonProblems_en: [
-      {
-        problem: 'College not visible in approved institute list on MNSSBY portal',
-        solution: 'For colleges located outside Bihar, the institution must possess NAAC "A" rating, NBA accreditation, or NIRF top-ranking. For colleges located within Bihar, state university affiliation is required. Request your college administration to register on the Bihar BSEFC portal if eligible.'
-      },
-      {
-        problem: 'Application stuck at Third-Party Agency (TPA) verification for weeks',
-        solution: 'The TPA contacts your college registrar to physically confirm your genuine enrollment. Meet your college accounts/scholarship nodal officer and request them to promptly reply to the verification inquiry email sent by BSEFC Patna.'
-      },
-      {
-        problem: 'How to release 2nd, 3rd, or 4th year tuition fee (Subsequent Payment)',
-        solution: 'Log in to your MNSSBY student portal, download the Subsequent Payment Request Form, get it certified by your college authority with your latest semester passing marksheet, and re-upload it online or submit it at your home district DRCC.'
-      },
-      {
-        problem: 'College insisting on fee payment before Student Credit Card approval',
-        solution: 'Submit a copy of your DRCC Acknowledgement Receipt and the official Bihar Government BSEFC Notification to the college accounts department. As per education department guidelines, colleges are requested not to cancel admission during loan sanction processing.'
-      }
-    ],
-    commonProblems_hi: [
-      {
-        problem: 'पोर्टल पर कॉलेज का नाम अनुमोदित सूची (Approved List) में नहीं आ रहा',
-        solution: 'बिहार के बाहर वाले कॉलेजों के पास नैक (NAAC) "A" ग्रेड या एनबीए (NBA) मान्यता होना अनिवार्य है। यदि कॉलेज इन मानकों को पूरा करता है, तो कॉलेज रजिस्ट्रार से संपर्क कर उन्हें बिहार शिक्षा वित्त निगम (BSEFC) के पोर्टल पर संस्थान निबंधन कराने का अनुरोध करें।'
-      },
-      {
-        problem: 'आवेदन कई हफ्तों से TPA (थर्ड पार्टी कॉलेज सत्यापन) पर अटका हुआ है',
-        solution: 'TPA एजेंसी आपके कॉलेज को ईमेल भेजकर पुष्टि करती है कि आपने वास्तव में एडमिशन लिया है या नहीं। अपने कॉलेज के स्कॉलरशिप या एकाउंट्स नोडल अधिकारी से मिलकर कहें कि वे बिहार सरकार की वेरिफिकेशन ईमेल का तुरंत जवाब (Reply) भेजें।'
-      },
-      {
-        problem: 'दूसरे, तीसरे या चौथे साल की फीस (Subsequent Payment) कैसे जारी कराएं?',
-        solution: 'MNSSBY पोर्टल पर लॉगिन करें और "Subsequent Payment Request Form PDF" डाउनलोड करें। इस पर कॉलेज से मुहर लगवाएं, पिछले सेमेस्टर की पासिंग मार्कशीट और फीस डिमांड स्लिप संलग्न कर पोर्टल पर अपलोड करें अथवा डीआरसीसी में जमा करें।'
-      },
-      {
-        problem: 'लोन पास होने से पहले कॉलेज तुरंत पूरी फीस जमा करने का दबाव बना रहा है',
-        solution: 'डीआरसीसी से मिली पावती रसीद (Acknowledgement Receipt) और बिहार सरकार की आधिकारिक अधिसूचना की प्रति कॉलेज एकाउंट्स विभाग में जमा करें। सरकारी निर्देशानुसार लोन प्रक्रियाधीन होने पर कॉलेज एडमिशन रद्द नहीं कर सकते।'
-      }
-    ],
-    
+
+    commonProblems_en: [],
+    commonProblems_hi: [],
+
     faqs_en: [
       {
-        q: 'What are the key benefits of Bihar Student Credit Card (BSCC)?',
-        a: 'Key benefits include: 1) Collateral-free education loan up to ₹4,00,000 backed 100% by the Bihar State Government; 2) Subsidized simple interest of just 1% for female, transgender, and PwD students, and 4% for male students; 3) Zero EMI moratorium during the entire study period plus 1 full year after course completion; 4) Dedicated ₹35,000 laptop purchase allowance directly into the student bank account; 5) Full coverage of college tuition, hostel room, and food mess expenses.'
+        q: 'Does the Bihar Student Credit Card charge interest?',
+        a: 'No. The guideline says the loan is given interest-free to all applicants. Students who took the loan under the older rules also repay only the outstanding principal, without interest.'
       },
       {
-        q: 'How much loan is provided under Bihar Student Credit Card and what is the interest rate?',
-        a: 'The scheme provides up to ₹4,00,000 in education loan. The simple interest rate is highly subsidized: only 1% per annum for female students, transgender individuals, and Persons with Disabilities (PwD), and 4% simple interest per annum for male students. Zero interest and zero EMI apply during the entire course duration and moratorium.'
+        q: 'How much loan can I get?',
+        a: "Up to ₹4,00,000 for the whole course. It covers your institution's fees, and if you do not stay in the institution hostel, your living expenses and ₹10,000 a year for books."
       },
       {
-        q: 'What is the age limit for Bihar Student Credit Card?',
-        a: 'For undergraduate degree and polytechnic diploma courses (such as B.Tech, MBBS, B.Sc Nursing, BCA, BBA), the maximum age limit is 25 years on the application date. For postgraduate courses (such as M.Tech, MBA, MCA), the age limit is relaxed up to 30 years.'
+        q: 'Is there a ₹35,000 laptop allowance?',
+        a: 'The guideline does not provide a laptop allowance. What it provides is ₹10,000 a year for textbooks and study material. If you have seen a laptop figure elsewhere, confirm it at your DRCC before you count on it.'
       },
       {
-        q: 'Can students pursuing B.Tech and B.Sc Nursing / GNM avail Bihar Student Credit Card?',
-        a: 'Yes. B.Tech, MBBS, BDS, B.Sc Nursing, GNM, B.Pharm, D.Pharm, and Polytechnic diplomas are among the 42+ highly preferred approved courses under MNSSBY. Students enrolled in government colleges in Bihar or NAAC "A" / NBA accredited private colleges across India are eligible.'
+        q: 'What is the age limit?',
+        a: 'Not more than 25 years on the date you apply. For postgraduate courses that need a degree to enter, the limit is 30 years.'
       },
       {
-        q: 'How can students studying in colleges outside Bihar avail the Student Credit Card?',
-        a: 'Students enrolled in colleges outside Bihar (such as in Karnataka, Odisha, Rajasthan, Punjab, Tamil Nadu, Delhi NCR) are eligible provided the institute holds NAAC "A" grade accreditation, NBA accreditation (for engineering/pharmacy), or is a premier national institute (IIT, NIT, AIIMS, IIM, Central University). Check your college accreditation on the official MNSSBY portal register.'
+        q: 'Can I use it for a college outside Bihar?',
+        a: 'Yes. The institution has to be recognised by the regulatory agency of Bihar, another state or the central government. For an institution outside Bihar, carry the course prospectus along with your admission proof.'
       },
       {
-        q: 'Are laptop purchase, books, and hostel mess expenses covered under the ₹4 Lakh loan?',
-        a: 'Yes. In addition to college tuition fees paid directly to the institute, the loan includes allowances for hostel accommodation, food mess expenses, textbooks, and a dedicated grant of up to ₹35,000 for purchasing a personal laptop. These living and study expenses are disbursed directly into the student’s bank account.'
+        q: 'I already have a B.A. Can I get the loan for a B.Com.?',
+        a: 'No, not for another degree at the same level. But you can use it for a technical or management course, such as an MBA or MCA.'
       },
       {
-        q: 'Is Bihar Student Credit Card loan waived off if the student remains unemployed (Loan Mafi)?',
-        a: 'The loan is not automatically forgiven upon graduation. If a student remains unemployed after the 1-year moratorium, they must submit a notarized unemployment affidavit (बेरोजगारी शपथ पत्र) on the MNSSBY portal to the Bihar State Education Finance Corporation (BSEFC). The corporation extends the moratorium period without penal interest. Repayment starts once gainful employment is secured.'
+        q: 'When do I start repaying, and over how long?',
+        a: 'One year after your course ends. Up to ₹2,00,000, you get up to 84 monthly instalments. Above ₹2,00,000, up to 120 monthly instalments.'
       },
       {
-        q: 'How to check Bihar Student Credit Card status online by Aadhaar or Registration number?',
-        a: 'Visit the official portal at 7nishchay-yuvaupmission.bihar.gov.in and click on "Track Application Status". Enter your BSCC Registration Number or 12-digit Aadhaar Card Number along with your Date of Birth and Captcha to view your live processing status from DRCC document check to TPA college verification and BSEFC sanction.'
+        q: 'What if I do not get a job?',
+        a: 'Recovery is held back, but you must file an affidavit at your DRCC in the last fortnight of every June and December saying you have no income from employment, self-employment or any other source.'
       },
       {
-        q: 'How to submit the Subsequent Payment Form PDF for 2nd, 3rd, and 4th-year college fees?',
-        a: 'Log in to your MNSSBY portal student dashboard, download the "Subsequent Payment Form PDF", get it signed and sealed by your college authority, and attach your latest semester passing marksheet and current session fee demand slip. Upload these documents online or submit them at your home district DRCC to release the next academic year fee.'
+        q: 'Do I need a PAN card?',
+        a: "PAN is not in the guideline's list of documents. Carry the documents listed above. If your DRCC asks for anything extra, ask them to show you the provision."
       },
       {
-        q: 'What is the official toll-free helpline number for Bihar Student Credit Card?',
-        a: 'The official toll-free helpline number is 1800-345-6444 (Toll-Free, Monday to Saturday during office hours). You can also contact your local District Registration and Counseling Centre (DRCC) manager or email bsefc.patna@gmail.com for resolving TPA or portal discrepancies.'
-      },
-      {
-        q: 'What original documents are required for physical verification at DRCC?',
-        a: 'You must bring original 10th and 12th board marksheets and passing certificates, college admission letter, college fee structure and bonafide certificate on letterhead, Bihar residential certificate (Niwas Praman Patra), Aadhaar cards and PAN cards of both student and co-applicant, bank passbooks, and 2 passport-size photographs each.'
+        q: 'What if I leave the course in the middle?',
+        a: 'The remaining instalments are not released. The loan continues only while you are studying in that institution and course.'
       }
     ],
     faqs_hi: [
       {
-        q: 'छात्र क्रेडिट कार्ड के क्या-क्या फायदे हैं? (Benefits of Bihar Student Credit Card)',
-        a: 'छात्र क्रेडिट कार्ड योजना के प्रमुख फायदे: 1) बिना किसी बैंक गारंटी, गिरवी या बंधक के ₹4 लाख तक का शिक्षा ऋण 100% सरकारी गारंटी पर; 2) छात्राओं, दिव्यांगों व थर्ड जेंडर हेतु मात्र 1% और छात्रों हेतु 4% साधारण ब्याज; 3) पूरी पढ़ाई के दौरान और कोर्स पूरा होने के 1 साल बाद तक 0 ईएमआई मोराटोरियम; 4) पर्सनल लैपटॉप खरीदने हेतु ₹35,000 का अतिरिक्त अनुदान; 5) कॉलेज फीस के साथ हॉस्टल, मेस भोजन व किताबों का पूरा खर्च।'
+        q: 'क्या बिहार स्टूडेंट क्रेडिट कार्ड पर ब्याज लगता है?',
+        a: 'नहीं। दिशा-निर्देश के अनुसार यह ऋण सभी आवेदकों को ब्याज मुक्त मिलता है। जिन छात्रों ने पुराने नियमों में ऋण लिया था, उन्हें भी सिर्फ बची हुई मूल राशि लौटानी है, उस पर ब्याज नहीं।'
       },
       {
-        q: 'बिहार स्टूडेंट क्रेडिट कार्ड में कितना लोन मिलता है और ब्याज दर (Interest Rate) कितनी है?',
-        a: 'योजना के तहत उच्च शिक्षा हेतु ₹4,00,000 तक का शिक्षा ऋण बिना किसी गारंटी या बंधक के मिलता है। ब्याज दर अत्यंत रियायती है: छात्राओं, दिव्यांगों व थर्ड जेंडर के लिए मात्र 1% साधारण ब्याज, और छात्रों के लिए 4% साधारण ब्याज। पूरी पढ़ाई के दौरान कोई ब्याज या ईएमआई नहीं लगती है।'
+        q: 'कितना लोन मिल सकता है?',
+        a: 'पूरे कोर्स के लिए ₹4,00,000 तक। इसमें संस्थान की फीस शामिल है, और अगर आप संस्थान के हॉस्टल में नहीं रहते तो रहने का खर्च और किताबों के लिए ₹10,000 सालाना भी।'
       },
       {
-        q: 'बिहार स्टूडेंट क्रेडिट कार्ड के लिए उम्र सीमा (Age Limit) क्या है?',
-        a: '12वीं पास छात्रों हेतु स्नातक (UG) और पॉलिटेक्निक डिप्लोमा पाठ्यक्रमों (जैसे बी.टेक, एमबीबीएस, बी.एससी नर्सिंग, बीसीए, बीबीए) में आवेदन तिथि को अधिकतम आयु 25 वर्ष निर्धारित है। स्नातकोत्तर (PG) पाठ्यक्रमों जैसे एम.टेक, एमबीए, एमसीए हेतु अधिकतम आयु सीमा 30 वर्ष है।'
+        q: 'क्या ₹35,000 का लैपटॉप भत्ता मिलता है?',
+        a: 'दिशा-निर्देश में लैपटॉप भत्ते का कोई प्रावधान नहीं है। इसमें पाठ्य पुस्तक और पढ़ाई-लिखाई की सामग्री के लिए ₹10,000 प्रति वर्ष मिलते हैं। कहीं और लैपटॉप की राशि देखी हो तो उस पर भरोसा करने से पहले DRCC पर पुष्टि कर लें।'
       },
       {
-        q: 'B.Tech, B.Sc Nursing और GNM के छात्र स्टूडेंट क्रेडिट कार्ड कैसे ले सकते हैं?',
-        a: 'हाँ, बी.टेक, एमबीबीएस, बी.एससी नर्सिंग, जीएनएम, बी.फार्मा, डी.फार्मा और पॉलिटेक्निक योजना के तहत सबसे प्रमुख मान्य कोर्स हैं। बिहार के सरकारी संस्थानों अथवा बिहार से बाहर NAAC "A" ग्रेड या NBA मान्यता प्राप्त संस्थानों में नामांकित छात्र सीधे MNSSBY पोर्टल पर आवेदन कर डीआरसीसी से लोन स्वीकृत करा सकते हैं।'
+        q: 'उम्र सीमा क्या है?',
+        a: 'आवेदन की तारीख को 25 वर्ष से ज़्यादा नहीं। जिन स्नातकोत्तर कोर्स में प्रवेश के लिए स्नातक होना ज़रूरी है, उनके लिए 30 वर्ष।'
       },
       {
-        q: 'क्या बिहार के बाहर (Outside Bihar) पढ़ने वाले छात्रों को स्टूडेंट क्रेडिट कार्ड का लाभ मिलता है?',
-        a: 'हाँ, बिहार के बाहर (जैसे कर्नाटक, ओडिशा, राजस्थान, पंजाब, तमिलनाडु, दिल्ली एनसीआर) के संस्थानों में पढ़ने वाले छात्र पूरी तरह पात्र हैं, बशर्ते उनका कॉलेज NAAC "A" ग्रेड, NBA मान्यता प्राप्त हो या राष्ट्रीय महत्व का संस्थान (IIT, NIT, AIIMS, IIM) हो। MNSSBY पोर्टल पर अनुमोदित कॉलेज लिस्ट में नाम जांचें।'
+        q: 'क्या बिहार से बाहर के कॉलेज के लिए मिलेगा?',
+        a: 'हाँ। संस्थान का बिहार, किसी अन्य राज्य या केंद्र सरकार की नियामक एजेंसी से मान्यता प्राप्त होना ज़रूरी है। बिहार से बाहर के संस्थान के लिए नामांकन प्रमाण के साथ पाठ्यक्रम विवरणिका भी ले जाएँ।'
       },
       {
-        q: 'क्या लैपटॉप, हॉस्टल मेस और किताबों का खर्च भी इस ₹4 लाख में शामिल होता है?',
-        a: 'हाँ, कॉलेज की ट्यूशन फीस के अलावा हॉस्टल फीस, मेस का खाना, किताबें, स्टेशनरी और ₹35,000 तक का पर्सनल लैपटॉप खरीदने का खर्च भी इस ₹4 लाख के लोन में शामिल होता है। यह रहने और पढ़ाई का खर्च सीधे छात्र के आधार-लिंक्ड बैंक खाते में भेजा जाता है।'
+        q: 'मेरे पास बी.ए. है, क्या बी.कॉम. के लिए मिलेगा?',
+        a: 'नहीं, उसी स्तर की दूसरी डिग्री के लिए नहीं। लेकिन तकनीकी या प्रबंधकीय कोर्स जैसे एमबीए या एमसीए के लिए मिल सकता है।'
       },
       {
-        q: 'क्या नौकरी न लगने पर बिहार स्टूडेंट क्रेडिट कार्ड का लोन माफ हो जाता है (Loan Mafi)?',
-        a: 'लोन स्वतः या पूरी तरह माफ नहीं होता है। यदि कोर्स पूरा होने के 1 साल बाद भी छात्र को नौकरी नहीं मिलती है, तो उसे बिहार राज्य शिक्षा वित्त निगम (BSEFC) को बेरोजगारी का शपथ पत्र (Unemployment Affidavit) जमा करना होता है। निगम मोराटोरियम अवधि को आगे बढ़ा देता है और कोई पेनाल्टी ब्याज नहीं लेता, लेकिन नौकरी लगने पर लोन चुकाना अनिवार्य है।'
+        q: 'लौटाना कब से शुरू होता है और कितने साल में?',
+        a: 'कोर्स खत्म होने के एक साल बाद। ₹2,00,000 तक के ऋण के लिए अधिकतम 84 मासिक किस्तें, और ₹2,00,000 से ऊपर के लिए अधिकतम 120 मासिक किस्तें।'
       },
       {
-        q: 'आधार कार्ड नंबर से स्टूडेंट क्रेडिट कार्ड का स्टेटस कैसे चेक करें (Status Check by Aadhaar Number)?',
-        a: 'आधिकारिक पोर्टल 7nishchay-yuvaupmission.bihar.gov.in पर जाएं और "Track Application Status" पर क्लिक करें। अपना 12 अंकों का आधार कार्ड नंबर (या BSCC रजिस्ट्रेशन नंबर), जन्मतिथि और कैप्चा कोड डालकर सबमिट करें। आपकी फाइल डीआरसीसी से लेकर थर्ड पार्टी (TPA) वेरिफिकेशन और ऋण स्वीकृति तक किस स्टेज पर है, यह तुरंत दिख जाएगा।'
+        q: 'नौकरी नहीं लगी तो क्या होगा?',
+        a: 'वसूली स्थगित रहती है, लेकिन हर जून और दिसंबर के आखिरी पखवाड़े में DRCC पर शपथ पत्र देना होगा कि आपको नियोजन, स्वरोजगार या किसी अन्य साधन से आय नहीं हो रही।'
       },
       {
-        q: 'दूसरे, तीसरे और चौथे साल की फीस (Subsequent Payment) के लिए फॉर्म कैसे भरें?',
-        a: 'MNSSBY पोर्टल पर छात्र लॉगिन करें और "Subsequent Payment Form PDF" डाउनलोड करें। इस फॉर्म पर अपने कॉलेज से सत्यापन कराएं, पिछले सेमेस्टर की उत्तीर्ण अंकतालिका (Marksheet) और अगले साल का फीस डिमांड लेटर संलग्न कर पोर्टल पर अपलोड करें अथवा अपने गृह जिले के डीआरसीसी में जमा करें।'
+        q: 'क्या पैन कार्ड ज़रूरी है?',
+        a: 'दिशा-निर्देश की दस्तावेज़ सूची में पैन कार्ड नहीं है। ऊपर दी गई सूची के कागज़ ले जाएँ। DRCC कुछ अतिरिक्त माँगे तो उनसे प्रावधान दिखाने को कहें।'
       },
       {
-        q: 'बिहार स्टूडेंट क्रेडिट कार्ड का टोल-फ्री हेल्पलाइन नंबर (Toll Free Helpline Number) क्या है?',
-        a: 'बिहार स्टूडेंट क्रेडिट कार्ड का आधिकारिक टोल-फ्री हेल्पलाइन नंबर 1800-345-6444 है (सोमवार से शनिवार कार्यालय समय में)। किसी भी प्रकार की तकनीकी समस्या, TPA वेरिफिकेशन में देरी या डीआरसीसी अपॉइंटमेंट संबंधी सहायता के लिए इस पर निःशुल्क कॉल किया जा सकता है।'
-      },
-      {
-        q: 'डीआरसीसी (DRCC) में भौतिक सत्यापन के लिए कौन-कौन से मूल दस्तावेज ले जाने होते हैं?',
-        a: 'डीआरसीसी केंद्र पर 10वीं और 12वीं की मूल मार्कशीट व प्रमाण पत्र, कॉलेज का एडमिशन लेटर, लेटरहेड पर मुहर युक्त फीस स्ट्रक्चर व बोनाफाइड सर्टिफिकेट, बिहार का निवास प्रमाण पत्र, छात्र व अभिभावक का आधार कार्ड, पैन कार्ड, बैंक पासबुक और 2-2 पासपोर्ट साइज फोटो ले जाना अनिवार्य है।'
+        q: 'पढ़ाई बीच में छोड़ दी तो?',
+        a: 'बची हुई किस्तें जारी नहीं होंगी। ऋण तभी तक मिलता है जब तक आप उसी संस्थान और पाठ्यक्रम में पढ़ रहे हों।'
       }
     ],
-    
+
     officialSources: [
       {
         name: 'Bihar State Education Finance Corporation (BSEFC) & MNSSBY',
         authority: 'Education Department, Government of Bihar',
         url: 'https://www.7nishchay-yuvaupmission.bihar.gov.in',
-        verificationDate: 'November 25, 2026'
+        verificationDate: 'December 02, 2026'
+      },
+      {
+        name: 'MNSSBY Guideline (New_Guideline_Final_Update1.pdf)',
+        authority: 'Education Department, Government of Bihar',
+        url: 'https://7nishchay-yuvaupmission.bihar.gov.in/resources/New_Guideline_Final_Update1.pdf',
+        verificationDate: 'December 02, 2026'
       }
     ],
     keywords: [
-      'छात्र क्रेडिट कार्ड',
-      'छात्र क्रेडिट कार्ड के फायदे',
-      'बिहार छात्र क्रेडिट कार्ड योजना क्या है',
       'bihar student credit card',
       'bihar student credit card yojana',
-      'bihar credit card',
-      'bihar credit card loan',
-      'bihar credit card scheme',
-      'bihar student credit card scheme benefits',
-      'bihar student credit card age limit',
-      'bihar student credit card interest rate',
-      'student credit card bihar interest rate',
-      'bihar student credit card loan interest rate',
-      'student credit card interest rate bihar',
-      'bihar student credit card repayment rules',
-      'bihar student credit card loan mafi',
-      'bihar student credit card emi calculator',
-      'bihar student credit card moratorium period',
-      'bihar student credit card berojgari shapath patra',
-      'bihar student credit card subsequent payment form pdf',
-      'bihar student credit card helpline number',
-      'bihar student credit card helpline no',
-      'bihar student credit card toll free number',
-      'student credit card bihar helpline number',
-      'student credit card bihar toll free number',
-      'student credit card helpline number bihar',
-      'bihar student credit card status check by aadhar number',
-      'bihar student credit card status',
-      'student credit card status bihar',
-      'bihar student credit card status check online',
-      'bihar student credit card apply online',
-      'student credit card bihar online apply',
-      'bihar student credit card online apply kaise kare',
-      'bihar student credit card online apply 2026',
-      'bihar student credit card form kaise bhare',
-      'bihar student credit card documents required at drcc',
-      'drcc bihar student credit card',
-      'drcc bihar student credit card document list',
-      'drcc slot booking bihar student credit card',
-      'bihar student credit card college list outside bihar',
-      'bihar student credit card college list 2026',
-      'bihar student credit card approved college list outside bihar',
-      'bihar student credit card eligible courses list',
-      'bihar student credit card eligible courses list pdf',
-      'bihar student credit card for b tech',
-      'bihar student credit card for bsc nursing',
-      'bihar student credit card laptop allowance',
-      'bihar student credit card hostel mess fees',
-      'bihar student credit card me kitna loan milta hai',
-      'bihar student credit card kitna paisa milta hai',
-      'bihar student credit card tpa verification pending solution',
-      'mnssby bihar',
-      'mnssby student credit card',
-      'mnssby bihar student credit card online registration',
-      '7 nishchay bihar student credit card apply',
-      'www 7nishchay yuvaupmission bihar gov in',
+      'bihar student credit card interest free loan',
+      'bihar student credit card eligibility',
+      'bihar student credit card courses',
+      'bihar student credit card documents drcc',
+      'bihar student credit card status check',
+      'mnssby bihar student credit card',
+      '7nishchay yuvaupmission bihar gov in',
       'बिहार स्टूडेंट क्रेडिट कार्ड',
-      'बिहार स्टूडेंट क्रेडिट कार्ड योजना',
-      'बिहार स्टूडेंट क्रेडिट कार्ड स्टेटस कैसे चेक करें',
-      'बिहार स्टूडेंट क्रेडिट कार्ड कॉलेज लिस्ट 2026',
-      'डीआरसीसी बिहार स्टूडेंट क्रेडिट कार्ड',
-      'क्या बिहार स्टूडेंट क्रेडिट कार्ड का लोन माफ होगा',
-      'बिहार स्टूडेंट क्रेडिट कार्ड ब्याज दर'
+      'बिहार स्टूडेंट क्रेडिट कार्ड ब्याज मुक्त ऋण',
+      'बिहार स्टूडेंट क्रेडिट कार्ड पात्रता',
+      'डीआरसीसी बिहार स्टूडेंट क्रेडिट कार्ड'
     ],
-    metaDescription_en: 'Bihar Student Credit Card (BSCC) 2026: Get up to ₹4 Lakh education loan at 1% interest for girls/PwD & 4% for boys. Check ₹35k laptop allowance, age limit, 42+ courses, outside Bihar college list, DRCC apply, status & subsequent payment form.',
-    metaDescription_hi: 'बिहार छात्र क्रेडिट कार्ड योजना 2026 के फायदे: ₹4 लाख तक शिक्षा ऋण, छात्राओं को मात्र 1% व छात्रों को 4% ब्याज, ₹35,000 लैपटॉप भत्ता, उम्र सीमा, 42+ मान्य कोर्स, DRCC स्लॉट बुकिंग, आधार से स्टेटस व सबसीक्वेंट पेमेंट फॉर्म PDF डाउनलोड।'
+    metaDescription_en: 'Bihar Student Credit Card gives up to ₹4 lakh for higher studies, now interest-free for all students. Check eligibility, courses, documents and how to apply at DRCC.',
+    metaDescription_hi: 'बिहार स्टूडेंट क्रेडिट कार्ड से उच्च शिक्षा के लिए ₹4 लाख तक, अब सभी छात्रों के लिए ब्याज मुक्त। पात्रता, कोर्स, दस्तावेज और DRCC में आवेदन की पूरी जानकारी।'
   },
 
 {

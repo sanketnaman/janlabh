@@ -44,6 +44,7 @@ import {
   PhoneCall
 } from 'lucide-react';
 import { ARTICLES } from '@/data/articles';
+import BiharStudentCreditCardView from './BiharStudentCreditCardView';
 
 interface SchemeDetailViewProps {
   scheme: Scheme;
@@ -200,6 +201,10 @@ export default function SchemeDetailView({ scheme, initialLang = 'en' }: SchemeD
   const relatedSchemes = SCHEMES.filter(
     (s) => s.id !== scheme.id && (s.category === scheme.category || s.state === scheme.state)
   ).slice(0, 3);
+
+  if (scheme.slug === 'bihar-student-credit-card-yojana') {
+    return <BiharStudentCreditCardView scheme={scheme} initialLang={initialLang} />;
+  }
 
   const problemsList = isHi ? scheme.commonProblems_hi : scheme.commonProblems_en;
 

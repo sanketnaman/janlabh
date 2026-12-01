@@ -24,9 +24,14 @@ export async function generateMetadata({ params }: SchemePageProps): Promise<Met
     };
   }
 
-  const pageTitle = scheme.title_en.includes('JanLabh')
-    ? scheme.title_en
-    : `${scheme.title_en} | JanLabh`;
+  const pageTitle = scheme.seoTitle_en
+    ? scheme.seoTitle_en
+    : scheme.title_en.includes('JanLabh')
+      ? scheme.title_en
+      : `${scheme.title_en} | JanLabh`;
+  const ogTitle = scheme.seoTitle_en
+    ? scheme.seoTitle_en
+    : `${scheme.shortTitle_en} – Eligibility, Benefits & Apply | JanLabh`;
   const pageDescription = scheme.metaDescription_en || scheme.benefitSummary_en;
   const bannerImgUrl = scheme.bannerImage || '/images/schemes/default-banner.svg';
   const fullImgUrl = bannerImgUrl.startsWith('http') ? bannerImgUrl : `https://janlabh.in${bannerImgUrl}`;
@@ -44,7 +49,7 @@ export async function generateMetadata({ params }: SchemePageProps): Promise<Met
       },
     },
     openGraph: {
-      title: `${scheme.shortTitle_en} – Eligibility, Benefits & Apply | JanLabh`,
+      title: ogTitle,
       description: pageDescription,
       url: `https://janlabh.in/schemes/${scheme.slug}`,
       siteName: 'JanLabh India',
@@ -61,7 +66,7 @@ export async function generateMetadata({ params }: SchemePageProps): Promise<Met
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${scheme.shortTitle_en} – Eligibility, Benefits & Apply | JanLabh`,
+      title: ogTitle,
       description: pageDescription,
       images: [fullImgUrl],
     },
@@ -137,7 +142,7 @@ export default async function SchemePage({ params }: SchemePageProps) {
         'description': scheme.benefitSummary_en,
         'image': scheme.bannerImage ? `https://janlabh.in${scheme.bannerImage}` : 'https://janlabh.in/images/schemes/default-banner.svg',
         'datePublished': '2026-01-01',
-        'dateModified': scheme.lastVerified ? new Date(scheme.lastVerified).toISOString().split('T')[0] : '2026-11-01',
+        'dateModified': scheme.lastVerified ? new Date(`${scheme.lastVerified} UTC`).toISOString().split('T')[0] : '2026-11-01',
         'mainEntityOfPage': `https://janlabh.in/schemes/${scheme.slug}`,
         'author': {
           '@type': 'Person',
@@ -159,12 +164,25 @@ export default async function SchemePage({ params }: SchemePageProps) {
         '@type': 'HowTo',
         'name': `How to Apply for ${scheme.shortTitle_en}`,
         'description': `Official step-by-step application procedure for ${scheme.shortTitle_en}.`,
-        'step': scheme.howToApply_en.map((stepText, idx) => ({
-          '@type': 'HowToStep',
-          'position': idx + 1,
-          'name': `Step ${idx + 1}: ${stepText.slice(0, 50)}...`,
-          'text': stepText,
-        })),
+        'step': scheme.howToApply_en.map((stepText, idx) => {
+          if (scheme.slug === 'bihar-student-credit-card-yojana') {
+            const m = stepText.match(/^(Step\s+\d+\.\s+[^.]+\.)\s+([\s\S]+)$/);
+            if (m) {
+              return {
+                '@type': 'HowToStep',
+                'position': idx + 1,
+                'name': m[1],
+                'text': m[2],
+              };
+            }
+          }
+          return {
+            '@type': 'HowToStep',
+            'position': idx + 1,
+            'name': `Step ${idx + 1}: ${stepText.slice(0, 50)}...`,
+            'text': stepText,
+          };
+        }),
       },
     ],
   };
