@@ -25,9 +25,11 @@ export async function generateMetadata({ params }: HindiArticlePageProps): Promi
     };
   }
 
-  const pageTitle = article.title_hi.includes('JanLabh')
-    ? article.title_hi
-    : `${article.title_hi} | JanLabh`;
+  const pageTitle = article.seoTitle_hi
+    ? article.seoTitle_hi
+    : article.title_hi.includes('JanLabh')
+      ? article.title_hi
+      : `${article.title_hi} | JanLabh`;
   const pageDescription = article.metaDescription_hi || article.summary_hi.slice(0, 155);
 
   return {
@@ -96,7 +98,7 @@ export default async function HindiArticlePage({ params }: HindiArticlePageProps
         {
           '@type': 'ListItem',
           'position': 2,
-          'name': 'गाइड्स व समाधान',
+          'name': 'लेख',
           'item': 'https://janlabh.in/hi/articles',
         },
         {
@@ -111,6 +113,8 @@ export default async function HindiArticlePage({ params }: HindiArticlePageProps
       '@type': 'Article',
       'headline': article.title_hi,
       'description': article.metaDescription_hi || article.summary_hi,
+      ...(article.bannerImage ? { 'image': `https://janlabh.in${article.bannerImage}` } : {}),
+      'inLanguage': 'hi-IN',
       'mainEntityOfPage': `https://janlabh.in/hi/articles/${article.slug}`,
       'datePublished': article.publishedDate,
       'dateModified': article.updatedDate || article.publishedDate,

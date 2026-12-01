@@ -32,6 +32,10 @@ export interface Scheme {
   slug: string;
   title_en: string;
   title_hi: string;
+  seoTitle_en?: string;
+  seoTitle_hi?: string;
+  lastChecked_en?: string;
+  lastChecked_hi?: string;
   shortTitle_en: string;
   shortTitle_hi: string;
   category: SchemeCategory;
@@ -95,6 +99,10 @@ export interface UpdateArticle {
   slug: string;
   title_en: string;
   title_hi: string;
+  seoTitle_en?: string;
+  seoTitle_hi?: string;
+  lastChecked_en?: string;
+  lastChecked_hi?: string;
   metaDescription_en?: string;
   metaDescription_hi?: string;
   category: 'scheme-update' | 'scholarship' | 'announcement' | 'recruitment';
@@ -252,6 +260,10 @@ export interface ArticleSection {
 export interface ArticleDownloadablePdf {
   title_en: string;
   title_hi: string;
+  seoTitle_en?: string;
+  seoTitle_hi?: string;
+  lastChecked_en?: string;
+  lastChecked_hi?: string;
   description_en: string;
   description_hi: string;
   fileSize: string;
@@ -265,6 +277,10 @@ export interface Article {
   slug: string;
   title_en: string;
   title_hi: string;
+  seoTitle_en?: string;
+  seoTitle_hi?: string;
+  lastChecked_en?: string;
+  lastChecked_hi?: string;
   category: ArticleCategory;
   categoryLabel_en: string;
   categoryLabel_hi: string;

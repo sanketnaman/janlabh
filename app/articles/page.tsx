@@ -4,8 +4,8 @@ import { ARTICLES } from '@/data/articles';
 import ArticlesDirectoryClient from './ArticlesDirectoryClient';
 
 export const metadata: Metadata = {
-  title: 'Citizen Guides & Problem Solving 2026: Bank Aadhaar NPCI Link, Rejections & Forms | JanLabh',
-  description: 'Verified step-by-step citizen problem solving guides for Indian government schemes: how to link bank Aadhaar NPCI, resolve PFMS rejections, download scheme affidavits & apply online.',
+  title: 'Articles: Government Schemes, Aadhaar, DBT and Forms | JanLabh',
+  description: 'Simple, step-by-step articles on government schemes, Aadhaar bank seeding, DBT payment problems, form rejections and online applications.',
   keywords: [
     'bank account me aadhar npci dbt link status check online',
     'dbt link bank account status check kaise kare',
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'Citizen Problem Solving Guides & Scheme Solutions | JanLabh',
-    description: 'Practical walkthroughs solving real citizen pain points: Aadhaar NPCI bank mapping, form rejection appeals, and authorized proforma downloads.',
+    title: 'Articles: Government Schemes, Aadhaar, DBT and Forms | JanLabh',
+    description: 'Simple, step-by-step articles on government schemes, Aadhaar bank seeding, DBT payment problems, form rejections and online applications.',
     url: 'https://janlabh.in/articles',
     siteName: 'JanLabh India',
     locale: 'en_IN',
@@ -54,14 +54,14 @@ export default function ArticlesPage() {
           {
             '@type': 'ListItem',
             'position': 2,
-            'name': 'Articles & Guides',
+            'name': 'Articles',
             'item': 'https://janlabh.in/articles',
           },
         ],
       },
       {
         '@type': 'CollectionPage',
-        'name': 'Citizen Guides & Problem Solving Directory 2026',
+        'name': 'Articles',
         'url': 'https://janlabh.in/articles',
         'description': 'Verified walkthroughs and solutions for Indian government welfare benefits.',
         'mainEntity': {

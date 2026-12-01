@@ -51,8 +51,8 @@ export default function ArticlesDirectoryClient({
   const categories = useMemo(() => [
     {
       id: 'all',
-      name_en: 'All Guides & Articles',
-      name_hi: 'सभी आर्टिकल्स व समाधान',
+      name_en: 'All Articles',
+      name_hi: 'सभी लेख',
       icon: BookOpen,
       count: articles.length
     },
@@ -139,7 +139,7 @@ export default function ArticlesDirectoryClient({
           </Link>
           <ChevronRight className="h-3 w-3 text-slate-400" />
           <span className="font-semibold text-slate-900 dark:text-white">
-            {isHi ? 'नागरिक समाधान केंद्र व आर्टिकल्स' : 'Citizen Guides & Articles'}
+            {isHi ? 'लेख' : 'Articles'}
           </span>
         </nav>
 
@@ -158,9 +158,7 @@ export default function ArticlesDirectoryClient({
           </div>
 
           <h1 className="text-2xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-tight">
-            {isHi
-              ? 'सरकारी योजनाएं: सरल समाधान, फॉर्म व स्टेप-बाय-स्टेप गाइड्स'
-              : 'Citizen How-To Guides: Step-by-Step Problem Solving & Forms'}
+            {isHi ? 'लेख' : 'Articles'}
           </h1>
 
           <p className="mt-3 text-sm sm:text-base text-slate-700 dark:text-slate-300 max-w-3xl leading-relaxed">

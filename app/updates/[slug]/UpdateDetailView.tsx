@@ -273,6 +273,33 @@ export default function UpdateDetailView({
             </div>
           )}
 
+          {/* Aadhaar Bank Seeding Guide Backlink Callout */}
+          {update.slug === 'pm-kisan-installment-status' && (
+            <div className="p-4 rounded-xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/80 text-xs sm:text-sm text-slate-800 dark:text-slate-200">
+              {isHi ? (
+                <>
+                  पैसा नहीं आया? पहले अपना आधार बैंक सीडिंग स्टेटस चेक करें।{' '}
+                  <Link
+                    href="/hi/articles/aadhaar-bank-seeding-status"
+                    className="font-bold text-amber-800 dark:text-amber-300 underline underline-offset-2 hover:text-amber-900 dark:hover:text-amber-200"
+                  >
+                    कैसे चेक करें
+                  </Link>
+                </>
+              ) : (
+                <>
+                  Money didn&apos;t arrive? First check your Aadhaar bank seeding status.{' '}
+                  <Link
+                    href="/articles/aadhaar-bank-seeding-status"
+                    className="font-bold text-amber-800 dark:text-amber-300 underline underline-offset-2 hover:text-amber-900 dark:hover:text-amber-200"
+                  >
+                    Check how
+                  </Link>
+                </>
+              )}
+            </div>
+          )}
+
           {/* PM Kisan Registration Number Finder Guide */}
           {update.slug === 'pm-kisan-installment-status' && (
             <div className="bg-sky-50/60 dark:bg-sky-950/30 rounded-2xl border border-sky-200 dark:border-sky-800/80 p-5 sm:p-6 space-y-4">

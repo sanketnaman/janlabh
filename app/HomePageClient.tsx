@@ -253,7 +253,7 @@ export default function HomePageClient({ initialLang = 'en' }: HomePageClientPro
                 href={isHi ? '/hi/articles' : '/articles'}
                 className="text-xs font-bold text-emerald-700 dark:text-emerald-400 hover:text-emerald-800 dark:hover:text-emerald-300 transition-colors flex items-center gap-1"
               >
-                <span>{isHi ? 'सभी गाइड्स देखें' : 'View All Guides'}</span>
+                <span>{isHi ? 'सभी लेख देखें' : 'View All Articles'}</span>
                 <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             </div>

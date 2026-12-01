@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { Article, Language, Scheme } from '@/types';
 import { useTheme } from '@/hooks/useTheme';
@@ -40,65 +41,162 @@ interface ArticleDetailViewProps {
 }
 
 function FormattedArticleContent({ content }: { content: string }) {
-  const renderLineWithBold = (line: string) => {
-    const parts = line.split(/(\*\*.*?\*\*)/g);
-    return parts.map((part, i) => {
-      if (part.startsWith('**') && part.endsWith('**')) {
+  const renderLinks = (text: string, keyPrefix: string) => {
+    const linkParts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
+    return linkParts.map((part, i) => {
+      const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+      if (m) {
+        const [, label, url] = m;
+        if (url.startsWith('/')) {
+          return (
+            <Link
+              key={`${keyPrefix}-l-${i}`}
+              href={url}
+              className="text-emerald-700 dark:text-emerald-400 underline underline-offset-2 font-medium hover:text-emerald-800 dark:hover:text-emerald-300"
+            >
+              {label}
+            </Link>
+          );
+        }
         return (
-          <strong key={i} className="font-bold text-slate-900 dark:text-white">
-            {part.slice(2, -2)}
-          </strong>
+          <a
+            key={`${keyPrefix}-e-${i}`}
+            href={url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-emerald-700 dark:text-emerald-400 underline underline-offset-2 font-medium hover:text-emerald-800 dark:hover:text-emerald-300"
+          >
+            {label}
+          </a>
         );
       }
       return part;
     });
   };
 
-  const lines = content.split('\n');
-
-  return (
-    <div className="space-y-2">
-      {lines.map((line, idx) => {
-        const trimmed = line.trim();
-        if (!trimmed) {
-          return <div key={idx} className="h-1.5" />;
-        }
-
-        if (/^\d+\.\s/.test(trimmed)) {
-          const numMatch = trimmed.match(/^(\d+)\.\s*/);
-          const num = numMatch ? numMatch[1] : '';
-          const rest = trimmed.replace(/^\d+\.\s*/, '');
-          return (
-            <div key={idx} className="flex items-start gap-2.5 pt-2 pb-0.5">
-              <span className="flex items-center justify-center h-5 w-5 rounded-md bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 text-xs font-bold shrink-0 mt-0.5">
-                {num}
-              </span>
-              <div className="text-sm sm:text-base leading-relaxed text-slate-800 dark:text-slate-200">
-                {renderLineWithBold(rest)}
-              </div>
-            </div>
-          );
-        }
-
-        if (trimmed.startsWith('- ') || trimmed.startsWith('* ')) {
-          return (
-            <div key={idx} className="flex items-start gap-2 pl-4 sm:pl-6 text-xs sm:text-sm">
-              <span className="text-emerald-600 dark:text-emerald-400 font-bold shrink-0 mt-1">•</span>
-              <div className="text-slate-700 dark:text-slate-300 leading-relaxed">
-                {renderLineWithBold(trimmed.slice(2))}
-              </div>
-            </div>
-          );
-        }
-
+  const renderLineWithBold = (line: string) => {
+    const parts = line.split(/(\*\*.*?\*\*)/g);
+    return parts.map((part, i) => {
+      if (part.startsWith('**') && part.endsWith('**')) {
         return (
-          <p key={idx} className="text-sm sm:text-base leading-relaxed text-slate-700 dark:text-slate-300">
-            {renderLineWithBold(line)}
-          </p>
+          <strong key={i} className="font-bold text-slate-900 dark:text-white">
+            {renderLinks(part.slice(2, -2), `b-${i}`)}
+          </strong>
         );
-      })}
-    </div>
-  );
+      }
+      return <React.Fragment key={i}>{renderLinks(part, `t-${i}`)}</React.Fragment>;
+    });
+  };
+
+  const lines = content.split('\n');
+  const elements: React.ReactNode[] = [];
+  let idx = 0;
+
+  while (idx < lines.length) {
+    const line = lines[idx];
+    const trimmed = line.trim();
+
+    if (!trimmed) {
+      elements.push(<div key={idx} className="h-1.5" />);
+      idx++;
+      continue;
+    }
+
+    // Markdown table block
+    if (
+      trimmed.startsWith('|') &&
+      trimmed.endsWith('|') &&
+      idx + 1 < lines.length &&
+      /^\|[\s\-:|]+\|$/.test(lines[idx + 1].trim())
+    ) {
+      const parseCells = (row: string) =>
+        row
+          .trim()
+          .slice(1, -1)
+          .split('|')
+          .map((c) => c.trim());
+
+      const headers = parseCells(trimmed);
+      let rowIdx = idx + 2;
+      const bodyRows: string[][] = [];
+      while (rowIdx < lines.length && lines[rowIdx].trim().startsWith('|') && lines[rowIdx].trim().endsWith('|')) {
+        bodyRows.push(parseCells(lines[rowIdx]));
+        rowIdx++;
+      }
+
+      elements.push(
+        <div
+          key={`table-${idx}`}
+          className="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-700 my-2"
+        >
+          <table className="w-full text-left border-collapse text-xs sm:text-sm min-w-[540px]">
+            <thead>
+              <tr className="bg-slate-100/90 dark:bg-slate-800/90 border-b border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 font-bold">
+                {headers.map((h, hIdx) => (
+                  <th key={hIdx} className="py-2.5 px-3 sm:px-4">
+                    {renderLineWithBold(h)}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100 dark:divide-slate-800 bg-white dark:bg-slate-900">
+              {bodyRows.map((cells, rIdx) => (
+                <tr key={rIdx} className="hover:bg-slate-50/70 dark:hover:bg-slate-800/40">
+                  {cells.map((cell, cIdx) => (
+                    <td key={cIdx} className="py-2.5 px-3 sm:px-4 text-slate-700 dark:text-slate-300 leading-relaxed">
+                      {renderLineWithBold(cell)}
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      );
+      idx = rowIdx;
+      continue;
+    }
+
+    if (/^\d+\.\s/.test(trimmed)) {
+      const numMatch = trimmed.match(/^(\d+)\.\s*/);
+      const num = numMatch ? numMatch[1] : '';
+      const rest = trimmed.replace(/^\d+\.\s*/, '');
+      elements.push(
+        <div key={idx} className="flex items-start gap-2.5 pt-2 pb-0.5">
+          <span className="flex items-center justify-center h-5 w-5 rounded-md bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 text-xs font-bold shrink-0 mt-0.5">
+            {num}
+          </span>
+          <div className="text-sm sm:text-base leading-relaxed text-slate-800 dark:text-slate-200">
+            {renderLineWithBold(rest)}
+          </div>
+        </div>
+      );
+      idx++;
+      continue;
+    }
+
+    if (trimmed.startsWith('- ') || trimmed.startsWith('* ')) {
+      elements.push(
+        <div key={idx} className="flex items-start gap-2 pl-4 sm:pl-6 text-xs sm:text-sm">
+          <span className="text-emerald-600 dark:text-emerald-400 font-bold shrink-0 mt-1">•</span>
+          <div className="text-slate-700 dark:text-slate-300 leading-relaxed">
+            {renderLineWithBold(trimmed.slice(2))}
+          </div>
+        </div>
+      );
+      idx++;
+      continue;
+    }
+
+    elements.push(
+      <p key={idx} className="text-sm sm:text-base leading-relaxed text-slate-700 dark:text-slate-300">
+        {renderLineWithBold(line)}
+      </p>
+    );
+    idx++;
+  }
+
+  return <div className="space-y-2">{elements}</div>;
 }
 
 export default function ArticleDetailView({
@@ -235,7 +333,7 @@ export default function ArticleDetailView({
           </Link>
           <ChevronRight className="h-3 w-3 text-slate-400" />
           <Link href={isHi ? '/hi/articles' : '/articles'} className="hover:text-amber-700 dark:hover:text-amber-400">
-            {isHi ? 'आर्टिकल्स व गाइड्स' : 'Articles & Guides'}
+            {isHi ? 'लेख' : 'Articles'}
           </Link>
           <ChevronRight className="h-3 w-3 text-slate-400" />
           <span className="font-semibold text-slate-900 dark:text-white line-clamp-1">
@@ -287,13 +385,36 @@ export default function ArticleDetailView({
             <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 dark:text-white leading-tight">
               {isHi ? article.title_hi : article.title_en}
             </h1>
-            <p className="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed font-normal">
-              {isHi ? article.summary_hi : article.summary_en}
-            </p>
+            {(isHi ? article.lastChecked_hi : article.lastChecked_en) && (
+              <p className="mt-2 text-xs sm:text-sm italic text-slate-500 dark:text-slate-400">
+                {isHi ? article.lastChecked_hi : article.lastChecked_en}
+              </p>
+            )}
+            {article.slug === 'aadhaar-bank-seeding-status' && article.bannerImage && (
+              <div className="mt-5 w-full overflow-hidden rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-slate-100 dark:bg-slate-800">
+                <Image
+                  src={article.bannerImage}
+                  alt={
+                    isHi
+                      ? 'किसान फोन पर देख रहा है कि DBT पेमेंट के लिए उसका आधार किस बैंक खाते से सीड है'
+                      : 'Farmer checking on his phone which bank account his Aadhaar is seeded with for DBT payments'
+                  }
+                  width={1200}
+                  height={630}
+                  priority
+                  className="w-full h-auto"
+                />
+              </div>
+            )}
+            {(isHi ? article.summary_hi : article.summary_en).split('\n\n').map((para, pIdx) => (
+              <p key={pIdx} className="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed font-normal">
+                {para}
+              </p>
+            ))}
           </div>
 
           {/* Hero Banner Image */}
-          {article.bannerImage && (
+          {article.slug !== 'aadhaar-bank-seeding-status' && article.bannerImage && (
             <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden shadow-sm border border-slate-200/90 dark:border-slate-800 bg-slate-100 dark:bg-slate-800">
               <img
                 src={article.bannerImage}
@@ -730,7 +851,7 @@ export default function ArticleDetailView({
                     className="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-800 space-y-1.5"
                   >
                     <h3 className="text-sm font-bold text-slate-900 dark:text-white">
-                      Q: {faq.q}
+                      {article.slug === 'aadhaar-bank-seeding-status' ? faq.q : `Q: ${faq.q}`}
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
                       {faq.a}

@@ -2103,6 +2103,35 @@ export default function SchemeDetailView({ scheme, initialLang = 'en' }: SchemeD
             </section>
           )}
 
+          {/* Aadhaar Bank Seeding Guide Backlink Callout */}
+          {(scheme.slug === 'pm-kisan-samman-nidhi' ||
+            scheme.slug === 'national-scholarship-portal-nsp-guide' ||
+            scheme.slug === 'pm-ujjwala-yojana-free-gas-connection') && (
+            <div className="p-4 rounded-xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/80 text-xs sm:text-sm text-slate-800 dark:text-slate-200">
+              {isHi ? (
+                <>
+                  पैसा नहीं आया? पहले अपना आधार बैंक सीडिंग स्टेटस चेक करें।{' '}
+                  <Link
+                    href="/hi/articles/aadhaar-bank-seeding-status"
+                    className="font-bold text-amber-800 dark:text-amber-300 underline underline-offset-2 hover:text-amber-900 dark:hover:text-amber-200"
+                  >
+                    कैसे चेक करें
+                  </Link>
+                </>
+              ) : (
+                <>
+                  Money didn&apos;t arrive? First check your Aadhaar bank seeding status.{' '}
+                  <Link
+                    href="/articles/aadhaar-bank-seeding-status"
+                    className="font-bold text-amber-800 dark:text-amber-300 underline underline-offset-2 hover:text-amber-900 dark:hover:text-amber-200"
+                  >
+                    Check how
+                  </Link>
+                </>
+              )}
+            </div>
+          )}
+
           {/* Frequently Asked Questions */}
           {scheme.faqs_en && scheme.faqs_en.length > 0 && (
             <section className="bg-white dark:bg-slate-900 p-6 sm:p-8 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">

@@ -25,9 +25,11 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
     };
   }
 
-  const pageTitle = article.title_en.includes('JanLabh')
-    ? article.title_en
-    : `${article.title_en} | JanLabh`;
+  const pageTitle = article.seoTitle_en
+    ? article.seoTitle_en
+    : article.title_en.includes('JanLabh')
+      ? article.title_en
+      : `${article.title_en} | JanLabh`;
   const pageDescription = article.metaDescription_en || article.summary_en.slice(0, 155);
 
   return {
@@ -111,6 +113,8 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
       '@type': 'Article',
       'headline': article.title_en,
       'description': article.metaDescription_en || article.summary_en,
+      ...(article.bannerImage ? { 'image': `https://janlabh.in${article.bannerImage}` } : {}),
+      'inLanguage': 'en-IN',
       'mainEntityOfPage': `https://janlabh.in/articles/${article.slug}`,
       'datePublished': article.publishedDate,
       'dateModified': article.updatedDate || article.publishedDate,

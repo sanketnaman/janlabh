@@ -4,8 +4,8 @@ import { ARTICLES } from '@/data/articles';
 import ArticlesDirectoryClient from '@/app/articles/ArticlesDirectoryClient';
 
 export const metadata: Metadata = {
-  title: 'नागरिक गाइड्स व समस्या समाधान 2026: बैंक आधार NPCI लिंक, फॉर्म रिजेक्शन व प्रपत्र | JanLabh',
-  description: 'सरकारी योजनाओं के स्टेप-बाय-स्टेप नागरिक समाधान: बैंक खाते में आधार NPCI DBT लिंक कैसे करें, फॉर्म रिजेक्शन ठीक करने का तरीका, शपथ पत्र फॉर्मेट व ऑनलाइन आवेदन गाइड।',
+  title: 'लेख: सरकारी योजना, आधार, DBT और फॉर्म से जुड़ी जानकारी | JanLabh',
+  description: 'सरकारी योजनाओं, आधार बैंक सीडिंग, DBT पेमेंट की दिक्कतों, फॉर्म रिजेक्शन और ऑनलाइन आवेदन पर आसान, स्टेप-बाय-स्टेप लेख।',
   keywords: [
     'bank account me aadhar npci dbt link status check online',
     'dbt link bank account status check kaise kare',
@@ -31,8 +31,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'नागरिक समाधान केंद्र व गाइड्स: फॉर्म, समस्या निवारण व समाधान | JanLabh',
-    description: 'बैंक खाते में DBT लिंक, फॉर्म रिजेक्शन सुधार, योजना लिस्ट और ऑनलाइन आवेदन की पूरी जानकारी आसान भाषा में।',
+    title: 'लेख: सरकारी योजना, आधार, DBT और फॉर्म से जुड़ी जानकारी | JanLabh',
+    description: 'सरकारी योजनाओं, आधार बैंक सीडिंग, DBT पेमेंट की दिक्कतों, फॉर्म रिजेक्शन और ऑनलाइन आवेदन पर आसान, स्टेप-बाय-स्टेप लेख।',
     url: 'https://janlabh.in/hi/articles',
     siteName: 'JanLabh India',
     locale: 'hi_IN',
@@ -56,14 +56,14 @@ export default function HindiArticlesPage() {
           {
             '@type': 'ListItem',
             'position': 2,
-            'name': 'गाइड्स व समाधान',
+            'name': 'लेख',
             'item': 'https://janlabh.in/hi/articles',
           },
         ],
       },
       {
         '@type': 'CollectionPage',
-        'name': 'नागरिक गाइड्स व सरकारी योजना समस्या समाधान डायरेक्टरी 2026',
+        'name': 'लेख',
         'url': 'https://janlabh.in/hi/articles',
         'description': 'सरकारी योजनाओं के सरल समाधान व स्टेप-बाय-स्टेप गाइड्स।',
         'mainEntity': {

@@ -31,7 +31,7 @@ export default function Header({
     { id: 'finder', label_en: 'Find Schemes', label_hi: 'योजना खोजें' },
     { id: 'checker', label_en: 'Check Eligibility', label_hi: 'पात्रता जांचें' },
     { id: 'states', label_en: 'States', label_hi: 'राज्य' },
-    { id: 'articles', label_en: 'Articles', label_hi: 'गाइड्स व समाधान' },
+    { id: 'articles', label_en: 'Articles', label_hi: 'लेख' },
     { id: 'updates', label_en: 'Updates', label_hi: 'ताजा अपडेट' },
     { id: 'trust', label_en: 'Why JanLabh', label_hi: 'भरोसा व नीतियां' },
   ];
