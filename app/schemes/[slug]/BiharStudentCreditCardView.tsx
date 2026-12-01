@@ -379,6 +379,13 @@ export default function BiharStudentCreditCardView({
                 <PhoneCall className="h-4 w-4 text-amber-400" />
                 <span>1800-345-6444</span>
               </a>
+              <Link
+                href={isHi ? `/hi/checker?scheme=${scheme.slug}` : `/checker?scheme=${scheme.slug}`}
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold transition-colors shadow-xs"
+              >
+                <CheckCircle2 className="h-4 w-4" />
+                <span>{isHi ? 'पात्रता जांचें' : 'Check Eligibility'}</span>
+              </Link>
             </div>
           </div>
         </section>
@@ -656,6 +663,15 @@ export default function BiharStudentCreditCardView({
                   ))}
                 </ul>
               </div>
+            </div>
+            <div className="pt-1">
+              <Link
+                href={isHi ? `/hi/checker?scheme=${scheme.slug}` : `/checker?scheme=${scheme.slug}`}
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold text-emerald-950 dark:text-emerald-100 bg-emerald-100 hover:bg-emerald-200 dark:bg-emerald-950/80 dark:hover:bg-emerald-900/80 border border-emerald-400 dark:border-emerald-700 transition-colors shadow-xs"
+              >
+                <CheckCircle2 className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
+                <span>{isHi ? 'पात्रता जांचें' : 'Check Eligibility'}</span>
+              </Link>
             </div>
           </section>
 

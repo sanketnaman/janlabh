@@ -853,85 +853,85 @@ export const SCHEME_ELIGIBILITY_CONFIGS: Record<string, SchemeEligibilityConfig>
   'bihar-student-credit-card': {
     schemeId: 'bihar-student-credit-card',
     schemeSlug: 'bihar-student-credit-card-yojana',
-    schemeTitle_en: 'Bihar Student Credit Card Yojana (MNSSBY)',
-    schemeTitle_hi: 'बिहार स्टूडेंट क्रेडिट कार्ड योजना (MNSSBY)',
+    schemeTitle_en: 'Bihar Student Credit Card: ₹4 Lakh Interest-Free Loan',
+    schemeTitle_hi: 'बिहार स्टूडेंट क्रेडिट कार्ड: ₹4 लाख ब्याज मुक्त लोन',
     questions: [
       {
         id: 'residency',
-        question_en: 'Are you a permanent resident of Bihar state holding a local domicile / residence proof?',
-        question_hi: 'क्या आप बिहार राज्य के स्थायी निवासी हैं और आपके पास निवास प्रमाण पत्र है?',
+        question_en: 'Are you a resident of Bihar?',
+        question_hi: 'क्या आप बिहार के निवासी हैं?',
         options: [
-          { label_en: 'Yes (Permanent resident of Bihar)', label_hi: 'हाँ (बिहार के स्थायी निवासी)', value: 'yes' },
+          { label_en: 'Yes (Resident of Bihar)', label_hi: 'हाँ (बिहार के निवासी)', value: 'yes' },
           { label_en: 'No (Other state resident)', label_hi: 'नहीं (अन्य राज्य के निवासी)', value: 'no' },
           { label_en: 'Not sure', label_hi: 'निश्चित नहीं', value: 'not-sure' }
         ]
       },
       {
-        id: 'passed_12th',
-        question_en: 'Have you passed 12th standard (Intermediate) from an institution recognized by Bihar Board (BSEB), CBSE, ICSE, or equivalent?',
-        question_hi: 'क्या आपने बिहार बोर्ड, सीबीएसई अथवा समकक्ष बोर्ड से 12वीं (इंटरमीडिएट) उत्तीर्ण की है?',
+        id: 'passed_qualifying',
+        question_en: 'Have you passed Class 12 (or Class 10 for Polytechnic) from a recognised institution in Bihar, or from a bordering block of Jharkhand, UP or West Bengal?',
+        question_hi: 'क्या आपने बिहार में मान्यता प्राप्त संस्थान से 12वीं (पॉलिटेक्निक के लिए 10वीं), या झारखंड, उत्तर प्रदेश या पश्चिम बंगाल के सीमावर्ती प्रखंड से पास की है?',
         options: [
-          { label_en: 'Yes (Passed 12th standard)', label_hi: 'हाँ (12वीं उत्तीर्ण हैं)', value: 'yes' },
-          { label_en: 'No (Have not passed 12th)', label_hi: 'नहीं (12वीं उत्तीर्ण नहीं हैं)', value: 'no' },
+          { label_en: 'Yes', label_hi: 'हाँ', value: 'yes' },
+          { label_en: 'No', label_hi: 'नहीं', value: 'no' },
           { label_en: 'Not sure', label_hi: 'निश्चित नहीं', value: 'not-sure' }
         ]
       },
       {
         id: 'age',
-        question_en: 'Is your current age 25 years or younger on the date of application?',
-        question_hi: 'क्या आवेदन के समय आपकी आयु 25 वर्ष या उससे कम है?',
+        question_en: 'Are you 25 years old or younger on the date you apply (or 30 years or younger for a postgraduate course that needs a degree to enter)?',
+        question_hi: 'क्या आवेदन की तारीख को आपकी उम्र 25 वर्ष से ज़्यादा नहीं है (या स्नातक प्रवेश योग्यता वाले स्नातकोत्तर कोर्स के लिए 30 वर्ष से ज़्यादा नहीं है)?',
         options: [
-          { label_en: 'Yes (25 years or younger)', label_hi: 'हाँ (25 वर्ष या उससे कम)', value: 'yes' },
-          { label_en: 'No (Above 25 years)', label_hi: 'नहीं (25 वर्ष से अधिक)', value: 'no' },
+          { label_en: 'Yes', label_hi: 'हाँ', value: 'yes' },
+          { label_en: 'No', label_hi: 'नहीं', value: 'no' },
           { label_en: 'Not sure', label_hi: 'निश्चित नहीं', value: 'not-sure' }
         ]
       }
     ],
     evaluate: (answers) => {
-      const { residency, passed_12th, age } = answers;
-      if (residency === 'no' || passed_12th === 'no' || age === 'no') {
+      const { residency, passed_qualifying, age } = answers;
+      if (residency === 'no' || passed_qualifying === 'no' || age === 'no') {
         return {
           resultState: 'potentially_not_eligible',
           explanation_en: residency === 'no'
-            ? 'This credit facility is strictly restricted to permanent residents of Bihar.'
-            : passed_12th === 'no'
-            ? 'Minimum educational qualification is 12th pass (Intermediate).'
-            : 'The maximum entry age for Bihar Student Credit Card is 25 years.',
+            ? 'You must be a resident of Bihar.'
+            : passed_qualifying === 'no'
+            ? 'You must have passed Class 12 (or Class 10 for Polytechnic) from an institution recognised in Bihar, or a bordering block of Jharkhand, UP or West Bengal.'
+            : 'You must not be more than 25 years old on the date you apply (30 years for postgraduate courses that need a degree to enter).',
           explanation_hi: residency === 'no'
-            ? 'यह योजना केवल बिहार के स्थायी निवासियों के लिए है।'
-            : passed_12th === 'no'
-            ? 'न्यूनतम शैक्षणिक योग्यता 12वीं पास होना आवश्यक है।'
-            : 'आवेदन के समय अधिकतम आयु 25 वर्ष निर्धारित है।',
-          whatThisMeans_en: 'One or more statutory criteria for the Bihar Student Credit Card scheme were not satisfied.',
-          whatThisMeans_hi: 'योजना के प्रकाशित मानदंडों में से एक या अधिक शर्त पूरी नहीं होती है।',
-          nextSteps_en: ['Explore general education loans under the Vidya Lakshmi Portal (vidyalakshmi.co.in).'],
-          nextSteps_hi: ['विद्या लक्ष्मी पोर्टल पर सामान्य शिक्षा ऋण का विकल्प देखें।']
+            ? 'आपका बिहार का निवासी होना ज़रूरी है।'
+            : passed_qualifying === 'no'
+            ? 'बिहार में मान्यता प्राप्त संस्थान से 12वीं (पॉलिटेक्निक के लिए 10वीं), या झारखंड, उत्तर प्रदेश या पश्चिम बंगाल के सीमावर्ती प्रखंड से पास होना ज़रूरी है।'
+            : 'आवेदन की तारीख को आपकी उम्र 25 वर्ष से ज़्यादा नहीं होनी चाहिए (स्नातक प्रवेश योग्यता वाले स्नातकोत्तर कोर्स के लिए 30 वर्ष)।',
+          whatThisMeans_en: 'One or more eligibility criteria for the Bihar Student Credit Card were not met.',
+          whatThisMeans_hi: 'बिहार स्टूडेंट क्रेडिट कार्ड की एक या अधिक पात्रता शर्तें पूरी नहीं होतीं।',
+          nextSteps_en: ['Check the eligibility rules and approved courses list on the MNSSBY portal (7nishchay-yuvaupmission.bihar.gov.in).'],
+          nextSteps_hi: ['MNSSBY पोर्टल (7nishchay-yuvaupmission.bihar.gov.in) पर पात्रता नियम और स्वीकृत पाठ्यक्रमों की सूची देखें।']
         };
       }
-      if (residency === 'not-sure' || passed_12th === 'not-sure' || age === 'not-sure') {
+      if (residency === 'not-sure' || passed_qualifying === 'not-sure' || age === 'not-sure') {
         return {
           resultState: 'needs_verification',
-          explanation_en: 'Your higher education institute must be NAAC/NIRF recognized or approved by the Bihar State Education Finance Corporation.',
-          explanation_hi: 'जिस कॉलेज में आपने दाखिला लिया है, उसकी मान्यता की जांच डीआरसीसी (DRCC) द्वारा की जाएगी।',
-          whatThisMeans_en: 'Verification by your District Registration and Counseling Center (DRCC) is required.',
-          whatThisMeans_hi: 'जिला निबंधन एवं परामर्श केंद्र (DRCC) द्वारा सत्यापन आवश्यक है।',
-          nextSteps_en: ['Visit your District DRCC office with your college admission offer letter.'],
-          nextSteps_hi: ['कॉलेज नामांकन पत्र के साथ अपने जिले के डीआरसीसी केंद्र जाएं।']
+          explanation_en: 'Your institution must be recognised by the regulatory agency of Bihar, another state or the central government, and your course must be in the 42 approved courses.',
+          explanation_hi: 'आपका संस्थान बिहार, किसी अन्य राज्य या केंद्र सरकार की संबंधित नियामक एजेंसी से मान्यता प्राप्त होना चाहिए और आपका कोर्स 42 स्वीकृत पाठ्यक्रमों में होना चाहिए।',
+          whatThisMeans_en: 'Confirm your documents and institution eligibility at your District Registration and Counselling Centre (DRCC).',
+          whatThisMeans_hi: 'अपने जिला निबंधन एवं परामर्श केंद्र (DRCC) पर दस्तावेज़ और संस्थान की पात्रता की पुष्टि करें।',
+          nextSteps_en: ['Carry your papers to your DRCC or call 1800-345-6444.'],
+          nextSteps_hi: ['अपने कागज़ लेकर DRCC जाएँ या 1800-345-6444 पर कॉल करें।']
         };
       }
       return {
         resultState: 'potentially_eligible',
-        explanation_en: 'Based on your answers, you appear to meet all primary criteria: Bihar resident under 25 with 12th pass qualification.',
-        explanation_hi: 'आप सभी मुख्य मानदंडों को पूरा करते हैं: बिहार के निवासी, 25 वर्ष से कम आयु और 12वीं उत्तीर्ण।',
-        whatThisMeans_en: 'Entitlement to an education loan of up to ₹4 Lakh at a highly subsidized 4% simple interest (1% for women, PwD, and transgender students) with zero collateral and government guarantee.',
-        whatThisMeans_hi: 'बिना किसी गारंटी के ₹4 लाख तक का शिक्षा ऋण 4% साधारण ब्याज पर (महिलाओं/दिव्यांगों हेतु केवल 1% ब्याज) पाने की पात्रता।',
+        explanation_en: 'You appear to meet the primary residency, qualification and age criteria for the Bihar Student Credit Card.',
+        explanation_hi: 'आप बिहार स्टूडेंट क्रेडिट कार्ड की मुख्य निवासी, शैक्षणिक और उम्र सीमा शर्तों को पूरा करते दिखते हैं।',
+        whatThisMeans_en: 'Up to ₹4,00,000 interest-free education loan from BSEFC, with repayment starting one year after your course ends (provided you do not already hold a degree at the same level, except for technical or management courses).',
+        whatThisMeans_hi: 'BSEFC से ₹4,00,000 तक का ब्याज मुक्त शिक्षा ऋण, जिसे लौटाना कोर्स खत्म होने के एक साल बाद शुरू होता है (बशर्ते आपके पास पहले से उसी स्तर की डिग्री न हो, सिवाय तकनीकी व प्रबंधकीय कोर्स के)।',
         nextSteps_en: [
-          'Register on the 7 Nishchay portal (7nishchay-yuvaupmission.bihar.gov.in).',
-          'Book an appointment at your home district DRCC center for document verification.'
+          'Apply online on the MNSSBY portal (7nishchay-yuvaupmission.bihar.gov.in) without attaching documents.',
+          'Visit your DRCC with originals and self-attested copies for verification.'
         ],
         nextSteps_hi: [
-          '7nishchay-yuvaupmission.bihar.gov.in पर ऑनलाइन आवेदन करें।',
-          'डीआरसीसी केंद्र पर दस्तावेज सत्यापन हेतु समय बुक करें।'
+          'MNSSBY पोर्टल (7nishchay-yuvaupmission.bihar.gov.in) पर बिना कोई कागज़ अपलोड किए ऑनलाइन आवेदन करें।',
+          'सत्यापन के लिए मूल प्रति और स्व-अभिप्रमाणित छायाप्रति लेकर DRCC जाएँ।'
         ]
       };
     }
