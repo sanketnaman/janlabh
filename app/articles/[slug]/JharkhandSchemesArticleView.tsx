@@ -224,6 +224,17 @@ export default function JharkhandSchemesArticleView({
             </div>
           </header>
 
+          {article.bannerImage && (
+            <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden shadow-sm border border-slate-200/90 dark:border-slate-800 bg-slate-100 dark:bg-slate-800">
+              <img
+                src={article.bannerImage}
+                alt={h1Text}
+                className="w-full h-full object-cover"
+                loading="eager"
+              />
+            </div>
+          )}
+
           {/* 2. Compact "Which scheme is for you" table */}
           <section id="which-scheme-is-for-you" className="space-y-3 scroll-mt-20">
             <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">

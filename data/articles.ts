@@ -454,6 +454,7 @@ IPPB का सीधा डिजिटल कनेक्शन NPCI सर्
     lastVerified: 'December 2, 2026',
     readTime_en: '6 min read',
     readTime_hi: '6 मिनट पढ़ें',
+    bannerImage: '/images/articles/jharkhand-government-schemes-list.jpg',
     summary_en: 'This page lists the main welfare schemes run by the Government of Jharkhand, with the same three things for each one: how much you get, who can apply, and where to apply. Every scheme here links to its own official portal, so you can check your own case instead of trusting a forwarded message.',
     summary_hi: 'इस पेज पर झारखंड सरकार की मुख्य कल्याणकारी योजनाएँ हैं, और हर योजना के साथ तीन ही बातें: कितना पैसा मिलता है, कौन आवेदन कर सकता है, और कहाँ आवेदन करना है। हर योजना के साथ उसका आधिकारिक पोर्टल दिया है, ताकि आप किसी फॉरवर्ड मैसेज पर भरोसा करने के बजाय अपना मामला खुद देख सकें।',
     metaDescription_en: "Jharkhand's main welfare schemes in one place: how much money each one gives, who can apply, and the official portal for each. No middlemen, no fees.",
