@@ -25,12 +25,20 @@ export async function generateMetadata({ params }: CategoryPageProps): Promise<M
     };
   }
 
-  const pageTitle = `${categoryInfo.name_en} Government Schemes 2026: List, Eligibility & Apply | JanLabh`;
+  const pageTitle = `${categoryInfo.name_en} Government Schemes: List & Apply`;
   const pageDescription = `Explore all government schemes for ${categoryInfo.name_en}. Check eligibility criteria, direct cash subsidies, required documents, and official application portals.`;
 
   return {
     title: pageTitle,
     description: pageDescription,
+    robots: {
+      index: false,
+      follow: true,
+      googleBot: {
+        index: false,
+        follow: true,
+      },
+    },
     keywords: [
       `${categoryInfo.name_en} schemes`,
       `${categoryInfo.name_en} yojana list 2026`,
@@ -95,7 +103,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
       },
       {
         '@type': 'CollectionPage',
-        'name': `${categoryInfo.name_en} Government Schemes 2026`,
+        'name': `${categoryInfo.name_en} Government Schemes`,
         'url': `https://janlabh.in/categories/${categoryInfo.id}`,
         'description': categoryInfo.description_en,
         'mainEntity': {

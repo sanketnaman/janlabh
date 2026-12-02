@@ -6,7 +6,7 @@ import CheckerClient from './CheckerClient';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'Check Scheme Eligibility 2026: Instant Calculator | सरकारी योजना पात्रता जांचें | JanLabh',
+  title: 'Check Scheme Eligibility: Instant Calculator | JanLabh',
   description: 'Check your eligibility for PM Kisan, Ayushman Bharat, PM Awas Yojana, Ladli Behna, Maiya Samman, and Vishwakarma schemes. Avoid application rejections with official criteria.',
   keywords: [
     'scheme eligibility checker',
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'Check Government Scheme Eligibility 2026 | JanLabh',
+    title: 'Check Government Scheme Eligibility | JanLabh',
     description: 'Instant multi-point eligibility validation for Indian government welfare schemes.',
     url: 'https://janlabh.in/checker',
     siteName: 'JanLabh India',

@@ -7,8 +7,16 @@ import CategoriesDirectoryClient from '@/app/categories/CategoriesDirectoryClien
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'सरकारी योजना श्रेणियां 2026: किसान, महिला, छात्र, स्वास्थ्य व आवास | JanLabh',
+  title: 'सरकारी योजना श्रेणियां: किसान, महिला, छात्र, स्वास्थ्य व आवास',
   description: 'सरकारी जनकल्याण योजनाओं की संपूर्ण श्रेणी सूची। किसान कल्याण, महिला सशक्तिकरण, छात्रवृत्ति, आयुष्मान भारत स्वास्थ्य कार्ड, आवास योजना एवं पेंशन की जानकारी हिंदी में।',
+  robots: {
+    index: false,
+    follow: true,
+    googleBot: {
+      index: false,
+      follow: true,
+    },
+  },
   keywords: [
     'सरकारी योजना श्रेणियां',
     'किसान योजनाएं 2026',
@@ -28,7 +36,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'सरकारी योजना श्रेणियां 2026 | JanLabh',
+    title: 'सरकारी योजना श्रेणियां: किसान, महिला, छात्र, स्वास्थ्य व आवास',
     description: 'अपनी आवश्यकता के अनुसार सरकारी योजनाएं खोजें। किसानों, महिलाओं, छात्रों और बुजुर्गों के लिए प्रमुख योजनाएं।',
     url: 'https://janlabh.in/hi/categories',
     siteName: 'JanLabh India',
@@ -60,7 +68,7 @@ export default function HindiCategoriesDirectoryPage() {
       },
       {
         '@type': 'CollectionPage',
-        'name': 'सरकारी योजना श्रेणियां 2026',
+        'name': 'सरकारी योजना श्रेणियां',
         'url': 'https://janlabh.in/hi/categories',
         'description': 'भारत सरकार एवं राज्य सरकारों की कल्याणकारी योजनाओं की श्रेणी सूची।',
         'mainEntity': {

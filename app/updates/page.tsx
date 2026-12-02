@@ -6,7 +6,7 @@ import UpdatesDirectoryClient from './UpdatesDirectoryClient';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'Government Scheme Updates 2026: e-KYC & Installments | JanLabh',
+  title: 'Government Scheme Updates: e-KYC & Installments | JanLabh',
   description: 'Verified updates on Indian welfare schemes. Check PM Kisan 24th release, 25th installment status, Ayushman Vaya Vandana card rules, and e-KYC deadlines.',
   keywords: [
     'government scheme updates 2026',
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'Government Scheme Updates 2026 | JanLabh',
+    title: 'Government Scheme Updates | JanLabh',
     description: 'Verified policy announcements, installment release dates, and compliance alerts directly from official portals.',
     url: 'https://janlabh.in/updates',
     siteName: 'JanLabh India',
@@ -56,7 +56,7 @@ export default function UpdatesDirectoryPage() {
       },
       {
         '@type': 'CollectionPage',
-        'name': 'Government Scheme Updates 2026',
+        'name': 'Government Scheme Updates',
         'url': 'https://janlabh.in/updates',
         'description': 'Latest verified updates on Indian government schemes.',
         'mainEntity': {

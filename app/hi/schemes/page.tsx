@@ -6,7 +6,7 @@ import SchemesDirectoryClient from '@/app/schemes/SchemesDirectoryClient';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'सभी सरकारी योजनाएं 2026: नई लिस्ट, पात्रता नियम व ऑनलाइन आवेदन | JanLabh',
+  title: 'सभी सरकारी योजनाएं: नई लिस्ट, पात्रता नियम व ऑनलाइन आवेदन',
   description: 'भारत सरकार एवं सभी राज्य सरकारों की प्रमुख कल्याणकारी योजनाओं (पीएम किसान, आयुष्मान भारत, पीएम आवास, मंईयां सम्मान, विश्वकर्मा योजना) की पूरी जानकारी, पात्रता व आवेदन लिंक।',
   keywords: [
     'सभी सरकारी योजनाएं',
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'सभी सरकारी योजनाएं 2026 | JanLabh',
+    title: 'सभी सरकारी योजनाएं: नई लिस्ट, पात्रता नियम व ऑनलाइन आवेदन',
     description: 'भारत सरकार एवं सभी राज्य सरकारों की प्रमुख कल्याणकारी योजनाओं की प्रामाणिक सूची, पात्रता व आवेदन लिंक।',
     url: 'https://janlabh.in/hi/schemes',
     siteName: 'JanLabh India',
@@ -58,7 +58,7 @@ export default function HindiSchemesPage() {
       },
       {
         '@type': 'CollectionPage',
-        'name': 'सभी सरकारी योजनाएं 2026',
+        'name': 'सभी सरकारी योजनाएं',
         'url': 'https://janlabh.in/hi/schemes',
         'description': 'भारत सरकार एवं सभी राज्य सरकारों की प्रमुख कल्याणकारी योजनाओं की प्रामाणिक डायरेक्टरी।',
         'mainEntity': {

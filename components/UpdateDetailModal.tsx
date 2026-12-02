@@ -179,7 +179,7 @@ export default function UpdateDetailModal({
               >
                 <div>
                   <div className="text-xs font-bold text-amber-900 dark:text-amber-300 uppercase tracking-wider">
-                    {isHi ? 'संबंधित मुख्य योजना गाइड पढ़ें' : 'Read Main Scheme Pillar Guide'}
+                    {isHi ? 'संबंधित मुख्य योजना लेख पढ़ें' : 'Read Main Scheme Page'}
                   </div>
                   <div className="text-xs text-slate-700 dark:text-slate-300 mt-0.5">
                     {isHi ? 'पात्रता नियम, जरूरी दस्तावेज व संपूर्ण आवेदन प्रक्रिया' : 'Full eligibility rules, required documents & application steps'}

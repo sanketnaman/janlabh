@@ -640,7 +640,7 @@ export default function ArticleDetailView({
                               href={isHi ? `/hi/schemes/${item.slug}` : `/schemes/${item.slug}`}
                               className="inline-flex items-center gap-0.5 text-[11px] text-amber-700 dark:text-amber-400 hover:underline mt-1 font-semibold"
                             >
-                              <span>{isHi ? 'विस्तृत गाइड' : 'Full Guide'}</span>
+                              <span>{isHi ? 'पूरा पढ़ें' : 'Read more'}</span>
                               <ChevronRight className="h-3 w-3" />
                             </Link>
                           )}
@@ -798,14 +798,14 @@ export default function ArticleDetailView({
                 <div className="flex items-center gap-2">
                   <BookOpen className="h-5 w-5 text-emerald-600 dark:text-emerald-400" />
                   <h2 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
-                    {isHi ? 'अन्य उपयोगी गाइड्स व समाधान' : 'Other Helpful Guides & Solutions'}
+                    {isHi ? 'अन्य उपयोगी लेख' : 'Other Helpful Articles'}
                   </h2>
                 </div>
                 <Link
                   href={isHi ? '/hi/articles' : '/articles'}
                   className="text-xs font-bold text-emerald-700 dark:text-emerald-400 hover:underline flex items-center gap-1"
                 >
-                  <span>{isHi ? 'सभी गाइड्स देखें' : 'View All Guides'}</span>
+                  <span>{isHi ? 'सभी लेख देखें' : 'View all articles'}</span>
                   <ChevronRight className="h-3 w-3" />
                 </Link>
               </div>
@@ -828,7 +828,7 @@ export default function ArticleDetailView({
                       </p>
                     </div>
                     <div className="mt-3 flex items-center gap-1 text-[11px] font-bold text-emerald-700 dark:text-emerald-400">
-                      <span>{isHi ? 'गाइड व फॉर्म पढ़ें' : 'Read Full Guide'}</span>
+                      <span>{isHi ? 'पूरा पढ़ें' : 'Read more'}</span>
                       <ArrowRight className="h-3 w-3 group-hover:translate-x-1 transition-transform" />
                     </div>
                   </Link>

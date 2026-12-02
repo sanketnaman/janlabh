@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { SCHEMES } from '@/data/schemes';
-import { STATES, CATEGORIES } from '@/data/categories';
+import { STATES } from '@/data/categories';
 import { UPDATES } from '@/data/updates';
 import { ARTICLES } from '@/data/articles';
 
@@ -61,7 +61,6 @@ export async function GET() {
     { path: '', priority: '1.0', freq: 'daily' as const, lastmod: newestHomeDate },
     { path: '/schemes', priority: '0.9', freq: 'daily' as const, lastmod: newestSchemeDate },
     { path: '/states', priority: '0.9', freq: 'weekly' as const, lastmod: DATES.stateHub },
-    { path: '/categories', priority: '0.9', freq: 'weekly' as const, lastmod: DATES.categoryHub },
     { path: '/finder', priority: '0.8', freq: 'weekly' as const, lastmod: SITE_CONTENT_DATE },
     { path: '/checker', priority: '0.8', freq: 'weekly' as const, lastmod: SITE_CONTENT_DATE },
     { path: '/articles', priority: '0.9', freq: 'daily' as const, lastmod: newestArticleDate },
@@ -143,24 +142,7 @@ export async function GET() {
     });
   });
 
-  // 5. Dynamic Category Hub Pages (EN & HI)
-  // lastmod = DATES.categoryHub (stable since 2026-11-10)
-  CATEGORIES.forEach((cat) => {
-    entries.push({
-      loc: `${baseUrl}/categories/${cat.id}`,
-      lastmod: DATES.categoryHub,
-      changefreq: 'weekly',
-      priority: '0.85',
-    });
-    entries.push({
-      loc: `${baseUrl}/hi/categories/${cat.id}`,
-      lastmod: DATES.categoryHub,
-      changefreq: 'weekly',
-      priority: '0.85',
-    });
-  });
-
-  // 6. Dynamic Updates & Notice Articles (EN & HI)
+  // 5. Dynamic Updates & Notice Articles (EN & HI)
   UPDATES.forEach((up) => {
     const updateDate = toIsoDate(up.updatedDate);
 

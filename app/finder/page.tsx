@@ -6,7 +6,7 @@ import { FINDER_FAQS } from './finderData';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'Government Scheme Finder 2026: Discover Eligible Welfare Schemes by Age & State | JanLabh',
+  title: 'Government Scheme Finder: Check Eligible Schemes by State',
   description: 'Use JanLabh’s smart rule-based scheme finder to discover central and state government schemes tailored to your age, state, profession, and family income. Instant, transparent eligibility match with zero data collection.',
   keywords: [
     'scheme finder 2026',

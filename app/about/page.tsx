@@ -4,7 +4,7 @@ import AboutView from './AboutView';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'About Us, Editorial Integrity & Verification Standards | JanLabh.in',
+  title: 'About Us, Editorial Integrity & Verification Standards',
   description: 'Learn about JanLabh.in, our independent mission to eliminate information asymmetry in Indian welfare schemes, our 5-stage verification methodology, founder profile, and editorial standards.',
   alternates: {
     canonical: 'https://janlabh.in/about',
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'About Us, Editorial Integrity & Standards | JanLabh.in',
+    title: 'About Us, Editorial Integrity & Verification Standards',
     description: 'Learn about JanLabh.in, our independent mission to eliminate information asymmetry in Indian welfare schemes, our 5-stage verification methodology, founder profile, and editorial standards.',
     url: 'https://janlabh.in/about',
     siteName: 'JanLabh India',

@@ -110,7 +110,7 @@ export default function FinderClient({
           <div className="flex flex-wrap items-center gap-2 mb-3">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-300 border border-amber-200 dark:border-amber-800">
               <Sparkles className="h-3.5 w-3.5 text-amber-600 dark:text-amber-400" />
-              <span>{isHi ? 'स्मार्ट पात्रता अनुशंसा इंजन 2026' : 'Smart Eligibility Recommendation Engine 2026'}</span>
+              <span>{isHi ? 'स्मार्ट पात्रता अनुशंसा इंजन' : 'Smart Eligibility Recommendation Engine'}</span>
             </span>
             <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-100 dark:bg-emerald-950/70 text-emerald-900 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">
               <Lock className="h-3 w-3 text-emerald-600 dark:text-emerald-400" />

@@ -148,8 +148,8 @@ export default function StatesDirectoryClient({
               <Compass className="h-3.5 w-3.5 text-amber-600 dark:text-amber-400" />
               <span>
                 {isHi
-                  ? 'अखिल भारतीय राज्य कल्याणकारी डायरेक्टरी 2026'
-                  : 'All-India State Welfare & e-Governance Hub 2026'}
+                  ? 'अखिल भारतीय राज्य कल्याणकारी डायरेक्टरी'
+                  : 'All-India State Welfare & e-Governance Hub'}
               </span>
             </span>
             <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-100 dark:bg-emerald-950/70 text-emerald-900 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">
@@ -160,8 +160,8 @@ export default function StatesDirectoryClient({
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-tight">
             {isHi
-              ? 'राज्य अनुसार सरकारी योजनाएं एवं नागरिक पोर्टल 2026'
-              : 'State-Wise Government Schemes & Citizen Portals 2026'}
+              ? 'राज्य अनुसार सरकारी योजनाएं एवं नागरिक पोर्टल'
+              : 'State-Wise Government Schemes & Citizen Portals'}
           </h1>
           <p className="mt-3 text-sm sm:text-base lg:text-lg text-slate-700 dark:text-slate-300 max-w-4xl leading-relaxed">
             {isHi

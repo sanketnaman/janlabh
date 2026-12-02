@@ -7,8 +7,16 @@ import CategoriesDirectoryClient from './CategoriesDirectoryClient';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'Government Scheme Categories 2026: Farmers, Women, Students, Health & Housing | JanLabh',
+  title: 'Government Scheme Categories: Farmers, Women & Students',
   description: 'Browse government welfare schemes by category: Farmers & Agriculture, Women Empowerment, Students, Scholarships, Health (Ayushman Bharat), Housing (PMAY), Pensions, and Employment.',
+  robots: {
+    index: false,
+    follow: true,
+    googleBot: {
+      index: false,
+      follow: true,
+    },
+  },
   keywords: [
     'government scheme categories',
     'farmer schemes 2026',
@@ -28,7 +36,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'Government Scheme Categories 2026 | JanLabh',
+    title: 'Government Scheme Categories: Farmers, Women & Students',
     description: 'Find welfare schemes tailored to your profile: farmers, women, students, seniors, artisans, and low-income families.',
     url: 'https://janlabh.in/categories',
     siteName: 'JanLabh India',
@@ -60,7 +68,7 @@ export default function CategoriesDirectoryPage() {
       },
       {
         '@type': 'CollectionPage',
-        'name': 'Government Scheme Categories 2026',
+        'name': 'Government Scheme Categories',
         'url': 'https://janlabh.in/categories',
         'description': 'Browse government welfare schemes categorized by beneficiary sector.',
         'mainEntity': {

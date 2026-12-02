@@ -5,7 +5,7 @@ import HomePageClient from './HomePageClient';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'JanLabh – Government Schemes & Citizen Benefits in India 2026: Eligibility & Apply | सरकारी योजनाएं',
+  title: 'JanLabh – Government Schemes, Eligibility & Apply Online',
   description: 'Discover all Central and State government welfare schemes in India (PM Kisan, Ayushman Bharat, PMAY, Ladli Behna, Vishwakarma). Check instant eligibility, required documents, and apply online.',
   keywords: [
     'government schemes India 2026',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'JanLabh – Government Schemes & Citizen Benefits in India 2026',
+    title: 'JanLabh – Government Schemes, Eligibility & Apply Online',
     description: 'Empowering Indian citizens to discover welfare schemes, understand eligibility, prepare required documents, and access official government portals.',
     url: 'https://janlabh.in',
     siteName: 'JanLabh India',

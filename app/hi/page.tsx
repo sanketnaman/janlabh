@@ -5,7 +5,7 @@ import HomePageClient from '@/app/HomePageClient';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'जनलाभ (JanLabh): सभी सरकारी योजनाएं, पात्रता जांच व ऑनलाइन आवेदन 2026 | Sarkari Yojana',
+  title: 'जनलाभ (JanLabh): सभी सरकारी योजनाएं, पात्रता व ऑनलाइन आवेदन',
   description: 'भारत सरकार और राज्य सरकारों (झारखंड, उत्तर प्रदेश, बिहार, राजस्थान, मध्य प्रदेश, महाराष्ट्र) की जनकल्याणकारी योजनाओं की संपूर्ण जानकारी। पीएम किसान, आयुष्मान भारत, पीएम आवास, लाडली बहना की पात्रता, दस्तावेज और ऑनलाइन आवेदन लिंक।',
   keywords: [
     'सरकारी योजना 2026',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'जनलाभ (JanLabh): सभी सरकारी योजनाएं, पात्रता जांच व ऑनलाइन आवेदन 2026',
+    title: 'जनलाभ (JanLabh): सभी सरकारी योजनाएं, पात्रता व ऑनलाइन आवेदन',
     description: 'भारत के नागरिकों के लिए स्वतंत्र सरकारी योजना सूचना एवं पात्रता मार्गदर्शन पोर्टल।',
     url: 'https://janlabh.in/hi',
     siteName: 'JanLabh India',

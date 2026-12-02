@@ -65,8 +65,8 @@ export default function ArticlesDirectoryClient({
     },
     {
       id: 'documents',
-      name_en: 'Documents & PDF Guides',
-      name_hi: 'दस्तावेज़ व पीडीएफ गाइड',
+      name_en: 'Documents & PDFs',
+      name_hi: 'दस्तावेज़ व पीडीएफ',
       icon: Download,
       count: articles.filter(a => a.category === 'documents').length
     },
@@ -290,7 +290,7 @@ export default function ArticlesDirectoryClient({
 
                 {/* Read Action Button */}
                 <div className="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-bold text-amber-700 dark:text-amber-400 group-hover:text-amber-800 dark:group-hover:text-amber-300">
-                  <span>{isHi ? 'पूरा गाइड पढ़ें' : 'Read Full Guide'}</span>
+                  <span>{isHi ? 'पूरा पढ़ें' : 'Read more'}</span>
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                 </div>
               </article>

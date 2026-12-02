@@ -6,7 +6,7 @@ import CheckerClient from '@/app/checker/CheckerClient';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'सरकारी योजना पात्रता जांचें 2026: कैलकुलेटर | Scheme Eligibility | JanLabh',
+  title: 'सरकारी योजना पात्रता जांचें: कैलकुलेटर | JanLabh',
   description: 'पीएम किसान, आयुष्मान कार्ड, पीएम आवास योजना, लाडली बहना, मंईयां सम्मान योजना की ऑनलाइन पात्रता जांचें। 4-5 सीधे सवालों के जवाब देकर रिजेक्शन से बचें।',
   keywords: [
     'सरकारी योजना पात्रता जांचें',
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'सरकारी योजना पात्रता जांचें 2026: कैलकुलेटर | JanLabh',
+    title: 'सरकारी योजना पात्रता जांचें: कैलकुलेटर | JanLabh',
     description: 'आधिकारिक नियमों के आधार पर सरकारी योजनाओं के लिए अपनी पात्रता ऑनलाइन चेक करें।',
     url: 'https://janlabh.in/hi/checker',
     siteName: 'JanLabh India',

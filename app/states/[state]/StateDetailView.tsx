@@ -172,8 +172,8 @@ export default function StateDetailView({
 
           <h1 className="text-2xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
             {isHi
-              ? `${stateInfo.name_hi} सरकारी योजनाएं एवं नागरिक ई-सेवाएं 2026`
-              : `${stateInfo.name_en} Government Schemes & Citizen E-Services 2026`}
+              ? `${stateInfo.name_hi} सरकारी योजनाएं एवं नागरिक ई-सेवाएं`
+              : `${stateInfo.name_en} Government Schemes & Citizen E-Services`}
           </h1>
 
           <p className="mt-4 text-sm sm:text-base text-slate-700 dark:text-slate-300 max-w-4xl leading-relaxed">
@@ -235,8 +235,8 @@ export default function StateDetailView({
               </div>
               <h2 className="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">
                 {isHi
-                  ? 'झारखंड 25+ सरकारी योजना लिस्ट 2026: पूरी डायरेक्टरी व फॉर्म डाउनलोड'
-                  : 'Jharkhand 25+ Schemes Directory 2026: Complete PDF List & Forms'}
+                  ? 'झारखंड 25+ सरकारी योजना लिस्ट: पूरी डायरेक्टरी व फॉर्म डाउनलोड'
+                  : 'Jharkhand 25+ Schemes Directory: Complete PDF List & Forms'}
               </h2>
               <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
                 {isHi
@@ -624,7 +624,7 @@ export default function StateDetailView({
                     {isHi ? art.summary_hi : art.summary_en}
                   </p>
                   <div className="mt-3 flex items-center gap-1 text-xs font-bold text-emerald-600 dark:text-emerald-400">
-                    <span>{isHi ? 'पूरा आर्टिकल व लिस्ट पढ़ें' : 'Read Full Guide'}</span>
+                    <span>{isHi ? 'पूरा आर्टिकल व लिस्ट पढ़ें' : 'Read more'}</span>
                     <ArrowRight className="h-3.5 w-3.5 group-hover:translate-x-1 transition-transform" />
                   </div>
                 </Link>

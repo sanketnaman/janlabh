@@ -243,7 +243,7 @@ export default function HomePageClient({ initialLang = 'en' }: HomePageClientPro
               <div>
                 <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 mb-1">
                   <FileText className="h-3.5 w-3.5" />
-                  <span>{isHi ? 'मार्गदर्शिका एवं आधिकारिक पीडीएफ' : 'Citizen Guides & Verified PDFs'}</span>
+                  <span>{isHi ? 'मार्गदर्शिका एवं आधिकारिक पीडीएफ' : 'Articles & Verified PDFs'}</span>
                 </div>
                 <h2 id="articles-title" className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">
                   {isHi ? 'महत्वपूर्ण सरकारी गाइड्स व फॉर्म डाउनलोड 2026' : 'Featured Welfare Guides & Official Form Downloads'}
@@ -310,7 +310,7 @@ export default function HomePageClient({ initialLang = 'en' }: HomePageClientPro
                     </div>
                   </div>
                   <div className="px-5 sm:px-6 pb-5 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-bold text-emerald-600 dark:text-emerald-400">
-                    <span>{isHi ? 'पूरा आर्टिकल व फॉर्म पढ़ें' : 'Read Full Guide & Forms'}</span>
+                    <span>{isHi ? 'पूरा आर्टिकल व फॉर्म पढ़ें' : 'Read more & Forms'}</span>
                     <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
                   </div>
                 </Link>

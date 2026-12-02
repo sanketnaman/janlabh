@@ -7,7 +7,7 @@ import { STATES_FAQS } from './statesData';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'State Government Schemes 2026: State-Wise Yojana Directory, Portals & DBT | JanLabh',
+  title: 'State Government Schemes: State-Wise Yojana Directory, Portals',
   description: 'Complete directory of state government welfare schemes in India (Gujarat, Jharkhand, Uttar Pradesh, Madhya Pradesh, Maharashtra, Bihar, Rajasthan & Central). Compare DBT cash benefits, resident domicile rules, and official e-District portals.',
   keywords: [
     'state government schemes India 2026',
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'State Government Schemes 2026: State-Wise Yojana Directory & Portals | JanLabh',
+    title: 'State Government Schemes: State-Wise Yojana Directory, Portals',
     description: 'Explore state-wise welfare initiatives, direct cash transfers, official e-District portals, and residency guidelines across India.',
     url: 'https://janlabh.in/states',
     siteName: 'JanLabh India',
@@ -65,7 +65,7 @@ export default function StatesDirectoryPage() {
       },
       {
         '@type': 'CollectionPage',
-        'name': 'State-Wise Government Schemes Directory 2026',
+        'name': 'State-Wise Government Schemes Directory',
         'url': 'https://janlabh.in/states',
         'description': 'Comprehensive directory of state government welfare schemes, DBT cash transfers, and official citizen e-District portals across Indian states.',
         'mainEntity': {

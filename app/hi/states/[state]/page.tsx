@@ -28,10 +28,10 @@ export async function generateMetadata({ params }: HindiStatePageProps): Promise
 
   const isAllIndia = stateInfo.id === 'all-india';
   const pageTitle = stateInfo.id === 'jharkhand'
-    ? 'झारखंड नागरिक कल्याण हब 2026: आधिकारिक पोर्टल, सरकारी योजनाएं व हेल्पलाइन | JanLabh'
+    ? 'झारखंड नागरिक कल्याण हब: आधिकारिक पोर्टल, योजनाएं व हेल्पलाइन'
     : isAllIndia
-    ? 'केंद्र सरकार की योजनाएं 2026: सभी केंद्रीय योजनाओं की सूची व पात्रता | JanLabh'
-    : `${stateInfo.name_hi} सरकारी योजनाएं 2026: नई लिस्ट, पात्रता नियम व आवेदन लिंक | JanLabh`;
+    ? 'केंद्र सरकार की योजनाएं: सभी केंद्रीय योजनाओं की सूची व पात्रता'
+    : `${stateInfo.name_hi} सरकारी योजनाएं: नई लिस्ट, पात्रता व आवेदन`;
 
   const pageDescription = stateInfo.id === 'jharkhand'
     ? 'झारखंड सरकार के आधिकारिक नागरिक कल्याण एवं ई-सेवा पोर्टल। झारसेवा, मंईयां सम्मान, अबुआ आवास, सीएम हेल्पलाइन 181, स्थानीय निवास नियम और सत्यापित योजनाओं की पूरी जानकारी।'
@@ -120,7 +120,7 @@ export default async function HindiStatePage({ params }: HindiStatePageProps) {
     },
     {
       '@type': 'CollectionPage',
-      'name': `${stateInfo.name_hi} सरकारी योजनाएं एवं नागरिक ई-सेवाएं 2026`,
+      'name': `${stateInfo.name_hi} सरकारी योजनाएं एवं नागरिक ई-सेवाएं`,
       'url': `https://janlabh.in/hi/states/${stateInfo.id}`,
       'description': stateInfo.description_hi,
       'mainEntity': {

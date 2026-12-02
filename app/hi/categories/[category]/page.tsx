@@ -25,12 +25,20 @@ export async function generateMetadata({ params }: HindiCategoryPageProps): Prom
     };
   }
 
-  const pageTitle = `${categoryInfo.name_hi} सरकारी योजनाएं 2026: पात्रता, लाभ और ऑनलाइन आवेदन | JanLabh`;
+  const pageTitle = `${categoryInfo.name_hi} योजनाएं: पात्रता व आवेदन`;
   const pageDescription = `${categoryInfo.name_hi} से संबंधित सभी केंद्रीय और राज्य सरकार की कल्याणकारी योजनाएं। प्रत्यक्ष नकद लाभ, सब्सिडी, पात्रता मानदंड और ऑनलाइन आवेदन प्रक्रिया।`;
 
   return {
     title: pageTitle,
     description: pageDescription,
+    robots: {
+      index: false,
+      follow: true,
+      googleBot: {
+        index: false,
+        follow: true,
+      },
+    },
     keywords: [
       `${categoryInfo.name_hi} सरकारी योजनाएं`,
       `${categoryInfo.name_hi} योजना लिस्ट 2026`,
@@ -95,7 +103,7 @@ export default async function HindiCategoryPage({ params }: HindiCategoryPagePro
       },
       {
         '@type': 'CollectionPage',
-        'name': `${categoryInfo.name_hi} सरकारी योजनाएं 2026`,
+        'name': `${categoryInfo.name_hi} सरकारी योजनाएं`,
         'url': `https://janlabh.in/hi/categories/${categoryInfo.id}`,
         'description': categoryInfo.description_hi,
         'mainEntity': {

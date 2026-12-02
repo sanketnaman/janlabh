@@ -28,10 +28,10 @@ export async function generateMetadata({ params }: StatePageProps): Promise<Meta
 
   const isAllIndia = stateInfo.id === 'all-india';
   const pageTitle = stateInfo.id === 'jharkhand'
-    ? 'Jharkhand Citizen Welfare Hub 2026: Official Portals, Schemes & Helpline | JanLabh'
+    ? 'Jharkhand Citizen Welfare Hub: Official Portals & Schemes'
     : isAllIndia
-    ? 'Central Government Schemes (All India) 2026: List, Eligibility & Apply | JanLabh'
-    : `${stateInfo.name_en} Government Schemes 2026: State & Central Yojana List | JanLabh`;
+    ? 'Central Government Schemes (All India): List & Eligibility'
+    : `${stateInfo.name_en} Government Schemes: State & Central List | JanLabh`;
 
   const pageDescription = stateInfo.id === 'jharkhand'
     ? 'Official citizen welfare and e-services directory for Jharkhand. Access Jharsewa, Maiya Samman, Abua Awas, CM Helpline 181, residency guidelines, and verified schemes.'
@@ -121,7 +121,7 @@ export default async function StatePage({ params }: StatePageProps) {
     },
     {
       '@type': 'CollectionPage',
-      'name': `${stateInfo.name_en} Government Schemes & Citizen E-Services 2026`,
+      'name': `${stateInfo.name_en} Government Schemes & Citizen E-Services`,
       'url': `https://janlabh.in/states/${stateInfo.id}`,
       'description': stateInfo.description_en,
       'mainEntity': {

@@ -2188,7 +2188,7 @@ export default function SchemeDetailView({ scheme, initialLang = 'en' }: SchemeD
                       </p>
                     </div>
                     <div className="mt-3 pt-2 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between text-[11px] font-semibold text-amber-700 dark:text-amber-400">
-                      <span>{isHi ? 'गाइड पढ़ें' : 'Read Guide'}</span>
+                      <span>{isHi ? 'पूरा पढ़ें' : 'Read more'}</span>
                       <ChevronRight className="h-3 w-3 group-hover:translate-x-0.5 transition-transform" />
                     </div>
                   </Link>
@@ -2240,7 +2240,7 @@ export default function SchemeDetailView({ scheme, initialLang = 'en' }: SchemeD
                       </p>
                     </div>
                     <div className="mt-3 flex items-center gap-1 text-[11px] font-bold text-emerald-700 dark:text-emerald-400">
-                      <span>{isHi ? 'गाइड व फॉर्म डाउनलोड करें' : 'Read Guide & Download PDF'}</span>
+                      <span>{isHi ? 'लेख व फॉर्म डाउनलोड करें' : 'Read more & Download PDF'}</span>
                       <ArrowRight className="h-3 w-3 group-hover:translate-x-1 transition-transform" />
                     </div>
                   </Link>

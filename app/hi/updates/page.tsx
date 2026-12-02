@@ -6,7 +6,7 @@ import UpdatesDirectoryClient from '@/app/updates/UpdatesDirectoryClient';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'सरकारी योजना ताजा अपडेट्स 2026: ई-केवाईसी व किस्त स्थिति | JanLabh',
+  title: 'सरकारी योजना ताजा अपडेट्स: ई-केवाईसी व किस्त स्थिति | JanLabh',
   description: 'सरकारी योजनाओं की ताजा खबरें व सरकारी आदेश। पीएम किसान 24वीं किस्त, 25वीं किस्त स्थिति, मंईयां सम्मान, आयुष्मान कार्ड और ई-केवाईसी की जानकारी हिंदी में।',
   keywords: [
     'सरकारी योजना ताजा अपडेट्स',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'सरकारी योजना ताजा अपडेट्स 2026 | JanLabh',
+    title: 'सरकारी योजना ताजा अपडेट्स | JanLabh',
     description: 'केंद्र एवं राज्य सरकारों द्वारा जारी नवीनतम अधिसूचनाएं और किस्त जारी होने की तिथियां।',
     url: 'https://janlabh.in/hi/updates',
     siteName: 'JanLabh India',
@@ -55,7 +55,7 @@ export default function HindiUpdatesDirectoryPage() {
       },
       {
         '@type': 'CollectionPage',
-        'name': 'सरकारी योजना ताजा अपडेट्स 2026',
+        'name': 'सरकारी योजना ताजा अपडेट्स',
         'url': 'https://janlabh.in/hi/updates',
         'description': 'सरकारी योजनाओं से जुड़े ताजा दिशा-निर्देश एवं आदेश।',
         'mainEntity': {
