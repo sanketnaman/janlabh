@@ -247,6 +247,7 @@ export const SCHEMES: Scheme[] = [
     id: 'ayushman-bharat',
     slug: 'ayushman-bharat-pmjay-health-card',
     title_en: 'Ayushman Bharat PM-JAY: Eligibility & ₹5 Lakh Cover',
+    seoTitle_en: 'Ayushman Card for 70+: Free ₹5 Lakh Cover, Apply & Download PDF',
     title_hi: 'आयुष्मान भारत PM-JAY: ₹5 लाख मुफ्त इलाज व पात्रता नियम',
     shortTitle_en: 'Ayushman Card (PM-JAY)',
     shortTitle_hi: 'आयुष्मान भारत कार्ड (PM-JAY)',
@@ -482,7 +483,7 @@ export const SCHEMES: Scheme[] = [
       'आयुष्मान कार्ड कैसे बनाएं', 'आयुष्मान कार्ड पात्रता', 'आयुष्मान कार्ड लिस्ट', 'आयुष्मान भारत योजना 2026',
       'आयुष्मान वय वंदना कार्ड 70 प्लस', 'गोल्डन कार्ड डाउनलोड', 'फ्री ₹5 लाख इलाज'
     ],
-    metaDescription_en: 'Understand Ayushman Bharat PM-JAY family eligibility, ₹5 lakh annual cashless hospitalization cover, empanelled hospitals, and helpline 14555. Verified Nov 2026.',
+    metaDescription_en: 'Every Indian aged 70 or above can now get Ayushman cover, whatever the income. See who qualifies, how to apply with Aadhaar, and how to download your card PDF.',
     metaDescription_hi: 'आयुष्मान भारत PM-JAY योजना की पात्रता, प्रति परिवार ₹5 लाख सालाना मुफ्त इलाज, जरूरी दस्तावेज और हेल्पलाइन 14555 की पूरी जानकारी। सत्यापित नवंबर 2026.'
   },
   {
@@ -490,6 +491,7 @@ export const SCHEMES: Scheme[] = [
     slug: 'jharkhand-mukhyamantri-maiya-samman-yojana',
     title_en: 'Jharkhand Maiya Samman Yojana 2026: Status Check, Next Installment & Form PDF',
     title_hi: 'मंईयां सम्मान योजना 2026: स्टेटस चेक, अगली किस्त तारीख व ₹2500 फॉर्म PDF',
+    seoTitle_hi: 'मंईयां सम्मान योजना: अगली किस्त कब आएगी? स्टेटस ऐसे चेक करें',
     shortTitle_en: 'Jharkhand Maiya Samman Yojana',
     shortTitle_hi: 'मुख्यमंत्री मंईयां सम्मान योजना (झारखंड)',
     category: 'women',
@@ -757,12 +759,13 @@ export const SCHEMES: Scheme[] = [
       'क्या मंईयां सम्मान योजना बंद हो गई है'
     ],
     metaDescription_en: 'Jharkhand Maiya Samman Yojana 2026: Check payment and DBT status with Aadhaar, next installment release date, ₹2,500 benefit update, and satyapan form PDF.',
-    metaDescription_hi: 'मंईयां सम्मान योजना 2026: आधार नंबर से पेमेंट स्टेटस कैसे चेक करें, अगली किस्त कब आएगी, ₹2,500 सहायता राशि की स्थिति और सत्यापन फॉर्म PDF डाउनलोड करें।'
+    metaDescription_hi: 'किस्त नहीं आई? ज़्यादातर मामलों में गड़बड़ योजना में नहीं, बैंक खाते में होती है। मंईयां सम्मान की अगली किस्त, आवेदन स्टेटस और पैसा अटकने की असली वजह यहाँ देखें।'
   },
   {
     id: 'pm-awas-yojana',
     slug: 'pm-awas-yojana-pmay-housing',
     title_en: 'PM Awas Yojana 2026 (PMAY 2.0): New Gramin & Urban List, Status Check & Apply',
+    seoTitle_en: 'PM Awas Yojana: Who Gets a Pucca House, Apply & Check List',
     title_hi: 'पीएम आवास योजना 2026: नई ग्रामीण/शहरी लिस्ट में नाम देखें, ₹1.20-₹2.50 लाख व स्टेटस',
     shortTitle_en: 'PM Awas Yojana (PMAY 2.0)',
     shortTitle_hi: 'प्रधानमंत्री आवास योजना (PMAY)',
@@ -1001,7 +1004,7 @@ export const SCHEMES: Scheme[] = [
       'पीएम आवास योजना ऑनलाइन आवेदन', 'पीएम आवास योजना स्टेटस', 'पीएम आवास 2 किस्त कब आएगी',
       'पीएम आवास योजना 2.0', 'आवास प्लस नई लिस्ट 2026', 'प्रधानमंत्री ग्रामीण आवास योजना'
     ],
-    metaDescription_en: '✅ PM Awas Yojana 2026 (PMAY 2.0): Check your name in new Gramin/Urban list online. Know ₹1.20–₹2.50 Lakh assistance, 2nd installment date, Aadhaar status & apply.',
+    metaDescription_en: 'Living in a kutcha house or paying rent in a city? See if your family qualifies for PM Awas Yojana, how to apply online, and how to find your name in the list.',
     metaDescription_hi: '✅ पीएम आवास योजना 2026: ग्रामीण व शहरी नई लिस्ट में अपना नाम कैसे देखें? जानिए ₹1.20 लाख से ₹2.50 लाख सहायता, दूसरी किस्त की तारीख, आधार स्टेटस व ऑनलाइन आवेदन।'
   },
   {
@@ -1513,8 +1516,9 @@ export const SCHEMES: Scheme[] = [
       'abua awas yojana 2026',
       'abua awas yojana - ग्रामीण list'
     ],
+    seoTitle_hi: 'अबुआ आवास योजना लिस्ट: आपका नाम है या नहीं? मोबाइल से ऐसे देखें',
     metaDescription_en: 'Check your name in Jharkhand Abua Awas Yojana 2026 new list online, 4 installment payment release dates (paisa kab aayega), Aadhaar status check, and PDF form download.',
-    metaDescription_hi: 'अबुआ आवास योजना झारखंड 2026: नई ग्रामीण लिस्ट ऑनलाइन कैसे चेक करें, 4 किस्तों का पैसा कब आएगा (₹2 लाख), आधार स्टेटस और सत्यापन फॉर्म PDF डाउनलोड की पूरी जानकारी।'
+    metaDescription_hi: 'अबुआ आवास की लिस्ट में अपना नाम, आवेदन स्टेटस और किस्त कहाँ अटकी है, ये सब मोबाइल से खुद देखें। किसे घर मिलेगा, किसे नहीं, और नाम न हो तो आगे क्या करें।'
   },
   {
     id: 'national-scholarship-portal',
@@ -3500,7 +3504,9 @@ export const SCHEMES: Scheme[] = [
   "id": "up-kanya-sumangala-yojana",
   "slug": "up-mukhyamantri-kanya-sumangala-yojana",
   "title_en": "UP Mukhyamantri Kanya Sumangala Yojana 2026 – ₹25,000 Grant, 6 Milestone Stages, MKSY Portal Login, Online Form & Status Check",
+  "seoTitle_en": "UP Kanya Sumangala Yojana: ₹25,000 in 6 Instalments & Status",
   "title_hi": "मुख्यमंत्री कन्या सुमंगला योजना उत्तर प्रदेश 2026 – ₹25,000 अनुदान, 6 किस्त विवरण, mksy.up.gov.in लॉगिन, ऑनलाइन आवेदन व स्टेटस",
+  "seoTitle_hi": "कन्या सुमंगला योजना: पैसा कब आएगा? किस्त और स्टेटस ऐसे देखें",
   "shortTitle_en": "UP Kanya Sumangala Yojana (₹25k MKSY)",
   "shortTitle_hi": "कन्या सुमंगला योजना (UP ₹25,000)",
   "category": "women",
@@ -3773,8 +3779,8 @@ export const SCHEMES: Scheme[] = [
     "कन्या सुमंगला योजना शपथ पत्र प्रारूप pdf",
     "कन्या सुमंगला योजना 6 किस्त विवरण"
   ],
-  "metaDescription_en": "UP Mukhyamantri Kanya Sumangala Yojana 2026: Apply online for ₹25,000 grant in 6 stages on mksy.up.gov.in. Check portal login, status by application number, documents, and affidavit format.",
-  "metaDescription_hi": "मुख्यमंत्री कन्या सुमंगला योजना उत्तर प्रदेश 2026: 6 किस्तों में ₹25,000 सहायता। mksy.up.gov.in पर ऑनलाइन आवेदन, सिटिजन लॉगिन, स्टेटस चेक, शपथ पत्र प्रारूप व नियम।"
+  "metaDescription_en": "From birth to graduation, your daughter can get ₹25,000 in 6 instalments. See when each one is paid, how to check a stuck payment, and the mistakes that delay it.",
+  "metaDescription_hi": "बेटी के जन्म से ग्रेजुएशन तक ₹25,000, 6 किस्तों में। कौन सी किस्त कब मिलती है, पैसा अटका हो तो स्टेटस कैसे देखें, और आवेदन में होने वाली आम गलतियाँ।"
 },
 
 {

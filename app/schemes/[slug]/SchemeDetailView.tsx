@@ -2111,7 +2111,8 @@ export default function SchemeDetailView({ scheme, initialLang = 'en' }: SchemeD
           {/* Aadhaar Bank Seeding Guide Backlink Callout */}
           {(scheme.slug === 'pm-kisan-samman-nidhi' ||
             scheme.slug === 'national-scholarship-portal-nsp-guide' ||
-            scheme.slug === 'pm-ujjwala-yojana-free-gas-connection') && (
+            scheme.slug === 'pm-ujjwala-yojana-free-gas-connection' ||
+            scheme.slug === 'jharkhand-mukhyamantri-maiya-samman-yojana') && (
             <div className="p-4 rounded-xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/80 text-xs sm:text-sm text-slate-800 dark:text-slate-200">
               {isHi ? (
                 <>
