@@ -10,6 +10,7 @@ import Footer from '@/components/Footer';
 import SearchModal from '@/components/SearchModal';
 import CommunityCallout from '@/components/CommunityCallout';
 import { ARTICLES } from '@/data/articles';
+import { formatArticleMetaDates } from './ArticleDetailView';
 import { JHARKHAND_PAGE_COPY } from './jharkhandSchemesData';
 import {
   Calendar,
@@ -184,9 +185,9 @@ export default function JharkhandSchemesArticleView({
                 {isHi ? article.readTime_hi : article.readTime_en}
               </span>
               <span>·</span>
-              <span className="flex items-center gap-1">
-                <Calendar className="h-3.5 w-3.5" />
-                {article.publishedDate}
+              <span className="inline-flex flex-wrap items-center gap-1">
+                <Calendar className="h-3.5 w-3.5 shrink-0" />
+                <span>{formatArticleMetaDates(article.publishedDate, article.updatedDate, isHi)}</span>
               </span>
             </div>
 
