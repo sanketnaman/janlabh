@@ -129,7 +129,7 @@ export default function CategoryDetailView({
                 </span>
                 <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">
                   <CheckCircle2 className="h-3 w-3 text-emerald-600 dark:text-emerald-400" />
-                  {isHi ? `${schemes.length} सत्यापित योजनाएं` : `${schemes.length} Active Schemes`}
+                  {isHi ? `${schemes.length} योजनाएं` : `${schemes.length} Active Schemes`}
                 </span>
               </div>
 

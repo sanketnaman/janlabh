@@ -59,17 +59,14 @@ export default function SchemeCard({
             <span className="font-semibold text-slate-800 dark:text-slate-200">
               {isHi ? scheme.stateLabel_hi : scheme.stateLabel_en}
             </span>
-            <span aria-hidden="true" className="text-slate-400 dark:text-slate-600">
-              ·
-            </span>
-            <span>{scheme.applicationMode}</span>
-            <span aria-hidden="true" className="text-slate-400 dark:text-slate-600">
-              ·
-            </span>
-            <span className="flex items-center gap-1 text-emerald-700 dark:text-emerald-400 font-semibold">
-              <CheckCircle2 className="h-3 w-3" />
-              <span>{isHi ? 'सत्यापित' : 'Verified'}</span>
-            </span>
+            {(isHi ? scheme.applicationMode_hi : scheme.applicationMode) && (
+              <>
+                <span aria-hidden="true" className="text-slate-400 dark:text-slate-600">
+                  ·
+                </span>
+                <span>{isHi ? scheme.applicationMode_hi : scheme.applicationMode}</span>
+              </>
+            )}
           </div>
 
           {/* Primary Scheme Title */}

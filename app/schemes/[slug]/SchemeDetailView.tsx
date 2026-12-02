@@ -6,6 +6,7 @@ import { useRouter } from 'next/navigation';
 import { useTheme } from '@/hooks/useTheme';
 import { Scheme, Language } from '@/types';
 import { SCHEMES } from '@/data/schemes';
+import { formatLastCheckedMonthYear } from '@/lib/utils';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SearchModal from '@/components/SearchModal';
@@ -457,7 +458,7 @@ export default function SchemeDetailView({ scheme, initialLang = 'en' }: SchemeD
               </span>
               <span className="flex items-center gap-1 text-xs font-medium text-emerald-700 dark:text-emerald-400 ml-auto">
                 <ShieldCheck className="h-4 w-4" />
-                <span>{isHi ? `सत्यापित: ${scheme.lastVerified}` : `Verified: ${scheme.lastVerified}`}</span>
+                <span>{formatLastCheckedMonthYear(scheme.lastVerified, isHi)}</span>
               </span>
             </div>
 
@@ -478,15 +479,6 @@ export default function SchemeDetailView({ scheme, initialLang = 'en' }: SchemeD
                 </Link>
                 <span className="text-[11px] text-slate-400 dark:text-slate-500">
                   ({isHi ? 'संस्थापक एवं संपादक' : 'Founder & Editor'})
-                </span>
-              </span>
-              <span className="hidden sm:inline text-slate-300 dark:text-slate-700">•</span>
-              <span className="flex items-center gap-1.5 text-emerald-700 dark:text-emerald-400 font-medium">
-                <ShieldCheck className="h-3.5 w-3.5" />
-                <span>
-                  {isHi
-                    ? `${scheme.officialSources[0]?.url ? new URL(scheme.officialSources[0].url).hostname : 'pmkisan.gov.in'} से सत्यापित: ${scheme.lastVerified}`
-                    : `Verified against ${scheme.officialSources[0]?.url ? new URL(scheme.officialSources[0].url).hostname : 'pmkisan.gov.in'} on ${scheme.lastVerified}`}
                 </span>
               </span>
             </div>
@@ -780,14 +772,16 @@ export default function SchemeDetailView({ scheme, initialLang = 'en' }: SchemeD
                   {isHi ? scheme.whoCanApply_hi : scheme.whoCanApply_en}
                 </span>
               </div>
-              <div>
-                <span className="font-semibold text-slate-500 dark:text-slate-400 block mb-0.5">
-                  {isHi ? 'आवेदन का माध्यम:' : 'Application Mode:'}
-                </span>
-                <span className="text-xs text-slate-800 dark:text-slate-200 font-medium">
-                  {scheme.applicationMode}
-                </span>
-              </div>
+              {(isHi ? scheme.applicationMode_hi : scheme.applicationMode) && (
+                <div>
+                  <span className="font-semibold text-slate-500 dark:text-slate-400 block mb-0.5">
+                    {isHi ? 'आवेदन का माध्यम:' : 'Application Mode:'}
+                  </span>
+                  <span className="text-xs text-slate-800 dark:text-slate-200 font-medium">
+                    {isHi ? scheme.applicationMode_hi : scheme.applicationMode}
+                  </span>
+                </div>
+              )}
             </div>
 
             {/* Action CTAs: Official Portal + Eligibility Checker */}

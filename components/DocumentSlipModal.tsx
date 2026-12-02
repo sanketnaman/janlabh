@@ -60,7 +60,7 @@ export default function DocumentSlipModal({
       `📋 *${scheme.shortTitle_hi || scheme.shortTitle_en} - आवश्यक दस्तावेज़ चेकलिस्ट*`,
       `🏛️ *राज्य/क्षेत्र:* ${scheme.stateLabel_hi} (${scheme.stateLabel_en})`,
       `💰 *मुख्य लाभ:* ${scheme.benefitAmount_hi || scheme.benefitAmount_en}`,
-      `🌐 *आवेदन मोड:* ${scheme.applicationMode}`,
+      ...(scheme.applicationMode_hi ? [`🌐 *आवेदन मोड:* ${scheme.applicationMode_hi}`] : []),
       '',
       `✅ *अनिवार्य दस्तावेज़ों की सूची:*`,
     ];
@@ -465,7 +465,9 @@ export default function DocumentSlipModal({
                 <div className="scheme-meta-pills flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-700 font-semibold mt-2 pt-2 border-t border-slate-200/80">
                   <span>🏛️ <strong>राज्य:</strong> {scheme.stateLabel_hi} ({scheme.stateLabel_en})</span>
                   <span>💰 <strong>मुख्य लाभ:</strong> {scheme.benefitAmount_hi || scheme.benefitAmount_en}</span>
-                  <span>📝 <strong>आवेदन मोड:</strong> {scheme.applicationMode}</span>
+                  {scheme.applicationMode_hi && (
+                    <span>📝 <strong>आवेदन मोड:</strong> {scheme.applicationMode_hi}</span>
+                  )}
                 </div>
               </div>
 

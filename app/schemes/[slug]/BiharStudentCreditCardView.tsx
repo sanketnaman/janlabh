@@ -322,7 +322,7 @@ export default function BiharStudentCreditCardView({
 
             <p className="text-xs sm:text-sm text-slate-300">
               {isHi
-                ? `MNSSBY दिशा-निर्देश (New_Guideline_Final_Update1.pdf) से सत्यापित: ${scheme.lastVerified}`
+                ? `MNSSBY दिशा-निर्देश (New_Guideline_Final_Update1.pdf) से सत्यापित: 2 दिसंबर 2026`
                 : `Verified against the MNSSBY guideline (New_Guideline_Final_Update1.pdf) on ${scheme.lastVerified}`}
             </p>
 

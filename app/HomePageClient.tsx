@@ -6,6 +6,7 @@ import { useRouter } from 'next/navigation';
 import { Language, Scheme, UpdateArticle, CategoryInfo, StateInfo } from '@/types';
 import { useTheme } from '@/hooks/useTheme';
 import { SCHEMES } from '@/data/schemes';
+import { getStateSchemeCounts, formatStateSchemeCountBadge } from '@/lib/utils';
 import { UPDATES } from '@/data/updates';
 import { CATEGORIES, STATES } from '@/data/categories';
 import { ARTICLES } from '@/data/articles';
@@ -244,7 +245,7 @@ export default function HomePageClient({ initialLang = 'en' }: HomePageClientPro
               <div>
                 <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 mb-1">
                   <FileText className="h-3.5 w-3.5" />
-                  <span>{isHi ? 'मार्गदर्शिका एवं आधिकारिक पीडीएफ' : 'Articles & Verified PDFs'}</span>
+                  <span>{isHi ? 'लेख और पीडीएफ' : 'Articles & PDFs'}</span>
                 </div>
                 <h2 id="articles-title" className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">
                   {isHi ? 'महत्वपूर्ण सरकारी गाइड्स व फॉर्म डाउनलोड 2026' : 'Featured Welfare Guides & Official Form Downloads'}
@@ -400,20 +401,23 @@ export default function HomePageClient({ initialLang = 'en' }: HomePageClientPro
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-              {STATES.map((st) => (
+              {STATES.map((st) => {
+                const { stateCount, centralCount } = getStateSchemeCounts(SCHEMES, st.id);
+                const countBadge = formatStateSchemeCountBadge(st.id, stateCount, centralCount, isHi);
+                return (
                 <Link
                   key={st.id}
                   href={isHi ? `/hi/states/${st.id}` : `/states/${st.id}`}
                   className="group p-5 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-amber-500/50 dark:hover:border-amber-500/50 hover:shadow-md transition-all flex flex-col justify-between"
                 >
                   <div>
-                    <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 mb-2">
+                    <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400 mb-2">
                       <div className="flex items-center gap-1">
-                        <MapPin className="h-3.5 w-3.5 text-amber-600 dark:text-amber-400" />
+                        <MapPin className="h-3.5 w-3.5 text-amber-600 dark:text-amber-400 shrink-0" />
                         <span>{isHi ? `राजधानी: ${st.capital_hi}` : `Capital: ${st.capital_en}`}</span>
                       </div>
-                      <span className="font-semibold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-[11px]">
-                        {SCHEMES.filter((s) => s.state === st.id || s.state === 'all-india').length} {isHi ? 'सत्यापित योजनाएं' : 'Verified Schemes'}
+                      <span className="font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-[11px] leading-snug">
+                        {countBadge}
                       </span>
                     </div>
                     <h3 className="text-base font-bold text-slate-900 dark:text-white group-hover:text-amber-700 dark:group-hover:text-amber-400 transition-colors">
@@ -428,7 +432,8 @@ export default function HomePageClient({ initialLang = 'en' }: HomePageClientPro
                     <ChevronRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
                   </div>
                 </Link>
-              ))}
+                );
+              })}
             </div>
           </section>
 

@@ -2,6 +2,7 @@ import React from 'react';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { SCHEMES } from '@/data/schemes';
+import { toIstIsoDatetime } from '@/lib/utils';
 import SchemeDetailView from '@/app/schemes/[slug]/SchemeDetailView';
 
 interface HindiSchemePageProps {
@@ -141,8 +142,8 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
         'headline': scheme.title_hi,
         'description': scheme.benefitSummary_hi,
         'image': scheme.bannerImage ? `https://janlabh.in${scheme.bannerImage}` : 'https://janlabh.in/images/schemes/default-banner.svg',
-        'datePublished': '2026-01-01',
-        'dateModified': scheme.lastVerified ? new Date(`${scheme.lastVerified} UTC`).toISOString().split('T')[0] : '2026-11-01',
+        'datePublished': toIstIsoDatetime('2026-01-01'),
+        'dateModified': toIstIsoDatetime(scheme.lastVerified, '2026-11-01'),
         'mainEntityOfPage': `https://janlabh.in/hi/schemes/${scheme.slug}`,
         'author': {
           '@type': 'Person',

@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { StateInfo, Scheme, Language } from '@/types';
+import { formatStateSchemeCountBadge } from '@/lib/utils';
 import { useTheme } from '@/hooks/useTheme';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -166,7 +167,7 @@ export default function StateDetailView({
               · {isHi ? `राजधानी: ${stateInfo.capital_hi}` : `Capital: ${stateInfo.capital_en}`}
             </span>
             <span className="text-xs text-slate-600 dark:text-slate-400">
-              · {isHi ? `${schemes.length} सत्यापित योजनाएं` : `${schemes.length} Verified Schemes`}
+              · {formatStateSchemeCountBadge(stateInfo.id, stateSpecificSchemes.length, centralSchemes.length, isHi)}
             </span>
           </div>
 
@@ -320,8 +321,8 @@ export default function StateDetailView({
                       ? `केंद्र सरकार की योजनाएं जो ${stateInfo.name_hi} में लागू हैं (${displayedSchemes.length})`
                       : `Central Schemes Active in ${stateInfo.name_en} (${displayedSchemes.length})`)
                   : (isHi
-                      ? `${stateInfo.name_hi} में सभी लागू योजनाएं (राज्य + केंद्र) (${displayedSchemes.length})`
-                      : `All Applicable Schemes in ${stateInfo.name_en} (${displayedSchemes.length})`)}
+                      ? `${stateInfo.name_hi} में सभी लागू योजनाएं (${formatStateSchemeCountBadge(stateInfo.id, stateSpecificSchemes.length, centralSchemes.length, isHi)})`
+                      : `All Applicable Schemes in ${stateInfo.name_en} (${formatStateSchemeCountBadge(stateInfo.id, stateSpecificSchemes.length, centralSchemes.length, isHi)})`)}
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">
                 {filter === 'state' && !isAllIndia

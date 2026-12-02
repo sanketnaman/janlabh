@@ -2,6 +2,7 @@
 
 import React from 'react';
 import { StateInfo, Scheme, Language } from '@/types';
+import { getStateSchemeCounts, formatStateSchemeCountBadge } from '@/lib/utils';
 import SchemeCard from '@/components/SchemeCard';
 import { X, Building2, MapPin, CheckCircle2 } from 'lucide-react';
 
@@ -28,6 +29,7 @@ export default function StateHubModal({
   const stateSchemes = allSchemes.filter(s => 
     s.state === stateInfo.id || (stateInfo.id === 'all-india' ? s.state === 'all-india' : s.state === 'all-india' || s.state === stateInfo.id)
   );
+  const { stateCount, centralCount } = getStateSchemeCounts(allSchemes, stateInfo.id);
 
   return (
     <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-900/60 dark:bg-slate-950/80 backdrop-blur-sm p-3 sm:p-6 lg:p-8 flex justify-center">
@@ -56,7 +58,7 @@ export default function StateHubModal({
             <div className="text-xs text-slate-500 dark:text-slate-400 mb-1 flex items-center gap-2">
               <span>{isHi ? `राजधानी: ${stateInfo.capital_hi}` : `Capital: ${stateInfo.capital_en}`}</span>
               <span>·</span>
-              <span>{isHi ? `${stateSchemes.length} सत्यापित योजनाएं` : `${stateSchemes.length} Verified Schemes`}</span>
+              <span>{formatStateSchemeCountBadge(stateInfo.id, stateCount, centralCount, isHi)}</span>
             </div>
 
             <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">

@@ -53,6 +53,7 @@ export interface Scheme {
   whoCanApply_en: string;
   whoCanApply_hi: string;
   applicationMode: string;
+  applicationMode_hi?: string;
   bannerImage?: string;
   secondaryImage?: string;
   bannerImage_en?: string;

@@ -201,7 +201,7 @@ export default function Header({
           <div className="pt-2 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 px-3">
             <span className="flex items-center gap-1">
               <ShieldCheck className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" />
-              {lang === 'hi' ? 'सत्यापित स्वतंत्र पोर्टल' : 'Independent verified portal'}
+              {lang === 'hi' ? 'आधिकारिक सरकारी स्रोतों से' : 'From official government sources'}
             </span>
             {/* Mobile language switch */}
             <div className="flex items-center rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 p-1">

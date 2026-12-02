@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { ARTICLES, getArticleBySlug } from '@/data/articles';
 import { SCHEMES } from '@/data/schemes';
+import { toIstIsoDatetime } from '@/lib/utils';
 import ArticleDetailView from '@/app/articles/[slug]/ArticleDetailView';
 
 interface HindiArticlePageProps {
@@ -116,8 +117,8 @@ export default async function HindiArticlePage({ params }: HindiArticlePageProps
       ...(article.bannerImage ? { 'image': `https://janlabh.in${article.bannerImage}` } : {}),
       'inLanguage': 'hi-IN',
       'mainEntityOfPage': `https://janlabh.in/hi/articles/${article.slug}`,
-      'datePublished': article.publishedDate,
-      'dateModified': article.updatedDate || article.publishedDate,
+      'datePublished': toIstIsoDatetime(article.publishedDate),
+      'dateModified': toIstIsoDatetime(article.updatedDate || article.publishedDate),
       'author': {
         '@type': 'Organization',
         'name': 'JanLabh Citizen Research Desk',

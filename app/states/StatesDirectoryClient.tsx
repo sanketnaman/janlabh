@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { StateInfo, Language } from '@/types';
 import { SCHEMES } from '@/data/schemes';
+import { getStateSchemeCounts, formatStateSchemeCountBadge } from '@/lib/utils';
 import { useTheme } from '@/hooks/useTheme';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -292,9 +293,8 @@ export default function StatesDirectoryClient({
               {filteredStates.map((st) => {
                 const stateUrl = isHi ? `/hi/states/${st.id}` : `/states/${st.id}`;
                 const portal = STATE_PORTALS.find((p) => p.stateId === st.id);
-                const schemeCount = SCHEMES.filter(
-                  (s) => s.state === st.id || (st.id !== 'all-india' && s.state === 'all-india')
-                ).length;
+                const { stateCount, centralCount } = getStateSchemeCounts(SCHEMES, st.id);
+                const countBadge = formatStateSchemeCountBadge(st.id, stateCount, centralCount, isHi);
 
                 return (
                   <Link
@@ -304,13 +304,13 @@ export default function StatesDirectoryClient({
                   >
                     <div>
                       {/* Top Bar with Capital & Scheme Count */}
-                      <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 mb-3">
+                      <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400 mb-3">
                         <span className="flex items-center gap-1 font-semibold text-amber-700 dark:text-amber-400">
-                          <MapPin className="h-3.5 w-3.5" />
+                          <MapPin className="h-3.5 w-3.5 shrink-0" />
                           {isHi ? `राजधानी: ${st.capital_hi}` : `Capital: ${st.capital_en}`}
                         </span>
-                        <span className="px-2.5 py-0.5 rounded-full bg-amber-50 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800 text-[11px] font-bold">
-                          {schemeCount} {isHi ? 'सत्यापित योजनाएं' : 'Verified Schemes'}
+                        <span className="px-2.5 py-0.5 rounded-full bg-amber-50 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800 text-[11px] font-bold leading-snug">
+                          {countBadge}
                         </span>
                       </div>
 

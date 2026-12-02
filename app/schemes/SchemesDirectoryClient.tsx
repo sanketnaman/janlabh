@@ -130,7 +130,7 @@ export default function SchemesDirectoryClient({
               <span>{isHindi ? 'आधिकारिक योजना डायरेक्टरी 2026' : 'Official Schemes Directory 2026'}</span>
             </span>
             <span className="text-xs text-slate-600 dark:text-slate-400">
-              · {isHindi ? `${filteredSchemes.length} योजनाएं उपलब्ध` : `${filteredSchemes.length} Verified Schemes`}
+              · {isHindi ? `${filteredSchemes.length} योजनाएं उपलब्ध` : `${filteredSchemes.length} Schemes`}
             </span>
           </div>
 
