@@ -61,6 +61,11 @@ function formatReadableDate(parts: { year: number; month: number; day: number },
   return `${EN_MONTHS[parts.month - 1]} ${parts.day}, ${parts.year}`;
 }
 
+export function formatArticleDate(dateStr: string, isHi: boolean): string {
+  const parts = parseDateParts(dateStr);
+  return parts ? formatReadableDate(parts, isHi) : dateStr;
+}
+
 export function formatArticleMetaDates(
   publishedDate: string,
   updatedDate: string | undefined,

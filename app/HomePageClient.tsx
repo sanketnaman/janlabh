@@ -9,6 +9,7 @@ import { SCHEMES } from '@/data/schemes';
 import { UPDATES } from '@/data/updates';
 import { CATEGORIES, STATES } from '@/data/categories';
 import { ARTICLES } from '@/data/articles';
+import { formatArticleDate } from './articles/[slug]/ArticleDetailView';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import HeroSection from '@/components/HeroSection';
@@ -295,7 +296,7 @@ export default function HomePageClient({ initialLang = 'en' }: HomePageClientPro
                           <span>{isHi ? art.readTime_hi : art.readTime_en}</span>
                         </span>
                         <span>·</span>
-                        <span>{art.publishedDate}</span>
+                        <span>{formatArticleDate(art.publishedDate, isHi)}</span>
                         <span>·</span>
                         <span className="text-emerald-600 dark:text-emerald-400 font-semibold">
                           {isHi ? 'सत्यापित गाइड' : 'Verified Guide'}
@@ -304,7 +305,7 @@ export default function HomePageClient({ initialLang = 'en' }: HomePageClientPro
                       <h3 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors line-clamp-2 leading-snug">
                         {isHi ? art.title_hi : art.title_en}
                       </h3>
-                      <p className="mt-2.5 text-xs sm:text-sm text-slate-600 dark:text-slate-400 line-clamp-2 leading-relaxed">
+                      <p className="mt-2.5 text-xs sm:text-sm text-slate-600 dark:text-slate-400 line-clamp-3 leading-relaxed">
                         {isHi ? art.summary_hi : art.summary_en}
                       </p>
                     </div>

@@ -8,6 +8,7 @@ import { useTheme } from '@/hooks/useTheme';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SearchModal from '@/components/SearchModal';
+import { formatArticleDate } from './[slug]/ArticleDetailView';
 import {
   FileText,
   Search,
@@ -257,7 +258,7 @@ export default function ArticlesDirectoryClient({
                       <span>·</span>
                       <span className="flex items-center gap-1">
                         <Calendar className="h-3.5 w-3.5" />
-                        <span>{article.publishedDate}</span>
+                        <span>{formatArticleDate(article.publishedDate, isHi)}</span>
                       </span>
                     </div>
                   </div>
@@ -273,19 +274,6 @@ export default function ArticlesDirectoryClient({
                   <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 line-clamp-3 leading-relaxed">
                     {isHi ? article.summary_hi : article.summary_en}
                   </p>
-
-                  {/* Problem & Solution Highlight Snippet */}
-                  {article.solutionSummary_hi && (
-                    <div className="p-3 bg-slate-50 dark:bg-slate-800/60 rounded-xl border border-slate-100 dark:border-slate-800 text-xs text-slate-700 dark:text-slate-300 space-y-1">
-                      <span className="font-bold text-emerald-700 dark:text-emerald-400 flex items-center gap-1">
-                        <CheckCircle2 className="h-3.5 w-3.5" />
-                        <span>{isHi ? 'त्वरित समाधान:' : 'Key Solution:'}</span>
-                      </span>
-                      <p className="line-clamp-2 leading-relaxed">
-                        {isHi ? article.solutionSummary_hi : article.solutionSummary_en}
-                      </p>
-                    </div>
-                  )}
                 </div>
 
                 {/* Read Action Button */}
