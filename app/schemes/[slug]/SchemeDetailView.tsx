@@ -2132,6 +2132,18 @@ export default function SchemeDetailView({ scheme, initialLang = 'en' }: SchemeD
             </div>
           )}
 
+          {(scheme.slug === 'jharkhand-mukhyamantri-maiya-samman-yojana' ||
+            scheme.slug === 'jharkhand-abua-awas-yojana-housing') && (
+            <p className="text-sm">
+              <Link
+                href={isHi ? '/hi/articles/jharkhand-government-schemes-list-pdf-download' : '/articles/jharkhand-government-schemes-list-pdf-download'}
+                className="font-semibold text-amber-700 dark:text-amber-400 hover:underline"
+              >
+                {isHi ? 'झारखंड की दूसरी योजनाएँ जिनके आप पात्र हो सकते हैं' : 'Other Jharkhand schemes you may qualify for'}
+              </Link>
+            </p>
+          )}
+
           {/* Frequently Asked Questions */}
           {scheme.faqs_en && scheme.faqs_en.length > 0 && (
             <section className="bg-white dark:bg-slate-900 p-6 sm:p-8 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">

@@ -324,7 +324,12 @@ export default function JharkhandSchemesArticleView({
                         href={detailHref}
                         className="inline-flex items-center gap-1 text-xs font-bold text-emerald-700 dark:text-emerald-400 hover:underline whitespace-nowrap"
                       >
-                        <span>{isHi ? 'पूरा पढ़ें' : 'Read more'}</span>
+                        <span>
+                          {isHi ? 'पूरा पढ़ें' : 'Read more'}
+                          <span className="sr-only">
+                            {isHi ? `: ${title}` : ` about ${title}`}
+                          </span>
+                        </span>
                         <ArrowRight className="h-3.5 w-3.5" />
                       </Link>
                     )}

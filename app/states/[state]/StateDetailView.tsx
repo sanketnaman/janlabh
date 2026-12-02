@@ -454,6 +454,16 @@ export default function StateDetailView({
                   </button>
                 </div>
               )}
+              {stateInfo.id === 'jharkhand' && (
+                <p className="mt-6 text-sm">
+                  <Link
+                    href={isHi ? '/hi/articles/jharkhand-government-schemes-list-pdf-download' : '/articles/jharkhand-government-schemes-list-pdf-download'}
+                    className="font-semibold text-amber-700 dark:text-amber-400 hover:underline"
+                  >
+                    {isHi ? 'झारखंड की सभी मुख्य सरकारी योजनाएँ एक जगह देखें' : 'See all main Jharkhand government schemes in one place'}
+                  </Link>
+                </p>
+              )}
             </>
           ) : (
             <div className="text-center py-14 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-8">

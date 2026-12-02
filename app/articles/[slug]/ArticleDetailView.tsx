@@ -565,7 +565,12 @@ function StandardArticleDetailView({
                 href={isHi ? `/hi/schemes/${relatedScheme.slug}` : `/schemes/${relatedScheme.slug}`}
                 className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold transition-colors whitespace-nowrap self-start sm:self-auto shrink-0 shadow-xs"
               >
-                <span>{isHi ? 'पूरा पढ़ें' : 'Read more'}</span>
+                <span>
+                  {isHi ? 'पूरा पढ़ें' : 'Read more'}
+                  <span className="sr-only">
+                    {isHi ? `: ${relatedScheme.title_hi}` : ` about ${relatedScheme.title_en}`}
+                  </span>
+                </span>
                 <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             </div>
