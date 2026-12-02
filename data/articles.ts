@@ -437,898 +437,97 @@ IPPB का सीधा डिजिटल कनेक्शन NPCI सर्
       }
     ]
   },
-{
+  {
     id: 'jharkhand-government-schemes-list-pdf-download',
     slug: 'jharkhand-government-schemes-list-pdf-download',
-    title_en: 'Jharkhand Government Schemes: Complete 25+ Yojana List, Eligibility & PDF Form Guide',
-    title_hi: 'झारखंड सरकारी योजना लिस्ट PDF: सभी 26+ कल्याणकारी योजनाओं की सूची, पात्रता व फॉर्म गाइड',
-    seoTitle_en: 'Jharkhand Government Schemes: 25+ Yojana List & PDF Forms',
-    seoTitle_hi: 'झारखंड सरकारी योजना लिस्ट PDF: 26+ योजनाएं व पात्रता',
-    category: 'documents',
-    categoryLabel_en: 'Documents & PDFs',
-    categoryLabel_hi: 'दस्तावेज़ व पीडीएफ',
+    title_en: 'Jharkhand Government Schemes: Who Gets What, and How to Apply',
+    title_hi: 'झारखंड सरकारी योजना लिस्ट: किसे क्या मिलता है और आवेदन कैसे करें',
+    seoTitle_en: 'Jharkhand Government Schemes: Who Gets What, and How to Apply',
+    seoTitle_hi: 'झारखंड सरकारी योजना लिस्ट: किसे क्या मिलता है और आवेदन कैसे करें',
+    lastChecked_en: 'Last checked: December 2026',
+    lastChecked_hi: 'आखिरी बार जाँचा गया: दिसंबर 2026',
+    category: 'how-to',
+    categoryLabel_en: 'Schemes',
+    categoryLabel_hi: 'योजनाएं',
     publishedDate: 'November 13, 2026',
-    updatedDate: 'November 23, 2026',
-    lastVerified: 'November 23, 2026',
-    readTime_en: '10 min read',
-    readTime_hi: '10 मिनट पढ़ें',
-    summary_en: 'Complete 2026 master directory to all 26+ welfare schemes launched by the Government of Jharkhand. Explore cash benefits, exact eligibility rules, official portal links, Jharsewa tracking procedures, and PDF form instructions for Maiya Samman, Abua Awas, Guruji Student Credit Card, Krishi Rin Mafi, and Sarvajan Pension.',
-    summary_hi: 'झारखंड सरकार द्वारा राज्य के नागरिकों के लिए संचालित सभी 26+ प्रमुख कल्याणकारी योजनाओं (मंईयां सम्मान, अबुआ आवास, गुरुजी स्टूडेंट क्रेडिट कार्ड, सर्वजन पेंशन, कृषि ऋण माफी, बिरसा फसल बीमा आदि) की संपूर्ण मास्टर सूची, पात्रता मानदंड, लाभ राशि, झारसेवा पोर्टल ट्रैकिंग और आधिकारिक पीडीएफ फॉर्म डाउनलोड गाइड।',
-    metaDescription_en: '✅ List of Government Schemes in Jharkhand 2026 PDF: Complete master directory of 26+ state welfare schemes. Check eligibility, ₹15L education loan, ₹2L farmer debt waiver, ₹2L housing grant, application forms & official portals.',
-    metaDescription_hi: '✅ झारखंड सरकारी योजना लिस्ट 2026 PDF: मंईयां सम्मान, अबुआ आवास, सर्वजन पेंशन, गुरुजी क्रेडिट कार्ड सहित सभी 26+ योजनाओं की सूची, लाभ राशि, पात्रता, झारसेवा ट्रैकिंग व फॉर्म डाउनलोड की पूरी जानकारी।',
+    updatedDate: 'December 2, 2026',
+    lastVerified: 'December 2, 2026',
+    readTime_en: '6 min read',
+    readTime_hi: '6 मिनट पढ़ें',
+    summary_en: 'This page lists the main welfare schemes run by the Government of Jharkhand, with the same three things for each one: how much you get, who can apply, and where to apply. Every scheme here links to its own official portal, so you can check your own case instead of trusting a forwarded message.',
+    summary_hi: 'इस पेज पर झारखंड सरकार की मुख्य कल्याणकारी योजनाएँ हैं, और हर योजना के साथ तीन ही बातें: कितना पैसा मिलता है, कौन आवेदन कर सकता है, और कहाँ आवेदन करना है। हर योजना के साथ उसका आधिकारिक पोर्टल दिया है, ताकि आप किसी फॉरवर्ड मैसेज पर भरोसा करने के बजाय अपना मामला खुद देख सकें।',
+    metaDescription_en: "Jharkhand's main welfare schemes in one place: how much money each one gives, who can apply, and the official portal for each. No middlemen, no fees.",
+    metaDescription_hi: 'झारखंड की मुख्य कल्याणकारी योजनाएँ एक जगह: किस योजना में कितना पैसा मिलता है, कौन आवेदन कर सकता है, और हर योजना का आधिकारिक पोर्टल।',
     keywords: [
-      'list of government schemes in jharkhand pdf',
-      'jharkhand government schemes list 2026',
-      'jharkhand all yojana list in hindi pdf',
-      'jharkhand sarkar ki yojana list 2026',
-      'jharkhand sarkari yojana form download pdf',
-      'jharkhand government welfare schemes directory 2026',
-      'maiya samman yojana jharkhand status check online',
-      'maiya samman yojana self declaration form pdf download',
-      'maiya samman yojana 2500 per month installment date jharkhand',
-      'abua awas yojana jharkhand beneficiary list pdf',
-      'abua awas yojana form download jharkhand pdf',
-      'abua awas yojana status check online jharkhand',
-      'guruji student credit card yojana jharkhand apply online',
-      'guruji student credit card eligibility and interest rate',
-      'guruji student credit card guidelines pdf download',
-      'ekalyan jharkhand scholarship status check 2026',
-      'sarvajan pension yojana jharkhand online apply form',
-      'sarvajan pension yojana 50 years age relaxation rules jharkhand',
-      'jharkhand krishi rin mafi yojana beneficiary list 2026',
-      'krishi rin mafi yojana jharkhand 2 lakh waiver status',
-      'mukhyamantri pashudhan vikas yojana jharkhand form pdf',
-      'birsa fasal bima yojana jharkhand apply online',
-      'jharsewa tracking caste certificate',
-      'jharsewa jharkhand residential certificate download online',
-      'झारखंड सरकारी योजना लिस्ट 2026 pdf',
-      'झारखंड की सभी योजनाएं 2026',
-      'मंईयां सम्मान योजना फॉर्म डाउनलोड पीडीएफ झारखंड',
-      'अबुआ आवास योजना लिस्ट झारखंड 2026',
-      'सर्वजन पेंशन योजना झारखंड ऑनलाइन आवेदन फॉर्म',
-      'झारखंड कृषि ऋण माफी योजना लाभार्थी सूची',
-      'गुरुजी स्टूडेंट क्रेडिट कार्ड योजना ऑनलाइन आवेदन'
+      'jharkhand government schemes',
+      'maiya samman yojana jharkhand',
+      'abua awas yojana jharkhand',
+      'sarvjan pension yojana jharkhand',
+      'guruji student credit card jharkhand',
+      'krishi rin mafi yojana jharkhand',
+      'birsa fasal bima yojana jharkhand',
+      'savitribai phule kishori samriddhi yojana',
+      'mukhyamantri kanyadan yojana jharkhand',
+      'green ration card jharkhand',
+      'ekalyan jharkhand scholarship',
+      'jharsewa jharkhand',
+      'झारखंड सरकारी योजना लिस्ट',
+      'मंईयां सम्मान योजना झारखंड',
+      'अबुआ आवास योजना झारखंड',
+      'सर्वजन पेंशन योजना झारखंड',
+      'गुरुजी स्टूडेंट क्रेडिट कार्ड योजना'
     ],
-    bannerImage: '/images/articles/jharkhand-government-schemes-list-2026-pdf.webp',
-    problemHighlight_en: 'Citizens across Jharkhand frequently struggle to discover all eligible state-sponsored cash benefits and welfare programs scattered across multiple department portals and local offices.',
-    problemHighlight_hi: 'झारखंड के नागरिकों को अक्सर यह पता नहीं चल पाता कि राज्य सरकार उनके वर्ग (महिला, किसान, युवा, बुजुर्ग) के लिए कौन-कौन सी योजनाएं चला रही है, आधिकारिक फॉर्म कहां से मिलता है और पात्रता कैसे जांची जाती है।',
-    solutionSummary_en: 'This comprehensive 2026 master directory classifies every active Jharkhand scheme with an interactive 26-scheme quick matrix, exact financial benefit amounts, Jharsewa certificate requirements, official portal links, and verified PDF form downloads.',
-    solutionSummary_hi: 'यह प्रमाणित मास्टर डायरेक्टरी झारखंड की सभी 26+ सक्रिय योजनाओं को एक इंटरेक्टिव त्वरित तुलना तालिका, सटीक आर्थिक सहायता राशि, झारसेवा प्रमाण पत्र प्रक्रिया और सीधे आधिकारिक पीडीएफ फॉर्म लिंक के साथ प्रस्तुत करती है।',
-    
-    // Master 26-Scheme Quick Comparison Matrix
-    schemesMatrix: [
-      {
-        id: 1,
-        name_en: 'Mukhyamantri Maiya Samman Yojana (JMMSY)',
-        name_hi: 'मुख्यमंत्री मंईयां सम्मान योजना (JMMSY)',
-        category_en: 'Women Welfare',
-        category_hi: 'महिला कल्याण',
-        benefit_en: '₹1,000 / month (₹12,000/yr via DBT) · ₹2,500/mo revision approved',
-        benefit_hi: '₹1,000 प्रति माह (₹12,000 सालाना DBT) · ₹2,500/माह संशोधन प्रस्तावित',
-        eligibility_en: 'Resident women aged 18 to 50 years in non-taxpayer ration card families',
-        eligibility_hi: '18 से 50 वर्ष की झारखंड निवासी महिलाएं (गैर-करदाता राशन कार्ड परिवार)',
-        portalName: 'mmmsy.jharkhand.gov.in',
-        portalUrl: 'https://mmmsy.jharkhand.gov.in',
-        slug: 'jharkhand-mukhyamantri-maiya-samman-yojana'
-      },
-      {
-        id: 2,
-        name_en: 'Savitribai Phule Kishori Samriddhi Yojana (SPKSY)',
-        name_hi: 'सावित्रीबाई फुले किशोरी समृद्धि योजना',
-        category_en: 'Girl Child Welfare',
-        category_hi: 'बालिका कल्याण',
-        benefit_en: 'Up to ₹40,000 total grant across Classes 8-12 + ₹20,000 at age 18-19',
-        benefit_hi: 'कक्षा 8 से 12 तक कुल ₹40,000 की सहायता + 18-19 वर्ष पूर्ण होने पर ₹20,000',
-        eligibility_en: 'School-going girl students in government/recognized schools',
-        eligibility_hi: 'सरकारी व मान्यता प्राप्त विद्यालयों में अध्ययनरत किशोरियां',
-        portalName: 'jharsewa.jharkhand.gov.in',
-        portalUrl: 'https://jharsewa.jharkhand.gov.in'
-      },
-      {
-        id: 3,
-        name_en: 'Mukhyamantri Kanyadan Yojana',
-        name_hi: 'मुख्यमंत्री कन्यादान योजना',
-        category_en: 'Women Welfare',
-        category_hi: 'महिला कल्याण',
-        benefit_en: '₹30,000 one-time marriage assistance directly into bride bank account',
-        benefit_hi: 'विवाह हेतु ₹30,000 की एकमुश्त सहायता राशि सीधे बैंक खाते में',
-        eligibility_en: 'Girls aged 18+ years belonging to BPL / low-income families',
-        eligibility_hi: '18+ वर्ष की कन्याएं जिनके परिवार की वार्षिक आय गरीबी रेखा के अधीन है',
-        portalName: 'swd.jharkhand.gov.in',
-        portalUrl: 'https://swd.jharkhand.gov.in'
-      },
-      {
-        id: 4,
-        name_en: 'Tejaswini Yojana',
-        name_hi: 'तेजस्विनी योजना',
-        category_en: 'Women Skill & Livelihood',
-        category_hi: 'महिला कौशल व आजीविका',
-        benefit_en: 'Free market-linked vocational training + ₹10,000 business asset grant',
-        benefit_hi: 'निःशुल्क व्यावसायिक कौशल प्रशिक्षण + ₹10,000 का व्यवसाय उपकरण अनुदान',
-        eligibility_en: 'Adolescent girls & young women aged 14 to 24 years in 17 project districts',
-        eligibility_hi: '14 से 24 वर्ष की किशोरियां व युवतियां (झारखंड के 17 चयनित जिले)',
-        portalName: 'wcd.jharkhand.gov.in',
-        portalUrl: 'https://wcd.jharkhand.gov.in'
-      },
-      {
-        id: 5,
-        name_en: 'Abua Awas Yojana (AAY)',
-        name_hi: 'अबुआ आवास योजना (AAY)',
-        category_en: 'Housing & Shelter',
-        category_hi: 'आवास एवं पुनर्वास',
-        benefit_en: '₹2,00,000 grant in 4 installments (3 rooms + kitchen) + 95 days MGNREGA wages',
-        benefit_hi: '₹2,00,000 का अनुदान (4 किस्तों में 3 कमरा + रसोईघर) + 95 दिन मनरेगा मजदूरी',
-        eligibility_en: 'Rural families living in kutcha/dilapidated houses excluded from PM Awas',
-        eligibility_hi: 'कच्चे या जर्जर घरों में रहने वाले ग्रामीण परिवार जो पीएम आवास से वंचित रहे',
-        portalName: 'aay.jharkhand.gov.in',
-        portalUrl: 'https://aay.jharkhand.gov.in'
-      },
-      {
-        id: 6,
-        name_en: 'Birsa Awas Yojana',
-        name_hi: 'बिरसा आवास योजना',
-        category_en: 'Housing (Tribal)',
-        category_hi: 'आदिम जनजाति आवास',
-        benefit_en: '100% state-funded permanent pucca houses with solar lighting & drinking water',
-        benefit_hi: '100% सरकारी खर्च पर पक्का आवास, सौर ऊर्जा प्रकाश व पेयजल सुविधा',
-        eligibility_en: 'Families belonging to Particularly Vulnerable Tribal Groups (PVTG)',
-        eligibility_hi: 'झारखंड के विशेष रूप से कमजोर जनजातीय समूह (PVTG / आदिम जनजाति)',
-        portalName: 'rural.jharkhand.gov.in',
-        portalUrl: 'https://rural.jharkhand.gov.in'
-      },
-      {
-        id: 7,
-        name_en: 'Baba Saheb Bhimrao Ambedkar Awas Yojana',
-        name_hi: 'बाबा साहेब भीमराव आंबेडकर आवास योजना',
-        category_en: 'Housing (Widows)',
-        category_hi: 'विधवा आवास योजना',
-        benefit_en: '₹1,30,000 housing grant for rural widows and natural disaster victims',
-        benefit_hi: 'ग्रामीण विधवा महिलाओं एवं प्राकृतिक आपदा प्रभावितों को ₹1,30,000 का पक्का मकान',
-        eligibility_en: 'Rural widows living in kutcha houses without any pucca house in family',
-        eligibility_hi: 'कच्चे मकानों में रहने वाली ग्रामीण विधवा महिलाएं जिनके परिवार में पक्का घर नहीं है',
-        portalName: 'rural.jharkhand.gov.in',
-        portalUrl: 'https://rural.jharkhand.gov.in'
-      },
-      {
-        id: 8,
-        name_en: 'Mukhyamantri Gram Gaadi Yojana',
-        name_hi: 'मुख्यमंत्री ग्राम गाड़ी योजना',
-        category_en: 'Rural Mobility',
-        category_hi: 'ग्रामीण परिवहन',
-        benefit_en: '100% free bus travel across rural-to-block transit routes',
-        benefit_hi: 'ग्रामीण क्षेत्रों से प्रखंड/जिला मुख्यालय तक बसों में 100% निःशुल्क यात्रा',
-        eligibility_en: 'Senior citizens (60+), students, widows, persons with disabilities, freedom fighters',
-        eligibility_hi: 'वरिष्ठ नागरिक (60+), छात्र-छात्राएं, विधवाएं, दिव्यांगजन व स्वतंत्रता सेनानी',
-        portalName: 'transport.jharkhand.gov.in',
-        portalUrl: 'https://transport.jharkhand.gov.in'
-      },
-      {
-        id: 9,
-        name_en: 'Jharkhand Krishi Rin Mafi Yojana (JKRMY)',
-        name_hi: 'झारखंड कृषि ऋण माफी योजना (JKRMY)',
-        category_en: 'Agriculture & Debt Relief',
-        category_hi: 'कृषि एवं ऋण माफी',
-        benefit_en: '100% bank loan waiver up to ₹2,00,000 (enhanced from ₹50,000 in 2026)',
-        benefit_hi: 'KCC बैंक ऋण पर ₹2,00,000 तक की 100% कर्ज माफी (सीमा ₹50,000 से बढ़ाई गई)',
-        eligibility_en: 'Resident farmers holding standard KCC loan accounts issued prior to 31 March 2020',
-        eligibility_hi: '31 मार्च 2020 से पूर्व निर्गत मानक KCC ऋण धारक झारखंड के किसान',
-        portalName: 'jkrmy.jharkhand.gov.in',
-        portalUrl: 'https://jkrmy.jharkhand.gov.in'
-      },
-      {
-        id: 10,
-        name_en: 'Birsa Fasal Bima Yojana (BFRBY)',
-        name_hi: 'बिरसा फसल बीमा योजना (BFRBY)',
-        category_en: 'Crop Insurance',
-        category_hi: 'फसल बीमा व राहत',
-        benefit_en: 'Comprehensive crop loss compensation against drought/flood at ₹1 token premium',
-        benefit_hi: 'सूखा व अतिवृष्टि पर फसल नुकसान का पूरा मुआवजा मात्र ₹1 टोकन प्रीमियम पर',
-        eligibility_en: 'All small, marginal farmers and registered sharecroppers (bataidars)',
-        eligibility_hi: 'राज्य के सभी रैयत एवं गैर-रैयत (बटाईदार) किसान',
-        portalName: 'bfrby.jharkhand.gov.in',
-        portalUrl: 'https://bfrby.jharkhand.gov.in'
-      },
-      {
-        id: 11,
-        name_en: 'Mukhyamantri Pashudhan Vikas Yojana',
-        name_hi: 'मुख्यमंत्री पशुधन विकास योजना',
-        category_en: 'Livestock & Dairy',
-        category_hi: 'पशुधन एवं दुग्ध विकास',
-        benefit_en: '50% to 90% capital subsidy on milch cattle, goats, pigs, and poultry sheds',
-        benefit_hi: 'दुधारू गाय, बकरी, सुकर व पोल्ट्री शेड पर 50% से 90% तक का सरकारी अनुदान',
-        eligibility_en: 'Small and marginal farmers, rural women SHG members, and unorganized youth',
-        eligibility_hi: 'लघु व सीमांत किसान, स्वयं सहायता समूह (SHG) की महिलाएं व बेरोजगार युवा',
-        portalName: 'pashudhan.jharkhand.gov.in',
-        portalUrl: 'https://pashudhan.jharkhand.gov.in'
-      },
-      {
-        id: 12,
-        name_en: 'Jharkhand Solar Pump Set Yojana (JREDA)',
-        name_hi: 'झारखंड सोलर पंप सेट योजना (JREDA)',
-        category_en: 'Irrigation & Energy',
-        category_hi: 'सिंचाई एवं सौर ऊर्जा',
-        benefit_en: 'Up to 90% subsidy on installing 2 HP to 5 HP standalone solar water pumps',
-        benefit_hi: '2 HP से 5 HP तक के स्टैंडअलोन सोलर वाटर पंप लगाने पर 90% तक अनुदान',
-        eligibility_en: 'Farmers having cultivable land with borewell/water source and no grid power',
-        eligibility_hi: 'कृषि भूमि व जलस्रोत रखने वाले किसान जहां नियमित बिजली उपलब्ध नहीं है',
-        portalName: 'jreda.jharkhand.gov.in',
-        portalUrl: 'https://jreda.jharkhand.gov.in'
-      },
-      {
-        id: 13,
-        name_en: 'Guruji Student Credit Card (GSCC)',
-        name_hi: 'गुरुजी स्टूडेंट क्रेडिट कार्ड योजना (GSCC)',
-        category_en: 'Higher Education Loan',
-        category_hi: 'उच्च शिक्षा ऋण',
-        benefit_en: 'Collateral-free loan up to ₹15,00,000 @ 4% simple interest with 1-yr moratorium',
-        benefit_hi: 'बिना किसी बंधक के ₹15,00,000 तक शिक्षा ऋण मात्र 4% साधारण ब्याज पर',
-        eligibility_en: '10th/12th passed Jharkhand students pursuing Engineering, Medical, Law, MBA',
-        eligibility_hi: 'मान्यता प्राप्त संस्थानों से उच्च शिक्षा प्राप्त कर रहे 10वीं/12वीं पास झारखंडी छात्र',
-        portalName: 'gscc.jharkhand.gov.in',
-        portalUrl: 'https://gscc.jharkhand.gov.in'
-      },
-      {
-        id: 14,
-        name_en: 'E-Kalyan Post-Matric Scholarship',
-        name_hi: 'ई-कल्याण पोस्ट-मैट्रिक छात्रवृत्ति योजना',
-        category_en: 'Student Scholarships',
-        category_hi: 'छात्रवृत्ति',
-        benefit_en: '100% college tuition fee reimbursement + annual maintenance stipend via DBT',
-        benefit_hi: 'कॉलेज शिक्षण शुल्क की 100% प्रतिपूर्ति + वार्षिक निर्वाह भत्ता सीधे खाते में',
-        eligibility_en: 'Post-Matric SC, ST, and OBC students whose family annual income is under ₹2.5 Lakh',
-        eligibility_hi: 'वार्षिक पारिवारिक आय ₹2.5 लाख से कम वाले SC, ST एवं OBC वर्ग के छात्र',
-        portalName: 'ekalyan.cgg.gov.in',
-        portalUrl: 'https://ekalyan.cgg.gov.in'
-      },
-      {
-        id: 15,
-        name_en: 'Manki Munda Scholarship Scheme',
-        name_hi: 'मानकी मुंडा छात्रवृत्ति योजना',
-        category_en: 'Girls Technical Education',
-        category_hi: 'बालिका तकनीकी शिक्षा',
-        benefit_en: '₹15,000/year for Diploma and ₹30,000/year for B.Tech/Engineering degrees',
-        benefit_hi: 'डिप्लोमा छात्राओं हेतु ₹15,000/वर्ष एवं बी.टेक/इंजीनियरिंग हेतु ₹30,000/वर्ष',
-        eligibility_en: 'Girl students enrolled in state government or AICTE-recognized engineering colleges',
-        eligibility_hi: 'राज्य के सरकारी या एआईसीटीई मान्यता प्राप्त तकनीकी कॉलेजों की छात्राएं',
-        portalName: 'jharkhand.gov.in',
-        portalUrl: 'https://jharkhand.gov.in'
-      },
-      {
-        id: 16,
-        name_en: 'Marang Gomke Jaipal Singh Munda Overseas Scholarship',
-        name_hi: 'मरांग गोमके जयपाल सिंह मुंडा पारदेशीय छात्रवृत्ति',
-        category_en: 'Overseas Higher Education',
-        category_hi: 'विदेश अध्ययन छात्रवृत्ति',
-        benefit_en: '100% full-ride sponsorship covering tuition, airfare, and living costs in UK/Ireland',
-        benefit_hi: 'ब्रिटेन व आयरलैंड के शीर्ष विश्वविद्यालयों में पूरी ट्यूशन फीस, हवाई टिकट व रहने का खर्च',
-        eligibility_en: 'Meritorious SC, ST, Minority, and OBC students holding bachelor degrees',
-        eligibility_hi: 'स्नातक उत्तीर्ण SC, ST, अल्पसंख्यक एवं OBC वर्ग के मेधावी छात्र',
-        portalName: 'maranggomke.jharkhand.gov.in',
-        portalUrl: 'https://maranggomke.jharkhand.gov.in'
-      },
-      {
-        id: 17,
-        name_en: 'Mukhyamantri Rojgar Srijan Yojana (CMEGP)',
-        name_hi: 'मुख्यमंत्री रोजगार सृजन योजना (CMEGP)',
-        category_en: 'Self-Employment Loan',
-        category_hi: 'स्वरोजगार एवं व्यापार ऋण',
-        benefit_en: 'Subsidized business loans up to ₹25,00,000 with 40% government subsidy (up to ₹5 Lakh)',
-        benefit_hi: '₹25,00,000 तक का व्यापारिक ऋण, जिस पर 40% (अधिकतम ₹5 लाख) सरकारी अनुदान',
-        eligibility_en: 'Resident youth aged 18 to 45 years belonging to SC, ST, Minorities, OBC, and Divyang',
-        eligibility_hi: '18 से 45 वर्ष के SC, ST, अल्पसंख्यक, पिछड़ा वर्ग व दिव्यांग युवा',
-        portalName: 'jharsewa.jharkhand.gov.in',
-        portalUrl: 'https://jharsewa.jharkhand.gov.in'
-      },
-      {
-        id: 18,
-        name_en: 'Mukhyamantri Sarathi Yojana (B-SEED)',
-        name_hi: 'मुख्यमंत्री सारथी योजना',
-        category_en: 'Skill & Free Coaching',
-        category_hi: 'कौशल विकास व निःशुल्क कोचिंग',
-        benefit_en: 'Free residential employment-linked skill training + ₹1,000 monthly transport allowance',
-        benefit_hi: 'निःशुल्क आवासीय कौशल प्रशिक्षण + गैर-आवासीय छात्रों को ₹1,000/माह भत्ता',
-        eligibility_en: 'Unemployed youth aged 18 to 35 years seeking industrial vocational skills',
-        eligibility_hi: '18 से 35 वर्ष के बेरोजगार युवक-युवतियां',
-        portalName: 'hunar.jharkhand.gov.in',
-        portalUrl: 'https://hunar.jharkhand.gov.in'
-      },
-      {
-        id: 19,
-        name_en: 'Sarvajan Old Age Pension Yojana',
-        name_hi: 'सर्वजन वृद्धावस्था पेंशन योजना',
-        category_en: 'Universal Social Security',
-        category_hi: 'सार्वभौमिक वृद्धावस्था पेंशन',
-        benefit_en: '₹1,000 guaranteed monthly lifelong pension via Aadhaar DBT (BPL ceiling eliminated)',
-        benefit_hi: '₹1,000 प्रति माह आजीवन पेंशन (BPL कोटा सीमा समाप्त, सभी पात्रों को गारंटी)',
-        eligibility_en: 'Age 60+ yrs (General/OBC); Age reduced to 50+ yrs for all ST, SC, and women',
-        eligibility_hi: 'सामान्य/OBC हेतु 60+ वर्ष; ST, SC एवं महिलाओं हेतु आयु सीमा घटाकर 50 वर्ष',
-        portalName: 'jharsewa.jharkhand.gov.in',
-        portalUrl: 'https://jharsewa.jharkhand.gov.in'
-      },
-      {
-        id: 20,
-        name_en: 'Sarvajan Widow / Single Woman Pension',
-        name_hi: 'सर्वजन विधवा एवं एकल नारी पेंशन योजना',
-        category_en: 'Social Security',
-        category_hi: 'विधवा एवं निराश्रित पेंशन',
-        benefit_en: '₹1,000 monthly social security pension credited directly to beneficiary bank account',
-        benefit_hi: '₹1,000 प्रति माह सामाजिक सुरक्षा पेंशन सीधे बैंक खाते में',
-        eligibility_en: 'Widows, abandoned, destitute, or unmarried women aged 18 years and above',
-        eligibility_hi: '18 वर्ष या अधिक आयु की सभी विधवा, परित्यक्ता, निराश्रित या अविवाहित महिलाएं',
-        portalName: 'jharsewa.jharkhand.gov.in',
-        portalUrl: 'https://jharsewa.jharkhand.gov.in'
-      },
-      {
-        id: 21,
-        name_en: 'Sarvajan Divyang Pension Yojana',
-        name_hi: 'सर्वजन दिव्यांग पेंशन योजना',
-        category_en: 'Disability Pension',
-        category_hi: 'दिव्यांग पेंशन',
-        benefit_en: '₹1,000 monthly pension for all certified persons with disabilities regardless of quota',
-        benefit_hi: '₹1,000 प्रति माह आजीवन पेंशन सहायता सीधे बैंक खाते में',
-        eligibility_en: 'Citizens holding 40% or higher disability certificate verified by Civil Surgeon',
-        eligibility_hi: '40% या उससे अधिक दिव्यांगता प्रमाण पत्र धारक राज्य के सभी नागरिक',
-        portalName: 'swd.jharkhand.gov.in',
-        portalUrl: 'https://swd.jharkhand.gov.in'
-      },
-      {
-        id: 22,
-        name_en: 'Swami Vivekananda Nishakt Swalamban Protsahan',
-        name_hi: 'स्वामी विवेकानंद नि:शक्त स्वावलंबन प्रोत्साहन',
-        category_en: 'Assistive Aid & Grants',
-        category_hi: 'सहायक उपकरण व प्रोत्साहन',
-        benefit_en: 'Free motorized tricycles, hearing aids, wheelchairs, and self-employment startup aid',
-        benefit_hi: 'मोटराइज्ड ट्राईसाइकिल, श्रवण यंत्र, व्हीलचेयर एवं स्वरोजगार स्थापना अनुदान',
-        eligibility_en: 'Certified persons with disabilities residing permanently in Jharkhand',
-        eligibility_hi: 'झारखंड के स्थायी निवासी प्रमाणित दिव्यांग नागरिक',
-        portalName: 'swd.jharkhand.gov.in',
-        portalUrl: 'https://swd.jharkhand.gov.in'
-      },
-      {
-        id: 23,
-        name_en: 'Jharkhand State Food Security Scheme (Green Ration Card)',
-        name_hi: 'झारखंड राज्य खाद्य सुरक्षा योजना (हरा राशन कार्ड)',
-        category_en: 'Subsidized Foodgrains',
-        category_hi: 'सब्सिडीयुक्त खाद्यान्न',
-        benefit_en: '5 kg rice/wheat per family member per month at nominal rate of ₹1 per kg',
-        benefit_hi: 'प्रति सदस्य 5 किलोग्राम अनाज (चावल/गेहूं) प्रति माह मात्र ₹1 प्रति किलो पर',
-        eligibility_en: 'Low-income and needy families excluded from the National Food Security Act (NFSA)',
-        eligibility_hi: 'राष्ट्रीय खाद्य सुरक्षा कानून (NFSA) से छूटे राज्य के 20 लाख जरूरतमंद परिवार',
-        portalName: 'aahar.jharkhand.gov.in',
-        portalUrl: 'https://aahar.jharkhand.gov.in'
-      },
-      {
-        id: 24,
-        name_en: 'Sona Sobran Dhoti-Saree-Lungi Yojana',
-        name_hi: 'सोना सोबरन धोती-साड़ी-लुंगी योजना',
-        category_en: 'Clothing Relief',
-        category_hi: 'वस्त्र वितरण सहायता',
-        benefit_en: 'Standard quality Dhoti/Lungi at ₹10 and Sari at ₹10 distributed twice a year',
-        benefit_hi: 'वर्ष में दो बार मात्र ₹10 में धोती/लुंगी एवं ₹10 में साड़ी का सार्वजनिक वितरण',
-        eligibility_en: 'Antyodaya and priority BPL ration card holder households across all 24 districts',
-        eligibility_hi: 'अंत्योदय एवं प्राथमिकता प्राप्त (PH) राशन कार्ड धारक गरीब परिवार',
-        portalName: 'aahar.jharkhand.gov.in',
-        portalUrl: 'https://aahar.jharkhand.gov.in'
-      },
-      {
-        id: 25,
-        name_en: 'Abua Swasthya Suraksha Yojana',
-        name_hi: 'अबुआ स्वास्थ्य सुरक्षा योजना',
-        category_en: 'Cashless Healthcare',
-        category_hi: 'कैशलेस चिकित्सा बीमा',
-        benefit_en: 'Cashless inpatient medical treatment up to ₹15,00,000 per family per year',
-        benefit_hi: 'प्रति परिवार प्रति वर्ष ₹15,00,000 (15 लाख रुपए) तक का कैशलेस इलाज',
-        eligibility_en: 'Over 33 Lakh Jharkhand families holding state ration cards not covered by Ayushman PM-JAY',
-        eligibility_hi: 'आयुष्मान भारत से छूटे राज्य के लगभग 33 लाख राशन कार्डधारी परिवार',
-        portalName: 'health.jharkhand.gov.in',
-        portalUrl: 'https://health.jharkhand.gov.in'
-      },
-      {
-        id: 26,
-        name_en: 'Mukhyamantri Gambhir Bimari Upchar Yojana',
-        name_hi: 'मुख्यमंत्री गंभीर बीमारी उपचार योजना',
-        category_en: 'Critical Illness Relief',
-        category_hi: 'गंभीर बीमारी चिकित्सा अनुदान',
-        benefit_en: 'Direct medical relief grant up to ₹10,00,000 for treating Cancer, Kidney, and Heart surgeries',
-        benefit_hi: 'कैंसर, किडनी ट्रांसप्लांट, हार्ट सर्जरी आदि हेतु ₹10,00,000 तक का प्रत्यक्ष सरकारी अनुदान',
-        eligibility_en: 'Resident patients whose total family annual income is under ₹8,00,000',
-        eligibility_hi: '₹8 लाख से कम वार्षिक पारिवारिक आय वाले राज्य के गंभीर रूप से पीड़ित नागरिक',
-        portalName: 'health.jharkhand.gov.in',
-        portalUrl: 'https://health.jharkhand.gov.in'
-      }
-    ],
-
-    // Structured Article Body Sections
-    sections: [
-      {
-        heading_en: '1. Women & Girl Child Welfare Schemes in Jharkhand (4 Schemes)',
-        heading_hi: '1. महिला एवं बालिका कल्याणकारी योजनाएं (4 प्रमुख योजनाएं)',
-        content_en: `The Government of Jharkhand prioritizes women empowerment through guaranteed direct cash assistance and educational milestones:
-
-1. **Mukhyamantri Maiya Samman Yojana (JMMSY):**
-   - **Benefit:** ₹1,000 per month (₹12,000 annually) transferred directly via Aadhaar DBT. The state cabinet has approved revising this benefit to ₹2,500 per month (₹30,000 annually) to bolster rural household economic independence.
-   - **Eligibility:** Resident women aged 18 to 50 years belonging to non-income-taxpaying ration card households. Applicants must maintain an active single bank account with NPCI DBT seeding.
-   - **Status Check & Application:** Applications are processed through camp modes and the official portal (mmmsy.jharkhand.gov.in). Applicants can track approval status using their Aadhaar number or Application Reference ID.
-
-2. **Savitribai Phule Kishori Samriddhi Yojana (SPKSY):**
-   - **Benefit:** Structured milestone assistance totaling ₹40,000: ₹2,500 in Class 8; ₹2,500 in Class 9; ₹5,000 in Class 10; ₹5,000 in Class 11; ₹5,000 in Class 12; and a final lump-sum grant of ₹20,000 upon reaching 18–19 years.
-   - **Eligibility:** Girl students studying in government and recognized schools across Jharkhand.
-   - **Official Portal:** jharsewa.jharkhand.gov.in
-
-3. **Mukhyamantri Kanyadan Yojana:**
-   - **Benefit:** One-time financial grant of ₹30,000 credited directly into the bride bank account to prevent debt cycles during daughter marriages.
-   - **Eligibility:** Resident brides aged 18+ years belonging to BPL or recognized economically weaker families.
-   - **Official Portal:** swd.jharkhand.gov.in
-
-4. **Tejaswini Yojana:**
-   - **Benefit:** Market-aligned vocational skill training along with a ₹10,000 business asset establishment grant.
-   - **Eligibility:** Adolescent girls and young women aged 14 to 24 years residing in 17 project districts of Jharkhand.
-   - **Official Portal:** wcd.jharkhand.gov.in`,
-        content_hi: `झारखंड सरकार महिलाओं और बेटियों को आर्थिक रूप से सशक्त, आत्मनिर्भर और सुरक्षित बनाने के लिए प्रत्यक्ष नकद सहायता और छात्रवृत्ति योजनाएं चला रही है:
-
-1. **मुख्यमंत्री मंईयां सम्मान योजना (JMMSY):**
-   - **लाभ:** ₹1,000 प्रति माह (₹12,000 सालाना) सीधे आधार डीबीटी द्वारा बैंक खाते में। राज्य सरकार द्वारा इस राशि को बढ़ाकर ₹2,500 प्रति माह (₹30,000 सालाना) करने का निर्णय लिया गया है।
-   - **पात्रता:** 18 से 50 वर्ष की झारखंड निवासी महिलाएं, जिनके परिवार का कोई सदस्य आयकरदाता नहीं है और जिनके पास राशन कार्ड उपलब्ध है।
-   - **आवेदन व स्टेटस चेक:** आवेदन विशेष पंचायत शिविरों एवं आधिकारिक पोर्टल (mmmsy.jharkhand.gov.in) के माध्यम से जमा होते हैं। आवेदन की स्वीकृति स्थिति आधार नंबर या पावती रसीद से ऑनलाइन जांची जा सकती है।
-
-2. **सावित्रीबाई फुले किशोरी समृद्धि योजना (SPKSY):**
-   - **लाभ:** कक्षा 8 से 12वीं तक कुल ₹40,000 की वित्तीय सहायता: कक्षा 8 में ₹2,500; कक्षा 9 में ₹2,500; कक्षा 10 में ₹5,000; कक्षा 11 में ₹5,000; कक्षा 12 में ₹5,000; तथा 18-19 वर्ष पूर्ण होने पर ₹20,000 एकमुश्त।
-   - **पात्रता:** झारखंड के सरकारी या मान्यता प्राप्त विद्यालयों में अध्ययनरत छात्राएं।
-   - **आधिकारिक पोर्टल:** jharsewa.jharkhand.gov.in
-
-3. **मुख्यमंत्री कन्यादान योजना:**
-   - **लाभ:** गरीब कन्याओं के विवाह हेतु ₹30,000 की एकमुश्त आर्थिक सहायता सीधे दुल्हन के बैंक खाते में।
-   - **पात्रता:** 18 वर्ष या अधिक आयु की कन्याएं जिनके परिवार की वार्षिक आय गरीबी रेखा के अधीन है।
-   - **आधिकारिक पोर्टल:** swd.jharkhand.gov.in
-
-4. **तेजस्विनी योजना:**
-   - **लाभ:** बाजार-उन्मुख व्यावसायिक कौशल प्रशिक्षण तथा अपना रोजगार शुरू करने हेतु ₹10,000 का व्यवसाय उपकरण अनुदान।
-   - **पात्रता:** 14 से 24 वर्ष की किशोरियां व युवतियां (झारखंड के 17 चयनित जिले)।
-   - **आधिकारिक पोर्टल:** wcd.jharkhand.gov.in`
-      },
-      {
-        heading_en: '2. Housing & Rural Infrastructure Schemes (4 Schemes)',
-        heading_hi: '2. आवास एवं ग्रामीण पुनर्वास योजनाएं (4 प्रमुख योजनाएं)',
-        content_en: `Flagship state-funded housing programs delivering pucca dwellings and essential rural mobility:
-
-5. **Abua Awas Yojana (AAY):**
-   - **Benefit:** ₹2,00,000 (2 Lakh Rupees) financial grant released in 4 transparent milestone installments to construct a spacious 3-room permanent pucca house with a dedicated clean kitchen:
-     - *Stage 1 (Plinth Level):* ₹30,000
-     - *Stage 2 (Lintel Level):* ₹50,000
-     - *Stage 3 (Roof Casting):* ₹1,00,000
-     - *Stage 4 (Completion & Painting):* ₹20,000
-     - *Additional Benefit:* 95 days of guaranteed unskilled wage labor under MGNREGS (approx. ₹23,000 extra) plus clean toilet construction under SBM.
-   - **Eligibility:** Rural families living in kutcha/dilapidated homes who were left out of PM Awas Yojana (Gramin) waiting lists. Beneficiaries must not own any 3-room pucca house anywhere in India.
-   - **Beneficiary List Verification:** Gram Sabha verified village priority lists are accessible on aay.jharkhand.gov.in.
-
-6. **Birsa Awas Yojana:**
-   - **Benefit:** 100% government-financed disaster-resilient pucca houses equipped with off-grid solar home lighting units and piped drinking water connections.
-   - **Eligibility:** Families belonging to Particularly Vulnerable Tribal Groups (PVTG) such as Asur, Birhor, Birjia, Korwa, Mal Paharia, and Sauria Paharia.
-   - **Official Portal:** rural.jharkhand.gov.in
-
-7. **Baba Saheb Bhimrao Ambedkar Awas Yojana:**
-   - **Benefit:** Housing grant of ₹1,30,000 along with MGNREGA wages to construct durable homes.
-   - **Eligibility:** Rural widows living in kutcha shelters and families whose houses were damaged due to natural calamities.
-   - **Official Portal:** rural.jharkhand.gov.in
-
-8. **Mukhyamantri Gram Gaadi Yojana:**
-   - **Benefit:** 100% fare waiver on designated state transport and private stage-carriage buses connecting remote villages to block headquarters and district hospitals.
-   - **Eligibility:** Senior citizens aged 60+, school and college students, widows, certified persons with disabilities, and recognized state agitationists / freedom fighters.
-   - **Official Portal:** transport.jharkhand.gov.in`,
-        content_hi: `राज्य के गरीब, बेघर और ग्रामीण नागरिकों को पक्का छत और आवागमन की सुगम सुविधा देने वाली योजनाएं:
-
-5. **अबुआ आवास योजना (AAY):**
-   - **लाभ:** ₹2,00,000 (2 लाख रुपए) की प्रत्यक्ष आर्थिक सहायता, जो 4 पारदर्शी किस्तों में 3 कमरा व रसोईघर युक्त पक्का मकान बनाने हेतु दी जाती है:
-     - *प्रथम किस्त (प्लिंथ स्तर):* ₹30,000
-     - *द्वितीय किस्त (लिंटेल स्तर):* ₹50,000
-     - *तृतीय किस्त (ढलाई / छत स्तर):* ₹1,00,000
-     - *चतुर्थ किस्त (पूर्णता व रंगाई):* ₹20,000
-     - *अतिरिक्त लाभ:* 95 दिनों की मनरेगा अकुशल मजदूरी (लगभग ₹23,000) तथा स्वच्छ भारत मिशन के तहत शौचालय निर्माण राशि।
-   - **पात्रता:** कच्चे या जर्जर मकानों में रहने वाले ग्रामीण परिवार, जो प्रधानमंत्री आवास योजना (ग्रामीण) की प्रतीक्षा सूची में शामिल नहीं हो पाए थे।
-   - **लाभार्थी सूची जांच:** ग्राम सभा द्वारा अनुमोदित पंचायतवार सूची aay.jharkhand.gov.in पर जांची जा सकती है।
-
-6. **बिरसा आवास योजना:**
-   - **लाभ:** 100% राज्य पोषित पक्का मकान, जिसमें सोलर होम लाइटिंग सिस्टम तथा नल से जल की व्यवस्था शामिल है।
-   - **पात्रता:** झारखंड के आदिम जनजातीय (PVTG) समुदाय (असुर, बिरहोर, बिरजिया, कोरवा, माल पहाड़िया आदि) के परिवार।
-   - **आधिकारिक पोर्टल:** rural.jharkhand.gov.in
-
-7. **बाबा साहेब भीमराव आंबेडकर आवास योजना:**
-   - **लाभ:** ₹1,30,000 का पक्का आवास अनुदान।
-   - **पात्रता:** कच्चे घरों में रहने वाली ग्रामीण विधवा महिलाएं और प्राकृतिक आपदा से प्रभावित परिवार।
-   - **आधिकारिक पोर्टल:** rural.jharkhand.gov.in
-
-8. **मुख्यमंत्री ग्राम गाड़ी योजना:**
-   - **लाभ:** दूरदराज के गांवों से प्रखंड व जिला मुख्यालय तक चलने वाली बसों में 100% निःशुल्क यात्रा।
-   - **पात्रता:** 60 वर्ष से अधिक आयु के वरिष्ठ नागरिक, विद्यार्थी, विधवाएं, दिव्यांगजन एवं मान्यता प्राप्त झारखंड आंदोलनकारी।
-   - **आधिकारिक पोर्टल:** transport.jharkhand.gov.in`
-      },
-      {
-        heading_en: '3. Agriculture, Farmer & Livestock Schemes (4 Schemes)',
-        heading_hi: '3. कृषि, किसान एवं पशुधन कल्याण योजनाएं (4 प्रमुख योजनाएं)',
-        content_en: `Financial safety nets, massive loan waivers, and asset building for Jharkhand farmers:
-
-9. **Jharkhand Krishi Rin Mafi Yojana (JKRMY):**
-   - **Benefit:** 100% waiver of outstanding Kisan Credit Card (KCC) agricultural loans up to ₹2,00,000 (2 Lakh Rupees). In 2026, the state government raised this debt relief ceiling from the previous ₹50,000 limit, freeing thousands of farmers from debt traps.
-   - **Eligibility:** Resident farmers holding standard KCC loans issued by commercial banks, regional rural banks (JRGB), or cooperative banks on or before 31 March 2020.
-   - **Tracking & Verification:** Farmers can verify loan waiver settlement status using their Aadhaar or KCC bank account on jkrmy.jharkhand.gov.in upon paying a token verification fee of ₹1 at local CSCs.
-
-10. **Birsa Fasal Bima Yojana (BFRBY):**
-    - **Benefit:** 100% coverage against crop failure caused by drought, unseasonal heavy rainfall, pest attacks, and hail. Farmers pay only a symbolic token premium of ₹1 per crop season, while the entire remaining insurance premium is underwritten by the state government.
-    - **Eligibility:** All landowning farmers (raiyats) and registered tenant farmers/sharecroppers (non-raiyats).
-    - **Official Portal:** bfrby.jharkhand.gov.in
-
-11. **Mukhyamantri Pashudhan Vikas Yojana:**
-    - **Benefit:** High capital subsidies ranging from 50% to 90% for establishing dairy units (2 to 5 high-yield milch cows), goat rearing (5 females + 1 buck), pig breeding, and poultry/duckery sheds.
-    - **Eligibility:** Small and marginal farmers, women Self-Help Group (SHG) members, and unemployed rural youth.
-    - **Official Portal:** pashudhan.jharkhand.gov.in
-
-12. **Jharkhand Solar Pump Set Yojana (JREDA):**
-    - **Benefit:** Up to 90% government subsidy on installing 2 HP, 3 HP, and 5 HP standalone solar submersible and surface irrigation pumps, eliminating diesel pump recurring costs.
-    - **Eligibility:** Small and marginal farmers who own cultivable land with an available open well, borewell, or surface water source.
-    - **Official Portal:** jreda.jharkhand.gov.in`,
-        content_hi: `झारखंड के किसानों को कर्ज मुक्त करने, फसल सुरक्षा देने और अतिरिक्त आय के साधन उपलब्ध कराने वाली प्रमुख योजनाएं:
-
-9. **झारखंड कृषि ऋण माफी योजना (JKRMY):**
-   - **लाभ:** किसान क्रेडिट कार्ड (KCC) बैंक ऋण पर ₹2,00,000 (2 लाख रुपए) तक की 100% कर्ज माफी। राज्य सरकार ने ऋण माफी की सीमा ₹50,000 से बढ़ाकर ₹2,00,000 कर दी है।
-   - **पात्रता:** 31 मार्च 2020 तक जारी मानक KCC ऋण खाते रखने वाले झारखंड के रैयत एवं गैर-रैयत किसान।
-   - **स्टेटस व लिस्ट:** किसान अपने प्रज्ञा केंद्र या बैंक शाखा में मात्र ₹1 टोकन शुल्क देकर आधार ई-केवाईसी द्वारा jkrmy.jharkhand.gov.in पर ऋण मुक्ति प्रमाणपत्र डाउनलोड कर सकते हैं।
-
-10. **बिरसा फसल बीमा योजना (BFRBY):**
-    - **लाभ:** सूखा, बाढ़ या कीट प्रकोप से फसल क्षति पर शत-प्रतिशत मुआवजा। किसानों को मात्र ₹1 का टोकन प्रीमियम देना होता है, शेष समस्त बीमा प्रीमियम राज्य सरकार वहन करती है।
-    - **पात्रता:** राज्य के सभी रैयत एवं पंजीकृत बटाईदार किसान।
-    - **आधिकारिक पोर्टल:** bfrby.jharkhand.gov.in
-
-11. **मुख्यमंत्री पशुधन विकास योजना:**
-    - **लाभ:** दुधारू गाय (2 से 5 गाय), बकरी पालन, सुकर पालन एवं कुक्कुट/बत्तख पालन शेड निर्माण पर 50% से लेकर 90% तक की भारी सरकारी सब्सिडी।
-    - **पात्रता:** लघु व सीमांत किसान, स्वयं सहायता समूह (SHG) की दीदियां एवं बेरोजगार ग्रामीण युवा।
-    - **आधिकारिक पोर्टल:** pashudhan.jharkhand.gov.in
-
-12. **झारखंड सोलर पंप सेट योजना (JREDA):**
-    - **लाभ:** 2 HP से 5 HP तक के स्टैंडअलोन सोलर पंप लगाने पर 90% तक सरकारी अनुदान, जिससे डीजल इंजन के खर्च से हमेशा के लिए मुक्ति मिलती है।
-    - **पात्रता:** कृषि योग्य भूमि व जलस्रोत रखने वाले किसान जहां बिजली ग्रिड उपलब्ध नहीं है।
-    - **आधिकारिक पोर्टल:** jreda.jharkhand.gov.in`
-      },
-      {
-        heading_en: '4. Youth, Education & Employment Schemes (6 Schemes)',
-        heading_hi: '4. युवा, शिक्षा, छात्रवृत्ति एवं स्वरोजगार योजनाएं (6 प्रमुख योजनाएं)',
-        content_en: `Affordable higher education loans, state scholarships, overseas study grants, and entrepreneurial seed capital:
-
-13. **Guruji Student Credit Card Scheme (GSCC):**
-    - **Benefit:** Collateral-free, zero-guarantor education loans up to ₹15,00,000 (15 Lakh Rupees) at an ultra-low simple interest rate of just 4% per annum. Students are entitled to a full 1-year moratorium period following course completion before loan repayment commences over a flexible 15-year tenure.
-    - **Eligibility:** Students who completed 10th or 12th standard from any recognized school in Jharkhand, admitted to recognized higher educational institutions (IITs, IIMs, AIIMS, NLUs, central/state universities) for technical, professional, or general degree programs.
-    - **Official Portal:** gscc.jharkhand.gov.in
-
-14. **E-Kalyan Post-Matric Scholarship Scheme:**
-    - **Benefit:** Full tuition fee waiver plus monthly maintenance allowances (ranging from ₹19,000 up to ₹1,00,000 annually) transferred directly via DBT into student accounts.
-    - **Eligibility:** Post-Matric students belonging to SC, ST, and OBC categories whose annual family income is below ₹2.50 Lakhs.
-    - **Official Portal:** ekalyan.cgg.gov.in
-
-15. **Manki Munda Scholarship Scheme:**
-    - **Benefit:** Annual merit-cum-means scholarship of ₹15,000 per year for female students pursuing technical Diploma courses and ₹30,000 per year for B.Tech / Engineering degree courses.
-    - **Eligibility:** Female students who passed Class 10th/12th from Jharkhand institutions and are enrolled in state polytechnics or engineering colleges.
-    - **Official Portal:** jharkhand.gov.in
-
-16. **Marang Gomke Jaipal Singh Munda Overseas Scholarship:**
-    - **Benefit:** 100% state-funded foreign scholarship covering all academic tuition fees, international airfares, visa fees, health insurance, and comprehensive monthly living stipends for pursuing master degrees and M.Phil programs at premier universities in the United Kingdom and Republic of Ireland.
-    - **Eligibility:** Domicile residents of Jharkhand belonging to ST, SC, Minority, and OBC communities holding graduate degrees.
-    - **Official Portal:** maranggomke.jharkhand.gov.in
-
-17. **Mukhyamantri Rojgar Srijan Yojana (CMEGP):**
-    - **Benefit:** Low-interest enterprise and vehicle purchase loans up to ₹25,00,000 with a 40% government capital subsidy (capped at ₹5,00,000). Loans up to ₹50,000 require zero third-party guarantee.
-    - **Eligibility:** Unemployed resident youth aged 18 to 45 years belonging to SC, ST, Backward Classes, Minorities, and Divyangjan.
-    - **Official Portal:** jharsewa.jharkhand.gov.in
-
-18. **Mukhyamantri Sarathi Yojana (B-SEED):**
-    - **Benefit:** Free residential industry-aligned skill training along with a ₹1,000 monthly transport allowance for non-residential trainees, complemented by post-placement retention stipends.
-    - **Eligibility:** Unemployed youth aged 18 to 35 years seeking vocational certifications.
-    - **Official Portal:** hunar.jharkhand.gov.in`,
-        content_hi: `उच्च शिक्षा हेतु रियायती ऋण, शत-प्रतिशत छात्रवृत्ति, विदेश अध्ययन सहायता और स्वरोजगार पूंजी उपलब्ध कराने वाली योजनाएं:
-
-13. **गुरुजी स्टूडेंट क्रेडिट कार्ड योजना (GSCC):**
-    - **लाभ:** बिना किसी बंधक या गारंटर के ₹15,00,000 (15 लाख रुपए) तक का शिक्षा ऋण मात्र 4% साधारण वार्षिक ब्याज पर। कोर्स पूरा होने के बाद 1 वर्ष का मोराटोरियम (अवकाश) मिलता है, जिसके बाद 15 वर्षों में आसान किस्तों में ऋण चुकाया जा सकता है।
-    - **पात्रता:** झारखंड से 10वीं/12वीं उत्तीर्ण छात्र, जो इंजीनियरिंग, मेडिकल, लॉ, प्रबंधन या अन्य व्यावसायिक उच्च शिक्षा में नामांकित हैं।
-    - **आधिकारिक पोर्टल:** gscc.jharkhand.gov.in
-
-14. **ई-कल्याण पोस्ट-मैट्रिक छात्रवृत्ति योजना:**
-    - **लाभ:** कॉलेज ट्यूशन फीस की पूरी प्रतिपूर्ति एवं वार्षिक निर्वाह भत्ता (₹19,000 से लेकर ₹1,00,000 तक) सीधे बैंक खाते में।
-    - **पात्रता:** अनुसूचित जाति (SC), अनुसूचित जनजाति (ST) एवं पिछड़ा वर्ग (OBC) के छात्र, जिनके परिवार की वार्षिक आय ₹2.50 लाख से कम है।
-    - **आधिकारिक पोर्टल:** ekalyan.cgg.gov.in
-
-15. **मानकी मुंडा छात्रवृत्ति योजना:**
-    - **लाभ:** छात्राओं को तकनीकी डिप्लोमा हेतु ₹15,000 प्रति वर्ष एवं बी.टेक/इंजीनियरिंग डिग्री हेतु ₹30,000 प्रति वर्ष की विशेष प्रोत्साहन छात्रवृत्ति।
-    - **पात्रता:** राज्य के मान्यता प्राप्त तकनीकी शिक्षण संस्थानों में नामांकित छात्राएं।
-    - **आधिकारिक पोर्टल:** jharkhand.gov.in
-
-16. **मरांग गोमके जयपाल सिंह मुंडा पारदेशीय छात्रवृत्ति:**
-    - **लाभ:** ब्रिटेन (UK) और आयरलैंड के प्रतिष्ठित विश्वविद्यालयों में मास्टर्स और एम.फिल करने हेतु पूरी ट्यूशन फीस, हवाई यात्रा और रहने का शत-प्रतिशत खर्च राज्य सरकार द्वारा वहन।
-    - **पात्रता:** SC, ST, अल्पसंख्यक एवं पिछड़ा वर्ग के स्नातक पास मेधावी छात्र।
-    - **आधिकारिक पोर्टल:** maranggomke.jharkhand.gov.in
-
-17. **मुख्यमंत्री रोजगार सृजन योजना (CMEGP):**
-    - **लाभ:** अपना नया व्यवसाय, दुकान या वाणिज्यिक वाहन खरीदने हेतु ₹25,00,000 तक का रियायती ऋण, जिस पर 40% (अधिकतम ₹5 लाख) सरकारी सब्सिडी देय है। ₹50,000 तक के ऋण पर किसी गारंटर की आवश्यकता नहीं होती।
-    - **पात्रता:** 18 से 45 वर्ष के SC, ST, अल्पसंख्यक, पिछड़ा वर्ग व दिव्यांग युवा।
-    - **आधिकारिक पोर्टल:** jharsewa.jharkhand.gov.in
-
-18. **मुख्यमंत्री सारथी योजना:**
-    - **लाभ:** निःशुल्क आवासीय कौशल प्रशिक्षण तथा गैर-आवासीय छात्रों को ₹1,000 प्रति माह आवागमन भत्ता और रोजगार मिलने पर अतिरिक्त प्रोत्साहन राशि।
-    - **पात्रता:** 18 से 35 वर्ष के बेरोजगार युवक-युवतियां।
-    - **आधिकारिक पोर्टल:** hunar.jharkhand.gov.in`
-      },
-      {
-        heading_en: '5. Social Security & Universal Pension Schemes (4 Schemes)',
-        heading_hi: '5. सामाजिक सुरक्षा एवं सर्वजन पेंशन योजनाएं (4 प्रमुख योजनाएं)',
-        content_en: `Universal, guaranteed monthly cash pensions delivering lifelong dignity to senior citizens, widows, and persons with disabilities:
-
-19. **Sarvajan Old Age Pension Yojana:**
-    - **Benefit:** Guaranteed ₹1,00, monthly cash pension (₹12,000 annually) credited directly via Aadhaar DBT. The government of Jharkhand permanently removed the 18% BPL quota ceiling, transforming pension from a discretionary quota into a universal statutory citizen right.
-    - **Eligibility & Landmark Age Relaxation:** 
-      - *General and OBC Citizens:* Age requirement is 60+ years.
-      - *Historic Age Relaxation:* **For all Scheduled Tribe (ST), Scheduled Caste (SC), and women residents of Jharkhand, the qualifying pension age has been reduced from 60 to 50 years.**
-    - **Official Portal:** jharsewa.jharkhand.gov.in
-
-20. **Sarvajan Widow / Single Woman Pension Scheme:**
-    - **Benefit:** ₹1,000 monthly lifelong social security pension credited directly via DBT.
-    - **Eligibility:** Widows, abandoned, separated, destitute, or unmarried single women aged 18 years and above residing in Jharkhand without any mandatory BPL condition.
-    - **Official Portal:** jharsewa.jharkhand.gov.in
-
-21. **Sarvajan Divyang Pension Yojana:**
-    - **Benefit:** Guaranteed ₹1,000 monthly cash assistance regardless of family economic status or age.
-    - **Eligibility:** Resident citizens verified with 40% or higher physical or intellectual disability certificate issued by a government Medical Board.
-    - **Official Portal:** swd.jharkhand.gov.in
-
-22. **Swami Vivekananda Nishakt Swalamban Protsahan:**
-    - **Benefit:** Free state provision of motorized battery-operated tricycles, hearing aids, braille kits, artificial limbs, and self-employment business subsidies.
-    - **Eligibility:** Certified persons with disabilities holding valid UDID cards in Jharkhand.
-    - **Official Portal:** swd.jharkhand.gov.in`,
-        content_hi: `बुजुर्गों, विधवाओं और दिव्यांगजनों को जीवनपर्यन्त सम्मान और आर्थिक सुरक्षा देने वाली सर्वजन पेंशन योजनाएं:
-
-19. **सर्वजन वृद्धावस्था पेंशन योजना:**
-    - **लाभ:** ₹1,000 प्रति माह (सालाना ₹12,000) की आजीवन गारंटीड पेंशन सीधे बैंक खाते में। झारखंड सरकार ने बीपीएल कोटे की 18% बाध्यता को पूरी तरह समाप्त कर पेंशन को सार्वभौमिक अधिकार बना दिया है।
-    - **ऐतिहासिक आयु सीमा छूट:**
-      - *सामान्य व ओबीसी वर्ग हेतु:* आयु 60 वर्ष या अधिक।
-      - *विशेष छूट:* **झारखंड के सभी अनुसूचित जनजाति (ST), अनुसूचित जाति (SC) एवं महिलाओं के लिए पेंशन पात्रता आयु घटाकर 50 वर्ष कर दी गई है।**
-    - **आधिकारिक पोर्टल:** jharsewa.jharkhand.gov.in
-
-20. **सर्वजन विधवा / एकल नारी पेंशन योजना:**
-    - **लाभ:** ₹1,000 प्रति माह सामाजिक सुरक्षा पेंशन।
-    - **पात्रता:** 18 वर्ष या अधिक आयु की सभी विधवा, परित्यक्ता, निराश्रित या अविवाहित महिलाएं (बीपीएल कोटे की बाध्यता समाप्त)।
-    - **आधिकारिक पोर्टल:** jharsewa.jharkhand.gov.in
-
-21. **सर्वजन दिव्यांग पेंशन योजना:**
-    - **लाभ:** ₹1,000 प्रति माह आजीवन पेंशन सहायता सीधे खाते में।
-    - **पात्रता:** 40% या अधिक दिव्यांगता प्रमाण पत्र धारक राज्य के सभी नागरिक (आयु व आय की कोई बाध्यता नहीं)।
-    - **आधिकारिक पोर्टल:** swd.jharkhand.gov.in
-
-22. **स्वामी विवेकानंद नि:शक्त स्वावलंबन प्रोत्साहन:**
-    - **लाभ:** दिव्यांगजनों को मोटराइज्ड ट्राईसाइकिल, श्रवण यंत्र, व्हीलचेयर, सहायक उपकरण व स्वरोजगार प्रोत्साहन अनुदान।
-    - **पात्रता:** राज्य के प्रमाणित दिव्यांग नागरिक जिनके पास वैध यूडीआईडी (UDID) कार्ड है।
-    - **आधिकारिक पोर्टल:** swd.jharkhand.gov.in`
-      },
-      {
-        heading_en: '6. Food Security, Healthcare & Essential Relief Schemes (4 Schemes)',
-        heading_hi: '6. खाद्य सुरक्षा, स्वास्थ्य एवं राहत योजनाएं (4 प्रमुख योजनाएं)',
-        content_en: `Vital welfare schemes ensuring universal nutrition, high-value cashless hospitalization, and subsidized clothing:
-
-23. **Jharkhand State Food Security Scheme (Green Ration Card):**
-    - **Benefit:** 5 kg of subsidized foodgrains (rice/wheat) per family member per month at just ₹1 per kg, distributed via Fair Price Shops (PDS).
-    - **Eligibility:** Needy low-income families residing in Jharkhand who could not be covered under the central National Food Security Act (NFSA).
-    - **Official Portal:** aahar.jharkhand.gov.in
-
-24. **Sona Sobran Dhoti-Saree-Lungi Yojana:**
-    - **Benefit:** Distribution of one standard-quality Dhoti or Lungi at ₹10 and one Sari at ₹10 twice every year (total 2 Dhotis/Lungi and 2 Saris annually per family).
-    - **Eligibility:** Antyodaya Anna Yojana (AAY) and Priority Household (PHH) ration cardholder families.
-    - **Official Portal:** aahar.jharkhand.gov.in
-
-25. **Abua Swasthya Suraksha Yojana:**
-    - **Benefit:** Cashless medical treatment coverage up to ₹15,00,000 (15 Lakh Rupees) per family per year in empaneled government and private superspecialty hospitals across Jharkhand.
-    - **Eligibility:** Over 33 Lakh Jharkhand families possessing state ration cards who were left uncovered by the Central Ayushman Bharat PM-JAY scheme.
-    - **Official Portal:** health.jharkhand.gov.in
-
-26. **Mukhyamantri Gambhir Bimari Upchar Yojana:**
-    - **Benefit:** Direct government healthcare grant up to ₹10,00,000 (10 Lakhs) for treating catastrophic life-threatening diseases including advanced cancer, kidney failure/dialysis, bone marrow transplants, and complex open-heart surgeries.
-    - **Eligibility:** Resident patients whose total family annual income is below ₹8,00,000.
-    - **Official Portal:** health.jharkhand.gov.in`,
-        content_hi: `गरीब परिवारों को पौष्टिक खाद्यान्न, ₹15 लाख तक कैशलेस चिकित्सा और आवश्यक वस्त्र प्रदान करने वाली योजनाएं:
-
-23. **झारखंड राज्य खाद्य सुरक्षा योजना (हरा राशन कार्ड):**
-    - **लाभ:** मात्र ₹1 प्रति किलो की दर से प्रति व्यक्ति 5 किलोग्राम अनाज (चावल/गेहूं) प्रति माह जन वितरण प्रणाली (PDS) दुकानों से।
-    - **पात्रता:** राष्ट्रीय खाद्य सुरक्षा अधिनियम (NFSA) से छूटे राज्य के 20 लाख गरीब व वंचित परिवार।
-    - **आधिकारिक पोर्टल:** aahar.jharkhand.gov.in
-
-24. **सोना सोबरन धोती-साड़ी-लुंगी योजना:**
-    - **लाभ:** वर्ष में दो बार मात्र ₹10 में धोती/लुंगी एवं ₹10 में साड़ी का सार्वजनिक वितरण।
-    - **पात्रता:** अंत्योदय एवं प्राथमिकता प्राप्त (PH) राशन कार्ड धारक परिवार।
-    - **आधिकारिक पोर्टल:** aahar.jharkhand.gov.in
-
-25. **अबुआ स्वास्थ्य सुरक्षा योजना:**
-    - **लाभ:** प्रति परिवार प्रति वर्ष ₹15,00,000 (15 लाख रुपए) तक का कैशलेस इलाज सूचीबद्ध सरकारी एवं निजी अस्पतालों में।
-    - **पात्रता:** आयुष्मान भारत योजना से छूटे राज्य के लगभग 33 लाख राशन कार्डधारी परिवार।
-    - **आधिकारिक पोर्टल:** health.jharkhand.gov.in
-
-26. **मुख्यमंत्री गंभीर बीमारी उपचार योजना:**
-    - **लाभ:** कैंसर, किडनी ट्रांसप्लांट, हार्ट सर्जरी, लिवर सिरोसिस जैसी गंभीर बीमारियों के इलाज हेतु ₹10,00,000 तक का प्रत्यक्ष सरकारी अनुदान।
-    - **पात्रता:** ₹8 लाख से कम वार्षिक पारिवारिक आय वाले झारखंड के स्थायी निवासी नागरिक।
-    - **आधिकारिक पोर्टल:** health.jharkhand.gov.in`
-      },
-      {
-        heading_en: '7. Jharsewa & Pragya Kendra Digital Compliance Guide',
-        heading_hi: '7. झारसेवा एवं प्रज्ञा केंद्र डिजिटल प्रमाण पत्र व आवेदन गाइड',
-        content_en: `Every state-funded scheme in Jharkhand requires digital certificate authentication and active bank linkage:
-
-1. **Digital Residential (Niwas) Certificate via Jharsewa:**
-   - Domicile proof is mandatory for state schemes. Apply online at jharsewa.jharkhand.gov.in or visit the nearest Pragya Kendra (CSC). Required documents include Khatiyan land record / municipal rent receipt and Aadhaar card.
-   - Processing time is typically 14 to 21 working days with a digital QR-coded certificate issued by the Circle Officer (CO).
-
-2. **Income & Caste Certificate Issuance:**
-   - E-Kalyan scholarships, Guruji Credit Card, and CMEGP require valid income and caste certificates. Ensure income certificates are renewed every financial year.
-
-3. **Tracking Certificate Application Status on Jharsewa:**
-   - Visit jharsewa.jharkhand.gov.in, click on "Tracking", enter your Application Reference Number, select the verification date, and check real-time progress across Revenue Inspector (CI) and CO approval stages.
-
-4. **Aadhaar-NPCI Bank Seeding Mandate:**
-   - All DBT welfare disbursements (Maiya Samman, Sarvajan Pension, Scholarships) route exclusively through the Aadhaar Payment Bridge (APB). Ensure your bank account shows active NPCI seeding, not merely basic KYC linkage.`,
-        content_hi: `झारखंड सरकार की किसी भी योजना का लाभ लेने के लिए डिजिटल प्रमाण पत्र और बैंक खाता सीडिंग की प्रक्रिया:
-
-1. **झारसेवा से डिजिटल स्थानीय आवासीय प्रमाण पत्र (Niwas Praman Patra):**
-   - राज्य की सभी योजनाओं हेतु झारखंड का स्थानीय निवासी होना अनिवार्य है। jharsewa.jharkhand.gov.in पर ऑनलाइन आवेदन करें या नजदीकी प्रज्ञा केंद्र जाएं। आवश्यक दस्तावेज: खतियान / राजस्व रसीद एवं आधार कार्ड।
-   - अंचल अधिकारी (CO) स्तर से 14 से 21 दिनों में डिजिटल क्यूआर-कोड युक्त प्रमाण पत्र निर्गत होता है।
-
-2. **जाति एवं आय प्रमाण पत्र का नवीनीकरण:**
-   - ई-कल्याण छात्रवृत्ति, गुरुजी क्रेडिट कार्ड एवं CMEGP हेतु जाति व आय प्रमाण पत्र अनिवार्य हैं। आय प्रमाण पत्र वित्तीय वर्ष के अनुसार नवीनीकृत होना आवश्यक है।
-
-3. **झारसेवा पोर्टल पर आवेदन की स्थिति कैसे ट्रैक करें (Jharsewa Tracking):**
-   - jharsewa.jharkhand.gov.in पर जाएं, "Know Status of Your Application" पर क्लिक करें, अपना एप्लीकेशन रेफरेंस नंबर (Application Reference Number) दर्ज करें और कर्मचारी/सीओ स्तर पर प्रगति की जांच करें।
-
-4. **आधार-एनपीसीआई (NPCI) बैंक खाता सीडिंग अनिवार्य:**
-   - मंईयां सम्मान, सर्वजन पेंशन व छात्रवृत्ति की राशि केवल आधार-सीडेड बैंक खाते में ही क्रेडिट होती है। सुनिश्चित करें कि आपका खाता एनपीसीआई मैपर में सक्रिय रूप से लिंक है।`
-      }
-    ],
-
-    // Step-by-Step Procedure Checklist
-    steps_en: [
-      'Identify the exact welfare scheme matching your demographic profile (Women, Housing, Student, Farmer, or Senior Citizen Pension).',
-      'Verify that your Aadhaar card is linked to your active mobile number and your primary bank account has active NPCI DBT seeding.',
-      'Obtain certified digital state documents (Residential Niwas Praman Patra, Caste, and Income Certificates) through jharsewa.jharkhand.gov.in or your nearest Pragya Kendra (CSC).',
-      'Download the official scheme application form PDF or visit the designated departmental portal (e.g., mmmsy.jharkhand.gov.in for Maiya Samman, aay.jharkhand.gov.in for Abua Awas).',
-      'Submit the completed form along with self-attested photocopies to your local Gram Panchayat camp, Pragya Kendra, or Block Development Office (BDO).',
-      'Collect your formal stamped acknowledgement receipt containing your Application Tracking Reference Number to track clearance.'
-    ],
-    steps_hi: [
-      'अपनी श्रेणी (महिला, आवास, किसान, छात्रवृत्ति या सर्वजन पेंशन) के अनुसार उपयुक्त सरकारी योजना का चयन करें।',
-      'जांचें कि आपका आधार कार्ड सक्रिय मोबाइल नंबर से जुड़ा है और आपके बैंक खाते में एनपीसीआई डीबीटी (NPCI DBT) सीडिंग सक्रिय है।',
-      'झारसेवा (jharsewa.jharkhand.gov.in) या प्रज्ञा केंद्र के माध्यम से वैध डिजिटल आवासीय, जाति एवं आय प्रमाण पत्र बनवाएं।',
-      'संबंधित योजना का आधिकारिक पीडीएफ फॉर्म डाउनलोड करें या विभागीय पोर्टल (जैसे मंईयां सम्मान हेतु mmmsy.jharkhand.gov.in) पर जाएं।',
-      'पूर्ण रूप से भरा हुआ फॉर्म और स्व-हस्ताक्षरित दस्तावेज अपनी ग्राम पंचायत शिविर, प्रज्ञा केंद्र या प्रखंड विकास पदाधिकारी (BDO) कार्यालय में जमा करें।',
-      'पावती रसीद (Acknowledgement Receipt) प्राप्त करें, जिसमें दर्ज रेफरेंस नंबर से आप ऑनलाइन स्थिति ट्रैक कर सकेंगे।'
-    ],
-
-    // Frequently Asked Questions (Expanded from 3 to 8 High-Intent FAQs)
+    sections: [],
     faqs_en: [
       {
-        q: 'Where can I download official Jharkhand government scheme forms in PDF format?',
-        a: 'Official application forms and self-declaration gazettes are available free of charge on respective departmental portals (such as mmmsy.jharkhand.gov.in for Maiya Samman, aay.jharkhand.gov.in for Abua Awas, and ekalyan.cgg.gov.in for scholarships), as well as directly from verified download links on JanLabh.in and all local Pragya Kendras (CSCs).'
+        q: 'Where do I get a residential, caste or income certificate?',
+        a: 'From jharsewa.jharkhand.gov.in, or from your nearest Pragya Kendra. You can track the application on the same portal with the reference number on your receipt.'
       },
       {
-        q: 'What is the 50-year age relaxation rule under the Jharkhand Sarvajan Old Age Pension Yojana?',
-        a: 'Under the landmark amendment to the Sarvajan Pension rules, the qualifying age for receiving the guaranteed ₹1,000 monthly old-age pension has been permanently lowered from 60 years to 50 years for all Scheduled Tribe (ST), Scheduled Caste (SC), and women residents of Jharkhand. General and OBC male applicants qualify at age 60.'
+        q: 'How much loan can a student get under the Guruji Student Credit Card?',
+        a: "Up to ₹15 lakh, without collateral. After the state's interest support the rate works out to 4 per cent, or 3 per cent if you pay the interest during your study period."
       },
       {
-        q: 'How can I check the approval status and payment release date for Maiya Samman Yojana?',
-        a: 'Visit mmmsy.jharkhand.gov.in, click on "Application Status", and enter your registered Aadhaar number or Application Reference Number. Approved beneficiaries receive monthly DBT SMS alerts directly from their bank when the funds credit.'
+        q: 'What is the age limit for the Guruji Student Credit Card?',
+        a: 'You must not be more than 40 years old on the date you apply.'
       },
       {
-        q: 'Is a digital residential domicile certificate from Jharsewa mandatory for all state schemes?',
-        a: 'Yes. All state-funded welfare schemes require proof of permanent residency in Jharkhand, verifiable via a digital QR-coded Residential Certificate (Niwas Praman Patra) issued through jharsewa.jharkhand.gov.in.'
+        q: 'My college is not in the Guruji Student Credit Card list. What now?',
+        a: 'If your college meets the criteria, the portal asks you to email its accreditation certificate or ranking proof to highereducationjharkhand@gmail.com, with a copy to nepdhte.jharkhand@gmail.com.'
       },
       {
-        q: 'What are the key eligibility conditions and interest rates for Guruji Student Credit Card?',
-        a: 'Jharkhand students who completed 10th or 12th standard from state institutions can secure education loans up to ₹15,00,000 at just 4% simple interest without providing any collateral security or third-party guarantee. Repayment begins 1 year after course completion.'
+        q: 'Who can apply for Maiya Samman Yojana?',
+        a: 'A woman who lives in Jharkhand, has completed 18 years and is under 50 at the time of applying, has an Aadhaar card and an Aadhaar-linked single bank account, and whose family holds a yellow, pink, white K-Oil or green ration card.'
       },
       {
-        q: 'Who qualifies for the ₹2 Lakh farm loan waiver under Jharkhand Krishi Rin Mafi Yojana?',
-        a: 'Resident farmers holding active, standard Kisan Credit Card (KCC) loans issued on or before 31 March 2020 by commercial, rural, or cooperative banks in Jharkhand are eligible for a 100% waiver up to ₹2,00,000 upon paying a ₹1 e-KYC token fee.'
-      },
-      {
-        q: 'How can I track my certificate application status on the Jharsewa portal?',
-        a: 'Visit jharsewa.jharkhand.gov.in, navigate to "Know Status of Your Application", select "Through Application Reference Number", enter your unique tracking ID provided on your submission slip, and complete captcha verification to view approval stages.'
-      },
-      {
-        q: 'Can residents of Jharkhand benefit simultaneously from both State and Central Government schemes?',
-        a: 'Yes! Central Government flagship initiatives (such as PM Kisan ₹6,000/yr, PM Awas Yojana, and Ayushman Bharat ₹5 Lakh) operate concurrently with Jharkhand State schemes (such as Maiya Samman, Abua Awas, and Abua Swasthya Suraksha). Eligible families can receive both without any statutory conflict.'
+        q: 'The scheme says payment is done but my account is empty. What do I do?',
+        a: 'Check which bank account your Aadhaar is seeded with for DBT. If it points to an old or closed account, the payment will not reach you even when the scheme shows it as paid.'
       }
     ],
     faqs_hi: [
       {
-        q: 'झारखंड सरकारी योजनाओं के आधिकारिक पीडीएफ फॉर्म कहां से डाउनलोड करें?',
-        a: 'सभी योजनाओं के आधिकारिक आवेदन फॉर्म और स्व-घोषणा पत्र संबंधित विभागीय पोर्टलों (जैसे मंईयां सम्मान हेतु mmmsy.jharkhand.gov.in, अबुआ आवास हेतु aay.jharkhand.gov.in, छात्रवृत्ति हेतु ekalyan.cgg.gov.in), JanLabh.in के डाउनलोड सेक्शन तथा सभी स्थानीय प्रज्ञा केंद्रों व प्रखंड कार्यालयों में निःशुल्क उपलब्ध हैं।'
+        q: 'आवासीय, जाति और आय प्रमाण पत्र कहाँ से बनेगा?',
+        a: 'jharsewa.jharkhand.gov.in से, या अपने नज़दीकी प्रज्ञा केंद्र से। रसीद पर लिखे रेफरेंस नंबर से उसी पोर्टल पर स्थिति भी देख सकते हैं।'
       },
       {
-        q: 'झारखंड सर्वजन पेंशन योजना में 50 वर्ष की आयु छूट का क्या नियम है?',
-        a: 'झारखंड सरकार द्वारा संशोधित सर्वजन पेंशन नियमावली के तहत, राज्य के सभी अनुसूचित जनजाति (ST), अनुसूचित जाति (SC) एवं महिलाओं के लिए वृद्धावस्था पेंशन की अर्हक आयु सीमा 60 वर्ष से घटाकर 50 वर्ष कर दी गई है। सामान्य व पिछड़ा वर्ग (OBC) के पुरुषों हेतु आयु सीमा 60 वर्ष है।'
+        q: 'गुरुजी स्टूडेंट क्रेडिट कार्ड में कितना ऋण मिलता है?',
+        a: '₹15 लाख तक, बिना कुछ गिरवी रखे। राज्य सरकार की ब्याज सहायता के बाद दर 4 प्रतिशत बैठती है, और पढ़ाई के दौरान ब्याज भरने पर 3 प्रतिशत।'
       },
       {
-        q: 'मंईयां सम्मान योजना का आवेदन स्टेटस और अगली किस्त कैसे चेक करें?',
-        a: 'आधिकारिक पोर्टल mmmsy.jharkhand.gov.in पर जाएं, "आवेदन की स्थिति" (Application Status) पर क्लिक करें और अपना पंजीकृत आधार नंबर या पावती रसीद का रेफरेंस नंबर दर्ज करें। स्वीकृति उपरांत डीबीटी ट्रांसफर का एसएमएस सीधे आपके मोबाइल पर प्राप्त होता है।'
+        q: 'गुरुजी स्टूडेंट क्रेडिट कार्ड के लिए उम्र सीमा क्या है?',
+        a: 'आवेदन की तारीख को उम्र 40 वर्ष से अधिक नहीं होनी चाहिए।'
       },
       {
-        q: 'क्या झारखंड की सभी सरकारी योजनाओं हेतु डिजिटल स्थानीय निवासी प्रमाण पत्र अनिवार्य है?',
-        a: 'हाँ। झारखंड सरकार द्वारा वित्तपोषित सभी योजनाओं हेतु राज्य का स्थायी निवासी होना अनिवार्य है, जिसके प्रमाण के रूप में झारसेवा (jharsewa.jharkhand.gov.in) से अंचल अधिकारी द्वारा निर्गत डिजिटल क्यूआर-कोड युक्त आवासीय प्रमाण पत्र मान्य होता है।'
+        q: 'मेरा कॉलेज गुरुजी स्टूडेंट क्रेडिट कार्ड की सूची में नहीं है, अब क्या करूँ?',
+        a: 'अगर आपका कॉलेज शर्तें पूरी करता है, तो पोर्टल के अनुसार उसका मान्यता प्रमाण पत्र या रैंकिंग प्रमाण highereducationjharkhand@gmail.com पर, और कॉपी nepdhte.jharkhand@gmail.com पर भेजें।'
       },
       {
-        q: 'गुरुजी स्टूडेंट क्रेडिट कार्ड योजना की पात्रता एवं ब्याज दर क्या है?',
-        a: 'झारखंड से 10वीं/12वीं पास विद्यार्थी बिना किसी बंधक या थर्ड-पार्टी गारंटर के ₹15,00,000 तक का उच्च शिक्षा ऋण मात्र 4% साधारण ब्याज पर प्राप्त कर सकते हैं। कोर्स पूरा होने के 1 वर्ष बाद से 15 साल की आसान किस्तों में पुनर्भुगतान शुरू होता है।'
+        q: 'मंईयां सम्मान योजना के लिए कौन आवेदन कर सकता है?',
+        a: 'वह महिला जो झारखंड की निवासी हो, आवेदन के समय 18 वर्ष पूरे कर चुकी हो और 50 वर्ष से कम उम्र की हो, जिसके पास आधार कार्ड और आधार लिंक्ड सिंगल बैंक खाता हो, और जिसका परिवार पीला, गुलाबी, सफेद K-Oil या हरा राशन कार्ड रखता हो।'
       },
       {
-        q: 'झारखंड कृषि ऋण माफी योजना में ₹2 लाख तक का कर्ज माफ किसे मिलेगा?',
-        a: '31 मार्च 2020 तक किसी भी वाणिज्यिक, ग्रामीण या सहकारी बैंक से जारी मानक KCC ऋण रखने वाले झारखंड के रैयत एवं गैर-रैयत किसान ₹2,00,000 तक की 100% कर्ज माफी के पात्र हैं। इसके लिए प्रज्ञा केंद्र पर ₹1 का टोकन शुल्क देकर ई-केवाईसी कराना होता है।'
-      },
-      {
-        q: 'झारसेवा (Jharsewa) पोर्टल पर प्रमाण पत्र का स्टेटस कैसे ट्रैक करें?',
-        a: 'jharsewa.jharkhand.gov.in पर जाएं, "अपने आवेदन की स्थिति जानें" पर क्लिक करें, अपनी पावती रसीद पर दर्ज एप्लीकेशन रेफरेंस नंबर (Reference Number) डालें और कैप्चा भरकर सबमिट करें। आप कर्मचारी, अंचल निरीक्षक (CI) और अंचलाधिकारी (CO) स्तर की प्रगति देख सकते हैं।'
-      },
-      {
-        q: 'क्या झारखंड के निवासी राज्य और केंद्र दोनों की योजनाओं का एक साथ लाभ ले सकते हैं?',
-        a: 'हाँ, बिल्कुल! केंद्र सरकार की योजनाएं (जैसे पीएम किसान ₹6,000/वर्ष, आयुष्मान भारत ₹5 लाख) और झारखंड राज्य सरकार की योजनाएं (जैसे मंईयां सम्मान, अबुआ आवास, अबुआ स्वास्थ्य सुरक्षा) दोनों स्वतंत्र रूप से संचालित होती हैं। पात्र नागरिक दोनों का लाभ एक साथ बिना किसी बाधा के ले सकते हैं।'
-      }
-    ],
-
-    // Cross Links
-    relatedStateId: 'jharkhand',
-    relatedSchemeSlug: 'jharkhand-mukhyamantri-maiya-samman-yojana',
-    officialLinks: [
-      {
-        title_en: 'Government of Jharkhand Official State Portal',
-        title_hi: 'झारखंड सरकार का आधिकारिक राज्य पोर्टल',
-        url: 'https://jharkhand.gov.in'
-      },
-      {
-        title_en: 'Jharsewa Portal (Digital Certificates & Citizen Services)',
-        title_hi: 'झारसेवा पोर्टल (डिजिटल जाति, आय, निवास प्रमाण पत्र)',
-        url: 'https://jharsewa.jharkhand.gov.in'
-      },
-      {
-        title_en: 'Mukhyamantri Maiya Samman Yojana Portal',
-        title_hi: 'मुख्यमंत्री मंईयां सम्मान योजना आधिकारिक पोर्टल',
-        url: 'https://mmmsy.jharkhand.gov.in'
-      },
-      {
-        title_en: 'Abua Awas Yojana Official Portal',
-        title_hi: 'अबुआ आवास योजना आधिकारिक राज्य पोर्टल',
-        url: 'https://aay.jharkhand.gov.in'
-      },
-      {
-        title_en: 'Guruji Student Credit Card Portal',
-        title_hi: 'गुरुजी स्टूडेंट क्रेडिट कार्ड योजना पोर्टल',
-        url: 'https://gscc.jharkhand.gov.in'
-      },
-      {
-        title_en: 'Jharkhand Krishi Rin Mafi Yojana Portal',
-        title_hi: 'झारखंड कृषि ऋण माफी योजना आधिकारिक पोर्टल',
-        url: 'https://jkrmy.jharkhand.gov.in'
-      }
-    ],
-
-    // Downloadable PDFs & Forms
-    downloadablePdfs: [
-      {
-        title_en: 'Jharkhand All Schemes Directory 2026 (Printable PDF)',
-        title_hi: 'झारखंड सरकारी योजना डायरेक्टरी 2026 (प्रिंटेबल लिस्ट PDF)',
-        description_en: 'Complete categorized directory of 26+ Jharkhand welfare schemes with cash benefit amounts, eligibility criteria, department names, and official portal links for citizens and CSC centers.',
-        description_hi: 'नागरिकों, छात्रों एवं प्रज्ञा केंद्र (CSC) संचालकों हेतु झारखंड की सभी 26+ कल्याणकारी योजनाओं की प्रमाणित समेकित सूची, लाभ राशि, पात्रता व पोर्टल लिंक।',
-        fileSize: '67 KB',
-        fileUrl: '/downloads/jharkhand-sarkari-yojana-directory-2026.pdf',
-        isOfficialGovt: false,
-        officialSourceLabel: 'JanLabh.in Verified Citizen Directory'
-      },
-      {
-        title_en: 'Mukhyamantri Maiya Samman Yojana Official Form & Declaration (PDF)',
-        title_hi: 'मुख्यमंत्री मंईयां सम्मान योजना - आधिकारिक आवेदन प्रपत्र व स्वघोषणा पत्र (PDF)',
-        description_en: 'Official application form and self-declaration gazette issued by Women, Child Development & Social Security Department, Government of Jharkhand.',
-        description_hi: 'महिला, बाल विकास एवं सामाजिक सुरक्षा विभाग (झारखंड सरकार) द्वारा जारी आधिकारिक आवेदन प्रपत्र व स्वघोषणा पत्र पीडीएफ।',
-        fileSize: '3.1 MB',
-        fileUrl: '/downloads/jharkhand-mukhyamantri-maiya-samman-yojana-form.pdf',
-        isOfficialGovt: true,
-        officialSourceLabel: 'Government of Jharkhand (jharkhand.gov.in)'
+        q: 'योजना में भुगतान दिख रहा है पर खाते में पैसा नहीं आया, क्या करें?',
+        a: 'देखें कि DBT के लिए आपका आधार किस बैंक खाते से सीड है। अगर वह पुराने या बंद खाते की ओर है, तो योजना में "भुगतान हो गया" दिखने पर भी पैसा आप तक नहीं पहुँचेगा।'
       }
     ]
   },
