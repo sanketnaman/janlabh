@@ -3170,10 +3170,10 @@ export const SCHEMES: Scheme[] = [
 {
   "id": "kisan-credit-card",
   "slug": "kisan-credit-card-kcc-scheme",
-  "title_en": "Kisan Credit Card (KCC) – Low-Interest Agricultural Credit Scheme",
-    "seoTitle_en": "Kisan Credit Card (KCC) – Low-Interest Agricultural Credit",
-  "title_hi": "किसान क्रेडिट कार्ड (KCC) – रियायती 4% ब्याज पर कृषि व पशुपालन ऋण",
-    "seoTitle_hi": "किसान क्रेडिट कार्ड (KCC) – रियायती 4% ब्याज पर कृषि व पशुपालन ऋण",
+  "title_en": "Kisan Credit Card (KCC): Loan Limit, 4% Interest, and How to Apply",
+    "seoTitle_en": "Kisan Credit Card (KCC): Loan Limit, 4% Interest, How to Apply",
+  "title_hi": "किसान क्रेडिट कार्ड (KCC): कितना लोन, 4% ब्याज और कैसे बनवाएं",
+    "seoTitle_hi": "किसान क्रेडिट कार्ड (KCC): कितना लोन, 4% ब्याज और कैसे बनवाएं",
   "shortTitle_en": "Kisan Credit Card (KCC)",
   "shortTitle_hi": "किसान क्रेडिट कार्ड (KCC)",
   "category": "farmers",
@@ -3181,121 +3181,201 @@ export const SCHEMES: Scheme[] = [
   "stateLabel_en": "Central Scheme (All India)",
   "stateLabel_hi": "केंद्रीय योजना (अखिल भारतीय)",
   "status": "Active",
-  "lastVerified": "October 24, 2026",
-  "benefitSummary_en": "Affordable short-term agricultural credit up to ₹3 Lakh at an effective interest rate of just 4% per annum (with prompt repayment incentive) for cultivation, animal husbandry, and fisheries.",
-  "benefitSummary_hi": "किसानों, पशुपालकों व मत्स्य पालकों को ₹3 लाख तक का कृषि ऋण मात्र 4% प्रभावी वार्षिक ब्याज पर (समय पर भुगतान प्रोत्साहन सहित)।",
-  "benefitAmount_en": "Short-term credit up to ₹3 Lakh at 4% interest",
-  "benefitAmount_hi": "₹3 लाख तक का अल्पकालिक कृषि ऋण मात्र 4% ब्याज पर",
-  "whoCanApply_en": "Owner cultivators, tenant farmers, sharecroppers, SHGs, and animal husbandry/dairy farmers.",
-  "whoCanApply_hi": "भूमि स्वामी किसान, बटाईदार, पट्टेदार, स्वयं सहायता समूह तथा पशुपालन व डेयरी पालक किसान।",
-  "applicationMode": "Offline via bank branches or online via pmkisan.gov.in",
-  "applicationMode_hi": "ऑफलाइन बैंक शाखा में या ऑनलाइन pmkisan.gov.in के माध्यम से",
+  "lastVerified": "December 3, 2026",
+  "benefitSummary_en": "Up to ₹3 lakh, 4% if repaid on time. No collateral up to ₹2 lakh.",
+  "benefitSummary_hi": "₹3 लाख तक, समय पर चुकाने पर 4%। ₹2 लाख तक बिना गारंटी।",
+  "benefitAmount_en": "Up to ₹3 lakh at 4% if paid on time; no collateral up to ₹2 lakh",
+  "benefitAmount_hi": "₹3 लाख तक, समय पर चुकाने पर 4% ब्याज; ₹2 लाख तक बिना गारंटी",
+  "whoCanApply_en": "Owner cultivators, tenant farmers, oral lessees, sharecroppers, SHGs, JLGs, and allied activity farmers.",
+  "whoCanApply_hi": "अपनी ज़मीन पर खेती करने वाले किसान, बटाईदार, मौखिक पट्टेदार, शेयरक्रॉपर, SHG/JLG और पशुपालन व मत्स्य किसान।",
+  "applicationMode": "Branch of a commercial, regional rural or cooperative bank, or a computerised PACS. Form at pmkisan.gov.in.",
+  "applicationMode_hi": "कमर्शियल बैंक, ग्रामीण बैंक, सहकारी बैंक या कंप्यूटराइज्ड PACS की शाखा पर। फॉर्म pmkisan.gov.in पर मिलता है।",
     "bannerImage": "/images/schemes/kisan-credit-card.webp",
-  "whatIsThis_en": "The Kisan Credit Card scheme simplifies access to timely formal credit for farmers to meet cultivation expenses, post-harvest needs, and allied sector investments without extortionate interest rates.",
-  "whatIsThis_hi": "किसान क्रेडिट कार्ड योजना किसानों को साहूकारों के भारी ब्याज से बचाकर बीज, खाद, कृषि यंत्र और पशुपालन हेतु न्यूनतम 4% ब्याज पर सस्ता बैंक ऋण उपलब्ध कराती है।",
+  "whatIsThis_en": "A Kisan Credit Card gives you a ready line of short-term credit for farming, in your own name, at a government-subsidised rate.",
+  "whatIsThis_hi": "किसान क्रेडिट कार्ड आपको अपने नाम पर खेती के लिए एक तैयार उधार सीमा देता है, सरकार की ब्याज सब्सिडी के साथ।",
   "benefitsList_en": [
-    "Effective interest rate of only 4% per annum for prompt repaying borrowers (7% base with 3% prompt repayment subvention).",
-    "Credit limit up to ₹1.60 Lakh without any collateral requirement.",
-    "Credit limit up to ₹3 Lakh covered under interest subvention.",
-    "Flexible revolving credit with RuPay KCC ATM Card.",
-    "Comprehensive insurance coverage against accidental death and permanent disability."
+    "Maximum short-term loan limit: ₹3 lakh (crop + allied activities together)",
+    "Sub-limit for allied activities: ₹2 lakh, within the overall ₹3 lakh",
+    "Interest you pay on time: 4 per cent a year",
+    "Collateral you need up to ₹2 lakh: None",
+    "Composite facility tenure: 6 years"
   ],
   "benefitsList_hi": [
-    "समय पर अदायगी करने पर मात्र 4% वार्षिक प्रभावी ब्याज दर (7% बेस - 3% शीघ्र भुगतान छूट)।",
-    "₹1.60 लाख तक का ऋण बिना किसी भूमि बंधक (Collateral-Free) के प्राप्त।",
-    "₹3 लाख तक की ऋण सीमा पर सरकारी ब्याज छूट का लाभ।",
-    "रुपे केसीसी एटीएम कार्ड से किसी भी एटीएम से कभी भी पैसे निकालने की सुविधा।",
-    "दुर्घटना बीमा सुरक्षा कवर उपलब्ध।"
+    "अधिकतम अल्पकालिक ऋण सीमा: ₹3 लाख (फसल + संबंधित कार्य एक साथ)",
+    "संबंधित कार्यों के लिए उप-सीमा: ₹2 लाख, ₹3 लाख की कुल सीमा के भीतर",
+    "समय पर चुकाने पर ब्याज: 4 प्रतिशत सालाना",
+    "₹2 लाख तक गारंटी नहीं चाहिए",
+    "कुल सुविधा की अवधि: 6 साल"
   ],
   "eligibility": {
     "eligibleIf_en": [
-      "Individual farmer/cultivator aged 18 to 75 years.",
-      "Owner cultivator with agricultural land records or authorized tenant farmer.",
-      "Dairy, poultry, or fisheries operators."
+      "A farmer, alone or jointly, who cultivates your own land.",
+      "A tenant farmer, oral lessee or sharecropper. For sharecroppers and oral lessees, an affidavit with the details of the land tilled and crops grown is acceptable for loans up to ₹50,000.",
+      "A Self-Help Group (SHG) or Joint Liability Group (JLG) of farmers.",
+      "A farmer doing animal husbandry, poultry, fisheries, aquaculture, sericulture, beekeeping, lac culture or a similar allied activity."
     ],
     "eligibleIf_hi": [
-      "व्यक्तिगत किसान (आयु 18 से 75 वर्ष)।",
-      "कृषि भूमि के स्वामी अथवा पट्टेदार/बटाईदार किसान।",
-      "डेयरी, बकरी पालन, पोल्ट्री अथवा मत्स्य पालन से जुड़े किसान।"
+      "किसान, अकेले या संयुक्त, जो अपनी ज़मीन पर खेती करते हैं।",
+      "बटाईदार, मौखिक पट्टेदार (oral lessee) या शेयरक्रॉपर। बटाईदार और मौखिक पट्टेदारों के लिए ₹50,000 तक के लोन पर, ज़मीन और उगाई जा रही फसल की जानकारी वाला शपथ पत्र स्वीकार होता है।",
+      "किसानों का स्वयं सहायता समूह (SHG) या संयुक्त देयता समूह (JLG)।",
+      "पशुपालन, मुर्गी पालन, मत्स्य, जलीय खेती, रेशम कीट पालन, मधुमक्खी पालन, लाख पालन या इसी तरह के किसी संबंधित कार्य में लगे किसान।"
     ],
     "notEligibleIf_en": [
-      "Willful bank loan defaulters."
+      "Applicants already holding another KCC account (one KCC account is allowed per person)."
     ],
     "notEligibleIf_hi": [
-      "बैंक ऋण के घोषित डिफॉल्टर।"
+      "जिनके नाम पर पहले से दूसरा KCC खाता है (प्रति व्यक्ति सिर्फ एक KCC खाता अनुमत है)।"
     ]
   },
   "requiredDocuments_en": [
-    "Duly filled KCC application form",
-    "Landholding revenue record (Khata/Khasra/Patta/Jamabandi)",
-    "Aadhaar card and PAN card",
-    "Passport size photographs",
-    "Declaration of crops cultivated and acreage"
+    "Aadhaar card, Aadhaar-linked to a mobile number you use.",
+    "Land record, tenancy certificate, or an equivalent record acceptable to the bank. Sharecroppers and oral lessees can use an affidavit for loans up to ₹50,000.",
+    "Proof of identity and address, usually your Aadhaar and voter ID or passport.",
+    "A bank account passbook copy. For most farmers this is the account at the same bank where the KCC will be opened.",
+    "Two passport-size photographs.",
+    "A self-declaration of social category (SC/ST, etc.) if that applies. No separate certificate is needed.",
+    "A declaration that you do not have another KCC."
   ],
   "requiredDocuments_hi": [
-    "केसीसी आवेदन पत्र (KCC Form)",
-    "भू-स्वामित्व अभिलेख (खसरा/खतौनी/पट्टा/जमाबंदी)",
-    "आधार कार्ड व पैन कार्ड",
-    "पासपोर्ट साइज फोटो",
-    "बोई जाने वाली फसल और रकबे का घोषणा पत्र"
+    "आधार कार्ड, जिसमें आपका चालू मोबाइल नंबर लिंक हो।",
+    "ज़मीन का रिकॉर्ड (जमाबंदी, खसरा, खतौनी), पट्टेदारी प्रमाण पत्र, या बैंक को मान्य कोई समकक्ष दस्तावेज़। बटाईदार और मौखिक पट्टेदार ₹50,000 तक के लोन के लिए शपथ पत्र दे सकते हैं।",
+    "पहचान और पते का प्रमाण, आम तौर पर आधार और वोटर ID या पासपोर्ट।",
+    "बैंक पासबुक की कॉपी। ज़्यादातर किसानों के लिए यह उसी बैंक का खाता होता है जहाँ KCC खुलेगा।",
+    "दो पासपोर्ट साइज फोटो।",
+    "SC/ST आदि की स्व-घोषणा, अगर आप पर लागू हो। इसके लिए अलग प्रमाण पत्र की ज़रूरत नहीं है।",
+    "एक घोषणा कि आपके पास दूसरा KCC नहीं है।"
   ],
   "howToApply_en": [
-    "Download the one-page KCC application form from pmkisan.gov.in or collect from your nearest rural/commercial bank.",
-    "Attach your land revenue records (Khata/Khesra) and Aadhaar.",
-    "Submit to the bank branch where you maintain your PM-Kisan account.",
-    "The bank processes and sanctions the card within 14 working days."
+    "Step 1. Go to the bank where you already have an account. KCC is best taken at your home branch, because the limit sits as a cash credit account linked to your savings account. You can open a KCC at a commercial bank, a regional rural bank, a cooperative bank or a computerised PACS.",
+    "Step 2. Collect the KCC form. The one-page form is available at the branch, and also for download from pmkisan.gov.in under \"Download KCC Form\". You can fill it offline and carry it.",
+    "Step 3. The bank verifies your land and your identity. The branch officer checks your land record or tenancy certificate, verifies your Aadhaar, and runs a pre-sanction check on the Kisan Rin Portal to make sure you do not already have a KCC.",
+    "Step 4. The bank fixes your limit. It uses the Scale of Finance (SoF) notified by your state for the crop you grow, multiplied by the area you cultivate. To this the bank adds 10 per cent for post-harvest and household consumption, 20 per cent for farm maintenance, and crop insurance premium if any. For a first-year SoF that has not yet been revised, the bank adds a 10 per cent notional hike.",
+    "Step 5. You sign the sanction papers and get a RuPay KCC card. Every KCC account must come with a RuPay card.",
+    "Step 6. Draw the money as you need it. You can withdraw at the branch, at an ATM, over UPI, through mobile banking, or at agricultural input dealers and mandis that accept KCC cards. Draw it in parts across the season, not all at once, because interest runs only on the amount you have actually taken.",
+    "Step 7. Repay on time to claim the 4 per cent rate. Repay the drawn amount within one year of drawing it, and the government returns 3 per cent of the interest to the bank on your behalf. There must also be a minimum gap of seven days between repayment of one cycle and the next drawal, to prevent \"evergreening\"."
   ],
   "howToApply_hi": [
-    "pmkisan.gov.in से एक पन्ने का केसीसी फॉर्म डाउनलोड करें या बैंक से प्राप्त करें।",
-    "जमीन का खसरा/खतौनी और आधार कार्ड संलग्न करें।",
-    "जिस बैंक में पीएम किसान का खाता है, उसी शाखा में फॉर्म जमा करें।",
-    "बैंक द्वारा 14 कार्य दिवसों के भीतर केसीसी जारी कर दिया जाता है।"
+    "चरण 1. उसी बैंक जाएँ जहाँ आपका पहले से खाता है। KCC अपने होम ब्रांच पर ही सबसे बेहतर रहता है, क्योंकि यह लिमिट एक cash credit खाते की तरह आपके बचत खाते से जुड़ी होती है। आप कमर्शियल बैंक, रीजनल रूरल बैंक, कोऑपरेटिव बैंक या कंप्यूटराइज्ड PACS, किसी में भी KCC खुलवा सकते हैं।",
+    "चरण 2. KCC फॉर्म लें। एक-पन्ने का फॉर्म शाखा पर मिलता है, और pmkisan.gov.in पर \"Download KCC Form\" सेक्शन से डाउनलोड भी किया जा सकता है। आप इसे पहले से भरकर ले जा सकते हैं।",
+    "चरण 3. बैंक आपकी ज़मीन और पहचान सत्यापित करता है। शाखा का अधिकारी आपका ज़मीन रिकॉर्ड या पट्टेदारी प्रमाण जाँचता है, आधार प्रमाणित करता है, और किसान ऋण पोर्टल (KRP) पर एक pre-sanction जाँच करता है कि कहीं आपके पास पहले से KCC तो नहीं।",
+    "चरण 4. बैंक आपकी लिमिट तय करता है। वह आपके राज्य द्वारा अधिसूचित Scale of Finance (SoF) को आपकी फसल के अनुसार और खेती के रकबे से गुणा करता है। इसमें वह फसल कटाई के बाद के खर्च और घरेलू खपत के लिए 10%, खेत के रखरखाव के लिए 20%, और अगर फसल बीमा लेना हो तो उसका प्रीमियम जोड़ता है। अगर पहले साल की SoF अभी तय नहीं हुई है, तो बैंक पिछले साल की SoF पर 10% notional hike लगाकर लिमिट तय करता है।",
+    "चरण 5. कागज़ों पर दस्तख़त करें और RuPay KCC कार्ड लें। हर KCC खाते के साथ RuPay कार्ड मिलना अनिवार्य है।",
+    "चरण 6. ज़रूरत के हिसाब से पैसा निकालें। आप शाखा पर, ATM से, UPI के ज़रिए, मोबाइल बैंकिंग से, या KCC कार्ड लेने वाले कृषि इनपुट डीलर और मंडियों पर निकाल सकते हैं। पूरे मौसम में थोड़ा-थोड़ा निकालें, एक बार में सब नहीं, क्योंकि ब्याज सिर्फ उसी राशि पर चलता है जो सचमुच निकाली गई है।",
+    "चरण 7. समय पर चुकाकर 4% वाली दर पाएँ। जो राशि निकाली है, उसे निकाले जाने के एक साल के भीतर चुका दें, तो सरकार उस ब्याज का 3% बैंक को आपकी ओर से वापस कर देती है। एक चक्र की वापसी और अगली निकासी के बीच कम से कम 7 दिन का अंतर होना ज़रूरी है, ताकि \"evergreening\" न हो।"
   ],
-  "statusCheckGuide_en": "Check status directly with your bank branch loan officer or through your bank's mobile app.",
-  "statusCheckGuide_hi": "संबंधित बैंक शाखा के कृषि ऋण अधिकारी से संपर्क कर अथवा नेट बैंकिंग से केसीसी स्टेटस जांचें।",
-  "officialStatusUrl": "https://pmkisan.gov.in",
-  "commonProblems_en": [
-    {
-      "problem": "Bank delaying KCC sanction beyond 14 days",
-      "solution": "Contact the Lead Bank Manager (LDM) or raise a complaint on PM-Kisan Samadhan Portal."
-    }
-  ],
-  "commonProblems_hi": [
-    {
-      "problem": "14 दिन बाद भी बैंक द्वारा केसीसी जारी न करना",
-      "solution": "जिले के अग्रणी बैंक प्रबंधक (LDM) अथवा पीएम किसान हेल्पलाइन पर शिकायत दर्ज करें।"
-    }
-  ],
+  "statusCheckGuide_en": "Ask your bank branch manager or Lead District Manager (LDM), or file a complaint with the RBI Ombudsman at cms.rbi.org.in.",
+  "statusCheckGuide_hi": "शाखा प्रबंधक या जिले के Lead District Manager (LDM) से संपर्क करें, या cms.rbi.org.in पर RBI Ombudsman के पास शिकायत दर्ज करें।",
+  "officialStatusUrl": "https://fasalrin.gov.in",
+  "commonProblems_en": [],
+  "commonProblems_hi": [],
   "faqs_en": [
     {
-      "q": "Can PM-Kisan beneficiaries get a KCC easily?",
-      "a": "Yes. PM-Kisan beneficiaries need only submit a simplified one-page application form with land records to receive their KCC card."
+      "q": "What is the maximum loan under a Kisan Credit Card?",
+      "a": "The short-term KCC limit is ₹3 lakh, which covers crops and allied activities together. For allied activities alone (animal husbandry, fisheries, beekeeping, etc.), the sub-limit is ₹2 lakh within that ₹3 lakh."
+    },
+    {
+      "q": "What is the interest rate on a KCC loan?",
+      "a": "The base rate is 7 per cent a year on the drawn amount. If you repay within one year of drawing, the government gives you 3 per cent back, so your effective rate is 4 per cent. This is for the financial year 2025-26."
+    },
+    {
+      "q": "How much can I borrow without collateral?",
+      "a": "Up to ₹2 lakh, no collateral is asked. For crop loans with a recovery tie-up arrangement, the collateral-free limit goes up to ₹3 lakh. Above these amounts, the bank decides."
+    },
+    {
+      "q": "Can I take a KCC if I do not own land?",
+      "a": "Yes, if you cultivate land as a tenant, oral lessee or sharecropper. For loans up to ₹50,000, an affidavit about the land you till and the crops you grow is enough."
+    },
+    {
+      "q": "Can I open a KCC online?",
+      "a": "You can download the form online from pmkisan.gov.in, but the sanction happens at a bank branch after land and Aadhaar verification. \"Fully online in 5 minutes\" offers are not official."
+    },
+    {
+      "q": "Is PAN card required for a KCC?",
+      "a": "PAN is not listed in the RBI directions or MISS guidelines as a mandatory document. Carry the documents your bank's one-page checklist asks for."
+    },
+    {
+      "q": "What if I already have a PM-Kisan registration?",
+      "a": "PM-Kisan and KCC are two separate things. Having PM-Kisan does not give you a KCC automatically. You still have to apply at the bank, though many banks run joint drives where PM-Kisan beneficiaries can apply for a KCC in the same camp."
+    },
+    {
+      "q": "Can I have two KCC accounts in two banks?",
+      "a": "No. The scheme now allows only one KCC per person. If two are found, the subsidy on both can be stopped. Close the old one before you open a new one."
+    },
+    {
+      "q": "What happens if I cannot repay in time due to a natural calamity?",
+      "a": "If your loan is restructured because of a natural calamity, the subsidy continues for the first year on the restructured amount. For severe calamities, as decided by a government committee, the subsidy can continue for up to five years, and the 3 per cent prompt-repayment benefit is also given."
+    },
+    {
+      "q": "Does the bank have to issue a RuPay card with my KCC?",
+      "a": "Yes. Every KCC account must come with a RuPay KCC card."
     }
   ],
   "faqs_hi": [
     {
-      "q": "क्या पीएम किसान लाभार्थियों को केसीसी आसानी से मिल जाता है?",
-      "a": "हाँ। पीएम किसान लाभार्थियों के लिए केवल एक पेज का सरल फॉर्म और जमीन की नकल देकर 14 दिन में केसीसी बनाने का नियम है।"
+      "q": "किसान क्रेडिट कार्ड में अधिकतम कितना लोन मिलता है?",
+      "a": "अल्पकालिक KCC लिमिट ₹3 लाख है, जिसमें फसल और संबंधित कार्य दोनों आते हैं। अकेले संबंधित कार्यों (पशुपालन, मत्स्य, मधुमक्खी पालन आदि) के लिए उप-सीमा ₹2 लाख है, उसी ₹3 लाख के भीतर।"
+    },
+    {
+      "q": "KCC पर ब्याज दर कितनी है?",
+      "a": "निकाली गई राशि पर आधार दर 7 प्रतिशत सालाना है। अगर आप निकाले जाने के एक साल के भीतर चुका देते हैं, तो सरकार 3 प्रतिशत वापस दे देती है, और आपकी प्रभावी दर 4 प्रतिशत बैठती है। यह वित्त वर्ष 2025-26 के लिए है।"
+    },
+    {
+      "q": "बिना गारंटी कितना लोन मिल सकता है?",
+      "a": "₹2 लाख तक कोई गारंटी नहीं माँगी जाती। जिन फसल लोन में recovery tie-up व्यवस्था है, उनमें collateral-free सीमा ₹3 लाख तक है। इनसे ऊपर बैंक अपनी नीति के हिसाब से तय करता है।"
+    },
+    {
+      "q": "अगर मेरे पास अपनी ज़मीन नहीं है तो क्या KCC मिलेगा?",
+      "a": "हाँ, अगर आप बटाईदार, मौखिक पट्टेदार या शेयरक्रॉपर के रूप में खेती करते हैं। ₹50,000 तक के लोन के लिए ज़मीन और फसल की जानकारी वाला शपथ पत्र स्वीकार होता है।"
+    },
+    {
+      "q": "क्या KCC ऑनलाइन खुलवा सकते हैं?",
+      "a": "फॉर्म pmkisan.gov.in से डाउनलोड कर सकते हैं, लेकिन स्वीकृति बैंक शाखा पर ज़मीन और आधार सत्यापन के बाद ही होती है। \"5 मिनट में पूरी तरह ऑनलाइन\" जैसे दावे आधिकारिक नहीं हैं।"
+    },
+    {
+      "q": "क्या KCC के लिए पैन कार्ड ज़रूरी है?",
+      "a": "RBI की directions या MISS गाइडलाइन में पैन कार्ड को अनिवार्य दस्तावेज़ के रूप में नहीं रखा गया है। अपनी बैंक शाखा की एक-पन्ने की चेकलिस्ट के हिसाब से कागज़ ले जाएँ।"
+    },
+    {
+      "q": "मेरे पास PM-Kisan है, क्या KCC अपने आप मिल जाएगा?",
+      "a": "PM-Kisan और KCC दो अलग चीज़ें हैं। PM-Kisan होने से KCC अपने आप नहीं मिलता। आवेदन बैंक में करना ही होगा, हालाँकि कई बैंक जोड़े हुए शिविर लगाते हैं जहाँ PM-Kisan के लाभार्थी उसी शिविर में KCC के लिए भी आवेदन कर सकते हैं।"
+    },
+    {
+      "q": "क्या मैं दो बैंकों में दो KCC रख सकता हूँ?",
+      "a": "नहीं। अब योजना हर व्यक्ति के नाम पर सिर्फ एक KCC की अनुमति देती है। दो पाए जाने पर दोनों खातों पर सब्सिडी रोकी जा सकती है। नया खुलवाने से पहले पुराना बंद कर लें।"
+    },
+    {
+      "q": "प्राकृतिक आपदा की वजह से समय पर नहीं चुका पाया तो क्या होगा?",
+      "a": "अगर प्राकृतिक आपदा के कारण आपका लोन restructure होता है, तो restructured राशि पर पहले साल के लिए सब्सिडी जारी रहती है। गंभीर आपदाओं में, जैसा सरकारी समिति तय करे, सब्सिडी 5 साल तक जारी रह सकती है, और 3% वाली समय पर चुकाने की छूट भी दी जाती है।"
+    },
+    {
+      "q": "क्या बैंक को KCC के साथ RuPay कार्ड देना ज़रूरी है?",
+      "a": "हाँ। हर KCC खाते के साथ RuPay KCC कार्ड मिलना अनिवार्य है।"
     }
   ],
   "officialSources": [
     {
-      "name": "Ministry of Agriculture and Farmers Welfare & RBI",
-      "authority": "Government of India",
-      "url": "https://pmkisan.gov.in",
-      "verificationDate": "October 24, 2026"
+      "name": "Modified Interest Subvention Scheme (MISS) FY 2025-26",
+      "authority": "Ministry of Agriculture & Farmers' Welfare",
+      "url": "https://fasalrin.gov.in",
+      "verificationDate": "December 3, 2026"
+    },
+    {
+      "name": "RBI [Commercial Banks – Kisan Credit Card (KCC) Scheme] Directions, 2026",
+      "authority": "Reserve Bank of India",
+      "url": "https://cms.rbi.org.in",
+      "verificationDate": "December 3, 2026"
     }
   ],
   "keywords": [
     "kisan credit card",
-    "kcc loan interest rate",
-    "kcc online apply 2026",
+    "kcc loan limit",
+    "kcc 4 percent interest",
     "kcc collateral limit",
     "किसान क्रेडिट कार्ड",
-    "केसीसी लोन ब्याज दर"
+    "केसीसी लोन"
   ],
-  "metaDescription_en": "Kisan Credit Card (KCC): 4% interest rate, loan up to ₹3 Lakh for farmers, eligibility rules, required documents, and bank application procedure.",
-  "metaDescription_hi": "किसान क्रेडिट कार्ड (KCC): 4% ब्याज पर ₹3 लाख तक का कृषि ऋण, पात्रता, आवश्यक दस्तावेज और 14 दिनों में केसीसी बनवाने का तरीका।"
+  "metaDescription_en": "Kisan Credit Card gives farmers up to ₹3 lakh at 4% interest if paid on time, with no collateral up to ₹2 lakh. Here is how to apply, who qualifies, and what documents to carry.",
+  "metaDescription_hi": "किसान क्रेडिट कार्ड से ₹3 लाख तक का कर्ज़, समय पर चुकाने पर 4% ब्याज, और ₹2 लाख तक बिना गारंटी। जानें कौन ले सकता है, कौन से कागज़ चाहिए और कैसे आवेदन करें।"
 },
 
 {

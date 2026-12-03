@@ -161,30 +161,34 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
           },
         },
       },
-      {
-        '@type': 'HowTo',
-        'name': `${scheme.shortTitle_hi} के लिए ऑनलाइन व ऑफलाइन आवेदन कैसे करें?`,
-        'description': `${scheme.shortTitle_hi} हेतु संपूर्ण चरणबद्ध आवेदन प्रक्रिया और नियम।`,
-        'step': scheme.howToApply_hi.map((stepText, idx) => {
-          if (scheme.slug === 'bihar-student-credit-card-yojana') {
-            const m = stepText.match(/^(चरण\s+\d+\.\s+[^।]+।)\s+([\s\S]+)$/);
-            if (m) {
-              return {
-                '@type': 'HowToStep',
-                'position': idx + 1,
-                'name': m[1],
-                'text': m[2],
-              };
-            }
-          }
-          return {
-            '@type': 'HowToStep',
-            'position': idx + 1,
-            'name': `चरण ${idx + 1}: ${stepText.slice(0, 50)}...`,
-            'text': stepText,
-          };
-        }),
-      },
+      ...(scheme.slug === 'kisan-credit-card-kcc-scheme'
+        ? []
+        : [
+            {
+              '@type': 'HowTo',
+              'name': `${scheme.shortTitle_hi} के लिए ऑनलाइन व ऑफलाइन आवेदन कैसे करें?`,
+              'description': `${scheme.shortTitle_hi} हेतु संपूर्ण चरणबद्ध आवेदन प्रक्रिया और नियम।`,
+              'step': scheme.howToApply_hi.map((stepText, idx) => {
+                if (scheme.slug === 'bihar-student-credit-card-yojana') {
+                  const m = stepText.match(/^(चरण\s+\d+\.\s+[^।]+।)\s+([\s\S]+)$/);
+                  if (m) {
+                    return {
+                      '@type': 'HowToStep',
+                      'position': idx + 1,
+                      'name': m[1],
+                      'text': m[2],
+                    };
+                  }
+                }
+                return {
+                  '@type': 'HowToStep',
+                  'position': idx + 1,
+                  'name': `चरण ${idx + 1}: ${stepText.slice(0, 50)}...`,
+                  'text': stepText,
+                };
+              }),
+            },
+          ]),
     ],
   };
 

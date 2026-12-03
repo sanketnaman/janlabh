@@ -46,6 +46,7 @@ import {
 } from 'lucide-react';
 import { ARTICLES } from '@/data/articles';
 import BiharStudentCreditCardView from './BiharStudentCreditCardView';
+import KisanCreditCardView from './KisanCreditCardView';
 
 interface SchemeDetailViewProps {
   scheme: Scheme;
@@ -78,7 +79,7 @@ export default function SchemeDetailView({ scheme, initialLang = 'en' }: SchemeD
       if (a.relatedSchemeSlug === scheme.slug) return true;
       if (a.relatedStateId && a.relatedStateId === scheme.state) return true;
       const isDbtScheme = ['farmers', 'women', 'pension', 'scholarships', 'employment'].includes(scheme.category);
-      if (isDbtScheme && a.id === 'bank-account-aadhaar-npci-link-dbt-status-check-online') return true;
+      if (isDbtScheme && a.id === 'aadhaar-bank-seeding-status') return true;
       return false;
     });
   }, [scheme.slug, scheme.state, scheme.category]);
@@ -205,6 +206,10 @@ export default function SchemeDetailView({ scheme, initialLang = 'en' }: SchemeD
 
   if (scheme.slug === 'bihar-student-credit-card-yojana') {
     return <BiharStudentCreditCardView scheme={scheme} initialLang={initialLang} />;
+  }
+
+  if (scheme.slug === 'kisan-credit-card-kcc-scheme') {
+    return <KisanCreditCardView scheme={scheme} initialLang={initialLang} />;
   }
 
   const problemsList = isHi ? scheme.commonProblems_hi : scheme.commonProblems_en;
@@ -2210,14 +2215,14 @@ export default function SchemeDetailView({ scheme, initialLang = 'en' }: SchemeD
                 <div className="flex items-center gap-2">
                   <BookOpen className="h-5 w-5 text-emerald-600 dark:text-emerald-400" />
                   <h2 className="text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white">
-                    {isHi ? 'संबंधित आधिकारिक गाइड्स व डाउनलोड प्रपत्र' : 'Related Official Guides & PDF Forms'}
+                    {isHi ? 'संबंधित लेख व डाउनलोड प्रपत्र' : 'Related articles & PDF forms'}
                   </h2>
                 </div>
                 <Link
                   href={isHi ? '/hi/articles' : '/articles'}
                   className="text-xs font-bold text-emerald-700 dark:text-emerald-400 hover:underline flex items-center gap-1"
                 >
-                  <span>{isHi ? 'सभी गाइड्स' : 'All Guides'}</span>
+                  <span>{isHi ? 'सभी लेख' : 'All articles'}</span>
                   <ChevronRight className="h-3 w-3" />
                 </Link>
               </div>

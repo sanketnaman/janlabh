@@ -161,30 +161,34 @@ export default async function SchemePage({ params }: SchemePageProps) {
           },
         },
       },
-      {
-        '@type': 'HowTo',
-        'name': `How to Apply for ${scheme.shortTitle_en}`,
-        'description': `Official step-by-step application procedure for ${scheme.shortTitle_en}.`,
-        'step': scheme.howToApply_en.map((stepText, idx) => {
-          if (scheme.slug === 'bihar-student-credit-card-yojana') {
-            const m = stepText.match(/^(Step\s+\d+\.\s+[^.]+\.)\s+([\s\S]+)$/);
-            if (m) {
-              return {
-                '@type': 'HowToStep',
-                'position': idx + 1,
-                'name': m[1],
-                'text': m[2],
-              };
-            }
-          }
-          return {
-            '@type': 'HowToStep',
-            'position': idx + 1,
-            'name': `Step ${idx + 1}: ${stepText.slice(0, 50)}...`,
-            'text': stepText,
-          };
-        }),
-      },
+      ...(scheme.slug === 'kisan-credit-card-kcc-scheme'
+        ? []
+        : [
+            {
+              '@type': 'HowTo',
+              'name': `How to Apply for ${scheme.shortTitle_en}`,
+              'description': `Official step-by-step application procedure for ${scheme.shortTitle_en}.`,
+              'step': scheme.howToApply_en.map((stepText, idx) => {
+                if (scheme.slug === 'bihar-student-credit-card-yojana') {
+                  const m = stepText.match(/^(Step\s+\d+\.\s+[^.]+\.)\s+([\s\S]+)$/);
+                  if (m) {
+                    return {
+                      '@type': 'HowToStep',
+                      'position': idx + 1,
+                      'name': m[1],
+                      'text': m[2],
+                    };
+                  }
+                }
+                return {
+                  '@type': 'HowToStep',
+                  'position': idx + 1,
+                  'name': `Step ${idx + 1}: ${stepText.slice(0, 50)}...`,
+                  'text': stepText,
+                };
+              }),
+            },
+          ]),
     ],
   };
 
