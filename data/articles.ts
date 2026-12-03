@@ -406,7 +406,6 @@ IPPB का सीधा डिजिटल कनेक्शन NPCI सर्
         a: 'यह तब होता है जब बैंक ने सिर्फ सामान्य केवाईसी कर दी हो और एनपीसीआई मैपर में टिक न लगाया हो। बैंक जाकर स्पष्ट कहें कि "NPCI मैपर में डीबीटी सीडिंग" करनी है।'
       }
     ],
-    relatedSchemeSlug: 'pm-kisan-samman-nidhi',
     officialLinks: [
       {
         title_en: 'UIDAI Official MyAadhaar Portal (Check Bank Seeding Status)',
