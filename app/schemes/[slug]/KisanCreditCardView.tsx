@@ -11,8 +11,10 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SearchModal from '@/components/SearchModal';
 import CommunityCallout from '@/components/CommunityCallout';
+import DocumentSlipModal from '@/components/DocumentSlipModal';
 import {
   AlertTriangle,
+  CheckCircle2,
   CheckSquare,
   ChevronDown,
   ChevronRight,
@@ -20,6 +22,7 @@ import {
   ExternalLink,
   HelpCircle,
   Info,
+  Printer,
   ShieldAlert,
   Square,
 } from 'lucide-react';
@@ -196,6 +199,7 @@ export default function KisanCreditCardView({ scheme, initialLang }: KisanCredit
   const [searchModalOpen, setSearchModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const [checkedDocs, setCheckedDocs] = useState<Record<number, boolean>>({});
+  const [slipModalOpen, setSlipModalOpen] = useState(false);
 
   const toggleDoc = (idx: number) => {
     setCheckedDocs((prev) => ({ ...prev, [idx]: !prev[idx] }));
@@ -302,6 +306,13 @@ export default function KisanCreditCardView({ scheme, initialLang }: KisanCredit
                 <Clock className="h-3.5 w-3.5" />
                 <span>{isHi ? 'आखिरी बार जाँचा गया: दिसंबर 2026' : 'Last checked: December 2026'}</span>
               </span>
+              <Link
+                href={isHi ? `/hi/checker?scheme=${scheme.slug}` : `/checker?scheme=${scheme.slug}`}
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors shadow-xs"
+              >
+                <CheckCircle2 className="h-3.5 w-3.5" />
+                <span>{isHi ? 'पात्रता जांचें' : 'Check Eligibility'}</span>
+              </Link>
             </div>
 
             <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
@@ -501,6 +512,15 @@ export default function KisanCreditCardView({ scheme, initialLang }: KisanCredit
                 }
               />
             </p>
+            <div className="pt-1">
+              <Link
+                href={isHi ? `/hi/checker?scheme=${scheme.slug}` : `/checker?scheme=${scheme.slug}`}
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold text-emerald-950 dark:text-emerald-100 bg-emerald-100 hover:bg-emerald-200 dark:bg-emerald-950/80 dark:hover:bg-emerald-900/80 border border-emerald-400 dark:border-emerald-700 transition-colors shadow-xs"
+              >
+                <CheckCircle2 className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
+                <span>{isHi ? 'पात्रता जांचें' : 'Check Eligibility'}</span>
+              </Link>
+            </div>
           </section>
 
           {/* 5. One Farmer, One KCC warning callout */}
@@ -575,9 +595,20 @@ export default function KisanCreditCardView({ scheme, initialLang }: KisanCredit
 
           {/* 7. Documents as an interactive checklist */}
           <section id="documents" className="scroll-mt-20 bg-white dark:bg-slate-900 p-6 sm:p-8 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
-            <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
-              {isHi ? 'कौन से कागज़ चाहिए' : 'Documents you need'}
-            </h2>
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
+                {isHi ? 'कौन से कागज़ चाहिए' : 'Documents you need'}
+              </h2>
+              <button
+                type="button"
+                onClick={() => setSlipModalOpen(true)}
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-bold text-xs shadow-xs transition-all hover:shadow cursor-pointer"
+                title={isHi ? 'दस्तावेज़ पर्ची A4 प्रिंट करें या पीडीएफ सेव करें' : 'Print Document Slip or Save as PDF'}
+              >
+                <Printer className="h-3.5 w-3.5" />
+                <span>{isHi ? 'दस्तावेज़ पर्ची प्रिंट / PDF' : 'Print / Download Slip'}</span>
+              </button>
+            </div>
             <p className="text-sm sm:text-base text-slate-700 dark:text-slate-300">
               <RichInline
                 text={
@@ -891,6 +922,14 @@ export default function KisanCreditCardView({ scheme, initialLang }: KisanCredit
           setSearchModalOpen(false);
           router.push(isHi ? `/hi/schemes/${selected.slug}` : `/schemes/${selected.slug}`);
         }}
+      />
+
+      <DocumentSlipModal
+        isOpen={slipModalOpen}
+        onClose={() => setSlipModalOpen(false)}
+        scheme={scheme}
+        isHi={isHi}
+        checkedDocs={checkedDocs}
       />
     </div>
   );
