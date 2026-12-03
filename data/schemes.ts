@@ -2646,128 +2646,261 @@ export const SCHEMES: Scheme[] = [
 {
   "id": "pm-ujjwala-yojana",
   "slug": "pm-ujjwala-yojana-free-gas-connection",
-  "title_en": "Pradhan Mantri Ujjwala Yojana 2.0 (PMUY) – Deposit-Free LPG Connection",
-    "seoTitle_en": "PM Ujjwala Yojana 2.0 (PMUY): Free LPG Connection & Apply",
-  "title_hi": "प्रधानमंत्री उज्ज्वला योजना 2.0 (PMUY) – मुफ्त एलपीजी गैस कनेक्शन व सब्सिडी",
-    "seoTitle_hi": "पीएम उज्ज्वला योजना 2.0 (PMUY): मुफ्त एलपीजी गैस व सब्सिडी",
-  "shortTitle_en": "PM Ujjwala Yojana 2.0",
-  "shortTitle_hi": "पीएम उज्ज्वला योजना 2.0",
+  "title_en": "PM Ujjwala Yojana: Deposit-Free Connection, First Refill and the ₹300 Subsidy",
+  "title_hi": "पीएम उज्ज्वला योजना: क्या मुफ्त है, क्या पैसे देकर लेना है",
+  "seoTitle_en": "PM Ujjwala Yojana: Free Connection, ₹300 Subsidy, Eligibility",
+  "seoTitle_hi": "पीएम उज्ज्वला योजना: मुफ्त कनेक्शन, ₹300 सब्सिडी और पात्रता",
+  "lastChecked_en": "December 2026",
+  "lastChecked_hi": "दिसंबर 2026",
+  "shortTitle_en": "PM Ujjwala Yojana",
+  "shortTitle_hi": "पीएम उज्ज्वला योजना",
   "category": "women",
   "state": "all-india",
   "stateLabel_en": "Central Scheme (All India)",
   "stateLabel_hi": "केंद्रीय योजना (अखिल भारतीय)",
   "status": "Active",
-  "lastVerified": "October 27, 2026",
-  "benefitSummary_en": "Deposit-free LPG cylinder connection, free stove (hotplate), first refill free, and ongoing direct subsidy of ₹300 per refill for eligible rural women.",
-  "benefitSummary_hi": "गरीब ग्रामीण महिलाओं को मुफ्त गैस कनेक्शन, पहला भरा सिलेंडर और चूल्हा निःशुल्क, साथ ही ₹300 प्रति सिलेंडर की निरंतर डीबीटी सब्सिडी।",
-  "benefitAmount_en": "Free LPG connection + ₹300 subsidy per refill",
-  "benefitAmount_hi": "मुफ्त गैस कनेक्शन + ₹300 प्रति सिलेंडर सब्सिडी",
-  "whoCanApply_en": "Adult women belonging to BPL/poor households without any existing LPG connection in the family.",
-  "whoCanApply_hi": "गरीब परिवारों की वयस्क महिलाएं (18+ वर्ष) जिनके घर में पहले से कोई गैस कनेक्शन न हो।",
-  "applicationMode": "Online via pmuy.gov.in or offline at nearest LPG distributor",
-  "applicationMode_hi": "ऑनलाइन (pmuy.gov.in) या नज़दीकी LPG वितरक के पास",
-    "bannerImage": "/images/schemes/pm-ujjwala-yojana.webp",
-  "whatIsThis_en": "PMUY 2.0 provides clean cooking fuel to underprivileged households, protecting women and children from hazardous indoor smoke and offering substantial refill subsidies.",
-  "whatIsThis_hi": "उज्ज्वला योजना ग्रामीण महिलाओं को चूल्हे के जहरीले धुएं से मुक्ति दिलाकर स्वच्छ ईंधन उपलब्ध कराने वाली देशव्यापी सामाजिक कल्याण योजना है।",
+  "lastVerified": "December 2026",
+  "benefitSummary_en": "Deposit-free LPG connection with a free first refill and two-burner stove, plus ₹300 on the first four 14.2 kg refills each year.",
+  "benefitSummary_hi": "बिना डिपॉजिट गैस कनेक्शन, पहली रिफिल और दो-बर्नर चूल्हा मुफ्त। साल की पहली चार रिफिल पर ₹300 सब्सिडी।",
+  "benefitAmount_en": "Connection free; ₹300 per cylinder on the first 4 refills a year",
+  "benefitAmount_hi": "कनेक्शन मुफ्त; साल की पहली 4 रिफिल पर ₹300 प्रति सिलेंडर",
+  "whoCanApply_en": "Adult women aged 18 or above from poor households that have no existing LPG connection.",
+  "whoCanApply_hi": "गरीब परिवारों की 18 वर्ष या उससे अधिक उम्र की महिलाएँ, जिनके घर में पहले से LPG कनेक्शन न हो।",
+  "applicationMode": "Online through the oil company portal, at a CSC centre (₹20 fee), or offline at an LPG distributor",
+  "applicationMode_hi": "ऑयल कंपनी के पोर्टल से ऑनलाइन, CSC केंद्र (₹20 शुल्क) से, या LPG वितरक के पास जाकर",
+  "bannerImage": "/images/schemes/pm-ujjwala-yojana.webp",
+  "whatIsThis_en": "PMUY gives adult women from poor households a deposit-free LPG connection, with the first refill and a two-burner stove free, and a ₹300 subsidy on the first four refills of each year. Refills after the first are paid for.",
+  "whatIsThis_hi": "उज्ज्वला योजना गरीब परिवारों की वयस्क महिलाओं को बिना डिपॉजिट LPG कनेक्शन देती है। पहली रिफिल और दो-बर्नर चूल्हा मुफ्त मिलता है, और साल की पहली चार रिफिल पर ₹300 सब्सिडी मिलती है। पहली रिफिल के बाद के सिलेंडर के पैसे देने होते हैं।",
   "benefitsList_en": [
-    "Deposit-free LPG connection including cylinder, regulator, and safety hose.",
-    "First 14.2 kg LPG cylinder refill provided completely free of cost.",
-    "Free two-burner gas stove (hotplate) supplied with the connection.",
-    "Direct bank subsidy of ₹300 per domestic cylinder for up to 12 refills per year."
+    "Deposit-free connection: cylinder security deposit, pressure regulator, Suraksha hose, consumer card and installation, worth ₹2,050 on a 14.2 kg connection.",
+    "First LPG refill free of cost, for all beneficiaries.",
+    "Free two-burner stove, for all beneficiaries.",
+    "₹300 subsidy per 14.2 kg cylinder on the first four refills a year, credited to the bank account.",
+    "Refills after the first are paid at the retail price. A deposit-free connection does not make refills free."
   ],
   "benefitsList_hi": [
-    "बिना किसी सिक्योरिटी डिपॉजिट के नया एलपीजी कनेक्शन, रेगुलेटर व पाइप।",
-    "पहला 14.2 किग्रा भरा गैस सिलेंडर पूर्णतः मुफ्त।",
-    "कनेक्शन के साथ मुफ्त 2-बर्नर गैस चूल्हा (Hotplate)।",
-    "प्रति वर्ष 12 सिलेंडरों तक ₹300 प्रति रिफिल सीधी बैंक खाता सब्सिडी।"
+    "बिना डिपॉजिट कनेक्शन: सिलेंडर का सिक्योरिटी डिपॉजिट, प्रेशर रेगुलेटर, सुरक्षा होज़, उपभोक्ता कार्ड और इंस्टॉलेशन, 14.2 किग्रा कनेक्शन पर ₹2,050 का।",
+    "पहली LPG रिफिल सभी लाभार्थियों को मुफ्त।",
+    "दो-बर्नर चूल्हा सभी लाभार्थियों को मुफ्त।",
+    "साल की पहली चार रिफिल पर ₹300 प्रति 14.2 किग्रा सिलेंडर, सीधे बैंक खाते में।",
+    "पहली रिफिल के बाद के सिलेंडर पूरी कीमत पर मिलते हैं। बिना डिपॉजिट कनेक्शन का मतलब मुफ्त रिफिल नहीं है।"
   ],
   "eligibility": {
     "eligibleIf_en": [
-      "Applicant must be an adult woman aged 18 years or above.",
-      "No other LPG connection exists in the same household.",
-      "Belongs to SC/ST, PMAY beneficiary, Forest Dwellers, Most Backward Classes, or verified poor household."
+      "The applicant is a woman aged 18 or above. [Source 1]",
+      "No LPG connection from any oil company exists in the same household, including in the name of any family member listed in the family document. [Source 1] [Source 2]",
+      "She belongs to a poor household, established by a signed deprivation declaration in the prescribed format. [Source 1]"
     ],
     "eligibleIf_hi": [
-      "आवेदक महिला की आयु 18 वर्ष या उससे अधिक हो।",
-      "परिवार में किसी अन्य सदस्य के नाम पर पहले से एलपीजी कनेक्शन न हो।",
-      "एससी/एसटी, पीएम आवास लाभार्थी, अंत्योदय या 14-सूत्रीय गरीब परिवार श्रेणी में आती हों।"
+      "आवेदक महिला हो और उसकी उम्र 18 वर्ष या अधिक हो। [Source 1]",
+      "उसी घर में किसी भी ऑयल कंपनी का LPG कनेक्शन न हो, चाहे वह परिवार दस्तावेज़ में दर्ज किसी भी सदस्य के नाम हो। [Source 1] [Source 2]",
+      "वह गरीब परिवार से हो, और तय फॉर्मैट में गरीबी की घोषणा (Deprivation Declaration) पर हस्ताक्षर करे। [Source 1]"
     ],
     "notEligibleIf_en": [
-      "Family already has an active LPG connection from Indane, Bharat Gas, or HP Gas."
+      "The household already has an LPG connection from any oil company. [Source 1]",
+      "The applicant is male; the connection is released only in the name of an adult woman. [Source 2]",
+      "There is no adult woman in the household, or the only female member is a minor. [Source 2]",
+      "The woman whose name is on the documents has died. [Source 2]"
     ],
     "notEligibleIf_hi": [
-      "परिवार में पहले से किसी भी कंपनी का सक्रिय गैस कनेक्शन मौजूद हो।"
+      "घर में पहले से किसी भी कंपनी का LPG कनेक्शन है। [Source 1]",
+      "आवेदक पुरुष है; कनेक्शन सिर्फ वयस्क महिला के नाम पर मिलता है। [Source 2]",
+      "घर में कोई वयस्क महिला नहीं है, या सिर्फ नाबालिग लड़की है। [Source 2]",
+      "जिस महिला का नाम दस्तावेज़ों में है, उनकी मृत्यु हो चुकी है। [Source 2]"
     ]
   },
   "requiredDocuments_en": [
-    "Aadhaar card of woman applicant and adult family members",
-    "Ration Card / Family Composition Certificate",
-    "Aadhaar-linked Bank Account Passbook (IFSC & Account number)",
-    "Passport size photograph of applicant"
+    "KYC application form with photograph and signature",
+    "Aadhaar card of the applicant, as proof of identity",
+    "Aadhaar of every adult family member named in the family composition document",
+    "Proof of address, if the Aadhaar address is different from where the connection is wanted",
+    "Bank account details with passbook copy or cancelled cheque",
+    "Latest ration card, for family composition",
+    "Family composition document from a State or Central Government office, if the ration card does not show it",
+    "Signed deprivation declaration in the prescribed format",
+    "Self-declaration in Annexure I, for migrant applicants only"
   ],
   "requiredDocuments_hi": [
-    "आवेदक महिला व परिवार के वयस्क सदस्यों का आधार कार्ड",
-    "राशन कार्ड अथवा परिवार रजिस्टर की नकल",
-    "डीबीटी-सक्रिय बैंक खाता पासबुक",
-    "आवेदक की पासपोर्ट साइज फोटो"
+    "KYC आवेदन फॉर्म, फोटो और हस्ताक्षर के साथ",
+    "पहचान के लिए आवेदक का आधार कार्ड",
+    "परिवार दस्तावेज़ में दर्ज हर वयस्क सदस्य का आधार",
+    "पते का प्रमाण, अगर आधार का पता उस जगह से अलग है जहाँ कनेक्शन चाहिए",
+    "बैंक खाते का विवरण, पासबुक कॉपी या कैंसिल चेक के साथ",
+    "परिवार की जानकारी के लिए नया राशन कार्ड",
+    "अगर राशन कार्ड में परिवार के सदस्य नहीं हैं, तो राज्य या केंद्र सरकार के दफ्तर से परिवार संरचना का दस्तावेज़",
+    "तय फॉर्मैट में हस्ताक्षर की हुई गरीबी की घोषणा",
+    "सिर्फ प्रवासी आवेदकों के लिए Annexure I की स्व-घोषणा"
   ],
   "howToApply_en": [
-    "Visit the official website pmuy.gov.in or your local LPG agency (Indane, HP, Bharat Gas).",
-    "Fill Ujjwala 2.0 Application Form with family Aadhaar details.",
-    "Submit the form along with ration card and bank passbook copies.",
-    "After biometric e-KYC and deduplication check, collect your free gas connection and stove."
+    "Apply through the oil company portal or app, at a CSC centre for a ₹20 fee, or at an LPG distributor.",
+    "Fill the KYC form and sign the deprivation declaration.",
+    "Submit Aadhaar of the applicant and all adult family members, family composition proof and bank account details.",
+    "The distributor completes the de-duplication check and a pre-installation inspection at your home.",
+    "Complete biometric Aadhaar authentication with the distributor, which is mandatory.",
+    "Collect the connection, first refill and stove without paying the distributor."
   ],
   "howToApply_hi": [
-    "pmuy.gov.in पोर्टल पर जाएं या नजदीकी गैस एजेंसी (Indane, HP, Bharat Gas) में जाएं।",
-    "उज्ज्वला 2.0 का आवेदन फॉर्म भरकर परिवार के सदस्यों का आधार दर्ज करें।",
-    "राशन कार्ड व बैंक पासबुक की प्रतिलिपि जमा करें।",
-    "बायोमेट्रिक ई-केवाईसी पूर्ण होने के बाद एजेंसी से मुफ्त गैस कनेक्शन और चूल्हा प्राप्त करें।"
+    "ऑयल कंपनी के पोर्टल या ऐप से, CSC केंद्र पर ₹20 शुल्क देकर, या LPG वितरक के पास जाकर आवेदन करें।",
+    "KYC फॉर्म भरें और गरीबी की घोषणा पर हस्ताक्षर करें।",
+    "आवेदक और परिवार के सभी वयस्क सदस्यों का आधार, परिवार का प्रमाण और बैंक विवरण जमा करें।",
+    "वितरक डुप्लीकेट कनेक्शन की जाँच करता है और आपके घर पर इंस्टॉलेशन से पहले निरीक्षण होता है।",
+    "वितरक के साथ बायोमेट्रिक आधार प्रमाणीकरण पूरा करें, जो अनिवार्य है।",
+    "वितरक को कोई पैसा दिए बिना कनेक्शन, पहली रिफिल और चूल्हा लें।"
   ],
-  "statusCheckGuide_en": "Inquire directly at your registered LPG distributor with your Consumer ID or Mobile Number.",
-  "statusCheckGuide_hi": "अपने रजिस्टर्ड मोबाइल नंबर या एप्लीकेशन नंबर के साथ गैस एजेंसी पर जाकर स्टेटस जांचें।",
+  "statusCheckGuide_en": "Check with your LPG distributor, or call the Ujjwala helpline on 14438 (1800 266 6696). For general LPG complaints call 14428 or 1800 2333 555, and for a gas leak call 1906. The PMUY portal has no online application tracker.",
+  "statusCheckGuide_hi": "अपने LPG वितरक से पूछें, या उज्ज्वला हेल्पलाइन 14438 (1800 266 6696) पर कॉल करें। आम LPG शिकायतों के लिए 14428 या 1800 2333 555, और गैस लीक के लिए 1906 पर कॉल करें। PMUY पोर्टल पर आवेदन ट्रैक करने की सुविधा नहीं है।",
   "officialStatusUrl": "https://pmuy.gov.in",
   "commonProblems_en": [
     {
-      "problem": "Subsidy not credited in bank account",
-      "solution": "Ensure your bank account is Aadhaar seeded with active DBT mandate on the NPCI mapper."
+      "problem": "Subsidy not credited after a refill",
+      "solution": "Check that your Aadhaar is seeded with your bank and that the NPCI mapper points to the correct active account. If not, submit the Aadhaar seeding form at your bank."
+    },
+    {
+      "problem": "Distributor asks for money for the connection",
+      "solution": "No payment is due for the connection, first refill or stove. A CSC centre may charge ₹20, and e-KYC is free. Ask for the subscription voucher and raise it on 14438."
     }
   ],
   "commonProblems_hi": [
     {
-      "problem": "सिलेंडर सब्सिडी बैंक खाते में न आना",
-      "solution": "अपने बैंक में जाकर आधार सीडिंग (Aadhaar Seeding) और NPCI DBT मैपिंग चेक कराएं।"
+      "problem": "रिफिल के बाद सब्सिडी खाते में नहीं आई",
+      "solution": "देखें कि आपका आधार बैंक से जुड़ा है और NPCI मैपर में सही चालू खाता है। अगर नहीं, तो बैंक में आधार सीडिंग फॉर्म जमा करें।"
+    },
+    {
+      "problem": "वितरक कनेक्शन के पैसे माँगता है",
+      "solution": "कनेक्शन, पहली रिफिल या चूल्हे के लिए कोई पैसा नहीं देना है। CSC केंद्र ₹20 ले सकता है, और e-KYC मुफ्त है। सब्सक्रिप्शन वाउचर माँगें और 14438 पर शिकायत करें।"
     }
   ],
   "faqs_en": [
     {
-      "q": "Can migrant families apply for Ujjwala 2.0 without local address proof?",
-      "a": "Yes. Ujjwala 2.0 allows migrant workers to submit a self-declaration for residential address without demanding local ration cards."
+      "q": "Is the Ujjwala connection completely free?",
+      "a": "The connection is free: cylinder, pressure regulator, Suraksha hose, consumer card, installation, the first refill and a two-burner stove. Refills after the first are paid. [Source 1]"
+    },
+    {
+      "q": "Is the first refill free?",
+      "a": "Yes. All PMUY beneficiaries get the first LPG refill free, along with the stove. This has applied since Ujjwala 2.0 began in August 2021. [Source 1] [Source 5]"
+    },
+    {
+      "q": "Is the stove given to everyone?",
+      "a": "Yes. A free two-burner stove is given to all PMUY beneficiaries, not to selected households. [Source 5]"
+    },
+    {
+      "q": "How much subsidy do I get on a cylinder?",
+      "a": "₹300 on a 14.2 kg cylinder, and proportionately on a 5 kg cylinder. It is a fixed amount, not a share of the price. [Source 3]"
+    },
+    {
+      "q": "How many subsidised refills can I take in a year?",
+      "a": "Four 14.2 kg refills, so the most you can get is ₹1,200 a year. In FY 2025-26 the limit was nine. [Source 3] [Source 5]"
+    },
+    {
+      "q": "Do I get cash under this scheme?",
+      "a": "No. ₹1,600 was the support per connection for the first 9.60 crore connections, paid to the oil companies; the figure was later revised. The current figure is ₹2,050 for a 14.2 kg connection. No part of PMUY pays that amount to the applicant. [Source 1] [Source 4]"
+    },
+    {
+      "q": "Can I apply if my family already has a gas connection?",
+      "a": "No. A second connection in the same household is not allowed, even if the existing one is in another family member's name. [Source 1]"
+    },
+    {
+      "q": "Is Aadhaar mandatory?",
+      "a": "Yes. The applicant's Aadhaar is the proof of identity, and the Aadhaar of every adult family member in the family document is required. Biometric authentication is mandatory as well. [Source 2]"
+    },
+    {
+      "q": "Is a ration card compulsory?",
+      "a": "A ration card is asked for to show family composition. If it is unavailable or incomplete, a family composition document from a State or Central Government office is accepted. [Source 2]"
+    },
+    {
+      "q": "Can a migrant apply without a local address proof?",
+      "a": "Yes. A self-declaration in Annexure I covers both address and family composition for migrant applicants. [Source 1]"
+    },
+    {
+      "q": "How long does it take to get the connection?",
+      "a": "The citizen charter aims to release a new connection within seven working days, subject to verification. It is a target, not a fixed-day promise. [Source 7]"
     }
   ],
   "faqs_hi": [
     {
-      "q": "क्या प्रवासी परिवार बिना स्थानीय निवास प्रमाण पत्र के उज्ज्वला 2.0 में आवेदन कर सकते हैं?",
-      "a": "हाँ। उज्ज्वला 2.0 में प्रवासी कामगारों के लिए स्व-घोषणा (Self-Declaration) के आधार पर कनेक्शन देने का विशेष प्रावधान है।"
+      "q": "क्या उज्ज्वला का कनेक्शन पूरी तरह मुफ्त है?",
+      "a": "कनेक्शन मुफ्त है: सिलेंडर, प्रेशर रेगुलेटर, सुरक्षा होज़, उपभोक्ता कार्ड, इंस्टॉलेशन, पहली रिफिल और दो-बर्नर चूल्हा। पहली रिफिल के बाद के सिलेंडर के पैसे देने होते हैं। [Source 1]"
+    },
+    {
+      "q": "क्या पहली रिफिल मुफ्त मिलती है?",
+      "a": "हाँ। सभी उज्ज्वला लाभार्थियों को पहली रिफिल और चूल्हा मुफ्त मिलता है। अगस्त 2021 में उज्ज्वला 2.0 शुरू होने के बाद से यह नियम है। [Source 1] [Source 5]"
+    },
+    {
+      "q": "क्या चूल्हा सबको मिलता है?",
+      "a": "हाँ। दो-बर्नर चूल्हा सभी उज्ज्वला लाभार्थियों को मुफ्त मिलता है, कुछ चुने हुए परिवारों को ही नहीं। [Source 5]"
+    },
+    {
+      "q": "एक सिलेंडर पर कितनी सब्सिडी मिलती है?",
+      "a": "14.2 किग्रा सिलेंडर पर ₹300, और 5 किग्रा सिलेंडर पर उसी अनुपात में। यह तय रकम है, कीमत का हिस्सा नहीं। [Source 3]"
+    },
+    {
+      "q": "साल में कितनी सब्सिडी वाली रिफिल ले सकते हैं?",
+      "a": "चार 14.2 किग्रा रिफिल, यानी साल में ज़्यादा से ज़्यादा ₹1,200। वित्त वर्ष 2025-26 में नौ रिफिल थीं। [Source 3] [Source 5]"
+    },
+    {
+      "q": "क्या इस योजना में नकद पैसे मिलते हैं?",
+      "a": "नहीं। ₹1,600 पहले 9.60 करोड़ कनेक्शनों पर प्रति कनेक्शन सरकारी सहायता थी, जो ऑयल कंपनियों को दी जाती थी; बाद में दर बदली गई। अब 14.2 किग्रा कनेक्शन पर यह ₹2,050 है। उज्ज्वला में यह रकम आवेदक को नहीं मिलती। [Source 1] [Source 4]"
+    },
+    {
+      "q": "अगर परिवार के पास पहले से गैस कनेक्शन है तो आवेदन कर सकते हैं?",
+      "a": "नहीं। एक ही घर में दूसरा कनेक्शन नहीं मिल सकता, चाहे मौजूदा कनेक्शन परिवार के किसी और सदस्य के नाम हो। [Source 1]"
+    },
+    {
+      "q": "क्या आधार ज़रूरी है?",
+      "a": "हाँ। आवेदक का आधार पहचान का प्रमाण है, और परिवार दस्तावेज़ में दर्ज हर वयस्क सदस्य का आधार भी चाहिए। बायोमेट्रिक प्रमाणीकरण भी अनिवार्य है। [Source 2]"
+    },
+    {
+      "q": "क्या राशन कार्ड ज़रूरी है?",
+      "a": "राशन कार्ड परिवार के सदस्य दिखाने के लिए माँगा जाता है। अगर वह नहीं है या अधूरा है, तो राज्य या केंद्र सरकार के दफ्तर से परिवार संरचना का दस्तावेज़ चलेगा। [Source 2]"
+    },
+    {
+      "q": "क्या प्रवासी बिना स्थानीय पते के प्रमाण आवेदन कर सकते हैं?",
+      "a": "हाँ। प्रवासी आवेदकों के लिए Annexure I की स्व-घोषणा पते और परिवार, दोनों की जगह ले लेती है। [Source 1]"
+    },
+    {
+      "q": "कनेक्शन मिलने में कितना समय लगता है?",
+      "a": "नागरिक चार्टर नया कनेक्शन सात कार्यदिवसों के भीतर देने की कोशिश करता है, बशर्ते जाँच पूरी हो जाए। यह लक्ष्य है, तय दिन का वादा नहीं। [Source 7]"
     }
   ],
   "officialSources": [
     {
-      "name": "Ministry of Petroleum and Natural Gas (MoPNG)",
+      "name": "Pradhan Mantri Ujjwala Yojana portal (Ministry of Petroleum and Natural Gas)",
       "authority": "Government of India",
       "url": "https://pmuy.gov.in",
-      "verificationDate": "October 27, 2026"
+      "verificationDate": "December 2026"
+    },
+    {
+      "name": "Ministry of Petroleum and Natural Gas",
+      "authority": "Government of India",
+      "url": "https://mopng.gov.in",
+      "verificationDate": "December 2026"
+    },
+    {
+      "name": "Press Information Bureau",
+      "authority": "Government of India",
+      "url": "https://pib.gov.in",
+      "verificationDate": "December 2026"
+    },
+    {
+      "name": "Indian Oil Corporation Limited — Citizen Charter for LPG",
+      "authority": "Indian Oil Corporation Limited",
+      "url": "https://iocl.com",
+      "verificationDate": "December 2026"
     }
   ],
   "keywords": [
     "pm ujjwala yojana",
-    "ujjwala 2.0 free cylinder",
-    "lpg gas subsidy 300",
+    "ujjwala yojana subsidy",
+    "pmuy eligibility",
     "free gas connection",
+    "lpg subsidy 300",
+    "ujjwala first refill free",
     "प्रधानमंत्री उज्ज्वला योजना",
+    "उज्ज्वला सब्सिडी",
     "मुफ्त गैस कनेक्शन"
   ],
-  "metaDescription_en": "PM Ujjwala Yojana 2.0: Free LPG gas connection, ₹300 refill subsidy, eligibility criteria, required documents, and agency application process.",
-  "metaDescription_hi": "प्रधानमंत्री उज्ज्वला योजना 2.0: मुफ्त गैस कनेक्शन, ₹300 सिलेंडर सब्सिडी, आवश्यक दस्तावेज और ऑनलाइन व ऑफलाइन आवेदन प्रक्रिया।"
+  "metaDescription_en": "PM Ujjwala Yojana gives a deposit-free LPG connection, free first refill and stove, plus ₹300 on the first four refills a year. Who qualifies and how to apply.",
+  "metaDescription_hi": "उज्ज्वला योजना में बिना डिपॉजिट गैस कनेक्शन, पहली रिफिल और चूल्हा मुफ्त मिलता है। साल की पहली चार रिफिल पर ₹300 सब्सिडी, पात्रता और आवेदन का तरीका जानें।"
 },
 
 {

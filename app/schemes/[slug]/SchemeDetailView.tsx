@@ -47,6 +47,7 @@ import {
 import { ARTICLES } from '@/data/articles';
 import BiharStudentCreditCardView from './BiharStudentCreditCardView';
 import KisanCreditCardView from './KisanCreditCardView';
+import UjjwalaYojanaView from './UjjwalaYojanaView';
 
 interface SchemeDetailViewProps {
   scheme: Scheme;
@@ -210,6 +211,10 @@ export default function SchemeDetailView({ scheme, initialLang = 'en' }: SchemeD
 
   if (scheme.slug === 'kisan-credit-card-kcc-scheme') {
     return <KisanCreditCardView scheme={scheme} initialLang={initialLang} />;
+  }
+
+  if (scheme.slug === 'pm-ujjwala-yojana-free-gas-connection') {
+    return <UjjwalaYojanaView scheme={scheme} initialLang={initialLang} />;
   }
 
   const problemsList = isHi ? scheme.commonProblems_hi : scheme.commonProblems_en;
