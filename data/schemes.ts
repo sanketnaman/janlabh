@@ -1533,13 +1533,13 @@ export const SCHEMES: Scheme[] = [
     metaDescription_en: 'Check your name in Jharkhand Abua Awas Yojana 2026 new list online, 4 installment payment release dates (paisa kab aayega), Aadhaar status check, and PDF form download.',
     metaDescription_hi: 'अबुआ आवास की लिस्ट में अपना नाम, आवेदन स्टेटस और किस्त कहाँ अटकी है, ये सब मोबाइल से खुद देखें। किसे घर मिलेगा, किसे नहीं, और नाम न हो तो आगे क्या करें।'
   },
-  {
+{
     id: 'national-scholarship-portal',
     slug: 'national-scholarship-portal-nsp-guide',
-    title_en: 'National Scholarship Portal (NSP): OTR, Schemes, Dates & Renewal',
-    title_hi: 'राष्ट्रीय छात्रवृत्ति पोर्टल (NSP): वन-टाइम रजिस्ट्रेशन (OTR), पात्रता, अंतिम तिथि व स्टेटस',
-    seoTitle_en: 'National Scholarship Portal (NSP): OTR, Dates & Renewal',
-    seoTitle_hi: 'राष्ट्रीय छात्रवृत्ति पोर्टल (NSP): OTR, पात्रता व स्टेटस',
+    title_en: 'National Scholarship Portal (NSP): OTR, Scheme-Wise Last Dates, Documents and Payment Status',
+    title_hi: 'राष्ट्रीय छात्रवृत्ति पोर्टल (NSP): OTR, योजना-वार अंतिम तिथि, दस्तावेज़ और भुगतान स्थिति',
+    seoTitle_en: 'NSP Scholarship: OTR, Last Date & Payment Status',
+    seoTitle_hi: 'NSP छात्रवृत्ति: OTR, अंतिम तिथि व भुगतान स्थिति',
     shortTitle_en: 'National Scholarship Portal (NSP)',
     shortTitle_hi: 'राष्ट्रीय छात्रवृत्ति पोर्टल (NSP)',
     category: 'scholarships',
@@ -1547,146 +1547,346 @@ export const SCHEMES: Scheme[] = [
     stateLabel_en: 'Central (All India)',
     stateLabel_hi: 'केंद्र सरकार (अखिल भारतीय)',
     status: 'Updated',
-    lastVerified: 'October 29, 2026',
-    
-    benefitSummary_en: 'Single window platform disbursing over 50 Central, State, and UGC scholarship schemes offering ₹10,000 to ₹75,000+ per year directly via DBT for Pre-Matric, Post-Matric, Merit-cum-Means, and Higher Education students.',
-    benefitSummary_hi: 'प्री-मैट्रिक, पोस्ट-मैट्रिक, मेरिट-कम-मीन्स और उच्च शिक्षा के छात्रों हेतु केंद्र व यूजीसी की 50+ छात्रवृत्तियों में ₹10,000 से ₹75,000+ प्रति वर्ष की सीधी डीबीटी सहायता।',
-    benefitAmount_en: '₹10,000 to ₹75,000+ per academic year',
-    benefitAmount_hi: '₹10,000 से ₹75,000+ प्रति शैक्षणिक सत्र',
-    whoCanApply_en: 'Regular students belonging to SC, ST, OBC, EWS, and minority categories or meritorious college scholars with parental income below prescribed scheme limits (usually under ₹2.5 Lakh).',
-    whoCanApply_hi: 'मान्यता प्राप्त स्कूलों, कॉलेजों और विश्वविद्यालयों में अध्ययनरत नियमित छात्र (एससी, एसटी, ओबीसी, अल्पसंख्यक व सामान्य मेधावी वर्ग)।',
-    applicationMode: 'Online via NSP Portal',
-    applicationMode_hi: 'ऑनलाइन, NSP पोर्टल से',
+    lastVerified: 'December 2026',
+    benefitSummary_en: 'One portal for 160 central, centrally sponsored and state scholarship schemes — a free 14-digit OTR for the whole academic career, two levels of verification, and payment by DBT into an Aadhaar-seeded account.',
+    benefitSummary_hi: '160 केंद्रीय, केंद्र-प्रायोजित और राज्य छात्रवृत्ति योजनाओं के लिए एक पोर्टल — पूरे शैक्षणिक जीवन के लिए मुफ़्त 14 अंकों का OTR, दो स्तरों का सत्यापन, और आधार-सीडेड खाते में DBT भुगतान।',
+    benefitAmount_en: '₹3,500 to ₹20,000+ a year, depending on the scheme',
+    benefitAmount_hi: 'योजना के अनुसार ₹3,500 से ₹20,000+ प्रति वर्ष',
+    whoCanApply_en: 'Students in a recognised school, college or institute with a UDISE+ or AISHE code, within the scheme’s category and income ceiling — ₹2.5 lakh for most pre- and post-matric schemes, ₹3.5 lakh for NMMSS and ₹4.5 lakh for CSSS.',
+    whoCanApply_hi: 'UDISE+ या AISHE कोड वाले मान्यता प्राप्त स्कूल, कॉलेज या संस्थान के छात्र, योजना की श्रेणी और आय सीमा के भीतर — अधिकांश प्री- व पोस्ट-मैट्रिक योजनाओं में ₹2.5 लाख, NMMSS में ₹3.5 लाख और CSSS में ₹4.5 लाख।',
+    applicationMode: 'Online only, on scholarships.gov.in; OTR is free and can also be made at a CSC for ₹30',
+    applicationMode_hi: 'केवल ऑनलाइन, scholarships.gov.in पर; OTR मुफ़्त है और CSC पर ₹30 में भी बन सकता है',
     bannerImage: '/images/schemes/national-scholarship-portal.webp',
-    
-    whatIsThis_en: 'National Scholarship Portal (NSP) is the digital backbone initiated by the Ministry of Electronics and Information Technology (MeitY) to standardize, verify, and disburse all Central and State government educational scholarships seamlessly using Aadhaar e-KYC and Institute-level validation.',
-    whatIsThis_hi: 'राष्ट्रीय छात्रवृत्ति पोर्टल (NSP) भारत सरकार का एकीकृत डिजिटल प्लेटफॉर्म है, जिसके माध्यम से देश भर के जरूरतमंद व मेधावी छात्रों को बिना किसी बिचौलिए के सीधे बैंक खाते में छात्रवृत्ति प्रदान की जाती है।',
-    
+    whatIsThis_en: 'NSP is a Mission Mode Project under the National e-Governance Plan, run by NIC under the Ministry of Electronics and IT, which carries a scholarship from application to sanction and payment on one platform. In AY 2025-26 it hosted 160 schemes from 16 central ministries and departments, with 23 states and union territories onboard and 2.95 lakh KYC-approved institutes. [Source 1] [Source 4]',
+    whatIsThis_hi: 'NSP राष्ट्रीय ई-गवर्नेंस योजना के तहत एक मिशन मोड प्रोजेक्ट है, जिसे इलेक्ट्रॉनिक्स एवं सूचना प्रौद्योगिकी मंत्रालय के अधीन NIC चलाता है और जो आवेदन से मंज़ूरी व भुगतान तक पूरी छात्रवृत्ति एक ही प्लेटफॉर्म पर लाता है। सत्र 2025-26 में इस पर 16 केंद्रीय मंत्रालयों व विभागों की 160 योजनाएँ थीं, 23 राज्य व केंद्रशासित प्रदेश जुड़े थे और 2.95 लाख संस्थान KYC-स्वीकृत थे। [Source 1] [Source 4]',
     benefitsList_en: [
-      'One-Time Registration (OTR) generates a lifetime ID eliminating duplicate document uploads every year.',
-      'Direct Benefit Transfer (DBT) ensures fast disbursement directly into student’s Aadhaar-linked bank account.',
-      'Transparency: Live SMS and portal status updates from Institute verification to Ministry sanction.',
-      'Coverage includes course tuition fees, maintenance allowance, and book stipends.'
+      'One application window for central, centrally sponsored and state schemes — 160 schemes from 16 ministries and departments were onboarded for AY 2025-26. [Source 4]',
+      'A single 14-digit OTR number, generated free, that stays valid for the whole academic career and ends the yearly re-registration and document upload. [Source 1] [Source 3]',
+      'Two-level verification — the institute first, then the district, state or ministry nodal officer — with the stage visible in your login. [Source 5]',
+      'Payment by DBT into your Aadhaar-seeded bank account through PFMS, trackable with your Aadhaar number, account number or application ID. [Source 5]',
+      'Scheme-wise rates rather than one common amount: ₹12,000 a year under NMMSS, ₹12,000 at graduation and ₹20,000 at post-graduation under CSSS, and course fees plus an academic allowance under post-matric SC. [Source 5] [Source 6] [Source 7]',
+      'No fee on the portal for OTR or the application; a CSC may charge ₹30 for the whole job, including biometric authentication and form filling. [Source 3]',
+      'Renewal is online each year from the same OTR login, without registering again. [Source 1]'
     ],
     benefitsList_hi: [
-      'वन-टाइम रजिस्ट्रेशन (OTR) से छात्रों को हर वर्ष दोबारा दस्तावेज अपलोड करने की झंझट से मुक्ति।',
-      'आधार-सीडेड बैंक खाते में डीबीटी द्वारा बिना किसी कटौती के छात्रवृत्ति की राशि का अंतरण।',
-      'संस्थान सत्यापन, जिला नोडल अधिकारी और मंत्रालय स्तर की लाइव ट्रैकिंग।',
-      'पाठ्यक्रम शुल्क, हॉस्टल भत्ता और अध्ययन सामग्री हेतु आर्थिक सहायता शामिल।'
+      'केंद्रीय, केंद्र-प्रायोजित और राज्य योजनाओं के लिए एक ही आवेदन खिड़की — सत्र 2025-26 में 16 मंत्रालयों व विभागों की 160 योजनाएँ जोड़ी गईं। [Source 4]',
+      'एक ही 14 अंकों का OTR, मुफ़्त, पूरे शैक्षणिक जीवन तक मान्य, जिससे हर साल दोबारा पंजीकरण और दस्तावेज़ अपलोड करने की झंझट खत्म। [Source 1] [Source 3]',
+      'दो स्तरों का सत्यापन — पहले संस्थान, फिर जिला, राज्य या मंत्रालय का नोडल अधिकारी — और हर स्तर आपके लॉगिन में दिखता है। [Source 5]',
+      'PFMS से DBT द्वारा आधार-सीडेड बैंक खाते में भुगतान, जिसे आधार नंबर, खाता संख्या या आवेदन आईडी से ट्रैक किया जा सकता है। [Source 5]',
+      'एक तय रकम नहीं, योजना-वार दरें: NMMSS में ₹12,000 प्रति वर्ष, CSSS में स्नातक पर ₹12,000 और परास्नातक पर ₹20,000, और पोस्ट-मैट्रिक SC में पाठ्यक्रम शुल्क के साथ शैक्षणिक भत्ता। [Source 5] [Source 6] [Source 7]',
+      'OTR या आवेदन का पोर्टल पर कोई शुल्क नहीं; CSC पूरे काम का ₹30 ले सकता है, जिसमें बायोमेट्रिक प्रमाणीकरण और फॉर्म भरना शामिल है। [Source 3]',
+      'नवीनीकरण हर साल उसी OTR लॉगिन से ऑनलाइन होता है, दोबारा पंजीकरण की ज़रूरत नहीं। [Source 1]'
     ],
-    
     eligibility: {
       eligibleIf_en: [
-        'Enrolled in recognized schools, colleges, ITIs, polytechnics, or universities with a valid AISHE / UDISE+ code.',
-        'Secured minimum prescribed marks (typically 50% or 80th percentile for Central Sector Scheme) in previous board examination.',
-        'Family annual income certified by competent revenue authority within scheme ceiling (mostly ≤ ₹2.50 Lakh; up to ₹4.50 Lakh for specific technical programs).',
-        'Active bank account seeded with Aadhaar in student’s own name.'
+        'Studying in a recognised school, college, ITI, polytechnic or university whose institute is registered on NSP with a UDISE+ or AISHE code. [Source 1]',
+        'Meeting the chosen scheme’s own conditions — category, income ceiling, minimum marks and course type; NSP itself only hosts the schemes. [Source 2]',
+        'Family income within the ceiling: ₹2.5 lakh for most pre-matric and post-matric schemes, ₹3.5 lakh for NMMSS and ₹4.5 lakh for CSSS. [Source 5] [Source 6] [Source 7]',
+        'An Aadhaar number, or an Aadhaar enrolment ID where none has been issued, and an active mobile number linked to it. [Source 3]',
+        'A bank account in the student’s own name, active and seeded with Aadhaar, for the DBT payment. [Source 5]',
+        'For CSSS, above the 80th percentile of successful Class XII candidates in the relevant stream, and a regular degree course — not distance, correspondence or diploma. [Source 5]',
+        'For renewal, a pass in the previous year and, under CSSS, at least 50% marks and 75% attendance. [Source 5]'
       ],
       eligibleIf_hi: [
-        'मान्यता प्राप्त स्कूल, कॉलेज, आईटीआई, पॉलिटेक्निक या यूनिवर्सिटी में नियमित रूप से नामांकित हों।',
-        'पिछली बोर्ड या विश्वविद्यालय परीक्षा में न्यूनतम आवश्यक अंक (आमतौर पर 50% या 80th पर्सेन्टाइल) प्राप्त किए हों।',
-        'परिवार की वार्षिक आय सरकारी सीमा (अधिकांश योजनाओं में ₹2.50 लाख से कम) के अंतर्गत हो।',
-        'छात्र के अपने नाम का बैंक खाता आधार से लिंक और डीबीटी सक्षम हो।'
+        'मान्यता प्राप्त स्कूल, कॉलेज, आईटीआई, पॉलिटेक्निक या यूनिवर्सिटी में पढ़ाई, जिसका संस्थान NSP पर UDISE+ या AISHE कोड के साथ पंजीकृत हो। [Source 1]',
+        'चुनी गई योजना की अपनी शर्तें पूरी हों — श्रेणी, आय सीमा, न्यूनतम अंक और पाठ्यक्रम का प्रकार; NSP केवल योजनाओं को होस्ट करता है। [Source 2]',
+        'पारिवारिक आय सीमा के भीतर: अधिकांश प्री-मैट्रिक व पोस्ट-मैट्रिक योजनाओं में ₹2.5 लाख, NMMSS में ₹3.5 लाख और CSSS में ₹4.5 लाख। [Source 5] [Source 6] [Source 7]',
+        'आधार नंबर, या न मिला हो तो आधार नामांकन आईडी, और उससे जुड़ा सक्रिय मोबाइल नंबर। [Source 3]',
+        'DBT भुगतान के लिए छात्र के अपने नाम का बैंक खाता, जो सक्रिय और आधार से सीडेड हो। [Source 5]',
+        'CSSS के लिए संबंधित स्ट्रीम में कक्षा XII के उत्तीर्ण छात्रों के 80वें पर्सेंटाइल से ऊपर, और नियमित डिग्री पाठ्यक्रम — दूरस्थ, पत्राचार या डिप्लोमा नहीं। [Source 5]',
+        'नवीनीकरण के लिए पिछला वर्ष पास, और CSSS में कम से कम 50% अंक तथा 75% उपस्थिति। [Source 5]'
       ],
       notEligibleIf_en: [
-        'Students pursuing education through distance mode or correspondence (except where specifically allowed).',
-        'Students already receiving full financial scholarship from another government source.',
-        'Applicants submitting forged income certificates or duplicate registrations.'
+        'No OTR number — the portal does not accept a scholarship application without one. [Source 1]',
+        'Two merit-based scholarships in the same academic year; from AY 2026-27 one merit-based scheme plus one or more welfare-based schemes is allowed. [Source 1]',
+        'Distance, correspondence or diploma study under CSSS, and students who took a drop after Class XII. [Source 5]',
+        'Family income above the scheme’s ceiling, or no income certificate from the competent authority. [Source 5] [Source 6]',
+        'Already holding another merit scholarship, state scholarship, fee waiver or fee reimbursement, where the scheme bars it. [Source 5]',
+        'An application filed after the scheme’s closing date, or left unverified by the institute within its window. [Source 2]'
       ],
       notEligibleIf_hi: [
-        'दूरस्थ शिक्षा (Distance/Correspondence) से अध्ययन करने वाले छात्र (विशेष प्रावधानों को छोड़कर)।',
-        'जो छात्र पहले से किसी अन्य सरकारी छात्रवृत्ति का पूरा लाभ ले रहे हों।',
-        'फर्जी आय प्रमाण पत्र या एक से अधिक योजनाओं में अनुचित दोहरा आवेदन करने वाले छात्र।'
+        'OTR नंबर नहीं — पोर्टल उसके बिना छात्रवृत्ति आवेदन स्वीकार नहीं करता। [Source 1]',
+        'एक ही सत्र में दो मेरिट-आधारित छात्रवृत्तियाँ; 2026-27 से एक मेरिट-आधारित और एक या अधिक कल्याणकारी योजनाएँ मान्य हैं। [Source 1]',
+        'CSSS में दूरस्थ, पत्राचार या डिप्लोमा पढ़ाई, और कक्षा XII के बाद ड्रॉप लेने वाले छात्र। [Source 5]',
+        'योजना की सीमा से अधिक पारिवारिक आय, या सक्षम अधिकारी से आय प्रमाण पत्र नहीं। [Source 5] [Source 6]',
+        'पहले से कोई अन्य मेरिट छात्रवृत्ति, राज्य छात्रवृत्ति, फीस माफी या फीस प्रतिपूर्ति, जहाँ योजना उसे मना करती है। [Source 5]',
+        'योजना की अंतिम तिथि के बाद भरा गया आवेदन, या जिसे संस्थान ने अपनी अवधि में सत्यापित नहीं किया। [Source 2]'
       ]
     },
-    
     requiredDocuments_en: [
-      'Student Aadhaar Card (Biometric OTR validated)',
-      'Current Academic Year Fee Receipt & Bonafide Student Certificate',
-      'Previous Class / Semester Marksheet',
-      'Valid Family Income Certificate (issued by Circle Officer / Tehsildar)',
-      'Caste Certificate / Minority Community Self-Declaration',
-      'Student Bank Passbook (NPCI mapped)'
+      'An active mobile number, linked to your Aadhaar, for the OTP and for the face-authentication reference number.',
+      'Your Aadhaar number; where none has been issued, the Aadhaar enrolment ID, or a parent’s or guardian’s Aadhaar if the student is a minor.',
+      'An Android phone with the NSP OTR app and the AadhaarFaceRD app installed, or a visit to a CSC for biometric authentication.',
+      'Bank passbook or statement showing the account number and IFSC, to check the Aadhaar seeding status in the OTR profile.',
+      'Income certificate from the competent authority — Tehsildar, SDM or revenue officer — for the ceiling that applies: ₹2.5 lakh for most schemes, ₹3.5 lakh for NMMSS, ₹4.5 lakh for CSSS.',
+      'Caste or category certificate for SC, ST, OBC, EBC or DNT, where you are applying in that category.',
+      'Previous examination marksheet — the Class X or Class XII result for a fresh application, and the last annual result for renewal.',
+      'Bonafide certificate and current fee receipt from the institute, whose UDISE+ or AISHE code must be registered on NSP.',
+      'Passbook or cancelled cheque in the student’s own name, with the account active, not dormant, and seeded with Aadhaar for DBT.',
+      'UDID card or disability certificate for the disability-specific schemes, and AICTE or institute proof where the scheme asks for it.'
     ],
     requiredDocuments_hi: [
-      'छात्र का आधार कार्ड (OTR प्रमाणीकरण हेतु)',
-      'वर्तमान सत्र का फीस रसीद व बोनाफाइड प्रमाण पत्र (Bonafide Certificate)',
-      'पिछली कक्षा/सेमेस्टर की अंकतालिका (Marksheet)',
-      'राजस्व अधिकारी (अंचलाधिकारी/तहसीलदार) द्वारा जारी वैध आय प्रमाण पत्र',
-      'जाति प्रमाण पत्र / अल्पसंख्यक समुदाय स्व-घोषणा',
-      'छात्र का अपना बैंक पासबुक'
+      'सक्रिय मोबाइल नंबर, जो आधार से जुड़ा हो — OTP और फेस ऑथेंटिकेशन के संदर्भ नंबर के लिए।',
+      'आपका आधार नंबर; न मिला हो तो आधार नामांकन आईडी (EID) या, नाबालिग छात्र के लिए, माता-पिता/अभिभावक का आधार।',
+      'NSP OTR ऐप और AadhaarFaceRD ऐप वाला एंड्रॉयड फोन, या बायोमेट्रिक प्रमाणीकरण के लिए CSC पर जाना।',
+      'बैंक पासबुक या स्टेटमेंट, जिसमें खाता संख्या और IFSC हो — OTR प्रोफाइल में आधार सीडिंग स्थिति देखने के लिए।',
+      'सक्षम अधिकारी — तहसीलदार, SDM या राजस्व अधिकारी — से आय प्रमाण पत्र, उस सीमा के लिए जो लागू है: अधिकांश योजनाओं में ₹2.5 लाख, NMMSS में ₹3.5 लाख, CSSS में ₹4.5 लाख।',
+      'जाति या श्रेणी प्रमाण पत्र — SC, ST, OBC, EBC या DNT — अगर उसी श्रेणी में आवेदन कर रहे हैं।',
+      'पिछली परीक्षा की अंकतालिका — नए आवेदन में कक्षा X या XII का परिणाम, नवीनीकरण में पिछले वर्ष का परिणाम।',
+      'संस्थान से बोनाफाइड प्रमाण पत्र और वर्तमान फीस रसीद, जिसका UDISE+ या AISHE कोड NSP पर पंजीकृत होना चाहिए।',
+      'छात्र के अपने नाम की पासबुक या कैंसिल चेक, खाता सक्रिय, डॉर्मेंट नहीं, और DBT के लिए आधार से सीडेड।',
+      'दिव्यांगता से जुड़ी योजनाओं के लिए UDID कार्ड या दिव्यांगता प्रमाण पत्र, और जहाँ योजना माँगे वहाँ AICTE या संस्थान का प्रमाण।'
     ],
-    
     howToApply_en: [
-      'Download the NSP OTR App from Google Play Store or visit scholarships.gov.in.',
-      'Generate your One-Time Registration (OTR) number using Aadhaar Face Authentication or OTP.',
-      'Log into the NSP Portal using your OTR number and set your password.',
-      'Select your eligible Scheme from the list (Pre-Matric, Post-Matric, MCM, Central Sector Scheme).',
-      'Upload academic documents, bonafide certificate, and submit the application.',
-      'Submit the physical copy of the application along with certificates to your College / School Nodal Officer for verification.'
+      'Generate the OTR number on the NSP OTR page or app with an active mobile number, Aadhaar e-KYC and face authentication in the NSP OTR app with AadhaarFaceRD.',
+      'Log in with the OTR ID, check the scheme card for its own dates, and pick the scheme you are eligible for; name, date of birth and photograph come from the OTR.',
+      'Upload the category, income and previous-result documents, confirm the bank details are the student’s own Aadhaar-seeded account, and final submit.',
+      'The Institute Nodal Officer verifies at L1 inside the institute window, and marks the form defective if something has to be corrected.',
+      'The district, state or ministry nodal officer verifies at L2, after which the scheme sanctions the scholarship.',
+      'The amount is credited by DBT through PFMS into the Aadhaar-seeded account, and can be tracked on the PFMS Know Your Payment page.'
     ],
     howToApply_hi: [
-      'scholarships.gov.in पर जाएं या गूगल प्ले स्टोर से "NSP OTR App" डाउनलोड करें।',
-      'आधार फेस ऑथेंटिकेशन या ओटीपी द्वारा अपना 14 अंकों का वन-टाइम रजिस्ट्रेशन (OTR) नंबर जनरेट करें।',
-      'ओटीआर नंबर और पासवर्ड से राष्ट्रीय छात्रवृत्ति पोर्टल पर लॉगिन करें।',
-      'पात्रतानुसार अपनी योजना (पोस्ट-मैट्रिक, मेरिट-कम-मीन्स या सेंट्रल सेक्टर) का चयन करें।',
-      'बोनाफाइड प्रमाण पत्र, फीस रसीद और अंकपत्र अपलोड कर फॉर्म सबमिट करें।',
-      'फॉर्म का प्रिंटआउट अपने कॉलेज/स्कूल के छात्रवृत्ति नोडल अधिकारी के पास सत्यापन हेतु जमा करें।'
+      'NSP OTR पेज या ऐप पर सक्रिय मोबाइल नंबर, आधार ई-केवाईसी और NSP OTR ऐप में AadhaarFaceRD से फेस ऑथेंटिकेशन के साथ OTR नंबर बनाएँ।',
+      'OTR आईडी से लॉगिन करें, योजना के कार्ड पर उसकी अपनी तिथियाँ देखें और वह योजना चुनें जिसके आप पात्र हैं; नाम, जन्मतिथि व फोटो OTR से आते हैं।',
+      'श्रेणी, आय और पिछले परिणाम के दस्तावेज़ अपलोड करें, बैंक विवरण छात्र के अपने आधार-सीडेड खाते का हो यह जाँचें, और फाइनल सबमिट करें।',
+      'संस्थान नोडल अधिकारी तय अवधि में L1 पर सत्यापन करता है, और सुधार की ज़रूरत होने पर फॉर्म डिफेक्टिव चिह्नित करता है।',
+      'जिला, राज्य या मंत्रालय का नोडल अधिकारी L2 पर सत्यापन करता है, उसके बाद योजना छात्रवृत्ति मंज़ूर करती है।',
+      'राशि PFMS के जरिए DBT से आधार-सीडेड खाते में आती है और PFMS के Know Your Payment पेज पर ट्रैक की जा सकती है।'
     ],
-    
-    statusCheckGuide_en: 'Log in at scholarships.gov.in with your OTR/Application ID and password to see real-time status: "Application Verified by Institute", "Verified by DNO", or "Payment Processed by PFMS".',
-    statusCheckGuide_hi: 'scholarships.gov.in पर जाकर अपने OTR/आवेदन नंबर से लॉगिन करें और देखें कि आवेदन संस्थान, जिला नोडल या पीएफएमएस (PFMS) के किस स्तर पर है।',
+    statusCheckGuide_en: 'Log in on scholarships.gov.in with the OTR number and password, open My Applications and see whether the file is pending with the institute (L1), has moved to the district or state nodal officer (L2), is sanctioned, or has been sent for payment. For the payment itself, use Know Your Payment on PFMS with the Aadhaar number, bank account number or NSP application ID.',
+    statusCheckGuide_hi: 'scholarships.gov.in पर OTR नंबर व पासवर्ड से लॉगिन करें, My Applications खोलें और देखें कि फाइल संस्थान (L1) पर लंबित है, जिला या राज्य नोडल अधिकारी (L2) के पास गई है, मंज़ूर हुई है या भुगतान के लिए भेजी गई है। भुगतान के लिए PFMS के Know Your Payment पर आधार नंबर, बैंक खाता संख्या या NSP आवेदन आईडी डालें।',
     officialStatusUrl: 'https://scholarships.gov.in',
-    
     commonProblems_en: [
       {
-        problem: 'Defective Application marked by Institute',
-        solution: 'Log into NSP, review the defect remarks (e.g. incorrect marksheet or fee receipt), rectify the upload, and re-submit before the institute closing date.'
+        problem: 'Face authentication fails and OTR is not generated',
+        solution: 'Check whether the biometrics are locked in your Aadhaar. Unlock them in mAadhaar or the My Aadhaar portal and retry only when the status shows Unlocked; keep the AadhaarFaceRD app updated and use good light.'
       },
       {
-        problem: 'Bank Account validation failed on PFMS',
-        solution: 'Ensure the bank account is opened in the student’s exact name as on Aadhaar and visit the branch to confirm NPCI Aadhaar seeding.'
+        problem: 'The institute has marked the application defective',
+        solution: 'Open the application, read the defect remark, correct the upload or the entry, and resubmit inside the defective-application window. A form that is not corrected in that window is not carried forward.'
+      },
+      {
+        problem: 'OTR shows the bank account as not Aadhaar-seeded',
+        solution: 'In the OTR login open Profile Details and use the Aadhaar Seeding option to check it again. If it still shows not seeded, the branch has to seed the account for DBT; a dormant account or a name that differs from Aadhaar will also stop payment.'
+      },
+      {
+        problem: 'Payment is sanctioned but the money has not arrived',
+        solution: 'Check the stage in My Applications, then use Know Your Payment on PFMS with the Aadhaar number, account number or application ID. Aadhaar-based payment is routed to the Aadhaar-linked account even if another account was entered in the form.'
+      },
+      {
+        problem: 'The college or school is not in the institute dropdown',
+        solution: 'The institute must be registered and KYC-approved on NSP with its UDISE+ or AISHE code. Ask the institute to contact the state nodal officer for the scheme; a student cannot add an institute from the login.'
       }
     ],
     commonProblems_hi: [
       {
-        problem: 'संस्थान द्वारा आवेदन में डिफेक्ट (Defective) लगा दिया गया है',
-        solution: 'पोर्टल पर लॉगिन कर रिमार्क देखें (जैसे गलत अंकपत्र या रसीद), सही दस्तावेज दोबारा अपलोड करें और कॉलेज से पुनः अग्रसारित कराएं।'
+        problem: 'फेस ऑथेंटिकेशन विफल हो रहा है और OTR नहीं बन रहा',
+        solution: 'देखें कि आधार में बायोमेट्रिक लॉक है या नहीं। mAadhaar या My Aadhaar पोर्टल से उसे अनलॉक करें और स्थिति Unlocked दिखने पर ही दोबारा कोशिश करें; AadhaarFaceRD ऐप अपडेट रखें और अच्छी रोशनी में प्रयास करें।'
       },
       {
-        problem: 'पीएफएमएस (PFMS) पर बैंक खाता सत्यापन विफल हुआ',
-        solution: 'सुनिश्चित करें कि बैंक खाता छात्र के स्वयं के नाम पर है और बैंक जाकर एनपीसीआई आधार सीडिंग की पुष्टि करें।'
+        problem: 'संस्थान ने आवेदन डिफेक्टिव चिह्नित कर दिया',
+        solution: 'आवेदन खोलकर रिमार्क पढ़ें, अपलोड या जानकारी ठीक करें और डिफेक्टिव आवेदन की अवधि के भीतर दोबारा सबमिट करें। उस अवधि में सुधार न होने पर आवेदन आगे नहीं बढ़ता।'
+      },
+      {
+        problem: 'OTR पर बैंक खाता आधार-सीडेड नहीं दिख रहा',
+        solution: 'OTR लॉगिन में Profile Details खोलकर Aadhaar Seeding विकल्प से दोबारा जाँचें। फिर भी न दिखे तो शाखा को DBT के लिए खाता सीड करना होगा; डॉर्मेंट खाता या आधार से अलग नाम भी भुगतान रोक देता है।'
+      },
+      {
+        problem: 'भुगतान मंज़ूर है पर पैसा नहीं आया',
+        solution: 'My Applications में स्तर देखें, फिर PFMS के Know Your Payment पर आधार नंबर, खाता संख्या या आवेदन आईडी डालें। आधार-आधारित भुगतान उसी खाते में जाता है जो आधार से जुड़ा है, भले फॉर्म में कोई दूसरा खाता लिखा हो।'
+      },
+      {
+        problem: 'कॉलेज या स्कूल संस्थान की सूची में नहीं है',
+        solution: 'संस्थान का NSP पर UDISE+ या AISHE कोड के साथ पंजीकृत और KYC-स्वीकृत होना ज़रूरी है। संस्थान से कहें कि योजना के राज्य नोडल अधिकारी से संपर्क करे; छात्र लॉगिन से संस्थान नहीं जोड़ सकता।'
       }
     ],
-    
     faqs_en: [
       {
-        q: 'Is NSP OTR mandatory for all scholarship renewals?',
-        a: 'Yes. The Ministry has made One-Time Registration (OTR) with biometric/face-auth mandatory for all fresh and renewal applicants.'
+        q: 'Is OTR compulsory for every scholarship on NSP?',
+        a: 'Yes. OTR is mandatory for all services on the portal, not only for scholarships. It is a 14-digit number issued on your Aadhaar or Aadhaar enrolment ID, it is free, and it stays valid for your whole academic career. Without it you cannot log in or file an application.'
+      },
+      {
+        q: 'Can I apply for more than one scholarship in the same year?',
+        a: 'From AY 2026-27 a student may apply for one merit-based scholarship and one or more welfare-based schemes, subject to each scheme’s eligibility. Two merit-based scholarships in the same year are not allowed, and some schemes such as CSSS also bar any other scholarship, fee waiver or reimbursement.'
+      },
+      {
+        q: 'What is the last date for NSP this year?',
+        a: 'Most schemes accept student applications until 31 December 2026, with defective applications and institute verification up to 15 January 2027 and district, state or ministry verification up to 31 January 2027. Not every scheme follows this: NMMSS closed on 15 November 2026 and the PM YASASVI school component on 30 November 2026, so check your scheme’s card on the portal.'
+      },
+      {
+        q: 'My face authentication keeps failing. What should I do?',
+        a: 'First check whether the biometrics are locked in your Aadhaar. Face authentication fails while the lock is on, so unlock it in mAadhaar or the My Aadhaar portal and confirm the status shows Unlocked. Keep the AadhaarFaceRD app updated, use good light, and remember that a minor can authenticate on a parent’s or guardian’s Aadhaar.'
+      },
+      {
+        q: 'Do I have to pay anything for OTR or the application?',
+        a: 'No. There is no fee for OTR or for filing the application on the portal. A Common Service Centre may charge ₹30 for the whole job — reference number, biometric authentication, OTR and the complete application form — and anything more than that is not the prescribed charge.'
+      },
+      {
+        q: 'OTR says my bank account is not Aadhaar-seeded, but the bank says it is.',
+        a: 'Open the OTR login, go to Profile Details and use the Aadhaar Seeding option to check again. If it still shows not seeded, the branch has to seed the account for DBT. A dormant account or a name that does not match the Aadhaar also stops the payment.'
+      },
+      {
+        q: 'My college is not in the institute dropdown.',
+        a: 'The institute has to be registered and KYC-approved on NSP with its UDISE+ or AISHE code. Ask the college or school to contact the state nodal officer for the scheme and complete registration; you cannot add an institute from the student login.'
+      },
+      {
+        q: 'How much does the Central Sector Scheme of Scholarship pay?',
+        a: '₹12,000 a year at graduation level for the first three years and ₹20,000 a year at post-graduation. Students in a five-year or integrated professional course get ₹20,000 in the fourth and fifth year, while B.Tech and B.E. students get ₹12,000 for three years and ₹20,000 in the fourth.'
+      },
+      {
+        q: 'What marks do I need to keep the scholarship?',
+        a: 'Under CSSS you must pass the annual examination with at least 50% marks and keep at least 75% attendance to renew each year. NMMSS requires clear promotion each year, and 60% in Class X, relaxable by 5% for SC and ST students, to continue at the higher secondary stage.'
+      },
+      {
+        q: 'Is NMMSS for Classes IX to XII?',
+        a: 'Yes. NMMSS pays ₹12,000 a year for Classes IX to XII to students of government, government-aided and local body schools whose parental income is up to ₹3.5 lakh. Selection is through the state-level MAT and SAT test taken in Class VIII, for which you need 55% in Class VII, relaxable by 5% for SC and ST students.'
+      },
+      {
+        q: 'My college has verified the application. Does that mean the money is cleared?',
+        a: 'No. Institute verification is only the first level. The district, state or ministry nodal officer verifies at the second level, and the scholarship is sanctioned and paid only after that. Your login shows which stage the file has reached.'
+      },
+      {
+        q: 'Can I correct my application after final submit?',
+        a: 'Not directly. After final submit the form moves to the institute and cannot be edited. If the institute marks it defective, correct it inside the defective-application window. Otherwise withdraw the application before it is approved at the second level or paid, fix your OTR details, and apply again.'
+      },
+      {
+        q: 'Are the minority pre-matric and post-matric scholarships still available on NSP?',
+        a: 'The Ministry of Minority Affairs ran its pre-matric, post-matric and merit-cum-means schemes up to AY 2021-22, and they were not approved for implementation beyond that year. Treat any agent promising them for a later session with suspicion and check the scheme list on NSP.'
+      },
+      {
+        q: 'Whom do I contact when the portal or the payment fails?',
+        a: 'For portal, OTR or login problems the NSP helpdesk is 0120-6619540 from 8 am to 8 pm and helpdesk@nsp.gov.in. For a payment that is stuck or returned, use the PFMS helpline 1800 118 111 or helpdesk-pfms@gov.in, and quote the NSP application ID.'
       }
     ],
     faqs_hi: [
       {
-        q: 'क्या रिन्यूअल (Renewal) वाले छात्रों को भी OTR बनाना जरूरी है?',
-        a: 'हाँ। सरकार ने सभी नए और पुराने (नवीनीकरण) छात्रों के लिए फेस ऑथेंटिकेशन युक्त OTR अनिवार्य कर दिया है।'
+        q: 'क्या NSP की हर छात्रवृत्ति के लिए OTR अनिवार्य है?',
+        a: 'हाँ। OTR पोर्टल की सभी सेवाओं के लिए अनिवार्य है, केवल छात्रवृत्तियों के लिए नहीं। यह आधार या आधार नामांकन आईडी पर जारी 14 अंकों का नंबर है, मुफ़्त है, और पूरे शैक्षणिक जीवन तक मान्य रहता है। इसके बिना न लॉगिन होता है न आवेदन।'
+      },
+      {
+        q: 'क्या एक ही वर्ष में एक से अधिक छात्रवृत्तियों के लिए आवेदन कर सकते हैं?',
+        a: 'सत्र 2026-27 से एक छात्र एक मेरिट-आधारित छात्रवृत्ति और एक या अधिक कल्याणकारी योजनाओं के लिए आवेदन कर सकता है, बशर्ते हर योजना की पात्रता पूरी हो। एक ही वर्ष में दो मेरिट-आधारित छात्रवृत्तियाँ मान्य नहीं हैं, और CSSS जैसी कुछ योजनाएँ किसी अन्य छात्रवृत्ति, फीस माफी या प्रतिपूर्ति को भी मना करती हैं।'
+      },
+      {
+        q: 'इस वर्ष NSP की अंतिम तिथि क्या है?',
+        a: 'अधिकांश योजनाओं में छात्र आवेदन 31 दिसंबर 2026 तक हैं, डिफेक्टिव आवेदन व संस्थान सत्यापन 15 जनवरी 2027 तक और जिला, राज्य या मंत्रालय सत्यापन 31 जनवरी 2027 तक। हर योजना ऐसी नहीं है: NMMSS 15 नवंबर 2026 को और PM YASASVI का स्कूल घटक 30 नवंबर 2026 को बंद हो चुका है, इसलिए पोर्टल पर अपनी योजना का कार्ड देखें।'
+      },
+      {
+        q: 'मेरा फेस ऑथेंटिकेशन बार-बार विफल हो रहा है, क्या करें?',
+        a: 'पहले देखें कि आधार में बायोमेट्रिक लॉक है या नहीं। लॉक रहने पर फेस ऑथेंटिकेशन विफल होता है, इसलिए mAadhaar या My Aadhaar पोर्टल से उसे अनलॉक करें और स्थिति Unlocked दिखने पर ही आगे बढ़ें। AadhaarFaceRD ऐप अपडेट रखें, अच्छी रोशनी में प्रयास करें, और याद रखें कि नाबालिग माता-पिता या अभिभावक के आधार पर प्रमाणीकरण कर सकता है।'
+      },
+      {
+        q: 'क्या OTR या आवेदन के लिए कुछ देना पड़ता है?',
+        a: 'नहीं। पोर्टल पर OTR और आवेदन भरने का कोई शुल्क नहीं है। कॉमन सर्विस सेंटर पूरे काम का ₹30 ले सकता है — संदर्भ नंबर, बायोमेट्रिक प्रमाणीकरण, OTR और पूरा आवेदन फॉर्म — और इससे अधिक निर्धारित शुल्क नहीं है।'
+      },
+      {
+        q: 'OTR पर बैंक खाता आधार-सीडेड नहीं दिख रहा, जबकि बैंक कहता है कि है।',
+        a: 'OTR लॉगिन में Profile Details खोलकर Aadhaar Seeding विकल्प से दोबारा जाँचें। फिर भी न दिखे तो शाखा को DBT के लिए खाता सीड करना होगा। डॉर्मेंट खाता या आधार से अलग नाम भी भुगतान रोक देता है।'
+      },
+      {
+        q: 'मेरा कॉलेज संस्थान की सूची में नहीं है।',
+        a: 'संस्थान का NSP पर UDISE+ या AISHE कोड के साथ पंजीकृत और KYC-स्वीकृत होना ज़रूरी है। कॉलेज या स्कूल से कहें कि योजना के राज्य नोडल अधिकारी से संपर्क कर पंजीकरण पूरा करे; छात्र लॉगिन से संस्थान नहीं जोड़ा जा सकता।'
+      },
+      {
+        q: 'सेंट्रल सेक्टर स्कॉलरशिप में कितना मिलता है?',
+        a: 'स्नातक स्तर पर पहले तीन वर्ष ₹12,000 प्रति वर्ष और परास्नातक में ₹20,000 प्रति वर्ष। पाँच वर्षीय या इंटीग्रेटेड व्यावसायिक पाठ्यक्रम में चौथे व पाँचवें वर्ष ₹20,000 मिलते हैं, जबकि B.Tech और B.E. में तीन वर्ष ₹12,000 और चौथे वर्ष ₹20,000।'
+      },
+      {
+        q: 'छात्रवृत्ति बनी रहे, इसके लिए कितने अंक चाहिए?',
+        a: 'CSSS में हर वर्ष नवीनीकरण के लिए वार्षिक परीक्षा में कम से कम 50% अंक और 75% उपस्थिति ज़रूरी है। NMMSS में हर वर्ष स्पष्ट प्रोन्नति, और उच्चतर माध्यमिक स्तर पर जारी रखने के लिए कक्षा X में 60% अंक चाहिए, जिसमें SC व ST छात्रों को 5% की छूट है।'
+      },
+      {
+        q: 'क्या NMMSS कक्षा IX से XII के लिए है?',
+        a: 'हाँ। NMMSS सरकारी, सहायता प्राप्त और स्थानीय निकाय स्कूलों के कक्षा IX से XII के छात्रों को ₹12,000 प्रति वर्ष देता है, जिनकी पारिवारिक आय ₹3.5 लाख तक हो। चयन कक्षा VIII में राज्य स्तर की MAT व SAT परीक्षा से होता है, जिसके लिए कक्षा VII में 55% अंक चाहिए, SC व ST को 5% छूट के साथ।'
+      },
+      {
+        q: 'कॉलेज ने आवेदन सत्यापित कर दिया, तो पैसा पक्का है?',
+        a: 'नहीं। संस्थान सत्यापन केवल पहला स्तर है। दूसरे स्तर पर जिला, राज्य या मंत्रालय का नोडल अधिकारी सत्यापन करता है, और उसके बाद ही छात्रवृत्ति मंज़ूर व भुगतान होता है। आपका लॉगिन दिखाता है कि फाइल किस स्तर तक पहुँची है।'
+      },
+      {
+        q: 'फाइनल सबमिट के बाद आवेदन में सुधार हो सकता है?',
+        a: 'सीधे नहीं। फाइनल सबमिट के बाद फॉर्म संस्थान के पास चला जाता है और उसमें बदलाव नहीं होता। संस्थान डिफेक्टिव चिह्नित करे तो डिफेक्टिव अवधि में सुधार करें। वरना दूसरे स्तर पर मंज़ूरी या भुगतान से पहले आवेदन वापस लें, OTR विवरण ठीक करें और दोबारा आवेदन करें।'
+      },
+      {
+        q: 'क्या अल्पसंख्यक प्री-मैट्रिक व पोस्ट-मैट्रिक छात्रवृत्तियाँ NSP पर अब भी हैं?',
+        a: 'अल्पसंख्यक कार्य मंत्रालय ने अपनी प्री-मैट्रिक, पोस्ट-मैट्रिक और मेरिट-कम-मीन्स योजनाएँ सत्र 2021-22 तक चलाईं और उसके आगे लागू करने की स्वीकृति नहीं मिली। जो एजेंट बाद के सत्र के लिए इनका वादा करे, उससे सावधान रहें और NSP पर योजना सूची देखें।'
+      },
+      {
+        q: 'पोर्टल या भुगतान में समस्या हो तो किससे संपर्क करें?',
+        a: 'पोर्टल, OTR या लॉगिन की समस्या के लिए NSP हेल्पडेस्क 0120-6619540 (सुबह 8 से रात 8 बजे) और helpdesk@nsp.gov.in है। अटके या लौटे भुगतान के लिए PFMS हेल्पलाइन 1800 118 111 या helpdesk-pfms@gov.in पर संपर्क करें और NSP आवेदन आईडी बताएँ।'
       }
     ],
-    
     officialSources: [
       {
-        name: 'National Scholarship Portal',
+        name: 'National Scholarship Portal — students page',
         authority: 'Ministry of Electronics & IT and Ministry of Education, Govt. of India',
-        url: 'https://scholarships.gov.in',
-        verificationDate: 'October 29, 2026'
+        url: 'https://scholarships.gov.in/Students',
+        verificationDate: 'December 2026'
+      },
+      {
+        name: 'Schemes on NSP — scheme-wise dates',
+        authority: 'National Scholarship Portal, NIC',
+        url: 'https://scholarships.gov.in/All-Scholarships',
+        verificationDate: 'December 2026'
+      },
+      {
+        name: 'Frequently asked questions on One-Time Registration',
+        authority: 'National Scholarship Portal, NIC',
+        url: 'https://scholarships.gov.in/public/FAQ/OTR%20FAQ%20v1.4.pdf',
+        verificationDate: 'December 2026'
+      },
+      {
+        name: 'NSP dashboard, AY 2025-26',
+        authority: 'National Scholarship Portal, NIC',
+        url: 'https://nsp.gov.in/dashboard',
+        verificationDate: 'December 2026'
+      },
+      {
+        name: 'PM-USP CSSS guidelines',
+        authority: 'Department of Higher Education, Ministry of Education',
+        url: 'https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf',
+        verificationDate: 'December 2026'
+      },
+      {
+        name: 'NMMSS frequently asked questions',
+        authority: 'Department of School Education & Literacy, Ministry of Education',
+        url: 'https://scholarships.gov.in/public/FAQ/NMSSS_FAQ.pdf',
+        verificationDate: 'December 2026'
+      },
+      {
+        name: 'Post-Matric Scholarship for SC students — guidelines',
+        authority: 'Department of Social Justice and Empowerment',
+        url: 'https://socialjustice.gov.in/writereaddata/UploadFile/PMS_for_SCs_Scheme_Guidelines.pdf',
+        verificationDate: 'December 2026'
+      },
+      {
+        name: 'Pre-Matric Scholarship for SCs and Others — guidelines',
+        authority: 'Department of Social Justice and Empowerment',
+        url: 'https://socialjustice.gov.in/public/ckeditor/upload/90101653029266.pdf',
+        verificationDate: 'December 2026'
+      },
+      {
+        name: 'NSP helpdesk',
+        authority: 'National Scholarship Portal, NIC',
+        url: 'https://scholarships.gov.in/nsphelpdesk',
+        verificationDate: 'December 2026'
+      },
+      {
+        name: 'Lok Sabha unstarred question 1787 on minority scholarships',
+        authority: 'Ministry of Minority Affairs',
+        url: 'https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1787_ILuZEf.pdf?source=lsapps',
+        verificationDate: 'December 2026'
       }
     ],
     keywords: [
-      'national scholarship portal', 'nsp otr', 'scholarship last date', 'nsp login',
-      'post matric scholarship', 'merit cum means scholarship', 'nsp biometric kyc',
-      'राष्ट्रीय छात्रवृत्ति पोर्टल', 'एनएसपी स्कॉलरशिप', 'छात्रवृत्ति स्टेटस', 'पोस्ट मैट्रिक स्कॉलरशिप'
+      'nsp otr', 'national scholarship portal otr', 'nsp last date', 'nsp scholarship status',
+      'scholarship status check', 'nsp renewal', 'nsp login', 'post matric scholarship',
+      'pre matric scholarship', 'central sector scholarship', 'nmmss scholarship',
+      'nsp face authentication', 'nsp bank account seeding', 'scholarship payment pfms',
+      'राष्ट्रीय छात्रवृत्ति पोर्टल', 'एनएसपी ओटीआर', 'छात्रवृत्ति अंतिम तिथि', 'स्कॉलरशिप स्टेटस'
     ],
-    metaDescription_en: 'Complete NSP (National Scholarship Portal 2026-27) guide: OTR registration, eligible Central & State schemes, required documents, deadlines & status tracking.',
-    metaDescription_hi: 'राष्ट्रीय छात्रवृत्ति पोर्टल (NSP) गाइड: OTR रजिस्ट्रेशन प्रक्रिया, छात्रवृत्ति योजनाएं, पात्रता, आवश्यक कागजात, अंतिम तिथियां व स्टेटस देखने की विधि।'
+    metaDescription_en: 'NSP OTR is free and compulsory. See scheme-wise last dates, income limits, documents, the two verification levels and how to trace a stuck scholarship payment.',
+    metaDescription_hi: 'NSP OTR मुफ़्त और अनिवार्य है। योजना-वार अंतिम तिथियाँ, आय सीमा, दस्तावेज़, दो स्तरों का सत्यापन और अटके छात्रवृत्ति भुगतान को ट्रैक करने का तरीका।'
   },
   {
     id: 'atal-pension-yojana',

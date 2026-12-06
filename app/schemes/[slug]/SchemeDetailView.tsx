@@ -52,6 +52,7 @@ import LakhpatiDidiView from './LakhpatiDidiView';
 import JeevanJyotiBimaView from './JeevanJyotiBimaView';
 import SurakshaBimaView from './SurakshaBimaView';
 import PmegpView from './PmegpView';
+import NspView from './NspView';
 
 interface SchemeDetailViewProps {
   scheme: Scheme;
@@ -235,6 +236,10 @@ export default function SchemeDetailView({ scheme, initialLang = 'en' }: SchemeD
 
   if (scheme.slug === 'pmegp-prime-minister-employment-generation-programme') {
     return <PmegpView scheme={scheme} initialLang={initialLang} />;
+  }
+
+  if (scheme.slug === 'national-scholarship-portal-nsp-guide') {
+    return <NspView scheme={scheme} initialLang={initialLang} />;
   }
 
   const problemsList = isHi ? scheme.commonProblems_hi : scheme.commonProblems_en;
