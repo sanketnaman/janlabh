@@ -51,6 +51,7 @@ import UjjwalaYojanaView from './UjjwalaYojanaView';
 import LakhpatiDidiView from './LakhpatiDidiView';
 import JeevanJyotiBimaView from './JeevanJyotiBimaView';
 import SurakshaBimaView from './SurakshaBimaView';
+import PmegpView from './PmegpView';
 
 interface SchemeDetailViewProps {
   scheme: Scheme;
@@ -230,6 +231,10 @@ export default function SchemeDetailView({ scheme, initialLang = 'en' }: SchemeD
 
   if (scheme.slug === 'pm-suraksha-bima-yojana-accidental-cover') {
     return <SurakshaBimaView scheme={scheme} initialLang={initialLang} />;
+  }
+
+  if (scheme.slug === 'pmegp-prime-minister-employment-generation-programme') {
+    return <PmegpView scheme={scheme} initialLang={initialLang} />;
   }
 
   const problemsList = isHi ? scheme.commonProblems_hi : scheme.commonProblems_en;

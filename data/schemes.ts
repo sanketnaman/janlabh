@@ -4612,10 +4612,10 @@ export const SCHEMES: Scheme[] = [
 {
   "id": "pm-egp-loan",
   "slug": "pmegp-prime-minister-employment-generation-programme",
-  "title_en": "Prime Minister's Employment Generation Programme (PMEGP) – Credit-Linked Subsidy Scheme",
-    "seoTitle_en": "PMEGP Loan Scheme: Credit-Linked Subsidy & Online Apply",
-  "title_hi": "प्रधानमंत्री रोजगार सृजन कार्यक्रम (PMEGP) – ₹50 लाख तक सूक्ष्म उद्योग सब्सिडी व ऋण",
-    "seoTitle_hi": "पीएम रोजगार सृजन (PMEGP): ₹50 लाख उद्योग सब्सिडी व ऋण",
+  "title_en": "Prime Minister's Employment Generation Programme (PMEGP) – 15% to 35% Margin Money Subsidy on a Project Loan",
+  "seoTitle_en": "PMEGP Subsidy: 15% to 35% on Loans Up to ₹50 Lakh",
+  "title_hi": "प्रधानमंत्री रोजगार सृजन कार्यक्रम (PMEGP) – परियोजना ऋण पर 15% से 35% मार्जिन मनी सब्सिडी",
+  "seoTitle_hi": "PMEGP सब्सिडी: ₹50 लाख तक ऋण पर 15% से 35%",
   "shortTitle_en": "PMEGP Subsidy Scheme",
   "shortTitle_hi": "PMEGP योजना",
   "category": "employment",
@@ -4623,121 +4623,311 @@ export const SCHEMES: Scheme[] = [
   "stateLabel_en": "Central Scheme (All India)",
   "stateLabel_hi": "केंद्रीय योजना (अखिल भारतीय)",
   "status": "Active",
-  "lastVerified": "October 18, 2026",
-  "benefitSummary_en": "Credit-linked capital subsidy of up to 35% on project loans up to ₹50 Lakh for manufacturing and ₹20 Lakh for service enterprises to generate self-employment.",
-  "benefitSummary_hi": "नया उद्योग या सेवा केंद्र शुरू करने हेतु ₹50 लाख तक का बैंक ऋण तथा 35% तक की प्रत्यक्ष सरकारी मार्जिन मनी (सब्सिडी)।",
-  "benefitAmount_en": "Up to 35% government subsidy on loans up to ₹50 Lakh",
-  "benefitAmount_hi": "₹50 लाख तक ऋण पर 15% से 35% तक सरकारी सब्सिडी",
-  "whoCanApply_en": "Any individual above 18 years of age with a minimum Class 8 pass qualification for projects above ₹10 Lakh (Mfg) / ₹5 Lakh (Service).",
-  "whoCanApply_hi": "18 वर्ष से अधिक आयु का कोई भी भारतीय नागरिक (₹10 लाख से बड़े प्रोजेक्ट हेतु न्यूनतम 8वीं पास होना अनिवार्य)।",
-  "applicationMode": "Online via kviconline.gov.in (PMEGP e-Portal)",
-  "applicationMode_hi": "ऑनलाइन, KVIC पोर्टल (kviconline.gov.in) से",
-    "bannerImage": "/images/schemes/pm-egp-loan.webp",
-  "whatIsThis_en": "PMEGP is a flagship credit-linked subsidy program administered by KVIC under the Ministry of MSME to establish micro-enterprises across rural and urban India.",
-  "whatIsThis_hi": "प्रधानमंत्री रोजगार सृजन कार्यक्रम (PMEGP) सूक्ष्म, लघु और मध्यम उद्यम मंत्रालय द्वारा देश में नए कारखाने व सेवा केंद्र खोलने हेतु शुरू की गई प्रमुख योजना है।",
+  "lastVerified": "December 2026",
+  "benefitSummary_en": "Margin money subsidy of 15% to 35% of project cost on a bank loan for a new micro-enterprise — up to ₹50 lakh in manufacturing and ₹20 lakh in service — with your own contribution at 5% or 10%.",
+  "benefitSummary_hi": "नई सूक्ष्म इकाई के बैंक ऋण पर 15% से 35% मार्जिन मनी सब्सिडी — विनिर्माण में ₹50 लाख और सेवा में ₹20 लाख तक की परियोजना — जिसमें आपका अंशदान 5% या 10% होता है।",
+  "benefitAmount_en": "15% to 35% subsidy, project cost up to ₹50 lakh",
+  "benefitAmount_hi": "₹50 लाख तक की परियोजना पर 15% से 35% सब्सिडी",
+  "whoCanApply_en": "Any individual above 18 years setting up a new micro-enterprise, with Class VIII pass required only for projects above ₹10 lakh (manufacturing) or ₹5 lakh (service).",
+  "whoCanApply_hi": "नई सूक्ष्म इकाई लगाने वाला 18 वर्ष से अधिक आयु का कोई भी व्यक्ति; 8वीं पास की शर्त केवल ₹10 लाख (विनिर्माण) या ₹5 लाख (सेवा) से ऊपर की परियोजना पर।",
+  "applicationMode": "Online only, on the PMEGP e-portal (kviconline.gov.in)",
+  "applicationMode_hi": "केवल ऑनलाइन, PMEGP ई-पोर्टल (kviconline.gov.in) पर",
+  "bannerImage": "/images/schemes/pm-egp-loan.webp",
+  "whatIsThis_en": "PMEGP is a credit-linked subsidy scheme of the Ministry of MSME, implemented by KVIC with KVIBs, District Industries Centres and banks. It gives margin money subsidy of 15% or 25% of project cost for general category units and 25% or 35% for special category units, urban or rural, on projects of up to ₹50 lakh in manufacturing and ₹20 lakh in service. The bank sanctions 90% or 95% of the project cost, you put in 5% or 10%, and the subsidy is held in a TDR for three years before it is adjusted into your loan account after physical verification.",
+  "whatIsThis_hi": "PMEGP सूक्ष्म, लघु व मध्यम उद्यम मंत्रालय की ऋण-आधारित सब्सिडी योजना है, जिसे KVIC, KVIB, जिला उद्योग केंद्रों और बैंकों के साथ लागू करता है। सामान्य वर्ग को परियोजना लागत का 15% या 25% और विशेष श्रेणी को 25% या 35% मार्जिन मनी सब्सिडी मिलती है, शहरी या ग्रामीण क्षेत्र के अनुसार, विनिर्माण में ₹50 लाख और सेवा में ₹20 लाख तक की परियोजना पर। बैंक परियोजना लागत का 90% या 95% स्वीकृत करता है, आप 5% या 10% लगाते हैं, और सब्सिडी तीन साल टीडीआर में रखकर भौतिक सत्यापन के बाद ऋण खाते में समायोजित की जाती है।",
   "benefitsList_en": [
-    "Maximum project cost covered: ₹50 Lakh for manufacturing sector and ₹20 Lakh for service sector.",
-    "Margin Money subsidy: 25% in rural areas for general category, 35% for SC, ST, OBC, women, ex-servicemen, and minorities.",
-    "Beneficiary contribution only 5% to 10% of total project cost.",
-    "Second loan up to ₹1 Crore available for upgrading high-performing existing PMEGP units."
+    "Margin money subsidy of 15% of project cost for a general category urban unit and 25% for a rural unit.",
+    "Subsidy of 25% urban and 35% rural for special category beneficiaries, including SC, ST, OBC, minorities, women, ex-servicemen, transgenders, differently abled applicants, NER, hill and border areas and aspirational districts.",
+    "Project cost of up to ₹50 lakh in manufacturing and ₹20 lakh in service or trading, which includes capital expenditure and one cycle of working capital but not land.",
+    "Your own contribution is only 10% of project cost, or 5% for the special category; the bank sanctions 90% or 95%.",
+    "A second loan of up to ₹1 crore for manufacturing and ₹25 lakh for service to upgrade an existing PMEGP, REGP or MUDRA unit, with 15% subsidy, or 20% in the North East and hill states.",
+    "No subsidy on land, on a project financed from two sources, or on a credit limit enhancement."
   ],
   "benefitsList_hi": [
-    "अधिकतम परियोजना लागत: विनिर्माण क्षेत्र हेतु ₹50 लाख तथा सेवा क्षेत्र हेतु ₹20 लाख।",
-    "ग्रामीण क्षेत्रों में विशेष श्रेणी (महिला, SC/ST, OBC, दिव्यांग) को 35% तथा सामान्य वर्ग को 25% सब्सिडी।",
-    "लाभार्थी को स्वयं का अंशदान मात्र 5% से 10% ही लगाना होता है।",
-    "सफल उद्यमियों को व्यवसाय विस्तार हेतु ₹1 करोड़ तक का दूसरा रियायती ऋण उपलब्ध।"
+    "सामान्य वर्ग की शहरी इकाई को परियोजना लागत का 15% और ग्रामीण इकाई को 25% मार्जिन मनी सब्सिडी।",
+    "विशेष श्रेणी — SC, ST, OBC, अल्पसंख्यक, महिलाएँ, भूतपूर्व सैनिक, ट्रांसजेंडर, दिव्यांग, पूर्वोत्तर क्षेत्र, पहाड़ी व सीमावर्ती क्षेत्र और आकांक्षी जिले — को शहरी 25% और ग्रामीण 35% सब्सिडी।",
+    "विनिर्माण में ₹50 लाख और सेवा या व्यापार में ₹20 लाख तक की परियोजना लागत, जिसमें पूंजीगत व्यय और कार्यशील पूंजी का एक चक्र आता है, भूमि नहीं।",
+    "आपका अपना अंशदान केवल 10%, विशेष श्रेणी में 5%; बैंक 90% या 95% स्वीकृत करता है।",
+    "पहले से चल रही PMEGP, REGP या मुद्रा इकाई के विस्तार के लिए विनिर्माण में ₹1 करोड़ और सेवा में ₹25 लाख तक दूसरा ऋण, 15% सब्सिडी के साथ, पूर्वोत्तर व पहाड़ी राज्यों में 20%।",
+    "भूमि पर, दो स्रोतों से वित्त पोषित परियोजना पर, या ऋण सीमा बढ़ाने पर सब्सिडी नहीं।"
   ],
   "eligibility": {
     "eligibleIf_en": [
-      "Age 18 years and above.",
-      "At least Class 8 pass for projects over ₹10 Lakh in manufacturing or over ₹5 Lakh in service.",
-      "New micro-enterprise project only (not for existing units)."
+      "Any individual above 18 years of age; there is no ceiling on family income.",
+      "At least Class VIII pass if the project cost is above ₹10 lakh in manufacturing or above ₹5 lakh in service or trading.",
+      "A new project sanctioned specifically under PMEGP, with capital expenditure in it.",
+      "Only one person per family, counting self and spouse.",
+      "Co-operative societies, self help groups, trusts and institutions can also apply.",
+      "Trading is allowed only for KVIC-certified khadi and village industry products, goods of PMEGP units and SFURTI clusters, on a project of up to ₹20 lakh.",
+      "Units must be registered on the Udyam portal before physical verification and before the subsidy is adjusted."
     ],
     "eligibleIf_hi": [
-      "आयु 18 वर्ष से अधिक हो।",
-      "विनिर्माण में ₹10 लाख और सेवा में ₹5 लाख से अधिक की परियोजना हेतु न्यूनतम 8वीं कक्षा पास।",
-      "केवल नई परियोजनाएं (New Projects) ही पात्र हैं।"
+      "18 वर्ष से अधिक आयु का कोई भी व्यक्ति; पारिवारिक आय की कोई सीमा नहीं।",
+      "परियोजना लागत विनिर्माण में ₹10 लाख या सेवा/व्यापार में ₹5 लाख से ऊपर हो तो कम से कम 8वीं पास।",
+      "विशेष रूप से PMEGP के तहत स्वीकृत नई परियोजना, जिसमें पूंजीगत व्यय हो।",
+      "परिवार में केवल एक व्यक्ति, जिसमें स्वयं और जीवनसाथी शामिल हैं।",
+      "सहकारी समितियाँ, स्वयं सहायता समूह, ट्रस्ट और संस्थाएँ भी आवेदन कर सकती हैं।",
+      "व्यापार केवल KVIC-प्रमाणित खादी व ग्रामोद्योग उत्पादों, PMEGP इकाइयों के उत्पादों और SFURTI क्लस्टर के सामान पर, ₹20 लाख तक की परियोजना में मान्य है।",
+      "भौतिक सत्यापन और सब्सिडी समायोजन से पहले इकाई का उद्यम पोर्टल पर पंजीकरण अनिवार्य है।"
     ],
     "notEligibleIf_en": [
-      "Existing units or units that have already availed government capital subsidy under any other central/state scheme.",
-      "Projects dealing with tobacco, liquor, or environmental pollutants."
+      "Existing units, and units that have already taken a capital subsidy under PMRY, REGP or any other central or state scheme.",
+      "A project with no capital expenditure.",
+      "More than one person from the same family.",
+      "Meat processing or serving, intoxicants and tobacco, a liquor-serving hotel or dhaba, toddy tapping, and polythene carry bags thinner than 75 microns.",
+      "A project financed jointly from two sources, which cannot claim the subsidy."
     ],
     "notEligibleIf_hi": [
-      "पहले से चल रही इकाइयां अथवा जो किसी अन्य सरकारी योजना से सब्सिडी ले चुके हों।",
-      "तंबाकू, शराब, मांस व पर्यावरण के लिए हानिकारक उद्योगों से संबंधित इकाइयां।"
+      "पहले से चल रही इकाइयाँ, और जिन्होंने PMRY, REGP या किसी अन्य केंद्रीय/राज्य योजना से पूंजी सब्सिडी ली है।",
+      "पूंजीगत व्यय के बिना परियोजना।",
+      "एक ही परिवार के एक से अधिक व्यक्ति।",
+      "मांस का प्रसंस्करण या परोसना, नशीले पदार्थ व तंबाकू, शराब परोसने वाला होटल या ढाबा, ताड़ी निकालना, और 75 माइक्रोन से पतले पॉलिथीन कैरी बैग।",
+      "दो स्रोतों से संयुक्त रूप से वित्त पोषित परियोजना, जो सब्सिडी का दावा नहीं कर सकती।"
     ]
   },
   "requiredDocuments_en": [
-    "Detailed Project Report (DPR) with cost estimates",
-    "Aadhaar card and PAN card",
-    "Caste/Special Category Certificate (for 35% subsidy claim)",
-    "Class 8th / Educational marksheet",
-    "EDP training certificate (can be completed online after in-principle sanction)"
+    "Aadhaar number, authenticated with UIDAI at registration; an enrolment number or, in the North East and Jammu & Kashmir, PAN or another ID where no Aadhaar has been issued.",
+    "Project report (DPR) with cost estimates, for which over 1,000 model project reports are published on the portal.",
+    "Caste certificate, if you are claiming the special category rate.",
+    "Special category proof — disability certificate, ex-servicemen document, transgender ID, minority certificate, or proof of location for NER, hill, border or aspirational district.",
+    "Rural area certificate, if the unit is in a village or an area under a Panchayati Raj institution, for the higher rural subsidy rate.",
+    "Education certificate showing Class VIII pass or above, required for projects above ₹10 lakh in manufacturing and ₹5 lakh in service.",
+    "EDP or skill development training certificate, if you have already completed a course of 10 days or more.",
+    "Rent agreement or lease deed for the workshop, since up to three years of rent for a rented workshed can be included in the project cost.",
+    "Udyam registration certificate, mandatory before physical verification of the unit and before the subsidy is adjusted in the loan account.",
+    "Bank account passbook or cancelled cheque, and proof of the own contribution deposit that the bank verifies before claiming the subsidy."
   ],
   "requiredDocuments_hi": [
-    "विस्तृत परियोजना रिपोर्ट (DPR - Project Report)",
-    "आधार कार्ड व पैन कार्ड",
-    "जाति / विशेष श्रेणी प्रमाण पत्र (35% सब्सिडी हेतु)",
-    "शैक्षणिक योग्यता प्रमाण पत्र (8वीं/10वीं/12वीं)",
-    "उद्यमिता विकास प्रशिक्षण (EDP) प्रमाण पत्र"
+    "आधार संख्या, पंजीकरण पर UIDAI से प्रमाणित; आधार न मिला हो तो नामांकन संख्या या, पूर्वोत्तर व जम्मू-कश्मीर में, पैन या अन्य पहचान पत्र।",
+    "लागत अनुमान के साथ परियोजना रिपोर्ट (DPR), जिसके लिए पोर्टल पर 1,000 से अधिक मॉडल प्रोजेक्ट रिपोर्ट उपलब्ध हैं।",
+    "जाति प्रमाण पत्र, अगर विशेष श्रेणी दर का दावा कर रहे हैं।",
+    "विशेष श्रेणी का प्रमाण — दिव्यांगता प्रमाण पत्र, भूतपूर्व सैनिक दस्तावेज़, ट्रांसजेंडर आईडी, अल्पसंख्यक प्रमाण पत्र, या पूर्वोत्तर/पहाड़ी/सीमावर्ती/आकांक्षी जिले में स्थित होने का प्रमाण।",
+    "ग्रामीण क्षेत्र प्रमाण पत्र, अगर इकाई गाँव या पंचायती राज संस्था के क्षेत्र में है, ताकि अधिक ग्रामीण सब्सिडी दर मिले।",
+    "8वीं कक्षा पास या उससे अधिक का शैक्षणिक प्रमाण पत्र, जो विनिर्माण में ₹10 लाख और सेवा में ₹5 लाख से ऊपर की परियोजना पर ज़रूरी है।",
+    "ईडीपी या कौशल विकास प्रशिक्षण प्रमाण पत्र, अगर 10 दिन या अधिक का प्रशिक्षण पूरा कर चुके हैं।",
+    "कार्यशाला का किरायानामा या पट्टा, क्योंकि किराए की कार्यशाला का अधिकतम तीन साल का किराया परियोजना लागत में शामिल हो सकता है।",
+    "उद्यम पंजीकरण प्रमाण पत्र, जो इकाई के भौतिक सत्यापन और ऋण खाते में सब्सिडी समायोजन से पहले अनिवार्य है।",
+    "बैंक खाता पासबुक या कैंसिल चेक, और स्वयं के अंशदान जमा होने का प्रमाण जिसे बैंक सब्सिडी क्लेम से पहले जाँचता है।"
   ],
   "howToApply_en": [
-    "Visit kviconline.gov.in/pmegpeportal and click on \"Apply Online as Individual\".",
-    "Fill personal, project, and bank branch details in the comprehensive form.",
-    "Upload Aadhaar, DPR, and educational certificates.",
-    "KVIC/DIC forwards application to selected financing bank for sanction within 30 days."
+    "Register on the PMEGP e-portal with Aadhaar authentication and choose the implementing agency and bank branch.",
+    "Upload the project report, category certificates and other documents; the portal generates a self-assessed score.",
+    "The agency reviews and forwards the file to the bank, which sanctions 90% or 95% of the project cost and issues the sanction order online.",
+    "Complete EDP training for projects above ₹2 lakh and deposit your 5% or 10% own contribution.",
+    "After the first instalment, the bank claims the margin money; it is held in a TDR for three years.",
+    "After physical verification and the three-year lock-in, the agency issues the adjustment letter and the bank writes the subsidy into your loan account."
   ],
   "howToApply_hi": [
-    "kviconline.gov.in/pmegpeportal पर जाकर \"Apply Online\" पर क्लिक करें।",
-    "व्यक्तिगत विवरण, प्रोजेक्ट का प्रकार व चुनी गई बैंक शाखा का विवरण दर्ज करें।",
-    "आधार, प्रोजेक्ट रिपोर्ट (DPR) और शैक्षिक प्रमाण पत्र अपलोड करें।",
-    "जिला उद्योग केंद्र (DIC) व बैंक द्वारा सत्यापन के बाद लोन मंजूर किया जाता है।"
+    "आधार प्रमाणीकरण के साथ PMEGP ई-पोर्टल पर पंजीकरण करें और कार्यान्वयन एजेंसी तथा बैंक शाखा चुनें।",
+    "परियोजना रिपोर्ट, श्रेणी प्रमाण पत्र और अन्य दस्तावेज़ अपलोड करें; पोर्टल स्व-मूल्यांकन स्कोर बनाता है।",
+    "एजेंसी जाँच कर फाइल बैंक को भेजती है, जो परियोजना लागत का 90% या 95% स्वीकृत कर स्वीकृति आदेश ऑनलाइन जारी करता है।",
+    "₹2 लाख से ऊपर की परियोजना पर ईडीपी प्रशिक्षण पूरा करें और अपना 5% या 10% अंशदान जमा करें।",
+    "पहली किस्त के बाद बैंक मार्जिन मनी का क्लेम करता है; वह तीन साल टीडीआर में रखी जाती है।",
+    "भौतिक सत्यापन और तीन साल के लॉक-इन के बाद एजेंसी समायोजन पत्र जारी करती है और बैंक सब्सिडी ऋण खाते में लिख देता है।"
   ],
-  "statusCheckGuide_en": "Log in on the PMEGP e-Portal with your Application ID and Password to view real-time score card, bank scrutiny, and subsidy escrow status.",
-  "statusCheckGuide_hi": "kviconline.gov.in पर एप्लीकेशन आईडी से लॉगिन कर बैंक जांच, लोन मंजूरी और सब्सिडी का स्टेटस ट्रैक करें।",
+  "statusCheckGuide_en": "Log in on the PMEGP e-portal with your application ID to see the agency review, bank sanction, disbursement and margin money claim status. The bank branch and the implementing agency can also tell you where the file is.",
+  "statusCheckGuide_hi": "PMEGP ई-पोर्टल पर आवेदन आईडी से लॉगिन कर एजेंसी की जाँच, बैंक स्वीकृति, वितरण और मार्जिन मनी क्लेम की स्थिति देखें। बैंक शाखा और कार्यान्वयन एजेंसी भी बता सकती हैं कि फाइल कहाँ है।",
   "officialStatusUrl": "https://www.kviconline.gov.in/pmegpeportal",
   "commonProblems_en": [
     {
-      "problem": "DPR preparation format rejected by financing bank",
-      "solution": "Use the official KVIC model project profiles available for free download on the portal."
+      "problem": "The bank rejected the project report",
+      "solution": "Use one of the model project reports published on the PMEGP portal for your activity, and keep the cost estimates realistic — exaggerating the project cost to get a higher subsidy is prohibited."
+    },
+    {
+      "problem": "The subsidy has not come even after the loan was disbursed",
+      "solution": "Margin money is not paid to you directly. The bank claims it after the first instalment, EDP completion and your own contribution, and keeps it in a TDR for three years until a physical verification report and an adjustment letter allow it to be written into the loan account."
+    },
+    {
+      "problem": "The application was rejected for the special category rate",
+      "solution": "The higher rate needs documentary proof — caste, minority, disability, ex-servicemen or transgender certificate, or proof that the unit is in a rural area, hill or border area, NER or an aspirational district."
+    },
+    {
+      "problem": "The unit was not found during physical verification",
+      "solution": "Verification is done with geo-tagging of the actual establishment, within two years of setting up and before the three-year lock-in ends. A unit that cannot be traced there loses the subsidy."
     }
   ],
   "commonProblems_hi": [
     {
-      "problem": "बैंक द्वारा प्रोजेक्ट रिपोर्ट (DPR) के प्रारूप को अस्वीकार करना",
-      "solution": "केवीआईसी पोर्टल पर उपलब्ध मुफ्त आधिकारिक मॉडल डीपीआर प्रोफाइल्स का उपयोग करें।"
+      "problem": "बैंक ने परियोजना रिपोर्ट नामंज़ूर कर दी",
+      "solution": "अपनी गतिविधि के लिए PMEGP पोर्टल पर उपलब्ध मॉडल प्रोजेक्ट रिपोर्ट में से एक लें और लागत अनुमान वास्तविक रखें — अधिक सब्सिडी के लिए परियोजना लागत बढ़ाना प्रतिबंधित है।"
+    },
+    {
+      "problem": "ऋण वितरित होने के बाद भी सब्सिडी नहीं आई",
+      "solution": "मार्जिन मनी सीधे आपको नहीं दी जाती। बैंक पहली किस्त, ईडीपी पूरा होने और आपके अंशदान के बाद उसका क्लेम करता है, और भौतिक सत्यापन रिपोर्ट व समायोजन पत्र तक तीन साल टीडीआर में रखता है।"
+    },
+    {
+      "problem": "विशेष श्रेणी दर पर आवेदन नामंज़ूर हो गया",
+      "solution": "अधिक दर के लिए दस्तावेज़ी प्रमाण चाहिए — जाति, अल्पसंख्यक, दिव्यांगता, भूतपूर्व सैनिक या ट्रांसजेंडर प्रमाण पत्र, या इकाई के ग्रामीण, पहाड़ी, सीमावर्ती, पूर्वोत्तर क्षेत्र या आकांक्षी जिले में होने का प्रमाण।"
+    },
+    {
+      "problem": "भौतिक सत्यापन में इकाई नहीं मिली",
+      "solution": "सत्यापन वास्तविक प्रतिष्ठान की जियो-टैगिंग के साथ, इकाई लगने के दो साल के भीतर और तीन साल के लॉक-इन से पहले होता है। जो इकाई वहाँ नहीं मिलती, उसकी सब्सिडी चली जाती है।"
     }
   ],
   "faqs_en": [
     {
-      "q": "Is entrepreneurship EDP training mandatory for PMEGP disbursement?",
-      "a": "Yes. Successful applicants must undergo a short EDP training (available free online or offline) before final loan disbursement."
+      "q": "How much subsidy does PMEGP give?",
+      "a": "15% of project cost for a general category urban unit and 25% for a rural unit. For the special category it is 25% urban and 35% rural."
+    },
+    {
+      "q": "What is the maximum project cost under PMEGP?",
+      "a": "₹50 lakh in manufacturing and ₹20 lakh in service or trading. Anything above that can be funded by the bank without any government subsidy."
+    },
+    {
+      "q": "How much do I have to contribute from my own pocket?",
+      "a": "10% of the project cost for the general category and 5% for the special category. The bank sanctions the remaining 90% or 95%."
+    },
+    {
+      "q": "Who is included in the PMEGP special category?",
+      "a": "SC, ST, OBC, minorities, women, ex-servicemen, transgenders, differently abled applicants, and projects in the North Eastern Region, notified hill and border areas, and aspirational districts."
+    },
+    {
+      "q": "Is there an age limit or income limit for PMEGP?",
+      "a": "You must be above 18 years and there is no ceiling on family income. Class VIII pass is needed only for projects above ₹10 lakh in manufacturing or ₹5 lakh in service."
+    },
+    {
+      "q": "Can an existing business get PMEGP?",
+      "a": "No. PMEGP is only for new projects, and units that already took a subsidy under PMRY, REGP or another scheme are excluded. An existing PMEGP, REGP or MUDRA unit can instead apply for the second loan for upgradation."
+    },
+    {
+      "q": "Can two members of the same family take PMEGP loans?",
+      "a": "No. Only one person per family is eligible, and the family includes self and spouse."
+    },
+    {
+      "q": "Is EDP training compulsory for PMEGP?",
+      "a": "It is not needed for projects up to ₹2 lakh. Up to ₹5 lakh the training is at least 5 days, and above ₹5 lakh at least 10 days. It is mandatory for claiming the margin money subsidy, and a 10-day course already completed through KVIC or a recognised centre exempts you."
+    },
+    {
+      "q": "When do I actually receive the subsidy?",
+      "a": "Not at sanction. The bank receives it after the first instalment, keeps it in a TDR or subsidy reserve fund for three years, and writes it into your loan account only after a physical verification report and an adjustment letter. If the loan turns bad in the meantime, the subsidy goes back to KVIC."
+    },
+    {
+      "q": "Can the cost of land be included in the PMEGP project cost?",
+      "a": "No. Land cost is excluded. The cost of a ready built shed, or up to three years of rent for a rented workshed, can be included."
+    },
+    {
+      "q": "Can I claim PMEGP subsidy on a project costing more than ₹50 lakh?",
+      "a": "The subsidy is limited to a project cost of ₹50 lakh in manufacturing or ₹20 lakh in service. Any amount above that may be lent by the bank, but without a government subsidy."
+    },
+    {
+      "q": "How much second loan can I get to expand my unit?",
+      "a": "Up to ₹1 crore for manufacturing and ₹25 lakh for service, with a subsidy of 15%, or 20% in the North East and hill states — capped at ₹15 lakh for manufacturing and ₹3.75 lakh for service, or ₹20 lakh and ₹5 lakh in those regions. Your contribution is 10%, and the first loan must have been repaid."
+    },
+    {
+      "q": "Do I need Udyam registration to get the PMEGP subsidy?",
+      "a": "Yes. Every new PMEGP unit must be registered on the Udyam portal before physical verification and before the margin money is adjusted in the loan account. There is no registration fee."
+    },
+    {
+      "q": "Is PMEGP still running after 31 March 2026?",
+      "a": "PMEGP was approved for 2021-22 to 2025-26. The Expenditure Finance Committee has met on continuation for the next five years and further releases are subject to that approval, although subsidy releases continued in 2026-27. Check the portal for the current position before applying."
     }
   ],
   "faqs_hi": [
     {
-      "q": "क्या PMEGP लोन के लिए ईडीपी (EDP) ट्रेनिंग अनिवार्य है?",
-      "a": "हाँ। लोन वितरण से पूर्व उद्यमिता विकास कार्यक्रम (EDP) का 5 से 10 दिन का प्रशिक्षण ऑनलाइन अथवा ऑफलाइन पूरा करना अनिवार्य है।"
+      "q": "PMEGP में कितनी सब्सिडी मिलती है?",
+      "a": "सामान्य वर्ग की शहरी इकाई को परियोजना लागत का 15% और ग्रामीण इकाई को 25%। विशेष श्रेणी में शहरी 25% और ग्रामीण 35%।"
+    },
+    {
+      "q": "PMEGP में अधिकतम परियोजना लागत कितनी है?",
+      "a": "विनिर्माण में ₹50 लाख और सेवा या व्यापार में ₹20 लाख। उससे ऊपर की राशि बैंक बिना सरकारी सब्सिडी के दे सकता है।"
+    },
+    {
+      "q": "अपनी जेब से कितना लगाना होता है?",
+      "a": "सामान्य वर्ग में परियोजना लागत का 10% और विशेष श्रेणी में 5%। बाकी 90% या 95% बैंक स्वीकृत करता है।"
+    },
+    {
+      "q": "PMEGP की विशेष श्रेणी में कौन आता है?",
+      "a": "SC, ST, OBC, अल्पसंख्यक, महिलाएँ, भूतपूर्व सैनिक, ट्रांसजेंडर, दिव्यांग आवेदक, और पूर्वोत्तर क्षेत्र, अधिसूचित पहाड़ी व सीमावर्ती क्षेत्र तथा आकांक्षी जिलों की परियोजनाएँ।"
+    },
+    {
+      "q": "क्या PMEGP में आयु या आय की सीमा है?",
+      "a": "आयु 18 वर्ष से अधिक होनी चाहिए और पारिवारिक आय की कोई सीमा नहीं। 8वीं पास की शर्त केवल विनिर्माण में ₹10 लाख या सेवा में ₹5 लाख से ऊपर की परियोजना पर है।"
+    },
+    {
+      "q": "क्या चलता हुआ व्यवसाय PMEGP ले सकता है?",
+      "a": "नहीं। PMEGP केवल नई परियोजनाओं के लिए है, और जिन्होंने PMRY, REGP या अन्य योजना से सब्सिडी ली है वे बाहर हैं। पहले से चल रही PMEGP, REGP या मुद्रा इकाई विस्तार के लिए दूसरा ऋण ले सकती है।"
+    },
+    {
+      "q": "क्या एक ही परिवार के दो सदस्य PMEGP ऋण ले सकते हैं?",
+      "a": "नहीं। परिवार में केवल एक व्यक्ति पात्र है, जिसमें स्वयं और जीवनसाथी शामिल हैं।"
+    },
+    {
+      "q": "क्या PMEGP के लिए ईडीपी प्रशिक्षण अनिवार्य है?",
+      "a": "₹2 लाख तक की परियोजना पर ज़रूरी नहीं। ₹5 लाख तक कम से कम 5 दिन और उससे ऊपर कम से कम 10 दिन का प्रशिक्षण होता है। मार्जिन मनी सब्सिडी के लिए यह अनिवार्य है, और KVIC या मान्यता प्राप्त केंद्र से किया गया 10 दिन का प्रशिक्षण छूट देता है।"
+    },
+    {
+      "q": "सब्सिडी असल में कब मिलती है?",
+      "a": "स्वीकृति पर नहीं। बैंक पहली किस्त के बाद राशि पाता है, उसे तीन साल टीडीआर या सब्सिडी रिज़र्व फंड में रखता है, और भौतिक सत्यापन रिपोर्ट व समायोजन पत्र के बाद ही ऋण खाते में लिखता है। बीच में ऋण खराब हो जाए तो सब्सिडी KVIC को लौट जाती है।"
+    },
+    {
+      "q": "क्या भूमि की लागत परियोजना लागत में शामिल हो सकती है?",
+      "a": "नहीं। भूमि की लागत शामिल नहीं होती। तैयार शेड की लागत, या किराए की कार्यशाला का अधिकतम तीन साल का किराया शामिल हो सकता है।"
+    },
+    {
+      "q": "₹50 लाख से महँगी परियोजना पर सब्सिडी मिल सकती है?",
+      "a": "सब्सिडी विनिर्माण में ₹50 लाख और सेवा में ₹20 लाख की परियोजना लागत तक सीमित है। उससे ऊपर की राशि बैंक दे सकता है, पर सरकारी सब्सिडी नहीं मिलेगी।"
+    },
+    {
+      "q": "विस्तार के लिए कितना दूसरा ऋण मिलता है?",
+      "a": "विनिर्माण में ₹1 करोड़ और सेवा में ₹25 लाख तक, 15% सब्सिडी के साथ, पूर्वोत्तर व पहाड़ी राज्यों में 20% — विनिर्माण में अधिकतम ₹15 लाख और सेवा में ₹3.75 लाख, उन क्षेत्रों में ₹20 लाख और ₹5 लाख। आपका अंशदान 10% और पहला ऋण चुका होना ज़रूरी है।"
+    },
+    {
+      "q": "PMEGP सब्सिडी के लिए उद्यम पंजीकरण ज़रूरी है?",
+      "a": "हाँ। हर नई PMEGP इकाई का उद्यम पोर्टल पर पंजीकरण भौतिक सत्यापन और ऋण खाते में मार्जिन मनी समायोजन से पहले अनिवार्य है। पंजीकरण का कोई शुल्क नहीं है।"
+    },
+    {
+      "q": "31 मार्च 2026 के बाद भी PMEGP चल रही है?",
+      "a": "PMEGP 2021-22 से 2025-26 तक स्वीकृत थी। अगले पाँच वर्षों के लिए निरंतरता पर व्यय वित्त समिति की बैठक हो चुकी है और आगे की राशि उस स्वीकृति के अधीन है, हालाँकि 2026-27 में सब्सिडी जारी होती रही। आवेदन से पहले पोर्टल पर मौजूदा स्थिति देख लें।"
     }
   ],
   "officialSources": [
     {
-      "name": "Khadi and Village Industries Commission (KVIC) & Ministry of MSME",
-      "authority": "Government of India",
-      "url": "https://www.kviconline.gov.in",
-      "verificationDate": "October 18, 2026"
+      "name": "PMEGP revised guidelines — Ministry of MSME, 7 December 2023 (PDF)",
+      "authority": "Ministry of Micro, Small and Medium Enterprises, Government of India",
+      "url": "https://master-msme.digifootprint.gov.in/static/uploads/2025/06/9a440310b5d789b2988e12f7769e15e0.pdf",
+      "verificationDate": "December 2026"
+    },
+    {
+      "name": "Frequently asked questions on PMEGP — KVIC e-portal",
+      "authority": "Khadi and Village Industries Commission",
+      "url": "https://kviconline.gov.in/pmegpeportal/jsp/FAQ.jsp",
+      "verificationDate": "December 2026"
+    },
+    {
+      "name": "PMEGP online application portal — KVIC",
+      "authority": "Khadi and Village Industries Commission",
+      "url": "https://www.kviconline.gov.in/pmegpeportal",
+      "verificationDate": "December 2026"
+    },
+    {
+      "name": "PIB release, 26 May 2026 — PMEGP units, subsidy and employment",
+      "authority": "Press Information Bureau, Government of India",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2265369",
+      "verificationDate": "December 2026"
     }
   ],
   "keywords": [
+    "pmegp",
+    "pmegp subsidy",
+    "pmegp 35 percent subsidy",
+    "pmegp margin money",
     "pmegp online apply",
-    "kviconline gov in",
-    "pmegp subsidy 35 percent",
-    "business loan subsidy",
-    "पीएमईजीपी योजना",
-    "पीएमईजीपी लोन सब्सिडी"
+    "pmegp project cost 50 lakh",
+    "pmegp eligibility age 18",
+    "pmegp edp training",
+    "pmegp documents required",
+    "pmegp second loan upgradation",
+    "pmegp subsidy when will it come",
+    "pmegp negative list",
+    "प्रधानमंत्री रोजगार सृजन कार्यक्रम",
+    "पीएमईजीपी सब्सिडी",
+    "पीएमईजीपी 35 प्रतिशत सब्सिडी",
+    "पीएमईजीपी मार्जिन मनी",
+    "पीएमईजीपी ऑनलाइन आवेदन",
+    "पीएमईजीपी दस्तावेज़"
   ],
-  "metaDescription_en": "PMEGP Scheme: Get up to 35% government subsidy on project loans up to ₹50 Lakh for starting a new business or micro-enterprise. Online portal guidelines.",
-  "metaDescription_hi": "प्रधानमंत्री रोजगार सृजन कार्यक्रम (PMEGP): ₹50 लाख तक का प्रोजेक्ट लोन, 35% तक सरकारी सब्सिडी, आवश्यक दस्तावेज और ऑनलाइन आवेदन।"
+  "metaDescription_en": "PMEGP gives 15% to 35% margin money subsidy on project loans up to ₹50 lakh, with 5–10% own contribution. Subsidy rates, eligibility, documents and the 3-year lock-in.",
+  "metaDescription_hi": "PMEGP: ₹50 लाख तक की परियोजना पर 15% से 35% सब्सिडी, अंशदान 5-10%, पात्रता, ईडीपी, दस्तावेज़ और सब्सिडी समायोजन के तीन साल के नियम।"
 },
 
 {
