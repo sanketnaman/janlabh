@@ -560,16 +560,14 @@ export default function NspView({ scheme, initialLang }: NspViewProps) {
         <div className="mx-auto max-w-5xl space-y-6 sm:space-y-8">
           {scheme.bannerImage && (
             <div className="relative w-full overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm">
-              <div className="aspect-[16/9] sm:aspect-[21/9] w-full overflow-hidden bg-slate-100 dark:bg-slate-800">
-                <Image
-                  src={scheme.bannerImage}
-                  alt={isHi ? scheme.title_hi : scheme.title_en}
-                  width={1200}
-                  height={630}
-                  priority
-                  className="h-full w-full object-cover object-center"
-                />
-              </div>
+              <Image
+                src={scheme.bannerImage}
+                alt={isHi ? scheme.title_hi : scheme.title_en}
+                width={1200}
+                height={630}
+                priority
+                className="w-full h-auto rounded-2xl block"
+              />
             </div>
           )}
 

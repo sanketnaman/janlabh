@@ -6909,5 +6909,270 @@ export const SCHEMES: Scheme[] = [
   ],
   "metaDescription_en": "Step-by-step guide to apply for Ayushman Vay Vandana Card for seniors 70+. Check ₹5 lakh coverage rules, Aadhaar e-KYC steps, and helpline 14555. Verified Nov 2026.",
   "metaDescription_hi": "70 वर्ष से अधिक उम्र के वरिष्ठ नागरिकों हेतु आयुष्मान वय वंदना कार्ड ऑनलाइन आवेदन, ₹5 लाख अतिरिक्त कवर नियम और हेल्पलाइन 14555। सत्यापित नवंबर 2026."
-}
+},
+  {
+    id: 'guruji-student-credit-card-jharkhand',
+    slug: 'guruji-student-credit-card-jharkhand',
+    title_en: 'Guruji Student Credit Card (GSCC): ₹15 Lakh Loan Limit, Eligibility & Apply Online',
+    title_hi: 'गुरुजी स्टूडेंट क्रेडिट कार्ड (GSCC): ₹15 लाख लोन सीमा, पात्रता व ऑनलाइन आवेदन',
+    seoTitle_en: 'Guruji Student Credit Card: ₹15 Lakh Loan & Apply Online',
+    seoTitle_hi: 'गुरुजी स्टूडेंट क्रेडिट कार्ड: ₹15 लाख लोन और ऑनलाइन आवेदन',
+    shortTitle_en: 'Guruji Student Credit Card (GSCC)',
+    shortTitle_hi: 'गुरुजी स्टूडेंट क्रेडिट कार्ड',
+    lastChecked_en: 'Last checked: December 2026',
+    lastChecked_hi: 'आखिरी बार जाँचा गया: दिसंबर 2026',
+    category: 'students',
+    state: 'jharkhand',
+    stateLabel_en: 'Jharkhand State',
+    stateLabel_hi: 'झारखंड राज्य',
+    status: 'Active',
+    lastVerified: 'December 7, 2026',
+
+    benefitSummary_en: 'Collateral-free education loan up to ₹15 lakh (100% state credit guarantee) at 4% net simple interest, or 3% if interest is paid during study.',
+    benefitSummary_hi: 'राज्य सरकार की 100% क्रेडिट गारंटी के साथ ₹15 लाख तक कोलैटरल-मुक्त शिक्षा लोन; शर्तों पर 4% (या पढ़ाई के दौरान ब्याज भरने पर 3%) प्रभावी साधारण ब्याज।',
+    benefitAmount_en: '₹50,000 (calculator minimum) up to ₹15,00,000 (maximum limit)',
+    benefitAmount_hi: 'न्यूनतम ₹50,000 (कैलकुलेटर अनुसार) से अधिकतम ₹15,00,000',
+    whoCanApply_en: 'Students holding a valid Jharkhand Local Residence Certificate, or passing Class 10 (diploma) / Class 10 and 12 or diploma (degree+) from Jharkhand institutions, aged up to 40 years, admitted to an eligible institution.',
+    whoCanApply_hi: 'झारखंड का वैध स्थानीय निवास प्रमाण पत्र रखने वाले, या झारखंड से 10वीं (डिप्लोमा) अथवा 10वीं व 12वीं/डिप्लोमा (डिग्री व उच्च शिक्षा) पास छात्र, आयु 40 वर्ष तक, पात्र संस्थान में प्रवेशित।',
+    applicationMode: 'Online via gscc.jharkhand.gov.in; scrutiny and tripartite agreement via selected empanelled bank branch.',
+    applicationMode_hi: 'gscc.jharkhand.gov.in पर ऑनलाइन आवेदन; चयनित सूचीबद्ध बैंक शाखा द्वारा सत्यापन व त्रिपक्षीय समझौता।',
+    bannerImage: '/images/schemes/guruji-student-credit-card-jharkhand.webp',
+
+    whatIsThis_en: 'The Guruji Student Credit Card (GSCC) Scheme is a State Government-supported education term loan programme operated by the Department of Higher and Technical Education (DHTE), Government of Jharkhand. It connects eligible students with 10 empanelled Member Lending Institutions (banks) through a tripartite agreement signed by the student and co-applicant, the bank, and the department.',
+    whatIsThis_hi: 'गुरुजी स्टूडेंट क्रेडिट कार्ड (GSCC) झारखंड सरकार के उच्च एवं तकनीकी शिक्षा विभाग द्वारा संचालित एक राज्य-समर्थित टर्म एजुकेशन लोन योजना है। इसमें छात्र, सह-आवेदक (माता-पिता/अभिभावक), बैंक और विभाग के बीच त्रिपक्षीय समझौता (TPA) होता है।',
+
+    benefitsList_en: [
+      'Institutional Expenses (70% to 100% of sanctioned loan): Remitted directly to the educational institution’s bank account covering tuition fees, institutional hostel and mess charges, caution/refundable deposits, examination/library/laboratory fees, and books, computers, laptops or tablets in the fee structure.',
+      'One-Time First Semester / First Year Fee Reimbursement: Claimable on the portal within 6 months of payment with valid receipts under the 21 October 2026 Gazette rules.',
+      'Non-Institutional Expenses (up to 30% of sanctioned loan): Credited to the student’s registered bank account for PG/rented accommodation, outside mess/food, approved study tours/conferences, travel, medical aids for specially-abled students, and childcare expenses for women students with children aged 0 to 5 years.'
+    ],
+    benefitsList_hi: [
+      'संस्थागत खर्च (कुल लोन का 70% से 100%): कॉलेज के शुल्क ढाँचे के अनुसार सीधे संस्थान के बैंक खाते में ट्यूशन फीस, कॉलेज हॉस्टल/मेस, कॉशन मनी, परीक्षा/लाइब्रेरी/लैब शुल्क और निर्धारित किताबें या लैपटॉप।',
+      'पहले सेमेस्टर / पहले वर्ष की फीस प्रतिपूर्ति: 21 अक्टूबर 2026 के राजपत्र के तहत भुगतान की तारीख से 6 महीने के भीतर रसीद के साथ पोर्टल पर एक बार क्लेम।',
+      'गैर-संस्थागत खर्च (कुल लोन का अधिकतम 30%): छात्र के पंजीकृत बैंक खाते में बाहर रहने या PG किराया, भोजन, शैक्षणिक यात्रा, घर-कॉलेज यात्रा, दिव्यांग छात्रों के सहायक उपकरण और 0–5 वर्ष के बच्चों वाली छात्राओं के लिए चाइल्ड-केयर खर्च।'
+    ],
+
+    eligibility: {
+      eligibleIf_en: [
+        'You hold a valid Local Residence Certificate of Jharkhand issued by a competent authority, OR passed Class 10 from a recognised school in Jharkhand (for Diploma courses), OR passed both Class 10 and Class 12 (or Diploma) from a recognised school, college or university in Jharkhand (for Degree and higher courses).',
+        'You are not more than 40 years old on the date of application.',
+        'You have secured admission to an eligible course in an approved institution under the scheme.',
+        'You apply jointly with a parent or legal guardian as co-applicant (co-applicant income proof is not required).'
+      ],
+      eligibleIf_hi: [
+        'आपके पास सक्षम प्राधिकारी से जारी झारखंड का वैध स्थानीय निवास प्रमाण पत्र हो, या डिप्लोमा के लिए झारखंड से 10वीं, या डिग्री व उच्च कोर्स के लिए झारखंड से 10वीं और 12वीं/डिप्लोमा पास किया हो।',
+        'आवेदन की तारीख को उम्र 40 वर्ष से अधिक न हो।',
+        'सूचीबद्ध पात्र संस्थान में मान्यता प्राप्त कोर्स में दाखिला पक्का हो चुका हो।',
+        'माता-पिता या कानूनी अभिभावक के साथ संयुक्त आवेदन हो (सह-आवेदक की आय प्रमाण आवश्यक नहीं)।'
+      ],
+      notEligibleIf_en: [
+        'You have already received a loan under the Guruji Student Credit Card Scheme.',
+        'You are over 40 years of age on the application date.',
+        'You already hold an active education loan from a bank for the same course without a No Objection Certificate (NOC) proving foreclosure.',
+        'Your admission is in an institution outside the scheme’s eligibility categories.'
+      ],
+      notEligibleIf_hi: [
+        'आप पहले ही गुरुजी स्टूडेंट क्रेडिट कार्ड योजना का लाभ ले चुके हैं।',
+        'आवेदन के समय आपकी आयु 40 वर्ष से अधिक है।',
+        'आपने उसी कोर्स के लिए किसी बैंक से पहले से शिक्षा लोन ले रखा है और उसे बंद करने का अनापत्ति प्रमाण पत्र (NOC) नहीं है।',
+        'आपका कॉलेज योजना की पात्र श्रेणियों में नहीं आता।'
+      ]
+    },
+
+    requiredDocuments_en: [
+      'Photos and Signatures (JPEG/JPG): Colour photographs (20–50 KB) and signatures (10–50 KB) of both the student and the co-applicant. Black-and-white photos are not accepted.',
+      'Identity and Address (PDF, 50–400 KB): Aadhaar card of student and co-applicant (mobile linked to Aadhaar for OTP), co-applicant address proof, and student PAN card (if applicable).',
+      'Academic and Admission Records (PDF, 50–400 KB): Class 10 marksheet and certificate, Class 12 marksheet and certificate (or Diploma), proof of admission or admission receipt, and official fee structure or prospectus from the institution showing tuition, hostel, exam and other fees.',
+      'Banking and Prior Loan Documents: Front page of bank passbook or cancelled cheque for both student and co-applicant, plus a foreclosure NOC if you had a prior education loan.',
+      'Domicile and Caste Certificates: Official portal FAQs confirm you do not need to furnish domicile or caste certificates while filling the form. [Source 4] Keep your Local Residence Certificate ready if qualifying strictly through residence rather than Jharkhand schooling. [Source 2] Hard-copy submission by post is not required. [Source 4]'
+    ],
+    requiredDocuments_hi: [
+      'रंगीन फोटो और हस्ताक्षर (JPEG/JPG): छात्र और सह-आवेदक दोनों की रंगीन फोटो (20–50 KB) और हस्ताक्षर (10–50 KB)। ब्लैक-एंड-व्हाइट फोटो मान्य नहीं हैं।',
+      'पहचान और पता (PDF, 50–400 KB): छात्र और सह-आवेदक का Aadhaar कार्ड (OTP के लिए चालू मोबाइल नंबर लिंक हो), सह-आवेदक का पता प्रमाण और छात्र का PAN कार्ड (यदि उपलब्ध हो)।',
+      'शैक्षणिक व प्रवेश कागज़ (PDF, 50–400 KB): 10वीं व 12वीं की अंकतालिका व प्रमाण पत्र, प्रवेश रसीद/ऑफर लेटर और संस्थान का आधिकारिक शुल्क विवरण।',
+      'बैंक विवरण व NOC: छात्र और सह-आवेदक की बैंक पासबुक का पहला पन्ना या कैंसल्ड चेक, तथा पुराना लोन बंद करने पर NOC।',
+      'निवास/जाति प्रमाण: पोर्टल FAQ के अनुसार फॉर्म भरते समय जाति या निवास प्रमाण अपलोड करना अनिवार्य नहीं है। यदि आप झारखंड निवास के आधार पर पात्रता ले रहे हैं तो स्थानीय निवास प्रमाण पत्र साथ रखें। [Source 2] [Source 4] डाक से हार्ड कॉपी भेजने की ज़रूरत नहीं है। [Source 4]'
+    ],
+
+    howToApply_en: [
+      'Step 1. Check eligibility and institution status. Confirm your age, Jharkhand schooling or residence qualification, and verify that your college and your preferred bank branch appear on gscc.jharkhand.gov.in. [Source 2] [Source 6]',
+      'Step 2. Register on the student portal. Open the registration page at gscc.jharkhand.gov.in and verify your mobile number and email ID via OTP. Confirmation is sent by SMS and email. [Source 1] [Source 4]',
+      'Step 3. Select your lending bank and branch. Log in and choose one of the 10 empanelled banks (SBI, Bank of India, HDFC Bank, ICICI Bank, Axis Bank, Canara Bank, Indian Bank, Punjab National Bank, Jharkhand Gramin Bank or Dhanbad Central Cooperative Bank) within the district of your permanent residence. [Source 4] [Source 6]',
+      'Step 4. Fill in academic and loan breakup details. Enter Class 10 and 12 details, course duration, institution fee schedule, and split your requested amount (₹50,000–₹15,00,000) into institutional (70%–100%) and non-institutional (up to 30%) portions. [Source 2] [Source 4]',
+      'Step 5. Upload scanned documents. Upload colour photos, signatures, Aadhaar, marksheets, admission letter, fee structure and passbooks in the exact file-size limits. [Source 4]',
+      'Step 6. Review and submit. Verify every entry before final submission, because the portal does not allow editing after submission. [Source 4] Save or print your digital registration card and application reference number. [Source 4]'
+    ],
+    howToApply_hi: [
+      'चरण 1. पात्रता व कॉलेज जाँचें। gscc.jharkhand.gov.in पर अपने कॉलेज और अपने स्थायी निवास जिले की सूचीबद्ध बैंक शाखा की पुष्टि करें। [Source 2] [Source 6]',
+      'चरण 2. पोर्टल पर पंजीकरण करें। पंजीकरण पृष्ठ पर मोबाइल नंबर और ईमेल ID के OTP सत्यापन से खाता बनाएं। पुष्टि SMS और ईमेल से आती है। [Source 1] [Source 4]',
+      'चरण 3. बैंक शाखा चुनें। लॉग इन करके अपने स्थायी निवास जिले की 10 सूचीबद्ध बैंकों (SBI, Bank of India, HDFC Bank, ICICI Bank, Axis Bank, Canara Bank, Indian Bank, Punjab National Bank, झारखंड ग्रामीण बैंक या धनबाद सेंट्रल कोऑपरेटिव बैंक) में से पसंदीदा शाखा चुनें। [Source 4] [Source 6]',
+      'चरण 4. कोर्स व राशि का विवरण भरें। 10वीं/12वीं के अंक, कोर्स अवधि, फीस विवरण और संस्थागत व गैर-संस्थागत खर्च का विभाजन भरें। [Source 2] [Source 4]',
+      'चरण 5. दस्तावेज़ अपलोड करें। सभी फोटो, हस्ताक्षर, Aadhaar, अंकतालिका, प्रवेश रसीद व पासबुक तय साइज़ में अपलोड करें। [Source 4]',
+      'चरण 6. सत्यापित कर जमा करें। अंतिम जमा करने से पहले सभी विवरण जाँच लें, क्योंकि जमा होने के बाद संशोधन नहीं हो सकता। [Source 4] डिजिटल कार्ड और रेफरेंस नंबर सुरक्षित रखें। [Source 4]'
+    ],
+
+    statusCheckGuide_en: 'Visit the Track Application Status page on gscc.jharkhand.gov.in and enter your application reference number, registered mobile number or registered email ID. Verify using the 6-digit OTP sent to your registered email ID and captcha to see which of the four tracked stages (Submitted, Bank scrutiny, TPA or Disbursement) your file is currently at.',
+    statusCheckGuide_hi: 'gscc.jharkhand.gov.in के Track Application Status पृष्ठ पर जाएं और आवेदन रेफरेंस नंबर, पंजीकृत मोबाइल नंबर या ईमेल ID दर्ज करें। ईमेल पर आए 6-अंकीय OTP और कैप्चा से सत्यापन करने पर चार चरण (Submitted, Bank scrutiny, TPA, Disbursement) में आपकी फाइल की स्थिति दिख जाती है।',
+    officialStatusUrl: 'https://gscc.jharkhand.gov.in/Home/TrackStatus',
+
+    commonProblems_en: [
+      {
+        problem: 'College meets criteria but is missing from the portal list',
+        solution: 'Email the institution’s latest Accreditation Certificate or Ranking Proof to highereducationjharkhand@gmail.com with CC to nepdhte.jharkhand@gmail.com using subject line: Inclusion of University / College under the Guruji Student Credit Card Scheme.'
+      },
+      {
+        problem: 'Bank branch delays or refuses the application',
+        solution: 'Contact the bank’s District Nodal Officer listed on gscc.jharkhand.gov.in/Home/ContactUs, raise a tracked grievance inside student login, or call toll-free 1800-569-3311.'
+      }
+    ],
+    commonProblems_hi: [
+      {
+        problem: 'कॉलेज पात्रता पूरी करता है पर पोर्टल सूची में नहीं है',
+        solution: 'नवीनतम मान्यता या रैंकिंग प्रमाण पत्र highereducationjharkhand@gmail.com पर और CC में nepdhte.jharkhand@gmail.com को "Inclusion of University / College under the Guruji Student Credit Card Scheme" विषय के साथ ईमेल करें।'
+      },
+      {
+        problem: 'बैंक शाखा आवेदन में देरी या इनकार करे',
+        solution: 'gscc.jharkhand.gov.in/Home/ContactUs पर दिए बैंक के District Nodal Officer से संपर्क करें, छात्र लॉगिन में Grievance दर्ज करें, या टोल-फ्री 1800-569-3311 पर कॉल करें।'
+      }
+    ],
+
+    faqs_en: [
+      {
+        q: 'What is the maximum and minimum loan under the Guruji Student Credit Card Scheme?',
+        a: 'The maximum loan limit is ₹15 lakh (₹15,00,000). [Source 2] [Source 5] While scheme notifications state only the ₹15 lakh ceiling, the official portal calculator enforces a minimum loan amount of ₹50,000. [Source 3]'
+      },
+      {
+        q: 'Is collateral or parent income proof required?',
+        a: 'No. Loans up to ₹15 lakh are collateral-free because the Government of Jharkhand provides a 100% credit guarantee to empanelled banks, and the official calculator confirms co-applicant income proof is not required. [Source 2] [Source 3]'
+      },
+      {
+        q: 'Do I need to pay 5% margin money for a loan above ₹4 lakh?',
+        a: 'Under the 21 October 2026 Gazette Amendment effective FY 2026-27, no margin money is charged up to ₹15,00,000. [Source 5] However, the portal\'s FAQ page still displays the older 5% rule above ₹4 lakh, so confirm the updated rule with your branch. [Source 4]'
+      },
+      {
+        q: 'Is the GSCC loan interest-free or fixed at 4%?',
+        a: 'No, it is not interest-free. Banks charge floating simple interest linked to SBI EBLR (EBLR + 1.5% for male students; EBLR + 1.0% in text or + 1.1% in calculator for female students), and the State Government subsidises the difference so the student\'s net rate is 4% p.a. simple interest, or 3% p.a. if full interest is paid monthly during study. [Source 2] [Source 3] [Source 4]'
+      },
+      {
+        q: 'When do loan EMIs begin, and what is the maximum tenure?',
+        a: 'Repayment starts 1 year after course completion or 6 months after getting employment, whichever is earlier, for a maximum tenure of 15 years including the moratorium period. [Source 3] [Source 4]'
+      },
+      {
+        q: 'Can students who passed Class 10 and 12 from another state apply?',
+        a: 'Eligibility requires either a valid Jharkhand Local Residence Certificate OR having passed Class 10 (for Diploma) or Class 10 and 12 or Diploma (for Degree and above) from recognised schools or colleges in Jharkhand. [Source 2]'
+      },
+      {
+        q: 'Can I get reimbursement if I already paid my first-semester college fees?',
+        a: 'Yes. Under the 21 October 2026 Gazette Amendment, one-time reimbursement of 1st-semester or 1st-year institutional fees paid by the student is permitted into the student\'s bank account if claimed on the portal within 6 months with valid payment proof. [Source 5]'
+      },
+      {
+        q: 'Are Central Universities and colleges outside Jharkhand covered?',
+        a: 'Yes, provided the institution inside India meets the scheme rules (NIRF Top 200 overall or Top 100 domain, NAAC \'A\' or above, Institutes of National Importance, IHM, NIFT, NID or GoI-notified Central Universities added in October 2026) and appears on the portal list. [Source 2] [Source 5]'
+      },
+      {
+        q: 'What if my college meets the criteria but is not on the portal list?',
+        a: 'Email the latest accreditation certificate or ranking proof to highereducationjharkhand@gmail.com with CC to nepdhte.jharkhand@gmail.com using the subject line "Inclusion of University / College under the Guruji Student Credit Card Scheme". [Source 6]'
+      },
+      {
+        q: 'Is there any income limit or age limit to apply?',
+        a: 'There is no family income ceiling. [Source 4] The applicant must not be older than 40 years on the date of application. [Source 2]'
+      }
+    ],
+    faqs_hi: [
+      {
+        q: 'गुरुजी स्टूडेंट क्रेडिट कार्ड में न्यूनतम और अधिकतम कितना लोन मिलता है?',
+        a: 'अधिकतम लोन सीमा ₹15 लाख (₹15,00,000) है। [Source 2] [Source 5] आधिकारिक पोर्टल कैलकुलेटर में न्यूनतम राशि ₹50,000 तय है। [Source 3]'
+      },
+      {
+        q: 'क्या इसमें संपत्ति गिरवी (कोलैटरल) या अभिभावक की आय प्रमाण चाहिए?',
+        a: 'नहीं। ₹15 लाख तक कोई कोलैटरल नहीं लगता क्योंकि राज्य सरकार बैंक को 100% क्रेडिट गारंटी देती है, और कैलकुलेटर नोट के अनुसार सह-आवेदक की आय प्रमाण भी नहीं माँगी जाती। [Source 2] [Source 3]'
+      },
+      {
+        q: 'क्या ₹4 लाख से अधिक लोन पर 5% मार्जिन मनी देनी होगी?',
+        a: '21 अक्टूबर 2026 के राजपत्र संशोधन के अनुसार वित्त वर्ष 2026-27 से ₹15,00,000 तक कोई मार्जिन मनी नहीं ली जाएगी। [Source 5] हालांकि पोर्टल FAQ में अभी भी 5% वाला पुराना नियम लिखा है, इसलिए अपनी बैंक शाखा से पुष्टि कर लें। [Source 4]'
+      },
+      {
+        q: 'क्या यह ब्याज-मुक्त लोन है या ब्याज दर तय है?',
+        a: 'यह ब्याज-मुक्त नहीं है। बैंक की दर SBI EBLR से जुड़ी परिवर्तनशील साधारण ब्याज दर है, जिस पर राज्य सरकार सब्सिडी देती है ताकि छात्र पर प्रभावी दर 4% (या पढ़ाई के दौरान मासिक ब्याज भरने पर 3%) रहे। [Source 2] [Source 3] [Source 4]'
+      },
+      {
+        q: 'लोन की EMI कब शुरू होती है और अधिकतम समय कितना मिलता है?',
+        a: 'कोर्स पूरा होने के 1 साल बाद या नौकरी लगने के 6 महीने बाद, जो पहले हो, तब EMI शुरू होती है और मोरेटोरियम सहित अधिकतम 15 वर्ष तक की अवधि मिलती है। [Source 3] [Source 4]'
+      },
+      {
+        q: 'क्या झारखंड से बाहर पढ़ाई करने वाले छात्र भी पात्र हैं?',
+        a: 'यदि आपके पास झारखंड का वैध स्थानीय निवास प्रमाण पत्र है या आपने पात्रता अनुसार झारखंड से 10वीं/12वीं की है, और दाखिला देश के किसी सूचीबद्ध पात्र संस्थान में हुआ है, तो आप आवेदन कर सकते हैं। [Source 2]'
+      },
+      {
+        q: 'अगर मैंने पहले सेमेस्टर की फीस खुद भर दी है तो क्या पैसा वापस मिल सकता है?',
+        a: 'हाँ। 21 अक्टूबर 2026 के राजपत्र संशोधन के अनुसार पहले सेमेस्टर या पहले वर्ष की जमा की गई संस्थागत फीस की एक बार प्रतिपूर्ति 6 महीने के भीतर रसीद के साथ क्लेम करने पर छात्र के बैंक खाते में मिल सकती है। [Source 5]'
+      },
+      {
+        q: 'क्या केंद्रीय विश्वविद्यालय इस योजना में शामिल हैं?',
+        a: 'हाँ, 21 अक्टूबर 2026 के राजपत्र संशोधन के ज़रिए भारत सरकार द्वारा अधिसूचित सभी केंद्रीय विश्वविद्यालयों को पात्र संस्थानों में जोड़ दिया गया है। [Source 5]'
+      },
+      {
+        q: 'यदि मेरा कॉलेज सूची में नहीं है तो उसे कैसे जुड़वाएं?',
+        a: 'नवीनतम मान्यता या रैंकिंग प्रमाण पत्र highereducationjharkhand@gmail.com पर और CC में nepdhte.jharkhand@gmail.com को "Inclusion of University / College under the Guruji Student Credit Card Scheme" विषय के साथ ईमेल करें। [Source 6]'
+      },
+      {
+        q: 'क्या इस योजना में कोई आय सीमा या आयु सीमा है?',
+        a: 'इसमें कोई पारिवारिक आय सीमा नहीं है। [Source 4] आवेदन के समय छात्र की आयु 40 वर्ष से अधिक नहीं होनी चाहिए। [Source 2]'
+      }
+    ],
+
+    officialSources: [
+      {
+        name: 'Guruji Student Credit Card Scheme Official Portal',
+        authority: 'Department of Higher and Technical Education, Government of Jharkhand',
+        url: 'https://gscc.jharkhand.gov.in',
+        verificationDate: 'December 7, 2026'
+      },
+      {
+        name: 'About the GSCC Scheme (Eligibility, Loan & Interest, Workflow)',
+        authority: 'DHTE, Government of Jharkhand',
+        url: 'https://gscc.jharkhand.gov.in/Home/AboutUs',
+        verificationDate: 'December 7, 2026'
+      },
+      {
+        name: 'GSCC Official Loan & Interest Subsidy Calculator',
+        authority: 'DHTE, Government of Jharkhand',
+        url: 'https://gscc.jharkhand.gov.in/Home/Calculator',
+        verificationDate: 'December 7, 2026'
+      },
+      {
+        name: 'GSCC Frequently Asked Questions',
+        authority: 'DHTE, Government of Jharkhand',
+        url: 'https://gscc.jharkhand.gov.in/Home/FAQViewAll',
+        verificationDate: 'December 7, 2026'
+      },
+      {
+        name: 'Jharkhand Extraordinary Gazette No. 519 (21 October 2026)',
+        authority: 'DHTE, Government of Jharkhand',
+        url: 'https://gscc.jharkhand.gov.in/sample%20files/Amendment_to_Gazette_Notification_21_October_2026.pdf',
+        verificationDate: 'December 7, 2026'
+      },
+      {
+        name: 'GSCC Institution List, Bank List, Track Status & Contact',
+        authority: 'DHTE, Government of Jharkhand',
+        url: 'https://gscc.jharkhand.gov.in/Home/InstituteList',
+        verificationDate: 'December 7, 2026'
+      }
+    ],
+    keywords: [
+      'guruji student credit card',
+      'guru ji student credit card',
+      'guruji student credit card apply online',
+      'guruji credit card jharkhand',
+      'guruji student credit card scheme',
+      'jharkhand guruji credit card',
+      'gscc jharkhand',
+      'jharkhand student credit card',
+      'student credit card jharkhand',
+      'education loan in jharkhand',
+      'गुरुजी स्टूडेंट क्रेडिट कार्ड'
+    ],
+    metaDescription_en: 'Collateral-free loan up to ₹15 lakh for Jharkhand students with 4% or 3% net simple interest via state support. Check eligibility, documents, and apply online.',
+    metaDescription_hi: 'झारखंड के छात्रों के लिए ₹15 लाख तक का कोलैटरल-मुक्त शिक्षा लोन, शर्तों के साथ 4% या 3% प्रभावी साधारण ब्याज। पात्रता, दस्तावेज़ और ऑनलाइन आवेदन जानें।'
+  }
 ];

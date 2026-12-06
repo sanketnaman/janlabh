@@ -47,7 +47,7 @@ export default function SchemeCard({
             <img
               src={scheme.bannerImage}
               alt={isHi ? scheme.title_hi : scheme.title_en}
-              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
               loading="lazy"
             />
           </div>

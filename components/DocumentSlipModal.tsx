@@ -23,6 +23,10 @@ interface DocumentSlipModalProps {
   scheme: Scheme;
   isHi: boolean;
   checkedDocs?: Record<number, boolean>;
+  lastCheckedLabel?: string;
+  nonGovFooterText?: string;
+  forceEmptyPrintBoxes?: boolean;
+  cleanPrepMode?: boolean;
 }
 
 export default function DocumentSlipModal({
@@ -31,6 +35,10 @@ export default function DocumentSlipModal({
   scheme,
   isHi,
   checkedDocs = {},
+  lastCheckedLabel,
+  nonGovFooterText,
+  forceEmptyPrintBoxes = false,
+  cleanPrepMode = false,
 }: DocumentSlipModalProps) {
   const [copied, setCopied] = useState(false);
   const [printing, setPrinting] = useState(false);
@@ -47,6 +55,11 @@ export default function DocumentSlipModal({
 
   // Primary Official Portal URL
   const officialUrl = scheme.officialSources?.[0]?.url || scheme.officialStatusUrl || 'https://janlabh.in';
+  const docsToRender = cleanPrepMode
+    ? isHi
+      ? scheme.requiredDocuments_hi || []
+      : scheme.requiredDocuments_en || []
+    : [];
 
   // Number of required documents
   const docCount = Math.max(
@@ -117,10 +130,10 @@ export default function DocumentSlipModal({
     doc.open();
     doc.write(`
       <!DOCTYPE html>
-      <html lang="hi">
+      <html lang="${isHi ? 'hi' : 'en'}">
         <head>
           <meta charset="utf-8" />
-          <title>जनलाभ दस्तावेज़ पर्ची - ${scheme.shortTitle_hi || scheme.shortTitle_en}</title>
+          <title>${isHi ? `जनलाभ दस्तावेज़ चेकलिस्ट - ${scheme.shortTitle_hi || scheme.shortTitle_en}` : `JanLabh Document Checklist - ${scheme.shortTitle_en}`}</title>
           <style>
             @page {
               size: A4 portrait;
@@ -345,10 +358,14 @@ export default function DocumentSlipModal({
         </head>
         <body>
           <div class="slip-wrapper">
-            <div class="watermark-overlay">
+            ${
+              cleanPrepMode
+                ? ''
+                : `<div class="watermark-overlay">
               <div>जनलाभ • JANLABH.IN</div>
               <div class="watermark-sub">GOVERNMENT SCHEMES & CITIZEN BENEFITS</div>
-            </div>
+            </div>`
+            }
             <div class="content-layer">
               ${slipContent}
             </div>
@@ -447,42 +464,64 @@ export default function DocumentSlipModal({
                 </div>
                 <div className="header-meta text-right text-xs text-slate-600">
                   <div className="url text-sm font-extrabold text-[#06295A]">https://janlabh.in</div>
-                  <div className="text-[11px] text-slate-500 mt-0.5">पर्ची जारी तिथि: {todayDate}</div>
+                  <div className="text-[11px] text-slate-500 mt-0.5">
+                    {lastCheckedLabel || (isHi ? `पर्ची जारी तिथि: ${todayDate}` : `Slip Date: ${todayDate}`)}
+                  </div>
                 </div>
               </div>
 
               {/* Scheme Title & State Header */}
               <div className="title-box bg-slate-50 border border-slate-200 border-l-4 border-l-[#FF6A00] rounded-lg p-3 mb-4">
                 <div className="text-xs font-bold uppercase tracking-wider text-amber-900 mb-0.5">
-                  आवश्यक दस्तावेज़ चेकलिस्ट पर्ची (Required Documents Checklist)
+                  {cleanPrepMode
+                    ? isHi
+                      ? 'आवश्यक दस्तावेज़ चेकलिस्ट'
+                      : 'Required Documents Checklist'
+                    : 'आवश्यक दस्तावेज़ चेकलिस्ट पर्ची (Required Documents Checklist)'}
                 </div>
                 <h4 className="scheme-title-hi text-base sm:text-lg font-extrabold text-slate-950 leading-snug">
-                  {scheme.title_hi || scheme.title_en}
+                  {isHi ? scheme.title_hi || scheme.title_en : scheme.title_en || scheme.title_hi}
                 </h4>
-                <div className="scheme-title-en text-xs font-semibold text-slate-600 mt-0.5">
-                  {scheme.title_en}
-                </div>
+                {!cleanPrepMode && (
+                  <div className="scheme-title-en text-xs font-semibold text-slate-600 mt-0.5">
+                    {scheme.title_en}
+                  </div>
+                )}
                 <div className="scheme-meta-pills flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-700 font-semibold mt-2 pt-2 border-t border-slate-200/80">
-                  <span>🏛️ <strong>राज्य:</strong> {scheme.stateLabel_hi} ({scheme.stateLabel_en})</span>
-                  <span>💰 <strong>मुख्य लाभ:</strong> {scheme.benefitAmount_hi || scheme.benefitAmount_en}</span>
-                  {scheme.applicationMode_hi && (
-                    <span>📝 <strong>आवेदन मोड:</strong> {scheme.applicationMode_hi}</span>
-                  )}
+                  <span>
+                    🏛️ <strong>{isHi ? 'राज्य:' : 'State:'}</strong>{' '}
+                    {isHi ? `${scheme.stateLabel_hi} (${scheme.stateLabel_en})` : scheme.stateLabel_en}
+                  </span>
+                  <span>
+                    💰 <strong>{isHi ? 'लाभ:' : 'Benefit:'}</strong>{' '}
+                    {isHi ? scheme.benefitAmount_hi || scheme.benefitAmount_en : scheme.benefitAmount_en}
+                  </span>
+                  <span>
+                    🌐 <strong>{isHi ? 'आधिकारिक पोर्टल:' : 'Official portal:'}</strong> {officialUrl.replace(/^https?:\/\//, '')}
+                  </span>
                 </div>
               </div>
 
               {/* Documents Checklist List */}
               <div className="mb-4">
                 <div className="docs-section-heading text-xs font-bold uppercase tracking-wider text-[#06295A] pb-1 mb-2 border-b border-slate-200 flex justify-between">
-                  <span>अनिवार्य दस्तावेज़ों की सूची (Checklist of Documents)</span>
-                  <span className="text-[10px] text-slate-500 font-normal">कुल दस्तावेज़: {docCount}</span>
+                  <span>
+                    {cleanPrepMode
+                      ? isHi
+                        ? 'आवश्यक दस्तावेज़'
+                        : 'Documents required'
+                      : 'अनिवार्य दस्तावेज़ों की सूची (Checklist of Documents)'}
+                  </span>
+                  <span className="text-[10px] text-slate-500 font-normal">
+                    {isHi ? `कुल दस्तावेज़: ${docCount}` : `Total items: ${docCount}`}
+                  </span>
                 </div>
 
                 <div className="docs-list space-y-1.5">
-                  {Array.from({ length: docCount }).map((_, idx) => {
+                  {(cleanPrepMode ? docsToRender : Array.from({ length: docCount })).map((item, idx) => {
                     const docHi = scheme.requiredDocuments_hi?.[idx];
                     const docEn = scheme.requiredDocuments_en?.[idx];
-                    const isChecked = !!checkedDocs[idx];
+                    const isChecked = !forceEmptyPrintBoxes && !!checkedDocs[idx];
 
                     return (
                       <div
@@ -496,13 +535,21 @@ export default function DocumentSlipModal({
                           {(idx + 1).toString().padStart(2, '0')}.
                         </div>
                         <div className="flex-1">
-                          <p className="doc-text-hi text-xs font-bold text-slate-900 leading-snug">
-                            {docHi || docEn}
-                          </p>
-                          {docEn && docEn !== docHi && (
-                            <p className="doc-text-en text-[11px] text-slate-600 font-medium mt-0.5 leading-tight">
-                              {docEn}
+                          {cleanPrepMode ? (
+                            <p className="doc-text-hi text-xs font-semibold text-slate-900 leading-snug">
+                              {String(item)}
                             </p>
+                          ) : (
+                            <>
+                              <p className="doc-text-hi text-xs font-bold text-slate-900 leading-snug">
+                                {docHi || docEn}
+                              </p>
+                              {docEn && docEn !== docHi && (
+                                <p className="doc-text-en text-[11px] text-slate-600 font-medium mt-0.5 leading-tight">
+                                  {docEn}
+                                </p>
+                              )}
+                            </>
                           )}
                         </div>
                       </div>
@@ -513,36 +560,49 @@ export default function DocumentSlipModal({
 
               {/* CSC & Citizen Notice Box */}
               <div className="notice-box bg-amber-50/90 border border-amber-200 rounded-lg p-3 mb-4 text-xs text-amber-950">
-                <div className="notice-title font-bold text-[11px] text-amber-900 mb-1 flex items-center gap-1.5 uppercase">
-                  <span>📌 महत्वपूर्ण निर्देश (CSC ऑपरेटर / साइबर कैफे / नागरिक हेतु):</span>
-                </div>
-                <ul className="notice-list list-disc list-inside space-y-0.5 text-[11px] text-amber-900 leading-relaxed">
-                  <li>सत्यापन हेतु सभी आवश्यक प्रमाण पत्रों की <strong>मूल प्रति (Original Copy)</strong> साथ ले जाएं।</li>
-                  <li>बैंक खाता <strong>Aadhaar-NPCI से लिंक (DBT Seeded)</strong> होना अनिवार्य है।</li>
-                  <li>कम से कम <strong>2 नवीनतम पासपोर्ट साइज रंगीन फोटो</strong> और आधार से लिंक सक्रिय मोबाइल साथ रखें।</li>
-                  <li>आधिकारिक पोर्टल: <strong>{officialUrl}</strong> | कभी भी अपना पासवर्ड या ओटीपी किसी से शेयर न करें।</li>
-                </ul>
+                {cleanPrepMode ? (
+                  <p className="text-[11px] text-amber-900 leading-relaxed font-medium">
+                    {isHi
+                      ? `आधिकारिक पोर्टल: ${officialUrl} | आवेदन पूरी तरह ऑनलाइन है; कभी भी पासवर्ड या OTP साझा न करें और किसी बिचौलिये को पैसे न दें।`
+                      : `Official portal: ${officialUrl} | Application is completely online; never share your password or OTP, and do not pay any middleman.`}
+                  </p>
+                ) : (
+                  <>
+                    <div className="notice-title font-bold text-[11px] text-amber-900 mb-1 flex items-center gap-1.5 uppercase">
+                      <span>📌 महत्वपूर्ण निर्देश (CSC ऑपरेटर / साइबर कैफे / नागरिक हेतु):</span>
+                    </div>
+                    <ul className="notice-list list-disc list-inside space-y-0.5 text-[11px] text-amber-900 leading-relaxed">
+                      <li>सत्यापन हेतु सभी आवश्यक प्रमाण पत्रों की <strong>मूल प्रति (Original Copy)</strong> साथ ले जाएं।</li>
+                      <li>बैंक खाता <strong>Aadhaar-NPCI से लिंक (DBT Seeded)</strong> होना अनिवार्य है।</li>
+                      <li>कम से कम <strong>2 नवीनतम पासपोर्ट साइज रंगीन फोटो</strong> और आधार से लिंक सक्रिय मोबाइल साथ रखें।</li>
+                      <li>आधिकारिक पोर्टल: <strong>{officialUrl}</strong> | कभी भी अपना पासवर्ड या ओटीपी किसी से शेयर न करें।</li>
+                    </ul>
+                  </>
+                )}
               </div>
 
               {/* Footer with Social Links matching user sketch */}
               <div className="footer-bar border-t border-slate-300 pt-3 mt-3 text-xs text-slate-700">
-                <div className="footer-socials flex flex-wrap items-center justify-between gap-2 text-[11px] font-semibold text-slate-800 mb-1.5">
-                  <div className="footer-social-pill flex items-center gap-1">
-                    <span className="text-[#06295A]">📢 Telegram:</span>
-                    <span className="font-bold">t.me/janlabhindia</span>
+                {!cleanPrepMode && (
+                  <div className="footer-socials flex flex-wrap items-center justify-between gap-2 text-[11px] font-semibold text-slate-800 mb-1.5">
+                    <div className="footer-social-pill flex items-center gap-1">
+                      <span className="text-[#06295A]">📢 Telegram:</span>
+                      <span className="font-bold">t.me/janlabhindia</span>
+                    </div>
+                    <div className="footer-social-pill flex items-center gap-1">
+                      <span className="text-emerald-700">💬 WhatsApp:</span>
+                      <span className="font-bold">janlabh.in/whatsapp</span>
+                    </div>
+                    <div className="footer-social-pill flex items-center gap-1">
+                      <span className="text-blue-700">🌐 Facebook:</span>
+                      <span className="font-bold">facebook.com/janlabh</span>
+                    </div>
                   </div>
-                  <div className="footer-social-pill flex items-center gap-1">
-                    <span className="text-emerald-700">💬 WhatsApp:</span>
-                    <span className="font-bold">janlabh.in/whatsapp</span>
-                  </div>
-                  <div className="footer-social-pill flex items-center gap-1">
-                    <span className="text-blue-700">🌐 Facebook:</span>
-                    <span className="font-bold">facebook.com/janlabh</span>
-                  </div>
-                </div>
+                )}
 
                 <div className="footer-disclaimer text-[10px] text-slate-500 text-center border-t border-slate-200 pt-2 mt-1">
-                  जनलाभ - भारत का जन-कल्याण एवं सरकारी योजना सूचना मंच | प्रमाणित ई-सेवा सहायता पर्ची | https://janlabh.in
+                  {nonGovFooterText ||
+                    'जनलाभ - भारत का जन-कल्याण एवं सरकारी योजना सूचना मंच | प्रमाणित ई-सेवा सहायता पर्ची | https://janlabh.in'}
                 </div>
               </div>
             </div>
@@ -551,7 +611,13 @@ export default function DocumentSlipModal({
 
         {/* Modal Bottom Helper Bar */}
         <div className="px-4 sm:px-6 py-2.5 bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
-          <span>💡 CSC / प्रज्ञा केंद्र वाले इस पर्ची को A4 पेपर पर सीधे प्रिंट कर सकते हैं।</span>
+          <span>
+            {cleanPrepMode
+              ? isHi
+                ? '💡 यह चेकलिस्ट आप सीधे प्रिंट कर सकते हैं या PDF के रूप में सेव कर सकते हैं।'
+                : '💡 You can print this checklist directly or save it as a PDF for application prep.'
+              : '💡 CSC / प्रज्ञा केंद्र वाले इस पर्ची को A4 पेपर पर सीधे प्रिंट कर सकते हैं।'}
+          </span>
           <button
             onClick={onClose}
             className="text-xs font-semibold text-amber-700 dark:text-amber-400 hover:underline"

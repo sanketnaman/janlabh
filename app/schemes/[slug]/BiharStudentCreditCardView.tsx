@@ -241,7 +241,10 @@ export default function BiharStudentCreditCardView({
   };
 
   const relatedSchemes = SCHEMES.filter(
-    (s) => s.id !== scheme.id && (s.category === scheme.category || s.state === scheme.state)
+    (s) =>
+      s.id !== scheme.id &&
+      s.slug !== 'guruji-student-credit-card-jharkhand' &&
+      (s.category === scheme.category || s.state === scheme.state)
   ).slice(0, 3);
 
   const tocItems = isHi

@@ -200,76 +200,21 @@ export const JHARKHAND_PAGE_COPY = {
       anchor: 'guruji-student-credit-card',
       title_en: 'Guruji Student Credit Card',
       title_hi: 'गुरुजी स्टूडेंट क्रेडिट कार्ड',
-      intro_en: 'A collateral-free education loan of up to ₹15 lakh for students from Jharkhand, with the state paying part of the interest.',
-      intro_hi: 'झारखंड के छात्रों के लिए ₹15 लाख तक का बिना गारंटी वाला शिक्षा ऋण, जिसमें ब्याज का एक हिस्सा राज्य सरकार वहन करती है।',
+      intro_en: "A collateral-free education loan of up to ₹15 lakh for Jharkhand students, backed by a 100% state credit guarantee. After the state's interest support the effective rate is 4% a year (3% if you pay interest during study). Repayment starts one year after course ends or six months after getting a job, whichever comes first.",
+      intro_hi: 'झारखंड के छात्रों के लिए ₹15 लाख तक का कोलैटरल-मुक्त शिक्षा लोन, 100% राज्य क्रेडिट गारंटी के साथ। राज्य सरकार की ब्याज सहायता के बाद प्रभावी दर 4% (पढ़ाई के दौरान ब्याज भरने पर 3%) बैठती है। चुकाना कोर्स के बाद 1 साल में या नौकरी के 6 महीने बाद, जो पहले हो, शुरू होता है।',
       paras_en: [
         {
-          label: 'What you get.',
-          text: "From ₹50,000 up to ₹15,00,000. You do not have to give collateral, and the bank does not ask for proof of a co-applicant's income, because the state gives the bank a full credit guarantee for the loan.",
-        },
-        {
-          label: 'What the interest works out to.',
-          text: "The interest is linked to the bank's EBLR. At an SBI EBLR of 8.15 per cent, the bank's rate is 9.65 per cent for male students and 9.25 per cent for female students, and the state pays about 5.65 per cent of that. What you actually pay works out to 4 per cent a year, simple interest. If you pay the interest yourself while you are studying, it works out to 3 per cent. EBLR changes from time to time, so check the current figure on the portal.",
-        },
-        {
-          label: 'When repayment starts.',
-          text: 'One year after your course ends, or six months after you get a job, whichever comes first. The repayment period runs up to 15 years.',
-        },
-        {
-          label: 'Who can apply.',
-          text: "You need a valid Jharkhand Local Residence Certificate issued by the competent authority, or Class 10 passed from a recognised school in Jharkhand if you are applying for a diploma, or Class 10 and Class 12 or a diploma from a school, college or university in Jharkhand if you are applying for a degree. You must not be more than 40 years old when you apply, you must not have taken this scheme's benefit before, and you must have admission in an eligible college or university under the scheme.",
-        },
-        {
           label: 'Where to apply.',
-          text: 'gscc.jharkhand.gov.in. Register on the student portal, upload your Class 10 and 12 marksheets, Aadhaar, admission letter, fee structure and bank passbook. The bank verifies the application, signs the agreement and releases the loan.',
-        },
-        {
-          label: 'Work out your own numbers first.',
-          text: 'The scheme portal has a loan and interest subsidy calculator under Student Corner. Put in your loan amount and course duration, and it shows your monthly EMI, the interest that builds up during the moratorium, and how much of the interest the state pays. Do this before you decide how much to borrow.',
-        },
-        {
-          label: 'Is your college on the list?',
-          text: 'The scheme covers 1,815 institutions across India, and 10 banks are empanelled. The full list is on the portal. If your college meets the criteria but is not listed, the portal asks you to email your accreditation certificate or ranking proof to highereducationjharkhand@gmail.com, with a copy to nepdhte.jharkhand@gmail.com, with the subject "Inclusion of University / College under the Guruji Student Credit Card Scheme".',
-        },
-        {
-          label: 'Help.',
-          text: 'Toll-free 1800-569-3311. For questions about your loan file, contact the nodal officer of your bank. For questions about the scheme, write to the Guruji Student Credit Card Cell, Department of Higher and Technical Education, 3rd Floor, Yojna Bhawan, Nepal House, Doranda, Ranchi 834002, or email nepdhte.jharkhand@gmail.com.',
+          text: 'gscc.jharkhand.gov.in — covers 1,813 eligible institutions across India and 10 empanelled banks (checked 7 December 2026). Toll-free helpline: 1800-569-3311.',
         },
       ],
       paras_hi: [
         {
-          label: 'क्या मिलता है।',
-          text: '₹50,000 से लेकर ₹15,00,000 तक। न कुछ गिरवी रखना पड़ता है, न बैंक सह-आवेदक की आय का प्रमाण माँगता है, क्योंकि इस ऋण पर राज्य सरकार बैंक को पूरी क्रेडिट गारंटी देती है।',
-        },
-        {
-          label: 'ब्याज कितना पड़ता है।',
-          text: 'ब्याज बैंक के EBLR से जुड़ा होता है। SBI का EBLR 8.15 प्रतिशत होने पर बैंक की दर छात्रों के लिए 9.65 प्रतिशत और छात्राओं के लिए 9.25 प्रतिशत बैठती है, जिसमें से करीब 5.65 प्रतिशत राज्य सरकार वहन करती है। आपको असल में जो देना पड़ता है वह 4 प्रतिशत सालाना साधारण ब्याज बैठता है। अगर आप पढ़ाई के दौरान ब्याज खुद भरते हैं, तो यह 3 प्रतिशत बैठता है। EBLR समय-समय पर बदलता रहता है, इसलिए मौजूदा दर पोर्टल पर देख लें।',
-        },
-        {
-          label: 'किस्त कब से शुरू होती है।',
-          text: 'कोर्स खत्म होने के एक साल बाद, या नौकरी लगने के छह महीने बाद, इन दोनों में से जो पहले हो। चुकाने की अवधि 15 साल तक होती है।',
-        },
-        {
-          label: 'कौन आवेदन कर सकता है।',
-          text: 'सक्षम प्राधिकार से जारी झारखंड का वैध स्थानीय निवास प्रमाण पत्र हो; या डिप्लोमा के लिए आवेदन कर रहे हैं तो झारखंड के किसी मान्यता प्राप्त विद्यालय से 10वीं पास हो; या डिग्री के लिए आवेदन कर रहे हैं तो झारखंड के किसी विद्यालय, कॉलेज या विश्वविद्यालय से 10वीं और 12वीं या डिप्लोमा हो। आवेदन के समय उम्र 40 वर्ष से अधिक नहीं होनी चाहिए, आपने पहले इस योजना का लाभ न लिया हो, और योजना के तहत पात्र कॉलेज या विश्वविद्यालय में आपका नामांकन हो।',
-        },
-        {
           label: 'कहाँ आवेदन करें।',
-          text: 'gscc.jharkhand.gov.in। छात्र पोर्टल पर रजिस्टर करें, फिर 10वीं और 12वीं की मार्कशीट, आधार, नामांकन पत्र, फीस स्ट्रक्चर और बैंक पासबुक अपलोड करें। बैंक आवेदन की जाँच करता है, एकरारनामा करता है और ऋण जारी करता है।',
-        },
-        {
-          label: 'पहले अपना हिसाब लगा लें।',
-          text: 'योजना के पोर्टल पर Student Corner में लोन और ब्याज सब्सिडी कैलकुलेटर दिया गया है। उसमें अपनी ऋण राशि और कोर्स की अवधि डालें, और वह आपकी मासिक EMI, मोराटोरियम अवधि में जुड़ने वाला ब्याज, और राज्य सरकार कितना ब्याज वहन करेगी, ये सब दिखा देता है। कितना ऋण लेना है, यह तय करने से पहले यह हिसाब देख लें।',
-        },
-        {
-          label: 'आपका कॉलेज सूची में है या नहीं।',
-          text: 'योजना में पूरे भारत के 1,815 संस्थान शामिल हैं और 10 बैंक सूचीबद्ध हैं। पूरी सूची पोर्टल पर है। अगर आपका कॉलेज शर्तें पूरी करता है पर सूची में नहीं है, तो पोर्टल के अनुसार उसका मान्यता प्रमाण पत्र या रैंकिंग प्रमाण highereducationjharkhand@gmail.com पर, और कॉपी nepdhte.jharkhand@gmail.com पर, "Inclusion of University / College under the Guruji Student Credit Card Scheme" विषय से भेजें।',
-        },
-        {
-          label: 'मदद के लिए।',
-          text: 'टोल-फ्री 1800-569-3311। लोन फाइल से जुड़े सवालों के लिए अपने बैंक के नोडल पदाधिकारी से संपर्क करें। योजना से जुड़े सवालों के लिए गुरुजी स्टूडेंट क्रेडिट कार्ड सेल, उच्च एवं तकनीकी शिक्षा विभाग, तीसरा तल, योजना भवन, नेपाल हाउस, डोरंडा, राँची 834002 को लिखें, या nepdhte.jharkhand@gmail.com पर ई-मेल करें।',
+          text: 'gscc.jharkhand.gov.in — देश भर के 1,813 पात्र संस्थान और 10 सूचीबद्ध बैंक शामिल हैं (7 दिसंबर 2026 की स्थिति)। टोल-फ्री हेल्पलाइन: 1800-569-3311।',
         },
       ],
+      internalHref: '/schemes/guruji-student-credit-card-jharkhand',
     },
     {
       id: 'krishi-rin-mafi',

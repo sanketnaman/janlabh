@@ -61,7 +61,10 @@ export async function generateMetadata({ params }: SchemePageProps): Promise<Met
           url: fullImgUrl,
           width: 1200,
           height: 630,
-          alt: `${scheme.shortTitle_en} - JanLabh Official Guidance Banner`,
+          alt:
+            scheme.slug === 'guruji-student-credit-card-jharkhand'
+              ? 'Students receiving Guruji Student Credit Card documents at a Jharkhand bank'
+              : `${scheme.shortTitle_en} - JanLabh Official Guidance Banner`,
         },
       ],
     },
@@ -98,13 +101,22 @@ export default async function SchemePage({ params }: SchemePageProps) {
           {
             '@type': 'ListItem',
             'position': 2,
-            'name': scheme.category.toUpperCase(),
-            'item': `https://janlabh.in/?category=${scheme.category}`,
+            'name':
+              scheme.slug === 'guruji-student-credit-card-jharkhand'
+                ? 'Students'
+                : scheme.category.toUpperCase(),
+            'item':
+              scheme.slug === 'guruji-student-credit-card-jharkhand'
+                ? 'https://janlabh.in/categories/students'
+                : `https://janlabh.in/?category=${scheme.category}`,
           },
           {
             '@type': 'ListItem',
             'position': 3,
-            'name': scheme.title_en,
+            'name':
+              scheme.slug === 'guruji-student-credit-card-jharkhand'
+                ? 'Guruji Student Credit Card (GSCC)'
+                : scheme.title_en,
             'item': `https://janlabh.in/schemes/${scheme.slug}`,
           },
         ],
@@ -120,10 +132,10 @@ export default async function SchemePage({ params }: SchemePageProps) {
           'name': scheme.officialSources[0]?.authority || 'Government of India',
         },
         'serviceType': scheme.category,
-        'areaServed': {
-          '@type': 'Country',
-          'name': 'India',
-        },
+        'areaServed':
+          scheme.slug === 'guruji-student-credit-card-jharkhand'
+            ? { '@type': 'AdministrativeArea', 'name': 'Jharkhand' }
+            : { '@type': 'Country', 'name': 'India' },
         'url': scheme.officialSources[0]?.url,
       },
       {
@@ -142,7 +154,10 @@ export default async function SchemePage({ params }: SchemePageProps) {
         'headline': scheme.title_en,
         'description': scheme.benefitSummary_en,
         'image': scheme.bannerImage ? `https://janlabh.in${scheme.bannerImage}` : 'https://janlabh.in/images/schemes/default-banner.svg',
-        'datePublished': toIstIsoDatetime('2026-01-01'),
+        'datePublished':
+          scheme.slug === 'guruji-student-credit-card-jharkhand'
+            ? toIstIsoDatetime('2026-12-07')
+            : toIstIsoDatetime('2026-01-01'),
         'dateModified': toIstIsoDatetime(scheme.lastVerified, '2026-11-01'),
         'mainEntityOfPage': `https://janlabh.in/schemes/${scheme.slug}`,
         'author': {
@@ -169,7 +184,10 @@ export default async function SchemePage({ params }: SchemePageProps) {
               'name': `How to Apply for ${scheme.shortTitle_en}`,
               'description': `Official step-by-step application procedure for ${scheme.shortTitle_en}.`,
               'step': scheme.howToApply_en.map((stepText, idx) => {
-                if (scheme.slug === 'bihar-student-credit-card-yojana') {
+                if (
+                  scheme.slug === 'bihar-student-credit-card-yojana' ||
+                  scheme.slug === 'guruji-student-credit-card-jharkhand'
+                ) {
                   const m = stepText.match(/^(Step\s+\d+\.\s+[^.]+\.)\s+([\s\S]+)$/);
                   if (m) {
                     return {

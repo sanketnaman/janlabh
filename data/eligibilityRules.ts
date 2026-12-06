@@ -1319,6 +1319,197 @@ export const SCHEME_ELIGIBILITY_CONFIGS: Record<string, SchemeEligibilityConfig>
       };
     }
   },
+  'guruji-student-credit-card-jharkhand': {
+    schemeId: 'guruji-student-credit-card-jharkhand',
+    schemeSlug: 'guruji-student-credit-card-jharkhand',
+    schemeTitle_en: 'Guruji Student Credit Card (GSCC): ₹15 Lakh Loan Limit, Eligibility & Apply Online',
+    schemeTitle_hi: 'गुरुजी स्टूडेंट क्रेडिट कार्ड (GSCC): ₹15 लाख लोन सीमा, पात्रता व ऑनलाइन आवेदन',
+    questions: [
+      {
+        id: 'age_40',
+        question_en: 'Are you 40 years old or younger on the date of application?',
+        question_hi: 'क्या आवेदन की तारीख को आपकी आयु 40 वर्ष या उससे कम है?',
+        helpText_en: 'Official rules state you must not be older than 40 years on the application date.',
+        helpText_hi: 'आधिकारिक नियमों के अनुसार आवेदन के समय आपकी उम्र 40 वर्ष से अधिक नहीं होनी चाहिए।',
+        options: [
+          { label_en: 'Yes (40 years or younger)', label_hi: 'हाँ (40 वर्ष या उससे कम)', value: 'yes' },
+          { label_en: 'No (Over 40 years)', label_hi: 'नहीं (40 वर्ष से अधिक)', value: 'no' },
+          { label_en: 'Not sure', label_hi: 'निश्चित नहीं', value: 'not-sure' }
+        ]
+      },
+      {
+        id: 'jharkhand_residence_or_schooling',
+        question_en: 'Do you hold a valid Jharkhand Local Residence Certificate, OR did you pass Class 10 (for Diploma) or Class 10 and Class 12/Diploma (for Degree and higher courses) from a recognised institution in Jharkhand?',
+        question_hi: 'क्या आपके पास झारखंड का वैध स्थानीय निवास प्रमाण पत्र है, या आपने झारखंड के मान्यता प्राप्त संस्थान से 10वीं (डिप्लोमा के लिए) अथवा 10वीं और 12वीं/डिप्लोमा (डिग्री व उच्च शिक्षा के लिए) पास की है?',
+        helpText_en: 'Meeting any one of these Jharkhand residence or education routes satisfies this requirement.',
+        helpText_hi: 'इनमें से कोई भी एक शर्त (स्थानीय निवास प्रमाण पत्र या झारखंड से निर्धारित शिक्षा) पूरी होना आवश्यक है।',
+        options: [
+          { label_en: 'Yes (I meet the Jharkhand residence or schooling condition)', label_hi: 'हाँ (निवास या झारखंड से पढ़ाई की शर्त पूरी होती है)', value: 'yes' },
+          { label_en: 'No (Neither residence certificate nor Jharkhand schooling)', label_hi: 'नहीं (न निवास प्रमाण पत्र है और न झारखंड से पढ़ाई)', value: 'no' },
+          { label_en: 'Not sure / Need to verify certificate', label_hi: 'निश्चित नहीं / प्रमाण पत्र की पुष्टि करनी है', value: 'not-sure' }
+        ]
+      },
+      {
+        id: 'eligible_institution_admission',
+        question_en: 'Have you secured admission to a Diploma, Undergraduate, Postgraduate, Integrated, PhD or Post-Doctoral course at an eligible institution listed on the GSCC portal?',
+        question_hi: 'क्या आपका प्रवेश GSCC पोर्टल पर सूचीबद्ध पात्र संस्थान में डिप्लोमा, स्नातक, स्नातकोत्तर, इंटीग्रेटेड, PhD या पोस्ट-डॉक्टरल कोर्स में पक्का हो चुका है?',
+        helpText_en: "Eligible categories include NAAC 'A'+, NIRF Top 200 Overall / Top 100 Domain, Institutes of National Importance, IHM/NIFT/NID, GoI-notified Central Universities, and listed Jharkhand institutions.",
+        helpText_hi: "NAAC 'A'+, NIRF टॉप 200 ओवरऑल या टॉप 100 विषय, INI, IHM/NIFT/NID, केंद्रीय विश्वविद्यालय और झारखंड के नामित संस्थान पात्र हैं।",
+        options: [
+          { label_en: 'Yes (Admission secured at an eligible institution)', label_hi: 'हाँ (पात्र संस्थान में दाखिला पक्का है)', value: 'yes' },
+          { label_en: 'No (Not yet admitted or institution outside eligible categories)', label_hi: 'नहीं (दाखिला नहीं हुआ या संस्थान पात्र श्रेणी में नहीं)', value: 'no' },
+          { label_en: 'Not sure / College missing from portal list', label_hi: 'निश्चित नहीं / कॉलेज पोर्टल सूची में नहीं दिख रहा', value: 'not-sure' }
+        ]
+      },
+      {
+        id: 'no_prior_gscc_benefit',
+        isExclusionCheck: true,
+        question_en: 'Have you already received a loan under the Guruji Student Credit Card Scheme before?',
+        question_hi: 'क्या आप पहले भी गुरुजी स्टूडेंट क्रेडिट कार्ड योजना के तहत लोन ले चुके हैं?',
+        options: [
+          { label_en: 'No (First-time GSCC applicant)', label_hi: 'नहीं (पहली बार आवेदन कर रहा/रही हूँ)', value: 'no' },
+          { label_en: 'Yes (Already received GSCC benefit earlier)', label_hi: 'हाँ (पहले इस योजना का लाभ मिल चुका है)', value: 'yes' },
+          { label_en: 'Not sure', label_hi: 'निश्चित नहीं', value: 'not-sure' }
+        ]
+      },
+      {
+        id: 'existing_course_loan_noc',
+        isExclusionCheck: true,
+        question_en: 'Do you already have an active education loan from any bank for this same course?',
+        question_hi: 'क्या आपने इसी कोर्स के लिए किसी बैंक से पहले से कोई सक्रिय शिक्षा लोन ले रखा है?',
+        helpText_en: 'If you had an earlier loan for this same course, official rules require a No Objection Certificate (NOC) proving foreclosure before applying under GSCC.',
+        helpText_hi: 'यदि उसी कोर्स के लिए पहले से बैंक लोन है, तो GSCC के लिए पहले उसे बंद कर अनापत्ति प्रमाण पत्र (NOC) देना आवश्यक है।',
+        options: [
+          { label_en: 'No (No active loan for this course, or I already have a foreclosure NOC)', label_hi: 'नहीं (कोई सक्रिय लोन नहीं है, या मेरे पास बंद होने की NOC है)', value: 'no' },
+          { label_en: 'Yes (I have an active bank loan for this course without a foreclosure NOC)', label_hi: 'हाँ (इसी कोर्स पर बैंक लोन चालू है और अभी NOC नहीं है)', value: 'yes' },
+          { label_en: 'Not sure / Checking loan closure status and NOC', label_hi: 'निश्चित नहीं / लोन बंद होने व NOC की स्थिति देखनी है', value: 'not-sure' }
+        ]
+      }
+    ],
+    evaluate: (answers) => {
+      const {
+        age_40,
+        jharkhand_residence_or_schooling,
+        eligible_institution_admission,
+        no_prior_gscc_benefit,
+        existing_course_loan_noc
+      } = answers;
+
+      if (no_prior_gscc_benefit === 'yes') {
+        return {
+          resultState: 'potentially_not_eligible',
+          explanation_en: 'Students who have already received a loan under the Guruji Student Credit Card Scheme cannot apply again.',
+          explanation_hi: 'जो छात्र पहले ही गुरुजी स्टूडेंट क्रेडिट कार्ड योजना का लाभ ले चुके हैं, वे दोबारा आवेदन नहीं कर सकते।',
+          whatThisMeans_en: 'Official guidelines limit GSCC benefit to first-time recipients.',
+          whatThisMeans_hi: 'आधिकारिक नियमों के तहत यह योजना केवल पहली बार लाभ लेने वाले छात्रों के लिए है।',
+          nextSteps_en: ['Review the official FAQ at gscc.jharkhand.gov.in/Home/FAQViewAll or call toll-free 1800-569-3311 for clarifications.'],
+          nextSteps_hi: ['अधिक स्पष्टता के लिए gscc.jharkhand.gov.in/Home/FAQViewAll देखें या टोल-फ्री 1800-569-3311 पर कॉल करें।']
+        };
+      }
+
+      if (age_40 === 'no') {
+        return {
+          resultState: 'potentially_not_eligible',
+          explanation_en: 'Applicants must not be more than 40 years old on the date of application.',
+          explanation_hi: 'आवेदन की तारीख को आवेदक की आयु 40 वर्ष से अधिक नहीं होनी चाहिए।',
+          whatThisMeans_en: 'If your age is above 40 on the application date, you do not meet the age rule.',
+          whatThisMeans_hi: 'यदि आवेदन के समय आपकी उम्र 40 वर्ष से अधिक है, तो आयु सीमा पूरी नहीं होती।',
+          nextSteps_en: ['Check central scholarship options on scholarships.gov.in if you are ineligible under GSCC.'],
+          nextSteps_hi: ['GSCC के लिए अपात्र होने पर scholarships.gov.in पर अन्य विकल्प देखें।']
+        };
+      }
+
+      if (jharkhand_residence_or_schooling === 'no') {
+        return {
+          resultState: 'potentially_not_eligible',
+          explanation_en: 'You need either a valid Jharkhand Local Residence Certificate OR Jharkhand schooling (Class 10 for Diploma; Class 10 and 12/Diploma for Degree and higher courses).',
+          explanation_hi: 'पात्रता के लिए झारखंड का वैध स्थानीय निवास प्रमाण पत्र होना या निर्धारित कक्षाएँ झारखंड के मान्यता प्राप्त संस्थान से पास होना आवश्यक है।',
+          whatThisMeans_en: 'Without either Jharkhand residence proof or qualifying Jharkhand schooling, this requirement is not met.',
+          whatThisMeans_hi: 'झारखंड स्थानीय निवास प्रमाण पत्र या झारखंड से निर्धारित शिक्षा के बिना यह शर्त पूरी नहीं होती।',
+          nextSteps_en: ['Verify whether you qualify for a Jharkhand Local Residence Certificate from the competent authority before applying.'],
+          nextSteps_hi: ['आवेदन से पहले सक्षम प्राधिकारी से स्थानीय निवास प्रमाण पत्र की पात्रता जाँचें।']
+        };
+      }
+
+      if (eligible_institution_admission === 'no') {
+        return {
+          resultState: 'potentially_not_eligible',
+          explanation_en: 'You must hold confirmed admission to an eligible course in a qualifying institution under the GSCC scheme.',
+          explanation_hi: 'योजना के तहत पात्र श्रेणी के संस्थान में मान्यता प्राप्त कोर्स में पक्का प्रवेश आवश्यक है।',
+          whatThisMeans_en: 'Applicants without admission or in institutions outside the scheme categories do not qualify until admission in a listed eligible institution is secured.',
+          whatThisMeans_hi: 'पात्र संस्थान में प्रवेश पक्का हुए बिना या अयोग्य संस्थान होने पर आवेदन स्वीकृत नहीं होगा।',
+          nextSteps_en: [
+            'Check the Institution List on gscc.jharkhand.gov.in/Home/InstituteList.',
+            'If your college meets NAAC A+, NIRF Top 200 Overall / Top 100 Domain, INI, IHM/NIFT/NID or Central University criteria but is missing, email its proof to highereducationjharkhand@gmail.com (CC: nepdhte.jharkhand@gmail.com).'
+          ],
+          nextSteps_hi: [
+            'gscc.jharkhand.gov.in/Home/InstituteList पर पात्र संस्थानों की सूची देखें।',
+            'यदि आपका कॉलेज पात्र मानदंड पूरे करता है पर सूची में नहीं है, तो मान्यता/रैंकिंग प्रमाण highereducationjharkhand@gmail.com (CC: nepdhte.jharkhand@gmail.com) पर भेजें।'
+          ]
+        };
+      }
+
+      if (existing_course_loan_noc === 'yes') {
+        return {
+          resultState: 'needs_verification',
+          explanation_en: 'You cannot take a GSCC loan while another active bank education loan exists for the same course — unless that earlier loan is closed and you hold a foreclosure No Objection Certificate (NOC).',
+          explanation_hi: 'उसी कोर्स के लिए पहले से सक्रिय बैंक शिक्षा लोन रहते हुए GSCC लोन नहीं मिल सकता — जब तक आप पुराना लोन बंद करके उसकी अनापत्ति प्रमाण पत्र (NOC) न लगाएं।',
+          whatThisMeans_en: 'You are only barred while the prior loan for the same course remains open without a foreclosure NOC.',
+          whatThisMeans_hi: 'यदि आप पुराना शिक्षा लोन बंद करके बैंक से फोरक्लोज़र NOC प्राप्त कर लेते हैं, तो आप आवेदन कर सकते हैं।',
+          nextSteps_en: [
+            'Close the existing education loan for this course and collect a signed foreclosure NOC from that bank branch.',
+            'Upload the foreclosure NOC in the banking/prior loan document section when applying at gscc.jharkhand.gov.in.'
+          ],
+          nextSteps_hi: [
+            'उसी कोर्स का मौजूदा शिक्षा लोन बंद कराएं और संबंधित बैंक शाखा से हस्ताक्षरित फोरक्लोज़र NOC प्राप्त करें।',
+            'gscc.jharkhand.gov.in पर आवेदन करते समय बैंक दस्तावेज़ वाले हिस्से में वह NOC अपलोड करें।'
+          ]
+        };
+      }
+
+      if (
+        age_40 === 'not-sure' ||
+        jharkhand_residence_or_schooling === 'not-sure' ||
+        eligible_institution_admission === 'not-sure' ||
+        no_prior_gscc_benefit === 'not-sure' ||
+        existing_course_loan_noc === 'not-sure'
+      ) {
+        return {
+          resultState: 'needs_verification',
+          explanation_en: 'One or more details (residence/schooling document, institution listing, or prior loan NOC status) need confirmation before submitting on gscc.jharkhand.gov.in.',
+          explanation_hi: 'आवेदन जमा करने से पहले कुछ विवरणों (निवास/स्कूलिंग दस्तावेज़, कॉलेज सूची या पुराने लोन की NOC) की पुष्टि करना ज़रूरी है।',
+          whatThisMeans_en: 'Once you verify those items, you can complete registration online — note that forms cannot be edited after final submission.',
+          whatThisMeans_hi: 'पुष्टि करने के बाद ही ऑनलाइन फॉर्म भरें, क्योंकि अंतिम सबमिट के बाद पोर्टल पर संशोधन नहीं होता।',
+          nextSteps_en: [
+            'Check the Institution List and District Bank List on gscc.jharkhand.gov.in.',
+            'Call toll-free 1800-569-3311 (working days, 10:00 AM to 6:00 PM) if your college or eligibility case needs clarification.'
+          ],
+          nextSteps_hi: [
+            'gscc.jharkhand.gov.in पर संस्थान सूची और अपने जिले की सूचीबद्ध बैंक शाखा की जाँच करें।',
+            'किसी संशय के लिए कार्यदिवसों में सुबह 10 से शाम 6 बजे तक टोल-फ्री 1800-569-3311 पर संपर्क करें।'
+          ]
+        };
+      }
+
+      return {
+        resultState: 'potentially_eligible',
+        explanation_en: 'Based on your answers, you appear to meet all five published GSCC conditions: age 40 or under, Jharkhand residence or schooling qualification, admission in an eligible institution, no prior GSCC benefit, and no unclosed prior loan for the same course.',
+        explanation_hi: 'आपके उत्तरों के अनुसार आप गुरुजी स्टूडेंट क्रेडिट कार्ड की सभी पाँच आधिकारिक शर्तें (आयु 40 वर्ष तक, झारखंड निवास/शिक्षा, पात्र संस्थान में प्रवेश, पूर्व GSCC लाभ न होना और उसी कोर्स का सक्रिय लोन न होना) पूरी करते हैं।',
+        whatThisMeans_en: 'There is no family income limit or minimum marks percentage requirement. Final sanction and disbursement are completed only after bank branch scrutiny and Tripartite Agreement (TPA) execution — no processing timeline is fixed in official guidelines.',
+        whatThisMeans_hi: 'इस योजना में कोई पारिवारिक आय सीमा या न्यूनतम अंक प्रतिशत शर्त नहीं है। अंतिम स्वीकृति बैंक शाखा द्वारा दस्तावेज़ सत्यापन और त्रिपक्षीय समझौते (TPA) के बाद ही होती है।',
+        nextSteps_en: [
+          'Use the official Loan & Interest Subsidy Calculator on gscc.jharkhand.gov.in/Home/Calculator before deciding your loan amount.',
+          'Keep colour photos (20–50 KB), signatures (10–50 KB), and PDFs (50–400 KB) of Aadhaar, marksheets, admission receipt, fee structure, and passbooks ready.',
+          'Register and apply online at gscc.jharkhand.gov.in with a parent or legal guardian as co-applicant (co-applicant income proof is not required).'
+        ],
+        nextSteps_hi: [
+          'ऋण राशि तय करने से पहले gscc.jharkhand.gov.in/Home/Calculator पर आधिकारिक EMI व सब्सिडी कैलकुलेटर देखें।',
+          'रंगीन फोटो (20–50 KB), हस्ताक्षर (10–50 KB), तथा Aadhaar, अंकतालिका, प्रवेश रसीद, शुल्क विवरण व पासबुक के PDF (50–400 KB) तैयार रखें।',
+          'माता-पिता या कानूनी अभिभावक (सह-आवेदक, आय प्रमाण आवश्यक नहीं) के साथ gscc.jharkhand.gov.in पर ऑनलाइन आवेदन करें।'
+        ]
+      };
+    }
+  }
 };
 
 export function getSchemeEligibilityConfig(schemeIdOrSlug: string): SchemeEligibilityConfig | undefined {
