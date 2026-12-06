@@ -3641,10 +3641,10 @@ export const SCHEMES: Scheme[] = [
 {
   "id": "lakhpati-didi-yojana",
   "slug": "lakhpati-didi-yojana-shg-women",
-  "title_en": "Lakhpati Didi Yojana – Micro-Enterprise & Livelihood Scheme for SHG Women",
-    "seoTitle_en": "Lakhpati Didi Yojana: Livelihood Scheme for SHG Women",
-  "title_hi": "लखपति दीदी योजना – स्वयं सहायता समूह (SHG) महिलाओं हेतु आजीविका व कौशल प्रोत्साहन",
-    "seoTitle_hi": "लखपति दीदी योजना: SHG महिलाओं हेतु आजीविका व कौशल सहायता",
+  "title_en": "Lakhpati Didi Yojana – ₹1 Lakh Income Target for SHG Women (DAY-NRLM)",
+  "seoTitle_en": "Lakhpati Didi Yojana: ₹1 Lakh Target, Loans, Eligibility",
+  "title_hi": "लखपति दीदी योजना – स्वयं सहायता समूह की महिलाओं के लिए ₹1 लाख आय का लक्ष्य (DAY-NRLM)",
+  "seoTitle_hi": "लखपति दीदी योजना: ₹1 लाख आय, लोन और पात्रता",
   "shortTitle_en": "Lakhpati Didi Yojana",
   "shortTitle_hi": "लखपति दीदी योजना",
   "category": "women",
@@ -3652,115 +3652,273 @@ export const SCHEMES: Scheme[] = [
   "stateLabel_en": "Central Scheme (All India)",
   "stateLabel_hi": "केंद्रीय योजना (अखिल भारतीय)",
   "status": "Active",
-  "lastVerified": "October 22, 2026",
-  "benefitSummary_en": "Skill training, interest-subvention micro-credit up to ₹5 Lakh, and market linkages to empower 3 crore Self-Help Group (SHG) women to earn at least ₹1 Lakh annually.",
-  "benefitSummary_hi": "स्वयं सहायता समूह की महिलाओं को कौशल प्रशिक्षण, ₹5 लाख तक का रियायती ऋण व बाजार लिंकेज ताकि वे सालाना कम से कम ₹1 लाख की आय अर्जित कर सकें।",
-  "benefitAmount_en": "Training + Interest-free loans up to ₹5 Lakh for enterprise",
-  "benefitAmount_hi": "निःशुल्क व्यावसायिक प्रशिक्षण + ₹5 लाख तक का रियायती ऋण",
-  "whoCanApply_en": "Women members of registered Self-Help Groups (SHGs) under Deendayal Antyodaya Yojana-NRLM.",
-  "whoCanApply_hi": "दीनदयाल अंत्योदय योजना-एनआरएलएम (DAY-NRLM) के तहत पंजीकृत स्वयं सहायता समूहों की महिला सदस्य।",
-  "applicationMode": "Offline through Gram Panchayat SHG Cluster / Block Project Office",
-  "applicationMode_hi": "ऑफलाइन, अपने स्वयं सहायता समूह (SHG) और प्रखंड कार्यालय के माध्यम से",
-    "bannerImage": "/images/schemes/lakhpati-didi-yojana.webp",
-  "whatIsThis_en": "Lakhpati Didi is a targeted mission to transform rural SHG women into sustainable micro-entrepreneurs across agriculture, food processing, textiles, LED manufacturing, and drone services.",
-  "whatIsThis_hi": "लखपति दीदी केंद्र सरकार की ऐतिहासिक पहल है जिसका उद्देश्य देश की 3 करोड़ ग्रामीण महिलाओं को स्वावलंबी उद्यमी बनाकर लखपति बनाना है।",
+  "lastVerified": "December 2026",
+  "benefitSummary_en": "A DAY-NRLM livelihood initiative, not a cash transfer: SHG women get training, Community Investment Fund, collateral-free bank credit up to ₹20 lakh per group and market linkages to reach ₹1 lakh annual household income.",
+  "benefitSummary_hi": "यह DAY-NRLM की आजीविका पहल है, कोई नकद योजना नहीं: स्वयं सहायता समूह की महिलाओं को प्रशिक्षण, कम्युनिटी इन्वेस्टमेंट फंड, प्रति समूह ₹20 लाख तक बिना गारंटी बैंक ऋण और बाज़ार लिंकेज, ताकि परिवार की सालाना आय ₹1 लाख तक पहुँचे।",
+  "benefitAmount_en": "No cash transfer — training, CIF, subsidised credit and market support",
+  "benefitAmount_hi": "सीधे नकद भुगतान नहीं — प्रशिक्षण, CIF, रियायती ऋण और बाज़ार सहायता",
+  "whoCanApply_en": "Women members of DAY-NRLM Self-Help Groups, identified through their SHG, Village Organisation and Cluster Level Federation.",
+  "whoCanApply_hi": "DAY-NRLM स्वयं सहायता समूहों की महिला सदस्य, जिनकी पहचान SHG, ग्राम संगठन और क्लस्टर लेवल फेडरेशन के ज़रिए होती है।",
+  "applicationMode": "No online form — through your SHG, Village Organisation or Cluster Level Federation",
+  "applicationMode_hi": "कोई ऑनलाइन फॉर्म नहीं — अपने SHG, ग्राम संगठन या CLF के ज़रिए",
+  "bannerImage": "/images/schemes/lakhpati-didi-yojana.webp",
+  "whatIsThis_en": "Lakhpati Didi is an initiative under Deendayal Antyodaya Yojana-National Rural Livelihoods Mission (DAY-NRLM), implemented by the Ministry of Rural Development with States and Union Territories. It enables a woman who is already a Self-Help Group member to build a livelihood that takes her household income to at least ₹1,00,000 a year, with an average monthly income of ₹10,000 or more sustained across four agricultural seasons or business cycles. The initiative has no separate budget: training, capacity building and seed funding are financed under DAY-NRLM, and larger amounts reach her as Community Investment Fund or bank credit that is repaid.",
+  "whatIsThis_hi": "लखपति दीदी, दीनदयाल अंत्योदय योजना-राष्ट्रीय ग्रामीण आजीविका मिशन (DAY-NRLM) के तहत चलने वाली पहल है, जिसे ग्रामीण विकास मंत्रालय राज्यों और केंद्र शासित प्रदेशों के साथ लागू करता है। इसका उद्देश्य स्वयं सहायता समूह की सदस्य महिला को ऐसी आजीविका तक पहुँचाना है जिससे परिवार की सालाना आय कम से कम ₹1,00,000 हो जाए, और औसत मासिक आय ₹10,000 या ज़्यादा चार कृषि सीज़न या बिज़नेस साइकिल तक बनी रहे। इस पहल का अलग बजट नहीं है: प्रशिक्षण, क्षमता निर्माण और सीड फंडिंग DAY-NRLM से होती है, और बड़ी रकम कम्युनिटी इन्वेस्टमेंट फंड या बैंक ऋण के रूप में मिलती है, जिसे चुकाना होता है।",
   "benefitsList_en": [
-    "Comprehensive technical skill training in LED bulb assembly, plumbing, drone operation (Drone Didi), agro-processing, and organic farming.",
-    "Collateral-free credit support up to ₹5 Lakh through Community Investment Funds and bank linkages.",
-    "E-commerce integration on Government e-Marketplace (GeM) and retail platforms.",
-    "Financial literacy, accounting, and digital banking empowerment."
+    "Collateral-free bank loan up to ₹20 lakh per SHG, with interest subvention bringing the effective rate to 7% on credit up to ₹3 lakh.",
+    "Community Investment Fund up to ₹2.50 lakh per SHG, and a Revolving Fund of ₹20,000 to ₹30,000 for internal lending.",
+    "Credit guarantee on an individual woman entrepreneur's loan up to ₹5 lakh for up to five years under the Women Enterprise Acceleration Fund.",
+    "Training through master trainers and Community Resource Persons, and a Lakhpati Plan prepared on a digital tool.",
+    "Support for Producer Groups (₹2 lakh each), women's FPOs (₹15 lakh equity grant) and clusters (₹5 crore each).",
+    "Market access through eSaras, GeM, ONDC, Amazon, Flipkart, Meesho, JioMart and Saras Melas."
   ],
   "benefitsList_hi": [
-    "ड्रोन दीदी, फूड प्रोसेसिंग, सोलर लैंप निर्माण, टेलरिंग व जैविक खेती में उच्च स्तरीय प्रशिक्षण।",
-    "कम्युनिटी इन्वेस्टमेंट फंड (CIF) और बैंकों के माध्यम से ₹5 लाख तक का सुलभ ऋण।",
-    "सरकारी ई-मार्केटप्लेस (GeM) और ऑनलाइन प्लेटफॉर्म से उत्पादों की सीधी बिक्री।",
-    "डिजिटल साक्षरता, खाता प्रबंधन और वित्तीय स्वतंत्रता का प्रशिक्षण।"
+    "प्रति SHG ₹20 लाख तक बिना गारंटी बैंक लोन, और ₹3 लाख तक के ऋण पर ब्याज दर 7% तक लाने की सब्सिडी।",
+    "प्रति SHG ₹2.50 लाख तक कम्युनिटी इन्वेस्टमेंट फंड, और अंदरूनी लोन के लिए ₹20,000 से ₹30,000 का रिवॉल्विंग फंड।",
+    "विमेन एंटरप्राइज़ एक्सेलरेशन फंड के तहत एक महिला उद्यमी के ₹5 लाख तक के लोन पर पाँच साल तक क्रेडिट गारंटी।",
+    "मास्टर ट्रेनर और कम्युनिटी रिसोर्स पर्सन के ज़रिए प्रशिक्षण, और डिजिटल टूल पर बना लखपति प्लान।",
+    "प्रोड्यूसर ग्रुप (₹2 लाख प्रति समूह), महिला FPO (₹15 लाख इक्विटी ग्रांट) और क्लस्टर (₹5 करोड़ प्रति क्लस्टर) को सहायता।",
+    "eSaras, GeM, ONDC, Amazon, Flipkart, Meesho, JioMart और सरस मेलों के ज़रिए बाज़ार तक पहुँच।"
   ],
   "eligibility": {
     "eligibleIf_en": [
-      "Active member of an NRLM-compliant Self-Help Group for at least 6 months.",
-      "Commitment to participate in livelihood and entrepreneurship training."
+      "Active member of a DAY-NRLM Self-Help Group for at least two years, who has availed the Community Investment Fund (CIF).",
+      "Beneficiary of a mission livelihood intervention, practising at least two livelihood activities.",
+      "Equal opportunity is given to all categories of SHG; about 25% of Didis may come from households already earning above ₹1 lakh and 75% from those below ₹1 lakh.",
+      "Your State or UT may add its own identification criteria, so the block-level list can carry extra conditions."
     ],
     "eligibleIf_hi": [
-      "कम से कम 6 माह से एनआरएलएम पंजीकृत स्वयं सहायता समूह की सक्रिय सदस्य हों।",
-      "आजीविका गतिविधि और प्रशिक्षण में भाग लेने की इच्छुक हों।"
+      "DAY-NRLM स्वयं सहायता समूह की सक्रिय सदस्य, जिसने कम से कम दो साल पूरे किए हों और कम्युनिटी इन्वेस्टमेंट फंड (CIF) लिया हो।",
+      "मिशन की आजीविका गतिविधि से जुड़ी लाभार्थी, जो कम से कम दो आजीविका गतिविधियाँ कर रही हो।",
+      "सभी श्रेणी के स्वयं सहायता समूहों को बराबर मौका; लगभग 25% दीदियाँ ₹1 लाख से ऊपर आय वाले परिवारों से और 75% ₹1 लाख से नीचे वाले परिवारों से ली जा सकती हैं।",
+      "आपका राज्य या केंद्र शासित प्रदेश अपनी पहचान-शर्तें जोड़ सकता है, इसलिए प्रखंड स्तर की सूची में अतिरिक्त नियम हो सकते हैं।"
     ],
     "notEligibleIf_en": [
-      "Non-members of Self-Help Groups."
+      "A woman who is not a member of any Self-Help Group — only SHG members are identified.",
+      "A group that has not completed two years, or has not availed CIF, does not enter the first identification list.",
+      "A household running only one livelihood activity, with no second activity started."
     ],
     "notEligibleIf_hi": [
-      "जो किसी स्वयं सहायता समूह की सदस्य न हों।"
+      "जो महिला किसी स्वयं सहायता समूह की सदस्य नहीं है — पहचान सिर्फ SHG सदस्यों की होती है।",
+      "जिस समूह ने दो साल पूरे नहीं किए या जिसने CIF नहीं लिया, वह पहली पहचान-सूची में नहीं आता।",
+      "जिस परिवार में सिर्फ एक आजीविका गतिविधि चल रही है और दूसरी शुरू नहीं हुई।"
     ]
   },
   "requiredDocuments_en": [
-    "SHG Membership Passbook / Resolution Copy",
-    "Aadhaar card of woman member",
-    "Bank account passbook (linked with SHG)",
-    "Passport size photographs"
+    "SHG passbook and a copy of the group resolution",
+    "Aadhaar card of the woman member",
+    "Bank or Jan-Dhan account passbook, needed for CIF, the ₹5,000 overdraft and loan linkage",
+    "Records of the livelihood activity and income entered in the Digital Aajeevika Register"
   ],
   "requiredDocuments_hi": [
-    "स्वयं सहायता समूह पासबुक / सदस्यता प्रमाण पत्र",
+    "स्वयं सहायता समूह की पासबुक और समूह के प्रस्ताव (resolution) की कॉपी",
     "महिला सदस्य का आधार कार्ड",
-    "बैंक खाता पासबुक",
-    "पासपोर्ट साइज फोटो"
+    "बैंक या जन-धन खाते की पासबुक, जो CIF, ₹5,000 ओवरड्राफ्ट और ऋण लिंकेज के लिए चाहिए",
+    "डिजिटल आजीविका रजिस्टर में दर्ज आजीविका गतिविधि और आय का रिकॉर्ड"
   ],
   "howToApply_en": [
-    "Contact your Village Organization (VO) or Cluster Level Federation (CLF) of the SHG.",
-    "Submit your interest for the Lakhpati Didi business/enterprise training track.",
-    "Prepare a micro-business plan with guidance from the Community Resource Person (CRP).",
-    "Receive sanction for seed capital/loan through bank linkage or Community Investment Fund."
+    "Join a DAY-NRLM Self-Help Group and stay active; planning and monitoring run through the SHG, Village Organisation and CLF.",
+    "Complete two years of membership and avail the Community Investment Fund, which is the starting point of the official identification criteria.",
+    "Get your name on the potential Lakhpati Didi list prepared through the SHG federation and the block mission team.",
+    "Attend the training cascaded through master trainers and Community Resource Persons, and pick a livelihood model.",
+    "Prepare a Lakhpati Plan on the digital tool with your CRP, covering the activity, the money needed and the market.",
+    "Take the CIF or bank loan with interest subvention, and report activity and income in the Aajeevika Register every six months."
   ],
   "howToApply_hi": [
-    "अपने गांव के ग्राम संगठन (VO) अथवा संकुल स्तरीय संघ (CLF) में संपर्क करें।",
-    "लखपति दीदी प्रशिक्षण व व्यवसाय शुरू करने हेतु अपनी सहमति दर्ज कराएं।",
-    "सीआरपी (CRP) की सहायता से अपनी व्यावसायिक कार्ययोजना (Micro Plan) तैयार करें।",
-    "बैंक लिंकेज अथवा कम्युनिटी फंड से ऋण व उपकरण प्राप्त करें।"
+    "DAY-NRLM के स्वयं सहायता समूह से जुड़ें और सक्रिय रहें; योजना बनाना और निगरानी SHG, ग्राम संगठन व CLF के ज़रिए होती है।",
+    "दो साल की सदस्यता पूरी करें और कम्युनिटी इन्वेस्टमेंट फंड लें — आधिकारिक पहचान की शर्त यहीं से शुरू होती है।",
+    "SHG फेडरेशन और प्रखंड मिशन टीम के ज़रिए बनने वाली संभावित लखपति दीदी की सूची में अपना नाम आने दें।",
+    "मास्टर ट्रेनर और कम्युनिटी रिसोर्स पर्सन के ज़रिए मिलने वाला प्रशिक्षण लें और आजीविका मॉडल चुनें।",
+    "अपने CRP के साथ डिजिटल टूल पर लखपति प्लान बनाएँ, जिसमें गतिविधि, ज़रूरी पैसा और बाज़ार शामिल हो।",
+    "ब्याज सब्सिडी के साथ CIF या बैंक लोन लें, और हर छह महीने में आजीविका रजिस्टर में गतिविधि व आय दर्ज करें।"
   ],
-  "statusCheckGuide_en": "Track your enrollment and enterprise loan progress through your Block Mission Management Unit (BMMU) or NRLM portal nrlm.gov.in.",
-  "statusCheckGuide_hi": "प्रखंड मिशन प्रबंधन इकाई (BMMU) अथवा nrlm.gov.in पोर्टल पर अपने समूह का विवरण जांचें।",
-  "officialStatusUrl": "https://nrlm.gov.in",
+  "statusCheckGuide_en": "There is no individual application status portal. Ask your CLF or Block Mission Management Unit (BMMU) for the block-level list. Activity and income are recorded in the Digital Aajeevika Register every six months, while lakhpatididi.gov.in shows only aggregate State and district numbers.",
+  "statusCheckGuide_hi": "व्यक्तिगत आवेदन की स्थिति देखने का कोई पोर्टल नहीं है। प्रखंड स्तर की सूची के लिए अपने CLF या प्रखंड मिशन प्रबंधन इकाई (BMMU) से पूछें। गतिविधि और आय हर छह महीने में डिजिटल आजीविका रजिस्टर में दर्ज होती है, जबकि lakhpatididi.gov.in पर सिर्फ राज्य और जिला स्तर के कुल आँकड़े दिखते हैं।",
+  "officialStatusUrl": "https://lakhpatididi.gov.in/insight-hub/",
   "commonProblems_en": [
     {
-      "problem": "Group has not received training allocation",
-      "solution": "Contact the Block Programme Manager (BPM) at the local Block Development Office."
+      "problem": "A website or agent demands a fee for Lakhpati Didi registration",
+      "solution": "No official document describes an application fee, and there is no online application form. Identification is done through your SHG federation and the block mission team, so there is nothing to pay an agent for."
+    },
+    {
+      "problem": "Your name is not in the Lakhpati Didi list",
+      "solution": "Ask the CLF or BMMU for the block-level list. The two-year membership and CIF conditions must be met first, and your State may have added criteria of its own."
+    },
+    {
+      "problem": "The bank turns down the loan application",
+      "solution": "Banks assess the group's credit history, the CIF record and the micro-credit plan. The loan is collateral-free up to ₹20 lakh per SHG and interest subvention applies to credit up to ₹3 lakh, so ask the block mission to review the plan before resubmitting."
+    },
+    {
+      "problem": "Money was expected in the bank account but never arrived",
+      "solution": "No amount is transferred under this initiative. The ₹1 lakh is income earned from a livelihood activity, and support reaches the member as CIF or a bank loan that is repaid."
     }
   ],
   "commonProblems_hi": [
     {
-      "problem": "समूह को प्रशिक्षण स्लॉट न मिलना",
-      "solution": "प्रखंड विकास कार्यालय (Block Office) में स्थित बीपीएम (BPM) अधिकारी से संपर्क करें।"
+      "problem": "कोई वेबसाइट या एजेंट लखपति दीदी रजिस्ट्रेशन के पैसे माँगता है",
+      "solution": "किसी आधिकारिक दस्तावेज़ में आवेदन शुल्क का ज़िक्र नहीं है, और ऑनलाइन आवेदन फॉर्म भी नहीं है। पहचान आपके SHG फेडरेशन और प्रखंड मिशन टीम से होती है, इसलिए किसी एजेंट को पैसे देने की ज़रूरत नहीं।"
+    },
+    {
+      "problem": "लखपति दीदी की सूची में नाम नहीं आया",
+      "solution": "प्रखंड स्तर की सूची के लिए CLF या BMMU से पूछें। पहले दो साल की सदस्यता और CIF की शर्त पूरी होनी चाहिए, और आपके राज्य ने अपनी कुछ शर्तें भी जोड़ी हो सकती हैं।"
+    },
+    {
+      "problem": "बैंक ऋण आवेदन नामंज़ूर कर देता है",
+      "solution": "बैंक समूह का क्रेडिट रिकॉर्ड, CIF का रिकॉर्ड और माइक्रो-क्रेडिट प्लान देखता है। प्रति SHG ₹20 लाख तक लोन बिना गारंटी है और ₹3 लाख तक के ऋण पर ब्याज सब्सिडी मिलती है, इसलिए दोबारा आवेदन से पहले प्रखंड मिशन से प्लान जाँच लें।"
+    },
+    {
+      "problem": "खाते में पैसा आने की उम्मीद थी, पर आया नहीं",
+      "solution": "इस पहल में कोई रकम सीधे ट्रांसफर नहीं होती। ₹1 लाख आजीविका से कमाई जाने वाली आय है, और सहायता CIF या बैंक लोन के रूप में मिलती है, जिसे चुकाना होता है।"
     }
   ],
   "faqs_en": [
     {
-      "q": "What is the income target under Lakhpati Didi?",
-      "a": "The target is to enable each participating woman to earn a sustainable minimum income of ₹1,00,000 per annum (over ₹8,300/month)."
+      "q": "How much money does the government pay a Lakhpati Didi?",
+      "a": "No amount is paid. The initiative has no separate budget; training, capacity building and seed funding are financed under DAY-NRLM, and anything larger comes as Community Investment Fund or bank credit that the member repays."
+    },
+    {
+      "q": "Is there an online application form for Lakhpati Didi?",
+      "a": "No. The portal publishes guidelines, training material, advisories and a dashboard. Identification is done through your Self-Help Group, Village Organisation and Cluster Level Federation, so there is no form to fill online."
+    },
+    {
+      "q": "What income level makes a woman a Lakhpati Didi?",
+      "a": "A household income of ₹1,00,000 a year, with an average monthly income of ₹10,000 or more, sustained for at least four agricultural seasons or business cycles."
+    },
+    {
+      "q": "How old must my Self-Help Group be before I can be identified?",
+      "a": "The identification criteria require at least two years of membership and that the Community Investment Fund has been availed, plus at least two livelihood activities. States can add their own conditions."
+    },
+    {
+      "q": "How large a loan can my Self-Help Group get?",
+      "a": "A collateral-free bank loan of up to ₹20 lakh per SHG, with interest subvention that brings the effective rate to 7% on credit up to ₹3 lakh per group."
+    },
+    {
+      "q": "Where does the ₹5 lakh figure people talk about come from?",
+      "a": "It is the credit guarantee ceiling under the Women Enterprise Acceleration Fund for a loan taken by one woman entrepreneur, for up to five years. It is a bank loan that is repaid, not a grant."
+    },
+    {
+      "q": "Is Lakhpati Didi the same as Namo Drone Didi?",
+      "a": "No. Namo Drone Didi is implemented by the Ministry of Agriculture and Farmers Welfare and supplies drones as a package with 15 days of training for one SHG member. The Lakhpati Didi initiative gives no certified technical training of its own."
+    },
+    {
+      "q": "How many women have become Lakhpati Didis so far?",
+      "a": "Over 3.46 crore as on 31 March 2026, against a target of 6 crore; the portal dashboard showed 3.76 crore in December 2026."
+    },
+    {
+      "q": "How do I check whether my name is in the Lakhpati Didi list?",
+      "a": "Ask your Cluster Level Federation or Block Mission Management Unit. Activity and income are recorded in the Digital Aajeevika Register every six months, and the portal dashboard shows only aggregate numbers."
+    },
+    {
+      "q": "Can a woman who is not in a Self-Help Group become a Lakhpati Didi?",
+      "a": "No. Only members of Self-Help Groups under DAY-NRLM are identified, so joining a group is the first step."
+    },
+    {
+      "q": "Do I have to pay anyone to be identified as a Lakhpati Didi?",
+      "a": "No official document describes an application fee. Identification happens through the SHG federation and the block mission team, so there is nothing to pay an agent for."
+    },
+    {
+      "q": "Which States and Union Territories does the initiative cover?",
+      "a": "DAY-NRLM is implemented in partnership with all States and Union Territories except Chandigarh and Delhi."
     }
   ],
   "faqs_hi": [
     {
-      "q": "लखपति दीदी योजना का मुख्य आय लक्ष्य क्या है?",
-      "a": "प्रत्येक प्रतिभागी महिला की स्थायी शुद्ध वार्षिक आय कम से कम ₹1 लाख (₹8,300+ प्रति माह) तक पहुंचाना है।"
+      "q": "लखपति दीदी को सरकार कितने पैसे देती है?",
+      "a": "कोई रकम नहीं दी जाती। इस पहल का अलग बजट नहीं है; प्रशिक्षण, क्षमता निर्माण और सीड फंडिंग DAY-NRLM से होती है, और इससे बड़ी सहायता कम्युनिटी इन्वेस्टमेंट फंड या बैंक ऋण के रूप में मिलती है जिसे चुकाना होता है।"
+    },
+    {
+      "q": "क्या लखपति दीदी के लिए कोई ऑनलाइन फॉर्म है?",
+      "a": "नहीं। पोर्टल पर दिशानिर्देश, प्रशिक्षण सामग्री, एडवाइज़री और डैशबोर्ड हैं। पहचान आपके स्वयं सहायता समूह, ग्राम संगठन और CLF के ज़रिए होती है, ऑनलाइन कोई फॉर्म नहीं भरना होता।"
+    },
+    {
+      "q": "कितनी आय पर महिला लखपति दीदी कहलाती है?",
+      "a": "परिवार की सालाना आय ₹1,00,000, और औसत मासिक आय ₹10,000 या ज़्यादा, जो कम से कम चार कृषि सीज़न या बिज़नेस साइकिल तक बनी रहे।"
+    },
+    {
+      "q": "पहचान के लिए स्वयं सहायता समूह कितना पुराना होना चाहिए?",
+      "a": "पहचान की शर्तों में कम से कम दो साल की सदस्यता, कम्युनिटी इन्वेस्टमेंट फंड लिया होना और कम से कम दो आजीविका गतिविधियाँ शामिल हैं। राज्य अपनी शर्तें भी जोड़ सकते हैं।"
+    },
+    {
+      "q": "मेरा स्वयं सहायता समूह कितना लोन ले सकता है?",
+      "a": "प्रति SHG ₹20 लाख तक बिना गारंटी बैंक लोन, और ₹3 लाख तक के ऋण पर ब्याज दर 7% तक लाने की सब्सिडी।"
+    },
+    {
+      "q": "₹5 लाख की बात कहाँ से आती है?",
+      "a": "यह विमेन एंटरप्राइज़ एक्सेलरेशन फंड के तहत एक महिला उद्यमी के लोन पर क्रेडिट गारंटी की सीमा है, पाँच साल तक। यह बैंक लोन है जिसे चुकाना होता है, ग्रांट नहीं।"
+    },
+    {
+      "q": "क्या लखपति दीदी और नमो ड्रोन दीदी एक ही योजना है?",
+      "a": "नहीं। नमो ड्रोन दीदी कृषि एवं किसान कल्याण मंत्रालय की योजना है, जिसमें ड्रोन के पैकेज के साथ समूह की एक सदस्य को 15 दिन का प्रशिक्षण मिलता है। लखपति दीदी के तहत अपना कोई प्रमाणित तकनीकी प्रशिक्षण नहीं दिया जाता।"
+    },
+    {
+      "q": "अब तक कितनी महिलाएँ लखपति दीदी बनी हैं?",
+      "a": "31 मार्च 2026 तक 3.46 करोड़ से ज़्यादा, जबकि लक्ष्य 6 करोड़ है; पोर्टल डैशबोर्ड पर दिसंबर 2026 में 3.76 करोड़ दिख रहे थे।"
+    },
+    {
+      "q": "लखपति दीदी की सूची में अपना नाम कैसे देखें?",
+      "a": "अपने CLF या प्रखंड मिशन प्रबंधन इकाई (BMMU) से पूछें। गतिविधि और आय हर छह महीने में डिजिटल आजीविका रजिस्टर में दर्ज होती है, और पोर्टल डैशबोर्ड पर सिर्फ कुल आँकड़े दिखते हैं।"
+    },
+    {
+      "q": "क्या स्वयं सहायता समूह से जुड़े बिना लखपति दीदी बना जा सकता है?",
+      "a": "नहीं। पहचान सिर्फ DAY-NRLM के स्वयं सहायता समूहों की सदस्यों की होती है, इसलिए समूह से जुड़ना पहला कदम है।"
+    },
+    {
+      "q": "लखपति दीदी के रूप में पहचान के लिए किसी को पैसे देने पड़ते हैं?",
+      "a": "किसी आधिकारिक दस्तावेज़ में आवेदन शुल्क का ज़िक्र नहीं है। पहचान SHG फेडरेशन और प्रखंड मिशन टीम करती है, इसलिए किसी एजेंट को पैसे देने की ज़रूरत नहीं।"
+    },
+    {
+      "q": "यह पहल किन राज्यों और केंद्र शासित प्रदेशों में लागू है?",
+      "a": "DAY-NRLM सभी राज्यों और केंद्र शासित प्रदेशों के साथ चलती है, चंडीगढ़ और दिल्ली को छोड़कर।"
     }
   ],
   "officialSources": [
     {
-      "name": "Ministry of Rural Development (MoRD)",
-      "authority": "Government of India",
-      "url": "https://nrlm.gov.in",
-      "verificationDate": "October 22, 2026"
+      "name": "Lakhpati Didi portal — About, identification criteria and financial assistance",
+      "authority": "Ministry of Rural Development, Government of India",
+      "url": "https://lakhpatididi.gov.in/",
+      "verificationDate": "December 2026"
+    },
+    {
+      "name": "PIB — Lakhpati Didi Scheme, 22 July 2025 (no separate budget; State/UT-wise figures)",
+      "authority": "Ministry of Rural Development, Government of India",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2146870",
+      "verificationDate": "December 2026"
+    },
+    {
+      "name": "PIB — Action Plan under Lakhpati Didi Initiative, 28 July 2026",
+      "authority": "Ministry of Rural Development, Government of India",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290658",
+      "verificationDate": "December 2026"
+    },
+    {
+      "name": "Lok Sabha annexure, 27 July 2026 — 3.46 crore Lakhpati Didis and the 6 crore target",
+      "authority": "Ministry of Rural Development, Government of India",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS123_3PK8V5.pdf",
+      "verificationDate": "December 2026"
     }
   ],
   "keywords": [
     "lakhpati didi yojana",
-    "shg loan 5 lakh",
-    "drone didi training",
-    "nrlm scheme",
+    "lakhpati didi yojana 2026",
+    "lakhpati didi yojana apply online",
+    "lakhpati didi yojana registration",
+    "lakhpati didi yojana paisa kab milega",
+    "lakhpati didi kitne paise milte hain",
+    "lakhpati didi yojana loan",
+    "lakhpati didi yojana eligibility",
+    "lakhpati didi list state wise",
+    "lakhpati didi vs drone didi",
+    "shg loan 20 lakh interest subvention",
     "लखपति दीदी योजना",
+    "लखपति दीदी योजना 2026",
+    "लखपति दीदी योजना आवेदन",
+    "लखपति दीदी योजना में कितने पैसे मिलते हैं",
+    "लखपति दीदी योजना लिस्ट",
+    "लखपति दीदी पात्रता",
     "स्वयं सहायता समूह लोन"
   ],
-  "metaDescription_en": "Lakhpati Didi Yojana: Skill training, ₹5 Lakh micro-enterprise loans, market linkages for SHG women to achieve ₹1 Lakh annual income.",
-  "metaDescription_hi": "लखपति दीदी योजना: स्वयं सहायता समूह की महिलाओं हेतु ₹5 लाख तक का ऋण, व्यावसायिक प्रशिक्षण और ₹1 लाख सालाना आय का लक्ष्य।"
+  "metaDescription_en": "Lakhpati Didi is a DAY-NRLM livelihood initiative, not a cash scheme: ₹1 lakh income target, SHG identification rules, CIF and ₹20 lakh group loans, and how to join.",
+  "metaDescription_hi": "लखपति दीदी योजना DAY-NRLM की आजीविका पहल है, नकद योजना नहीं: ₹1 लाख आय लक्ष्य, SHG पहचान की शर्तें, CIF और ₹20 लाख तक समूह ऋण, और जुड़ने का तरीका।"
 },
 
 {
