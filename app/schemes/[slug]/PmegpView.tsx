@@ -899,7 +899,7 @@ export default function PmegpView({ scheme, initialLang }: PmegpViewProps) {
               <RichInline
                 text={
                   isHi
-                    ? 'आँकड़े पत्र सूचना कार्यालय के 26 मई 2026 के विज्ञापन से। अक्टूबर 2026 में लगभग 80% इकाइयाँ ग्रामीण, करीब 40% महिला स्वामित्व वाली और लगभग आधी SC/ST/OBC श्रेणी की बताई गईं। [Source 5] [Source 6]'
+                    ? 'आँकड़े पत्र सूचना कार्यालय की 26 मई 2026 की विज्ञप्ति से। अक्टूबर 2026 में लगभग 80% इकाइयाँ ग्रामीण, करीब 40% महिला स्वामित्व वाली और लगभग आधी SC/ST/OBC श्रेणी की बताई गईं। [Source 5] [Source 6]'
                     : 'Figures are from the Press Information Bureau release of 26 May 2026. In October 2026 the ministry reported that about 80% of assisted units are rural, around 40% are women-owned and nearly half belong to SC, ST or OBC categories. [Source 5] [Source 6]'
                 }
               />
