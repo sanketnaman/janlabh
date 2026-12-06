@@ -4743,10 +4743,10 @@ export const SCHEMES: Scheme[] = [
 {
   "id": "pm-suraksha-bima",
   "slug": "pm-suraksha-bima-yojana-accidental-cover",
-  "title_en": "Pradhan Mantri Suraksha Bima Yojana (PMSBY) – ₹20/Year Accidental Insurance",
-    "seoTitle_en": "PM Suraksha Bima Yojana (PMSBY): ₹20/Year Accident Cover",
-  "title_hi": "प्रधानमंत्री सुरक्षा बीमा योजना (PMSBY) – मात्र ₹20 सालाना में ₹2 लाख का दुर्घटना बीमा",
-    "seoTitle_hi": "पीएम सुरक्षा बीमा योजना (PMSBY): ₹20 में ₹2 लाख दुर्घटना बीमा",
+  "title_en": "Pradhan Mantri Suraksha Bima Yojana (PMSBY) – ₹2 Lakh Accident Cover for ₹20 a Year",
+  "seoTitle_en": "PMSBY: ₹2 Lakh Accident Cover at ₹20, Claim Rules",
+  "title_hi": "प्रधानमंत्री सुरक्षा बीमा योजना (PMSBY) – ₹20 सालाना में ₹2 लाख का दुर्घटना कवर",
+  "seoTitle_hi": "पीएम सुरक्षा बीमा: ₹20 में ₹2 लाख दुर्घटना कवर, क्लेम नियम",
   "shortTitle_en": "PM Suraksha Bima Yojana",
   "shortTitle_hi": "पीएम सुरक्षा बीमा योजना",
   "category": "health",
@@ -4754,114 +4754,288 @@ export const SCHEMES: Scheme[] = [
   "stateLabel_en": "Central Scheme (All India)",
   "stateLabel_hi": "केंद्रीय योजना (अखिल भारतीय)",
   "status": "Active",
-  "lastVerified": "October 17, 2026",
-  "benefitSummary_en": "Low-cost government-backed accidental death and disability insurance cover of ₹2 Lakh for a nominal premium of just ₹20 per year deducted automatically from your bank account.",
-  "benefitSummary_hi": "मात्र ₹20 प्रति वर्ष के न्यूनतम प्रीमियम पर ₹2 लाख का दुर्घटना मृत्यु व स्थायी दिव्यांगता बीमा कवर, जो सीधे बैंक खाते से ऑटो-डेबिट होता है।",
-  "benefitAmount_en": "₹2 Lakh accidental death / full disability cover",
-  "benefitAmount_hi": "₹2 लाख का दुर्घटना मृत्यु व पूर्ण दिव्यांगता बीमा कवर",
-  "whoCanApply_en": "All individual bank account holders aged 18 to 70 years.",
-  "whoCanApply_hi": "18 से 70 वर्ष के सभी बैंक या डाकघर बचत खाता धारक।",
-  "applicationMode": "Online via net banking or offline at any bank branch",
-  "applicationMode_hi": "बैंक शाखा या नेटबैंकिंग से, अपने बचत खाते के ज़रिए",
-    "bannerImage": "/images/schemes/pm-suraksha-bima.webp",
-  "whatIsThis_en": "PMSBY is a universal social security initiative designed to protect economically vulnerable families from financial devastation caused by unforeseen accidental tragedies.",
-  "whatIsThis_hi": "प्रधानमंत्री सुरक्षा बीमा योजना हर भारतीय परिवार को दुर्घटना के समय आर्थिक सुरक्षा देने वाली देश की सबसे सस्ती और सुलभ बीमा योजना है।",
+  "lastVerified": "December 2026",
+  "benefitSummary_en": "₹2 lakh for accidental death or total disability and ₹1 lakh for loss of sight of one eye or loss of a hand or foot, for a ₹20 annual premium auto-debited from your bank or post office account. Entry is at 18–70.",
+  "benefitSummary_hi": "दुर्घटना से मृत्यु या पूर्ण दिव्यांगता पर ₹2 लाख और एक आंख या एक हाथ/पैर की क्षति पर ₹1 लाख, सालाना ₹20 प्रीमियम पर जो बैंक या डाकघर खाते से ऑटो-डेबिट होता है। प्रवेश 18 से 70 वर्ष।",
+  "benefitAmount_en": "₹2 lakh accident cover for ₹20 a year",
+  "benefitAmount_hi": "₹20 सालाना में ₹2 लाख का दुर्घटना कवर",
+  "whoCanApply_en": "Individual bank or post office account holders aged 18 to 70, including joint account holders.",
+  "whoCanApply_hi": "18 से 70 वर्ष के व्यक्तिगत बैंक या डाकघर खाताधारक, संयुक्त खाताधारक सहित।",
+  "applicationMode": "Bank or post office branch, net banking, or the Jan Suraksha portal",
+  "applicationMode_hi": "बैंक या डाकघर शाखा, नेट बैंकिंग, या जन सुरक्षा पोर्टल",
+  "bannerImage": "/images/schemes/pm-suraksha-bima.webp",
+  "whatIsThis_en": "PMSBY is a one-year renewable personal accident insurance scheme run by the Department of Financial Services with banks, post offices and general insurers. It pays ₹2 lakh for accidental death or the total loss defined in the scheme, and ₹1 lakh for total loss of sight of one eye or loss of use of one hand or foot. It is accident cover only: illness, hospital bills and suicide are excluded, there is no waiting period because risk starts on the date of the premium debit, and the cover can run until age 70.",
+  "whatIsThis_hi": "PMSBY वित्तीय सेवाएँ विभाग द्वारा बैंकों, डाकघरों और सामान्य बीमा कंपनियों के साथ चलाई जाने वाली एक वर्षीय नवीनीकरण योग्य व्यक्तिगत दुर्घटना बीमा योजना है। यह दुर्घटना-मृत्यु या योजना में तय पूर्ण क्षति पर ₹2 लाख देती है, और एक आंख की दृष्टि या एक हाथ/पैर के उपयोग की पूर्ण क्षति पर ₹1 लाख। यह केवल दुर्घटना कवर है: बीमारी, अस्पताल का बिल और आत्महत्या शामिल नहीं; कोई प्रतीक्षा अवधि नहीं क्योंकि जोखिम प्रीमियम कटने की तारीख से शुरू होता है, और कवर 70 वर्ष की आयु तक चल सकता है।",
   "benefitsList_en": [
-    "₹2 Lakh compensation in the event of accidental death.",
-    "₹2 Lakh compensation for total and irrecoverable loss of both eyes or both hands/feet.",
-    "₹1 Lakh compensation for total loss of one eye or one hand/foot.",
-    "Extremely affordable annual premium of only ₹20 auto-debited in the month of May/June."
+    "₹2 lakh on accidental death, paid to the nominee or legal heir.",
+    "₹2 lakh for total and irrecoverable loss of both eyes, or loss of use of both hands or both feet, or loss of sight of one eye together with loss of use of one hand or one foot.",
+    "₹1 lakh for total and irrecoverable loss of sight of one eye, or loss of use of one hand or one foot.",
+    "₹20 annual premium, auto-debited in one instalment, with cover from 1 June to 31 May.",
+    "No waiting period: risk cover starts on the date the premium is auto-debited, for new and re-joining members alike."
   ],
   "benefitsList_hi": [
-    "दुर्घटना में मृत्यु होने पर नॉमिनी को ₹2 लाख की एकमुश्त बीमा राशि।",
-    "दोनों आंखों या दोनों हाथ/पैर की पूर्ण स्थायी क्षति पर ₹2 लाख।",
-    "एक आंख या एक हाथ/पैर की स्थायी क्षति पर ₹1 लाख।",
-    "सालाना मात्र ₹20 का नगण्य प्रीमियम जो प्रति वर्ष मई/जून माह में स्वतः कट जाता है।"
+    "दुर्घटना में मृत्यु पर ₹2 लाख, नॉमिनी या कानूनी वारिस को।",
+    "दोनों आंखों की पूर्ण और अपूरणीय क्षति, या दोनों हाथ या दोनों पैर के उपयोग की क्षति, या एक आंख की दृष्टि और एक हाथ या पैर के उपयोग की क्षति पर ₹2 लाख।",
+    "एक आंख की दृष्टि की पूर्ण और अपूरणीय क्षति, या एक हाथ या एक पैर के उपयोग की क्षति पर ₹1 लाख।",
+    "सालाना ₹20 प्रीमियम, एक ही किस्त में ऑटो-डेबिट, और कवर 1 जून से 31 मई तक।",
+    "कोई प्रतीक्षा अवधि नहीं: जोखिम कवर प्रीमियम के ऑटो-डेबिट की तारीख से शुरू होता है, नए और दोबारा जुड़ने वाले सदस्यों दोनों के लिए।"
   ],
   "eligibility": {
     "eligibleIf_en": [
-      "Age between 18 and 70 years.",
-      "Holder of an individual savings bank account with Aadhaar linkage."
+      "Holder of an individual bank or post office account — single or joint; in a joint account each holder joins separately by paying ₹20.",
+      "Age between 18 and 70 years at the time of enrolment.",
+      "Enrolment through only one account, even if you hold accounts in several banks or post offices.",
+      "An NRI holding an account at a branch in India, with the claim payable in Indian rupees only.",
+      "Membership can be renewed every year until age 70."
     ],
     "eligibleIf_hi": [
-      "आयु 18 से 70 वर्ष के बीच हो।",
-      "किसी भी बैंक या डाकघर में सक्रिय बचत खाता धारक।"
+      "व्यक्तिगत बैंक या डाकघर खाताधारक — एकल या संयुक्त; संयुक्त खाते में हर धारक ₹20 देकर अलग से जुड़ता है।",
+      "नामांकन के समय आयु 18 से 70 वर्ष के बीच।",
+      "कई बैंकों या डाकघरों में खाते होने पर भी नामांकन सिर्फ एक खाते से।",
+      "भारत की शाखा में खाता रखने वाला NRI भी पात्र, पर क्लेम का भुगतान केवल भारतीय रुपये में।",
+      "सदस्यता हर साल 70 वर्ष की आयु तक नवीनीकृत हो सकती है।"
     ],
     "notEligibleIf_en": [
-      "Age below 18 years or above 70 years.",
-      "Failure to maintain ₹20 balance for auto-debit on scheduled renewal."
+      "Anyone below 18 or above 70 years at the time of enrolment.",
+      "A person without an individual bank or post office account.",
+      "Institutional account holders.",
+      "Hospital or treatment bills, illness and death by suicide, which the scheme does not cover."
     ],
     "notEligibleIf_hi": [
-      "18 वर्ष से कम या 70 वर्ष से अधिक आयु।",
-      "नवीनीकरण के समय खाते में ₹20 की शेष राशि न होना।"
+      "नामांकन के समय 18 से कम या 70 से अधिक आयु।",
+      "जिसके पास व्यक्तिगत बैंक या डाकघर खाता नहीं है।",
+      "संस्थागत खाताधारक।",
+      "अस्पताल या इलाज का बिल, बीमारी और आत्महत्या से मृत्यु, जो योजना में कवर नहीं हैं।"
     ]
   },
   "requiredDocuments_en": [
-    "Savings bank account passbook",
-    "Aadhaar card copy",
-    "PMSBY Consent-cum-Declaration form with nominee details"
+    "Savings account passbook of the bank or post office where you will be enrolled (single or joint account).",
+    "PMSBY consent-cum-declaration form, signed, with the ₹20 auto-debit mandate.",
+    "One KYC document — Aadhaar, voter ID (EPIC), MGNREGA card, driving licence, PAN card or passport.",
+    "Nominee's name, address, date of birth and relationship; the guardian's details if the nominee is a minor.",
+    "Acknowledgement slip cum certificate of insurance, which the branch gives you after enrolling.",
+    "Claim-cum-discharge form, signed by the insured member for disability or by the nominee for death.",
+    "Proof of permanent disability, or proof of accidental death with the police report and death certificate.",
+    "Nominee's or claimant's KYC document, and the passbook first two pages or a cancelled cheque for the credit.",
+    "Proof of being a legal heir, if the claimant is not the nominee or appointee."
   ],
   "requiredDocuments_hi": [
-    "बैंक बचत खाता पासबुक",
-    "आधार कार्ड",
-    "नॉमिनी (उत्तराधिकारी) विवरण सहित सहमति फॉर्म"
+    "उसी बैंक या डाकघर की बचत खाता पासबुक जहाँ नामांकन होगा (एकल या संयुक्त खाता)।",
+    "PMSBY सहमति-सह-घोषणा फॉर्म, हस्ताक्षर सहित, ₹20 के ऑटो-डेबिट अधिकार के साथ।",
+    "एक केवाईसी दस्तावेज़ — आधार, वोटर आईडी (EPIC), मनरेगा कार्ड, ड्राइविंग लाइसेंस, पैन कार्ड या पासपोर्ट।",
+    "नॉमिनी का नाम, पता, जन्मतिथि और संबंध; नॉमिनी नाबालिग हो तो अभिभावक का विवरण।",
+    "नामांकन के बाद शाखा से मिलने वाली पावती-सह-बीमा प्रमाणपत्र पर्ची।",
+    "क्लेम-सह-डिस्चार्ज फॉर्म — दिव्यांगता पर बीमित सदस्य के हस्ताक्षर, मृत्यु पर नॉमिनी के हस्ताक्षर।",
+    "स्थायी दिव्यांगता का प्रमाण, या दुर्घटना-मृत्यु का प्रमाण पुलिस रिपोर्ट और मृत्यु प्रमाण पत्र के साथ।",
+    "नॉमिनी या दावेदार का केवाईसी दस्तावेज़, और राशि जमा होने के लिए पासबुक के पहले दो पृष्ठ या कैंसिल चेक।",
+    "अगर दावेदार नॉमिनी या अपॉइंटी नहीं है, तो कानूनी वारिस होने का प्रमाण।"
   ],
   "howToApply_en": [
-    "Log in to your bank's mobile banking app or Internet banking portal.",
-    "Go to \"Social Security Schemes / Insurance\" and select PMSBY.",
-    "Select savings account, nominate a family member, and confirm with OTP.",
-    "Alternatively, submit a one-page form at your home bank branch."
+    "Fill the PMSBY consent-cum-declaration form and sign the ₹20 auto-debit mandate.",
+    "Attach one KYC document and enter the nominee's details, with a guardian if the nominee is a minor.",
+    "Submit it at your bank or post office branch, through net banking or the mobile app, or on the Jan Suraksha portal.",
+    "Collect the acknowledgement slip cum certificate of insurance and confirm the ₹20 debit in your passbook."
   ],
   "howToApply_hi": [
-    "अपने बैंक की मोबाइल बैंकिंग या इंटरनेट बैंकिंग में लॉगिन करें।",
-    "Social Security / PMSBY विकल्प चुनें।",
-    "नॉमिनी का नाम भरें और ओटीपी दर्ज कर पुष्टि करें।",
-    "अथवा अपनी बैंक शाखा में जाकर एक पन्ने का पीएमएसबीवाई फॉर्म जमा करें।"
+    "PMSBY सहमति-सह-घोषणा फॉर्म भरें और ₹20 के ऑटो-डेबिट अधिकार पर हस्ताक्षर करें।",
+    "एक केवाईसी दस्तावेज़ लगाएँ और नॉमिनी का विवरण भरें; नॉमिनी नाबालिग हो तो अभिभावक का भी।",
+    "फॉर्म बैंक या डाकघर शाखा में, नेट बैंकिंग या मोबाइल ऐप से, या जन सुरक्षा पोर्टल पर जमा करें।",
+    "पावती-सह-बीमा प्रमाणपत्र लें और पासबुक में ₹20 की कटौती की पुष्टि करें।"
   ],
-  "statusCheckGuide_en": "Check your annual bank statement for the ₹20 debit entry in May/June or download the PMSBY certificate from your bank portal.",
-  "statusCheckGuide_hi": "अपनी बैंक पासबुक या स्टेटमेंट में मई/जून महीने में ₹20 की डेबिट एंट्री चेक करें अथवा नेट बैंकिंग से बीमा सर्टिफिकेट डाउनलोड करें।",
-  "officialStatusUrl": "https://financialservices.gov.in",
+  "statusCheckGuide_en": "Your proof of cover is the acknowledgement slip cum certificate of insurance given by the branch at enrolment. Check your passbook or statement for the annual ₹20 debit after 25 May, and use the Jan Suraksha portal for policy search and grievances.",
+  "statusCheckGuide_hi": "कवर का प्रमाण वही पावती-सह-बीमा प्रमाणपत्र है जो शाखा नामांकन के समय देती है। 25 मई के बाद पासबुक या स्टेटमेंट में सालाना ₹20 की कटौती देखें, और पॉलिसी सर्च व शिकायत के लिए जन सुरक्षा पोर्टल का उपयोग करें।",
+  "officialStatusUrl": "https://www.jansuraksha.gov.in/",
   "commonProblems_en": [
     {
-      "problem": "Policy lapsed due to insufficient balance in account in May",
-      "solution": "Deposit funds and submit a fresh re-enrollment consent form at your branch."
+      "problem": "The claim was filed for an illness or a hospital bill",
+      "solution": "PMSBY covers only death or disability caused by an accident. The official FAQ says there is no provision for reimbursement of hospitalisation expenses, so such a claim cannot be paid."
+    },
+    {
+      "problem": "A claim for a smaller injury was rejected",
+      "solution": "Payment follows only the listed definitions: ₹2 lakh for the named total losses, ₹1 lakh for loss of sight of one eye or loss of use of one hand or foot. Any lesser disability, such as a finger or a tooth, pays nothing."
+    },
+    {
+      "problem": "The claim was returned for want of a police report",
+      "solution": "Road, rail and similar vehicular accidents, drowning and deaths involving a crime must be reported to the police. For a snake bite or a fall from a tree, the immediate hospital record supports the cause of death."
+    },
+    {
+      "problem": "Cover lapsed because the ₹20 could not be debited",
+      "solution": "Insufficiency of balance is one of the listed reasons the accident cover stops. Re-joining needs a fresh consent form, and the new cover starts from the date of the new debit."
     }
   ],
   "commonProblems_hi": [
     {
-      "problem": "मई महीने में बैलेंस न होने से बीमा लैप्स होना",
-      "solution": "खाते में बैलेंस रखें और बैंक में जाकर पुनः नामांकन (Re-Enrollment) फॉर्म जमा करें।"
+      "problem": "क्लेम बीमारी या अस्पताल के बिल पर जमा किया गया",
+      "solution": "PMSBY सिर्फ दुर्घटना से हुई मृत्यु या दिव्यांगता पर है। आधिकारिक FAQ के मुताबिक अस्पताल में भर्ती होने के खर्च की कोई प्रतिपूर्ति नहीं है, इसलिए ऐसा क्लेम मंज़ूर नहीं हो सकता।"
+    },
+    {
+      "problem": "छोटी चोट का क्लेम नामंज़ूर हो गया",
+      "solution": "भुगतान सिर्फ तय परिभाषाओं पर होता है: बताई गई पूर्ण क्षतियों पर ₹2 लाख, एक आंख की दृष्टि या एक हाथ/पैर के उपयोग की क्षति पर ₹1 लाख। उँगली या दाँत जैसी कम दिव्यांगता पर कुछ नहीं मिलता।"
+    },
+    {
+      "problem": "पुलिस रिपोर्ट न होने से क्लेम लौटा दिया गया",
+      "solution": "सड़क, रेल और ऐसी ही वाहन दुर्घटनाओं, डूबने और अपराध वाली मौतों की सूचना पुलिस को देनी होती है। साँप काटने या पेड़ से गिरने जैसी घटनाओं में तुरंत का अस्पताल रिकॉर्ड मृत्यु के कारण का प्रमाण बनता है।"
+    },
+    {
+      "problem": "₹20 कट न पाने से कवर टूट गया",
+      "solution": "अपर्याप्त बैलेंस कवर समाप्त होने की सूचीबद्ध वजहों में है। दोबारा जुड़ने के लिए नया सहमति फॉर्म लगेगा, और नया कवर नई कटौती की तारीख से शुरू होगा।"
     }
   ],
   "faqs_en": [
     {
-      "q": "Can an individual hold multiple PMSBY policies across different banks?",
-      "a": "No. PMSBY covers an individual under only one bank account. Extra premium deducted across other banks is liable to be forfeited."
+      "q": "How much does PMSBY cost and what does it pay?",
+      "a": "₹20 a year. It pays ₹2 lakh for accidental death or the total losses defined in the scheme, and ₹1 lakh for total loss of sight of one eye or loss of use of one hand or one foot."
+    },
+    {
+      "q": "Who can join PMSBY?",
+      "a": "Any individual bank or post office account holder aged 18 to 70 years, including joint account holders. Institutional accounts cannot join, and only one account can be used."
+    },
+    {
+      "q": "What counts as total disability that pays ₹2 lakh?",
+      "a": "Total and irrecoverable loss of both eyes, or loss of use of both hands or both feet, or loss of sight of one eye together with loss of use of one hand or one foot."
+    },
+    {
+      "q": "When does PMSBY pay ₹1 lakh instead of ₹2 lakh?",
+      "a": "For total and irrecoverable loss of sight of one eye, or loss of use of one hand or one foot. Any lesser disability pays nothing."
+    },
+    {
+      "q": "Is suicide covered under PMSBY?",
+      "a": "No. Death by suicide is not covered. Death by murder is covered, and so is death or disability from a natural calamity such as an earthquake or flood."
+    },
+    {
+      "q": "Does PMSBY pay hospital or treatment bills after an accident?",
+      "a": "No. The official FAQ states that there is no provision for reimbursement of hospitalisation expenses following an accident."
+    },
+    {
+      "q": "Is there a waiting period in PMSBY?",
+      "a": "No. Risk cover starts from the date the premium is auto-debited, whether you are a new member, a late joiner or someone who re-joins after a break."
+    },
+    {
+      "q": "Do I need an FIR to claim PMSBY?",
+      "a": "For road, rail and similar vehicular accidents, drowning, and deaths involving a crime, the accident should be reported to the police. For a snake bite or a fall from a tree, the immediate hospital record supports the cause."
+    },
+    {
+      "q": "Which documents are needed for a PMSBY claim?",
+      "a": "The claim-cum-discharge form, proof of permanent disability or proof of accidental death, the nominee's KYC, the passbook first two pages or a cancelled cheque, and proof of being a legal heir if the claimant is not the nominee."
+    },
+    {
+      "q": "Who receives the PMSBY claim amount?",
+      "a": "A disability claim is credited to the insured member's own account. A death claim is paid to the nominee's account, or to the legal heir if no nominee was named."
+    },
+    {
+      "q": "Can I claim from two banks where PMSBY premium was debited?",
+      "a": "No. Only one claim is allowed. If premium reaches the insurer from more than one account, the cover stays with one account and the extra premium is forfeited."
+    },
+    {
+      "q": "How do I get proof that I am covered under PMSBY?",
+      "a": "The bank or post office gives an acknowledgement slip cum certificate of insurance at enrolment. Keep it, and check your passbook for the annual ₹20 debit each year."
+    },
+    {
+      "q": "Until what age does PMSBY cover continue?",
+      "a": "Until age 70. The cover also stops if the account is closed, if the balance is too low for the debit, or if the same person is covered through more than one account."
     }
   ],
   "faqs_hi": [
     {
-      "q": "क्या एक व्यक्ति कई बैंकों से PMSBY ले सकता है?",
-      "a": "नहीं। एक व्यक्ति को केवल एक ही बैंक खाते से बीमा कवर मिलता है। अन्य खातों से कटी राशि निरस्त हो जाती है।"
+      "q": "PMSBY में कितना प्रीमियम है और क्या मिलता है?",
+      "a": "सालाना ₹20। दुर्घटना-मृत्यु या योजना में तय पूर्ण क्षतियों पर ₹2 लाख, और एक आंख की दृष्टि या एक हाथ/पैर के उपयोग की पूर्ण क्षति पर ₹1 लाख।"
+    },
+    {
+      "q": "PMSBY में कौन जुड़ सकता है?",
+      "a": "18 से 70 वर्ष का कोई भी व्यक्तिगत बैंक या डाकघर खाताधारक, संयुक्त खाताधारक सहित। संस्थागत खाते नहीं जुड़ सकते, और सिर्फ एक खाते का उपयोग हो सकता है।"
+    },
+    {
+      "q": "₹2 लाख देने वाली पूर्ण दिव्यांगता क्या है?",
+      "a": "दोनों आंखों की पूर्ण और अपूरणीय क्षति, या दोनों हाथ या दोनों पैर के उपयोग की क्षति, या एक आंख की दृष्टि और एक हाथ या पैर के उपयोग की क्षति।"
+    },
+    {
+      "q": "PMSBY में ₹2 लाख की जगह ₹1 लाख कब मिलता है?",
+      "a": "एक आंख की दृष्टि की पूर्ण और अपूरणीय क्षति, या एक हाथ या एक पैर के उपयोग की क्षति पर। इससे कम दिव्यांगता पर कुछ नहीं मिलता।"
+    },
+    {
+      "q": "क्या PMSBY में आत्महत्या कवर है?",
+      "a": "नहीं। आत्महत्या से मृत्यु कवर नहीं है। हत्या से मृत्यु कवर है, और भूकंप या बाढ़ जैसी प्राकृतिक आपदा से मृत्यु या दिव्यांगता भी कवर है।"
+    },
+    {
+      "q": "क्या PMSBY दुर्घटना के बाद अस्पताल का बिल देता है?",
+      "a": "नहीं। आधिकारिक FAQ में स्पष्ट है कि दुर्घटना के बाद अस्पताल में भर्ती होने के खर्च की कोई प्रतिपूर्ति नहीं है।"
+    },
+    {
+      "q": "क्या PMSBY में कोई प्रतीक्षा अवधि है?",
+      "a": "नहीं। जोखिम कवर प्रीमियम के ऑटो-डेबिट की तारीख से शुरू होता है, चाहे आप नए सदस्य हों, देर से जुड़ रहे हों या बीच में निकलकर दोबारा जुड़ रहे हों।"
+    },
+    {
+      "q": "क्या PMSBY क्लेम के लिए FIR ज़रूरी है?",
+      "a": "सड़क, रेल और ऐसी ही वाहन दुर्घटनाओं, डूबने और अपराध वाली मौतों की सूचना पुलिस को देनी होती है। साँप काटने या पेड़ से गिरने जैसी घटनाओं में तुरंत का अस्पताल रिकॉर्ड कारण का प्रमाण बनता है।"
+    },
+    {
+      "q": "PMSBY क्लेम के लिए कौन से दस्तावेज़ चाहिए?",
+      "a": "क्लेम-सह-डिस्चार्ज फॉर्म, स्थायी दिव्यांगता का प्रमाण या दुर्घटना-मृत्यु का प्रमाण, नॉमिनी का केवाईसी, पासबुक के पहले दो पृष्ठ या कैंसिल चेक, और अगर दावेदार नॉमिनी नहीं है तो कानूनी वारिस होने का प्रमाण।"
+    },
+    {
+      "q": "PMSBY की क्लेम राशि किसे मिलती है?",
+      "a": "दिव्यांगता की राशि बीमित सदस्य के अपने खाते में आती है। मृत्यु की राशि नॉमिनी के खाते में, और नॉमिनी न हो तो कानूनी वारिस को मिलती है।"
+    },
+    {
+      "q": "जिन दो बैंकों से PMSBY प्रीमियम कटा, वहाँ से दो क्लेम ले सकते हैं?",
+      "a": "नहीं। एक ही क्लेम मान्य है। अगर एक से अधिक खातों से प्रीमियम बीमा कंपनी तक पहुँच जाए, तो कवर एक ही खाते के साथ रहेगा और अतिरिक्त प्रीमियम ज़ब्त होगा।"
+    },
+    {
+      "q": "PMSBY कवर होने का प्रमाण कैसे मिलेगा?",
+      "a": "नामांकन के समय बैंक या डाकघर पावती-सह-बीमा प्रमाणपत्र देता है। इसे संभालकर रखें, और हर साल पासबुक में ₹20 की कटौती जाँचते रहें।"
+    },
+    {
+      "q": "PMSBY का कवर किस आयु तक चलता है?",
+      "a": "70 वर्ष की आयु तक। कवर तब भी रुक जाता है जब खाता बंद हो जाए, कटौती के लिए बैलेंस कम हो, या एक ही व्यक्ति का कवर एक से अधिक खातों से हो।"
     }
   ],
   "officialSources": [
     {
-      "name": "Department of Financial Services (DFS)",
-      "authority": "Ministry of Finance, Government of India",
-      "url": "https://financialservices.gov.in",
-      "verificationDate": "October 17, 2026"
+      "name": "PMSBY — Department of Financial Services, Ministry of Finance (official FAQ)",
+      "authority": "Department of Financial Services, Government of India",
+      "url": "https://financialservices.gov.in/pmsby",
+      "verificationDate": "December 2026"
+    },
+    {
+      "name": "FAQs on PMSBY — Jan Suraksha (PDF)",
+      "authority": "Department of Financial Services, Government of India",
+      "url": "https://www.jansuraksha.gov.in/Files/PMSBY/ENGLISH/FAQ.pdf",
+      "verificationDate": "December 2026"
+    },
+    {
+      "name": "PMSBY claim-cum-discharge form — Jan Suraksha (PDF)",
+      "authority": "Department of Financial Services, Government of India",
+      "url": "https://jansuraksha.gov.in/Files/PMSBY/English/ClaimForm.pdf",
+      "verificationDate": "December 2026"
+    },
+    {
+      "name": "PIB backgrounder, 12 August 2026 — PMSBY enrolments and claims",
+      "authority": "Press Information Bureau, Government of India",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298306",
+      "verificationDate": "December 2026"
     }
   ],
   "keywords": [
-    "pm suraksha bima yojana",
+    "pmsby",
     "pmsby 20 rupees insurance",
-    "accidental insurance scheme 2 lakh",
-    "pmsby status certificate",
-    "प्रधानमंत्री सुरक्षा बीमा योजना"
+    "pmsby claim",
+    "pmsby claim documents",
+    "pmsby disability cover",
+    "pmsby age limit 70",
+    "pmsby certificate download",
+    "pmsby apply online",
+    "pmsby vs pmjjby",
+    "pmsby accident insurance 2 lakh",
+    "pmsby nomination",
+    "प्रधानमंत्री सुरक्षा बीमा योजना",
+    "पीएमएसबीवाई 20 रुपये बीमा",
+    "सुरक्षा बीमा क्लेम",
+    "सुरक्षा बीमा दिव्यांगता",
+    "सुरक्षा बीमा 70 वर्ष",
+    "सुरक्षा बीमा सर्टिफिकेट"
   ],
-  "metaDescription_en": "PM Suraksha Bima Yojana (PMSBY): Get ₹2 Lakh accidental death and disability cover for just ₹20/year. Eligibility criteria and bank registration process.",
-  "metaDescription_hi": "प्रधानमंत्री सुरक्षा बीमा योजना (PMSBY): मात्र ₹20 सालाना में ₹2 लाख का दुर्घटना बीमा, पात्रता, क्लेम नियम और बैंक आवेदन फॉर्म।"
+  "metaDescription_en": "PMSBY: ₹2 lakh for accidental death or total disability and ₹1 lakh for one eye or limb, for ₹20 a year. Age 18–70, no waiting period, exact claim documents.",
+  "metaDescription_hi": "PMSBY: सालाना ₹20 में दुर्घटना-मृत्यु या पूर्ण दिव्यांगता पर ₹2 लाख, एक आंख या अंग की क्षति पर ₹1 लाख। आयु 18-70, कोई प्रतीक्षा अवधि नहीं, क्लेम के दस्तावेज़।"
 },
 
 {

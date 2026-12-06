@@ -50,6 +50,7 @@ import KisanCreditCardView from './KisanCreditCardView';
 import UjjwalaYojanaView from './UjjwalaYojanaView';
 import LakhpatiDidiView from './LakhpatiDidiView';
 import JeevanJyotiBimaView from './JeevanJyotiBimaView';
+import SurakshaBimaView from './SurakshaBimaView';
 
 interface SchemeDetailViewProps {
   scheme: Scheme;
@@ -225,6 +226,10 @@ export default function SchemeDetailView({ scheme, initialLang = 'en' }: SchemeD
 
   if (scheme.slug === 'pm-jeevan-jyoti-bima-yojana-life-cover') {
     return <JeevanJyotiBimaView scheme={scheme} initialLang={initialLang} />;
+  }
+
+  if (scheme.slug === 'pm-suraksha-bima-yojana-accidental-cover') {
+    return <SurakshaBimaView scheme={scheme} initialLang={initialLang} />;
   }
 
   const problemsList = isHi ? scheme.commonProblems_hi : scheme.commonProblems_en;
