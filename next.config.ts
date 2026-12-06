@@ -1,6 +1,7 @@
 import type {NextConfig} from 'next';
 
 const nextConfig: NextConfig = {
+  output: 'export',
   reactStrictMode: true,
   eslint: {
     ignoreDuringBuilds: true,
@@ -10,6 +11,7 @@ const nextConfig: NextConfig = {
   },
   // Allow access to remote image placeholder.
   images: {
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: 'https',
@@ -23,41 +25,6 @@ const nextConfig: NextConfig = {
   experimental: {
     cpus: 1,
     workerThreads: false,
-  },
-  async redirects() {
-    return [
-      {
-        source: '/:path*',
-        has: [
-          {
-            type: 'host',
-            value: 'www.janlabh.in',
-          },
-        ],
-        destination: 'https://janlabh.in/:path*',
-        permanent: true,
-      },
-      {
-        source: '/updates/ayushman-vaya-vandana-card-seniors-70-plus-rollout',
-        destination: '/schemes/senior-citizen-ayushman-card-70-plus',
-        permanent: true,
-      },
-      {
-        source: '/hi/updates/ayushman-vaya-vandana-card-seniors-70-plus-rollout',
-        destination: '/hi/schemes/senior-citizen-ayushman-card-70-plus',
-        permanent: true,
-      },
-      {
-        source: '/updates/pm-kisan-24th-installment-released-25th-status',
-        destination: '/updates/pm-kisan-installment-status',
-        permanent: true,
-      },
-      {
-        source: '/hi/updates/pm-kisan-24th-installment-released-25th-status',
-        destination: '/hi/updates/pm-kisan-installment-status',
-        permanent: true,
-      },
-    ];
   },
   webpack: (config, {dev}) => {
     // HMR is disabled in AI Studio via DISABLE_HMR env var.

@@ -4,6 +4,8 @@ import { STATES } from '@/data/categories';
 import { UPDATES } from '@/data/updates';
 import { ARTICLES } from '@/data/articles';
 
+export const dynamic = 'force-static';
+
 const SITE_CONTENT_DATE = '2026-12-01';
 
 function toIsoDate(dateStr?: string): string {
