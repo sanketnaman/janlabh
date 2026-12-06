@@ -4867,10 +4867,10 @@ export const SCHEMES: Scheme[] = [
 {
   "id": "pm-jeevan-jyoti-bima",
   "slug": "pm-jeevan-jyoti-bima-yojana-life-cover",
-  "title_en": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) – ₹2 Lakh Pure Life Term Insurance",
-    "seoTitle_en": "PM Jeevan Jyoti Bima (PMJJBY): ₹2 Lakh Life Insurance",
+  "title_en": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) – ₹2 Lakh Life Cover at ₹436 a Year",
+  "seoTitle_en": "PMJJBY: ₹2 Lakh Life Cover at ₹436, Claim Rules",
   "title_hi": "प्रधानमंत्री जीवन ज्योति बीमा योजना (PMJJBY) – ₹436 सालाना में ₹2 लाख का जीवन बीमा",
-    "seoTitle_hi": "पीएम जीवन ज्योति बीमा (PMJJBY): ₹436 में ₹2 लाख जीवन बीमा",
+  "seoTitle_hi": "पीएम जीवन ज्योति बीमा: ₹436 में ₹2 लाख कवर, क्लेम नियम",
   "shortTitle_en": "PM Jeevan Jyoti Bima",
   "shortTitle_hi": "पीएम जीवन ज्योति बीमा",
   "category": "pension",
@@ -4878,114 +4878,281 @@ export const SCHEMES: Scheme[] = [
   "stateLabel_en": "Central Scheme (All India)",
   "stateLabel_hi": "केंद्रीय योजना (अखिल भारतीय)",
   "status": "Active",
-  "lastVerified": "October 16, 2026",
-  "benefitSummary_en": "One-year renewable term life insurance cover of ₹2 Lakh for death due to any reason (natural or accidental) for a modest annual premium of ₹436.",
-  "benefitSummary_hi": "किसी भी कारण से (प्राकृतिक अथवा दुर्घटना) मृत्यु होने पर परिवार/नॉमिनी को ₹2 लाख का पक्का जीवन बीमा कवर, वार्षिक प्रीमियम मात्र ₹436।",
-  "benefitAmount_en": "₹2 Lakh pure life insurance cover for any cause of death",
-  "benefitAmount_hi": "₹2 लाख का एकमुश्त जीवन बीमा कवर (मृत्यु का कोई भी कारण हो)",
-  "whoCanApply_en": "All individual bank account holders aged 18 to 50 years.",
-  "whoCanApply_hi": "18 से 50 वर्ष के सभी बैंक या डाकघर बचत खाता धारक।",
-  "applicationMode": "Online via net banking or offline at any bank branch",
-  "applicationMode_hi": "बैंक शाखा या नेटबैंकिंग से, अपने बचत खाते के ज़रिए",
-    "bannerImage": "/images/schemes/pm-jeevan-jyoti-bima.webp",
-  "whatIsThis_en": "PMJJBY provides financial security to underprivileged families in the event of the breadwinner's untimely demise from disease, medical emergency, or accident.",
-  "whatIsThis_hi": "प्रधानमंत्री जीवन ज्योति बीमा योजना परिवार के मुखिया की असामयिक मृत्यु की स्थिति में उसके आश्रितों को तुरंत ₹2 लाख की आर्थिक संबलता प्रदान करती है।",
+  "lastVerified": "December 2026",
+  "benefitSummary_en": "₹2 lakh is paid to your nominee on death due to any reason, for a ₹436 annual premium auto-debited from your bank or post office account. Entry is at 18–50 and the cover can be renewed until 55.",
+  "benefitSummary_hi": "किसी भी कारण से मृत्यु पर नॉमिनी को ₹2 लाख, सालाना ₹436 प्रीमियम पर जो बैंक या डाकघर खाते से ऑटो-डेबिट होता है। प्रवेश 18 से 50 वर्ष, और कवर 55 वर्ष तक नवीनीकृत हो सकता है।",
+  "benefitAmount_en": "₹2 lakh life cover for ₹436 a year",
+  "benefitAmount_hi": "₹436 सालाना में ₹2 लाख का जीवन बीमा कवर",
+  "whoCanApply_en": "Individual bank or post office account holders aged 18 to 50, including joint account holders.",
+  "whoCanApply_hi": "18 से 50 वर्ष के व्यक्तिगत बैंक या डाकघर खाताधारक, संयुक्त खाताधारक सहित।",
+  "applicationMode": "Bank or post office branch, net banking, or the Jan Suraksha portal",
+  "applicationMode_hi": "बैंक या डाकघर शाखा, नेट बैंकिंग, या जन सुरक्षा पोर्टल",
+  "bannerImage": "/images/schemes/pm-jeevan-jyoti-bima.webp",
+  "whatIsThis_en": "PMJJBY is a one-year renewable term life insurance scheme run by the Department of Financial Services with banks, post offices and life insurers, and it pays ₹2 lakh to the nominee on the member's death from any cause. It is pure term cover: there is no maturity, money-back or surrender value. Entry is allowed between 18 and 50, the cover can be renewed until 55, and the first 30 days carry a waiting period for death other than by accident.",
+  "whatIsThis_hi": "PMJJBY वित्तीय सेवाएँ विभाग द्वारा बैंकों, डाकघरों और जीवन बीमा कंपनियों के साथ चलाई जाने वाली एक वर्षीय नवीनीकरण योग्य टर्म जीवन बीमा योजना है, जो सदस्य की किसी भी कारण से मृत्यु पर नॉमिनी को ₹2 लाख देती है। यह शुद्ध टर्म कवर है: कोई मैच्योरिटी, मनी-बैक या सरेंडर वैल्यू नहीं। प्रवेश 18 से 50 वर्ष के बीच, कवर 55 वर्ष तक नवीनीकृत हो सकता है, और पहले 30 दिनों में दुर्घटना के अलावा मृत्यु पर प्रतीक्षा अवधि लागू होती है।",
   "benefitsList_en": [
-    "₹2 Lakh guaranteed death benefit paid to nominee on death of insured due to any reason.",
-    "Affordable annual premium of ₹436 (approximately ₹1.20 per day).",
-    "No medical examination required; simple self-declaration of good health.",
-    "Renewable annually until age 55 (risk cover valid up to 55 years)."
+    "₹2 lakh paid to the nominee on death from any cause, including illness, an accident, a natural calamity, suicide or murder.",
+    "₹436 annual premium, auto-debited in one instalment; a part premium of ₹342, ₹228 or ₹114 applies in the first year depending on the month of joining.",
+    "The ₹2 lakh cover is in addition to any other insurance the member already holds.",
+    "No medical examination is part of the enrolment process; a consent-cum-declaration form and an auto-debit mandate are enough.",
+    "The insurer processes a claim within seven days of receiving the papers from the bank, and the amount is credited to the nominee's account."
   ],
   "benefitsList_hi": [
-    "किसी भी कारण से मृत्यु होने पर नॉमिनी को ₹2 लाख का तत्काल वित्तीय भुगतान।",
-    "सालाना मात्र ₹436 का किफायती प्रीमियम (लगभग सवा रुपया प्रतिदिन)।",
-    "किसी मेडिकल जांच की आवश्यकता नहीं; केवल साधारण स्वास्थ्य घोषणा।",
-    "55 वर्ष की आयु तक निरंतर वार्षिक नवीनीकरण की सुविधा।"
+    "किसी भी कारण से मृत्यु पर नॉमिनी को ₹2 लाख — बीमारी, दुर्घटना, प्राकृतिक आपदा, आत्महत्या या हत्या सहित।",
+    "सालाना ₹436 प्रीमियम, एक ही किस्त में ऑटो-डेबिट; पहले साल जुड़ने के महीने के हिसाब से ₹342, ₹228 या ₹114 का आंशिक प्रीमियम।",
+    "यह ₹2 लाख का कवर सदस्य के पास पहले से मौजूद किसी भी बीमा के अतिरिक्त है।",
+    "नामांकन प्रक्रिया में कोई मेडिकल जाँच नहीं; सहमति-सह-घोषणा फॉर्म और ऑटो-डेबिट अधिकार पर्याप्त है।",
+    "बैंक से कागज़ मिलने के सात दिन के भीतर बीमा कंपनी क्लेम निपटाती है और राशि नॉमिनी के खाते में जमा होती है।"
   ],
   "eligibility": {
     "eligibleIf_en": [
-      "Age between 18 and 50 years at enrollment.",
-      "Holder of an individual savings bank account with Aadhaar linking."
+      "Holder of an individual bank or post office account — single or joint; in a joint account every holder can join separately.",
+      "Age between 18 and 50 years at the time of enrolment.",
+      "Enrolment through only one account, even if you hold accounts in several banks or post offices.",
+      "An NRI holding an account at a branch in India, with the claim payable in Indian rupees only.",
+      "Membership can be renewed every year until age 55, when the assurance ends."
     ],
     "eligibleIf_hi": [
-      "नामांकन के समय आयु 18 से 50 वर्ष के मध्य हो।",
-      "किसी भी बैंक अथवा डाकघर में बचत खाता धारक हों।"
+      "व्यक्तिगत बैंक या डाकघर खाताधारक — एकल या संयुक्त; संयुक्त खाते में हर धारक अलग से जुड़ सकता है।",
+      "नामांकन के समय आयु 18 से 50 वर्ष के बीच।",
+      "कई बैंकों या डाकघरों में खाते होने पर भी नामांकन सिर्फ एक खाते से।",
+      "भारत की शाखा में खाता रखने वाला NRI भी पात्र, पर क्लेम का भुगतान केवल भारतीय रुपये में।",
+      "सदस्यता हर साल 55 वर्ष की आयु तक नवीनीकृत हो सकती है, जिसके बाद कवर समाप्त हो जाता है।"
     ],
     "notEligibleIf_en": [
-      "Age over 50 years at initial entry.",
-      "Multiple enrollments under different bank accounts (only one policy valid)."
+      "Anyone below 18 or above 50 years at the time of first enrolment.",
+      "A person without an individual bank or post office account.",
+      "Institutional account holders.",
+      "Anyone seeking a second policy through another account — the cover stays capped at ₹2 lakh and the extra premium is forfeited."
     ],
     "notEligibleIf_hi": [
-      "प्रवेश के समय 50 वर्ष से अधिक आयु।",
-      "एक से अधिक बैंक खातों से दोहरा बीमा लेना।"
+      "पहले नामांकन के समय 18 से कम या 50 से अधिक आयु।",
+      "जिसके पास व्यक्तिगत बैंक या डाकघर खाता नहीं है।",
+      "संस्थागत खाताधारक।",
+      "दूसरे खाते से दूसरी पॉलिसी लेने वाले — कवर ₹2 लाख पर सीमित रहता है और अतिरिक्त प्रीमियम ज़ब्त होता है।"
     ]
   },
   "requiredDocuments_en": [
-    "Savings bank account details",
-    "Aadhaar card copy",
-    "Nominee identification and relationship proof"
+    "Savings account passbook of the bank or post office where you will be enrolled (single or joint account).",
+    "PMJJBY consent-cum-declaration form, signed, with the auto-debit mandate for ₹436.",
+    "Nominee's name, age and relationship, filled in the same form.",
+    "Aadhaar number — marked optional on the official claim form, so quoting it is not a condition of joining.",
+    "Claim-cum-discharge form, filled and signed by the nominee or the claimant.",
+    "Proof of death — the death certificate; proof of accidental death if death occurred within 30 days of joining.",
+    "KYC document of the nominee or claimant, along with the Aadhaar and PAN numbers of the member and the nominee.",
+    "Nominee's passbook first two pages, account statement or cancelled cheque, for the credit.",
+    "Proof that the claimant is a legal heir, if the nominee has died or no nominee was named."
   ],
   "requiredDocuments_hi": [
-    "बैंक बचत खाता पासबुक",
-    "आधार कार्ड",
-    "नॉमिनी (वारिसदार) का पहचान पत्र व बैंक खाता विवरण"
+    "उसी बैंक या डाकघर की बचत खाता पासबुक जहाँ नामांकन होगा (एकल या संयुक्त खाता)।",
+    "PMJJBY सहमति-सह-घोषणा फॉर्म, हस्ताक्षर सहित, ₹436 के ऑटो-डेबिट अधिकार के साथ।",
+    "उसी फॉर्म में नॉमिनी का नाम, आयु और संबंध।",
+    "आधार संख्या — आधिकारिक क्लेम फॉर्म पर वैकल्पिक, इसलिए यह जुड़ने की शर्त नहीं है।",
+    "क्लेम-सह-डिस्चार्ज फॉर्म, नॉमिनी या दावेदार के हस्ताक्षर सहित।",
+    "मृत्यु का प्रमाण — मृत्यु प्रमाण पत्र; जुड़ने के 30 दिन के भीतर मृत्यु हुई हो तो दुर्घटना-मृत्यु का प्रमाण।",
+    "नॉमिनी या दावेदार का केवाईसी दस्तावेज़, सदस्य व नॉमिनी की आधार और पैन संख्या के साथ।",
+    "राशि जमा होने के लिए नॉमिनी की पासबुक के पहले दो पृष्ठ, खाता विवरण या कैंसिल चेक।",
+    "अगर नॉमिनी की मृत्यु हो गई या कोई नॉमिनी नहीं था, तो दावेदार के कानूनी वारिस होने का प्रमाण।"
   ],
   "howToApply_en": [
-    "Access your mobile banking app or net banking portal.",
-    "Navigate to Social Security Schemes > PMJJBY.",
-    "Enter nominee details and authorize annual auto-debit of ₹436.",
-    "Alternatively, visit your bank branch and submit the PMJJBY enrollment form."
+    "Fill the PMJJBY consent-cum-declaration form and sign the auto-debit mandate for ₹436.",
+    "Add the nominee's name, age and relationship in the same form.",
+    "Submit it at your bank or post office branch, through net banking or the mobile app, or on the Jan Suraksha portal.",
+    "Confirm the premium debit in your passbook or statement, usually between 25 May and 1 June, and keep the enrolment record."
   ],
   "howToApply_hi": [
-    "अपने बैंक की नेट बैंकिंग या मोबाइल ऐप में जाएं।",
-    "PMJJBY का चयन कर नॉमिनी का नाम व संबंध दर्ज करें।",
-    "₹436 के वार्षिक ऑटो-डेबिट की सहमति दें।",
-    "अथवा अपनी बैंक शाखा में जाकर एक पन्ने का फॉर्म जमा करें।"
+    "PMJJBY सहमति-सह-घोषणा फॉर्म भरें और ₹436 के ऑटो-डेबिट अधिकार पर हस्ताक्षर करें।",
+    "उसी फॉर्म में नॉमिनी का नाम, आयु और संबंध भरें।",
+    "फॉर्म बैंक या डाकघर शाखा में, नेट बैंकिंग या मोबाइल ऐप से, या जन सुरक्षा पोर्टल पर जमा करें।",
+    "आम तौर पर 25 मई से 1 जून के बीच पासबुक या स्टेटमेंट में प्रीमियम कटौती जाँचें और नामांकन का रिकॉर्ड रखें।"
   ],
-  "statusCheckGuide_en": "Review your bank statement for the annual debit of ₹436 in May/June or download the policy certificate from your banking portal.",
-  "statusCheckGuide_hi": "मई/जून माह में बैंक खाते से ₹436 की कटौती जांचें अथवा नेट बैंकिंग से बीमा पॉलिसी रसीद डाउनलोड करें।",
-  "officialStatusUrl": "https://financialservices.gov.in",
+  "statusCheckGuide_en": "Check your passbook or account statement for the annual ₹436 debit and confirm the nomination at your branch, since the bank is the master policyholder. The Jan Suraksha portal also offers policy search, claim tracking and grievance filing for enrolled members.",
+  "statusCheckGuide_hi": "पासबुक या खाता विवरण में सालाना ₹436 की कटौती देखें और शाखा में नॉमिनेशन की पुष्टि करें, क्योंकि बैंक ही मास्टर पॉलिसीधारक है। जन सुरक्षा पोर्टल पर पॉलिसी सर्च, क्लेम ट्रैकिंग और शिकायत दर्ज करने की सुविधा भी है।",
+  "officialStatusUrl": "https://www.jansuraksha.gov.in/",
   "commonProblems_en": [
     {
-      "problem": "Nominee delay in claiming within 30 days",
-      "solution": "Submit death certificate, original policy certificate, and nominee KYC at the home bank branch within 30 days of demise."
+      "problem": "Premium was debited but there is no confirmation of enrolment",
+      "solution": "Ask the branch for the enrolment record, since the bank or post office is the master policyholder and keeps the consent-cum-declaration form; the Jan Suraksha portal also allows a policy search."
+    },
+    {
+      "problem": "A claim was refused for a death in the first 30 days",
+      "solution": "Only accidental death is covered in the first 30 days. A death from any other cause in that window is not admissible under the scheme rules, and the waiting period applies again after a break in membership."
+    },
+    {
+      "problem": "The cover lapsed because the account balance was low",
+      "solution": "A short balance means the premium could not be debited, and insufficiency of balance is one of the listed reasons the assurance stops. Re-joining later starts a fresh 30-day waiting period."
+    },
+    {
+      "problem": "Premium was debited from two accounts",
+      "solution": "Only one policy can be held. The cover stays capped at ₹2 lakh and the premium paid for the duplicate insurance is forfeited."
     }
   ],
   "commonProblems_hi": [
     {
-      "problem": "क्लेम फॉर्म जमा करने में देरी होना",
-      "solution": "मृत्यु के 30 दिनों के भीतर मृत्यु प्रमाण पत्र और नॉमिनी के कागजात संबंधित बैंक शाखा में जमा करें।"
+      "problem": "प्रीमियम कट गया पर नामांकन की पुष्टि नहीं मिली",
+      "solution": "शाखा से नामांकन का रिकॉर्ड माँगें, क्योंकि बैंक या डाकघर ही मास्टर पॉलिसीधारक है और सहमति-सह-घोषणा फॉर्म उसी के पास रहता है; जन सुरक्षा पोर्टल पर पॉलिसी सर्च भी कर सकते हैं।"
+    },
+    {
+      "problem": "पहले 30 दिनों में मृत्यु पर क्लेम नामंज़ूर हो गया",
+      "solution": "पहले 30 दिनों में सिर्फ दुर्घटना-मृत्यु कवर है। इस अवधि में किसी अन्य कारण से मृत्यु योजना के नियमों के तहत मान्य नहीं है, और सदस्यता टूटने के बाद दोबारा जुड़ने पर प्रतीक्षा अवधि फिर लागू होती है।"
+    },
+    {
+      "problem": "खाते में बैलेंस कम होने से कवर टूट गया",
+      "solution": "बैलेंस कम होने पर प्रीमियम कट नहीं पाता, और अपर्याप्त बैलेंस कवर समाप्त होने की सूचीबद्ध वजहों में है। बाद में दोबारा जुड़ने पर 30 दिन की नई प्रतीक्षा अवधि लगती है।"
+    },
+    {
+      "problem": "दो खातों से प्रीमियम कट गया",
+      "solution": "एक ही पॉलिसी रखी जा सकती है। कवर ₹2 लाख पर सीमित रहता है और दोहरे बीमा का प्रीमियम ज़ब्त हो जाता है।"
     }
   ],
   "faqs_en": [
     {
-      "q": "Is suicide covered under PMJJBY?",
-      "a": "Suicide is excluded during the first 45 days of initial enrollment (lien period). Death due to accident is covered from day one."
+      "q": "How much does PMJJBY cost and what is the cover?",
+      "a": "₹436 a year for ₹2 lakh of cover on death due to any reason, auto-debited in one instalment from your bank or post office account."
+    },
+    {
+      "q": "Who can join PMJJBY?",
+      "a": "Any individual bank or post office account holder aged 18 to 50 years, including joint account holders. Institutional accounts cannot join."
+    },
+    {
+      "q": "Can I join PMJJBY after turning 50?",
+      "a": "No. Entry closes after 50, but members who joined earlier can keep renewing until they turn 55."
+    },
+    {
+      "q": "What is the 30-day waiting period in PMJJBY?",
+      "a": "A death other than by accident in the first 30 days of enrolment is not payable. It applies to new members, late joiners and anyone who re-joins after a break; accidental death is covered from day one."
+    },
+    {
+      "q": "Is suicide or murder covered under PMJJBY?",
+      "a": "Yes. The scheme pays on death due to any reason, and the official FAQ names suicide and murder among covered events. Only the 30-day waiting period for non-accidental death applies at the start."
+    },
+    {
+      "q": "Do I need a medical test to join PMJJBY?",
+      "a": "The official enrolment process has no medical examination step. It is a consent-cum-declaration form with an auto-debit mandate at your bank or post office."
+    },
+    {
+      "q": "When is the PMJJBY premium debited?",
+      "a": "In one instalment each year, usually after 25 May and not later than 1 June, because the policy year runs from 1 June to 31 May."
+    },
+    {
+      "q": "What happens if my balance is low on the debit date?",
+      "a": "The premium cannot be debited and the cover can lapse, since insufficiency of balance is one of the listed reasons the assurance stops. Re-joining later starts a fresh 30-day waiting period."
+    },
+    {
+      "q": "Can I hold PMJJBY policies from two banks?",
+      "a": "No. You may join through only one account. If premium is received twice, the cover remains at ₹2 lakh and the duplicate premium is forfeited."
+    },
+    {
+      "q": "Which documents does the nominee need for a PMJJBY claim?",
+      "a": "The claim-cum-discharge form, proof of death, the nominee's KYC, and the nominee's passbook first two pages or a cancelled cheque, submitted at the branch where the member was enrolled."
+    },
+    {
+      "q": "How long does a PMJJBY claim take?",
+      "a": "The claim form asks for submission preferably within 30 days of the death, and the insurer processes the claim within seven days of receiving the papers from the bank."
+    },
+    {
+      "q": "Is there any maturity or surrender benefit in PMJJBY?",
+      "a": "No. PMJJBY is pure term insurance: nothing is paid if the member survives the policy year, and there is no surrender value or money-back component."
     }
   ],
   "faqs_hi": [
     {
-      "q": "क्या प्राकृतिक बीमारी से मृत्यु होने पर भी ₹2 लाख मिलते हैं?",
-      "a": "हाँ। PMJJBY में मृत्यु किसी भी कारण से हो (बीमारी, हार्ट अटैक, दुर्घटना आदि), नॉमिनी को पूरे ₹2 लाख मिलते हैं।"
+      "q": "PMJJBY में कितना प्रीमियम लगता है और कितना कवर मिलता है?",
+      "a": "सालाना ₹436 में किसी भी कारण से मृत्यु पर ₹2 लाख का कवर, जो बैंक या डाकघर खाते से एक ही किस्त में ऑटो-डेबिट होता है।"
+    },
+    {
+      "q": "PMJJBY में कौन जुड़ सकता है?",
+      "a": "18 से 50 वर्ष का कोई भी व्यक्तिगत बैंक या डाकघर खाताधारक, संयुक्त खाताधारक सहित। संस्थागत खाते नहीं जुड़ सकते।"
+    },
+    {
+      "q": "क्या 50 वर्ष के बाद PMJJBY में जुड़ा जा सकता है?",
+      "a": "नहीं। 50 के बाद नया प्रवेश नहीं होता, लेकिन जो सदस्य पहले जुड़ चुके हैं वे 55 वर्ष तक नवीनीकरण करते रह सकते हैं।"
+    },
+    {
+      "q": "PMJJBY में 30 दिन की प्रतीक्षा अवधि क्या है?",
+      "a": "नामांकन के पहले 30 दिनों में दुर्घटना के अलावा किसी कारण से मृत्यु पर भुगतान नहीं होता। यह नए सदस्यों, देर से जुड़ने वालों और सदस्यता टूटने के बाद दोबारा जुड़ने वालों पर लागू है; दुर्घटना-मृत्यु पहले दिन से कवर है।"
+    },
+    {
+      "q": "क्या आत्महत्या या हत्या PMJJBY में कवर है?",
+      "a": "हाँ। योजना किसी भी कारण से मृत्यु पर भुगतान करती है, और आधिकारिक FAQ में आत्महत्या व हत्या कवर घटनाओं में गिनाई गई हैं। शुरुआत में सिर्फ दुर्घटना के अलावा मृत्यु पर 30 दिन की प्रतीक्षा अवधि लागू होती है।"
+    },
+    {
+      "q": "क्या PMJJBY में जुड़ने के लिए मेडिकल जाँच करानी पड़ती है?",
+      "a": "आधिकारिक नामांकन प्रक्रिया में कोई मेडिकल जाँच चरण नहीं है। बैंक या डाकघर में सहमति-सह-घोषणा फॉर्म और ऑटो-डेबिट अधिकार ही पर्याप्त है।"
+    },
+    {
+      "q": "PMJJBY का प्रीमियम कब कटता है?",
+      "a": "हर साल एक ही किस्त में, आम तौर पर 25 मई के बाद और 1 जून से पहले, क्योंकि पॉलिसी वर्ष 1 जून से 31 मई तक चलता है।"
+    },
+    {
+      "q": "कटौती की तारीख पर खाते में बैलेंस कम हो तो क्या होता है?",
+      "a": "प्रीमियम कट नहीं पाता और कवर टूट सकता है, क्योंकि अपर्याप्त बैलेंस कवर समाप्त होने की सूचीबद्ध वजहों में है। बाद में दोबारा जुड़ने पर 30 दिन की नई प्रतीक्षा अवधि लगती है।"
+    },
+    {
+      "q": "क्या दो बैंकों से दो PMJJBY पॉलिसी रखी जा सकती हैं?",
+      "a": "नहीं। नामांकन सिर्फ एक खाते से हो सकता है। अगर दो बार प्रीमियम मिल जाए, तो कवर ₹2 लाख ही रहेगा और दोहरा प्रीमियम ज़ब्त होगा।"
+    },
+    {
+      "q": "PMJJBY क्लेम के लिए नॉमिनी को कौन से दस्तावेज़ चाहिए?",
+      "a": "क्लेम-सह-डिस्चार्ज फॉर्म, मृत्यु का प्रमाण, नॉमिनी का केवाईसी, और नॉमिनी की पासबुक के पहले दो पृष्ठ या कैंसिल चेक — यह सब उसी शाखा में जहाँ सदस्य का नामांकन था।"
+    },
+    {
+      "q": "PMJJBY का क्लेम कितने दिन में मिलता है?",
+      "a": "फॉर्म में मृत्यु के 30 दिन के भीतर जमा करने को कहा गया है, और बैंक से कागज़ मिलने के सात दिन के भीतर बीमा कंपनी क्लेम निपटाती है।"
+    },
+    {
+      "q": "क्या PMJJBY में मैच्योरिटी या सरेंडर लाभ मिलता है?",
+      "a": "नहीं। PMJJBY शुद्ध टर्म बीमा है: पॉलिसी वर्ष पूरा होने पर कुछ नहीं मिलता, और कोई सरेंडर वैल्यू या मनी-बैक नहीं है।"
     }
   ],
   "officialSources": [
     {
-      "name": "Department of Financial Services (DFS)",
-      "authority": "Ministry of Finance, Government of India",
-      "url": "https://financialservices.gov.in",
-      "verificationDate": "October 16, 2026"
+      "name": "PMJJBY — Department of Financial Services, Ministry of Finance (official FAQ)",
+      "authority": "Department of Financial Services, Government of India",
+      "url": "https://financialservices.gov.in/pmjjby",
+      "verificationDate": "December 2026"
+    },
+    {
+      "name": "FAQs on PMJJBY — Jan Suraksha (PDF)",
+      "authority": "Department of Financial Services, Government of India",
+      "url": "https://www.jansuraksha.gov.in/Files/PMJJBY/ENGLISH/FAQ.pdf",
+      "verificationDate": "December 2026"
+    },
+    {
+      "name": "PMJJBY claim-cum-discharge form — Jan Suraksha (PDF)",
+      "authority": "Department of Financial Services, Government of India",
+      "url": "https://jansuraksha.gov.in/Files/PMJJBY/English/ClaimForm.pdf",
+      "verificationDate": "December 2026"
+    },
+    {
+      "name": "PIB backgrounder, 12 August 2026 — PMJJBY enrolments and claims",
+      "authority": "Press Information Bureau, Government of India",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298306",
+      "verificationDate": "December 2026"
     }
   ],
   "keywords": [
-    "pm jeevan jyoti bima yojana",
-    "pmjjby 436 rupees",
-    "term insurance scheme 2 lakh",
+    "pmjjby",
+    "pmjjby premium 436",
     "pmjjby claim form",
-    "प्रधानमंत्री जीवन ज्योति बीमा योजना"
+    "pmjjby claim documents",
+    "pmjjby age limit",
+    "pmjjby 55 years cover",
+    "pmjjby 30 days waiting period",
+    "pmjjby renewal date",
+    "pmjjby online apply",
+    "pmjjby vs pmsby",
+    "pmjjby nominee",
+    "pmjjby status check",
+    "प्रधानमंत्री जीवन ज्योति बीमा योजना",
+    "पीएमजेजेबीवाई प्रीमियम 436",
+    "जीवन ज्योति बीमा क्लेम",
+    "जीवन ज्योति बीमा दस्तावेज",
+    "जीवन ज्योति बीमा 55 वर्ष",
+    "जीवन ज्योति बीमा नॉमिनी"
   ],
-  "metaDescription_en": "PM Jeevan Jyoti Bima Yojana (PMJJBY): ₹2 Lakh life term insurance for death due to any reason at just ₹436/year. Eligibility rules and claim form guide.",
-  "metaDescription_hi": "प्रधानमंत्री जीवन ज्योति बीमा योजना: ₹436 सालाना में ₹2 लाख का जीवन बीमा, पात्रता, आवश्यक दस्तावेज और बैंक आवेदन प्रक्रिया।"
+  "metaDescription_en": "PMJJBY: ₹2 lakh life cover for ₹436 a year, paid to your nominee on death from any cause. Entry at 18–50, cover till 55, 30-day waiting period, and the exact claim documents.",
+  "metaDescription_hi": "PMJJBY: सालाना ₹436 में ₹2 लाख का जीवन बीमा, किसी भी कारण से मृत्यु पर नॉमिनी को भुगतान। प्रवेश 18-50, कवर 55 तक, 30 दिन की प्रतीक्षा अवधि और क्लेम के दस्तावेज़।"
 },
 
 {
