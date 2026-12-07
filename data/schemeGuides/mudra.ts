@@ -258,6 +258,30 @@ export const MUDRA_GUIDE: SchemeGuide = {
   ],
   faqs: [
     {
+      q_en: 'What documents are needed for a Mudra loan?',
+      a_en:
+        'Aadhaar and PAN, proof that the business exists such as Udyam registration, GST or a shop licence, the last 6 to 12 months of bank statements, a vendor quotation for what the loan will buy, address proof of the premises and photographs. The lender can add its own conditions, so ask for the branch checklist before submitting the file.',
+      q_hi: 'मुद्रा लोन के लिए कौन से दस्तावेज चाहिए?',
+      a_hi:
+        'आधार और पैन, व्यवसाय मौजूद होने का प्रमाण जैसे उद्यम पंजीकरण, जीएसटी या दुकान लाइसेंस, पिछले 6 से 12 महीनों का बैंक स्टेटमेंट, जो खरीदा जाएगा उसका विक्रेता कोटेशन, परिसर का पता प्रमाण और फोटो। ऋणदाता अपनी शर्तें जोड़ सकता है, इसलिए फाइल जमा करने से पहले शाखा की चेकलिस्ट मांगें।',
+    },
+    {
+      q_en: 'How many days does a Mudra loan take to get sanctioned?',
+      a_en:
+        'There is no fixed timeline in the scheme. A small Shishu file with a clean bank statement often moves in one to two weeks, while Kishore and Tarun applications need a project estimate and repayment assessment and take longer. Ask the branch for its expected timeline and clear every pending condition in one visit.',
+      q_hi: 'मुद्रा लोन स्वीकृत होने में कितने दिन लगते हैं?',
+      a_hi:
+        'योजना में कोई तय समय-सीमा नहीं है। साफ बैंक स्टेटमेंट वाली छोटी शिशु फाइल अक्सर एक-दो हफ्ते में आगे बढ़ती है, जबकि किशोर और तरुण आवेदनों में परियोजना अनुमान और भुगतान आंकलन लगता है, इसलिए समय ज्यादा लगता है। शाखा से अपेक्षित समय पूछें और हर लंबित शर्त एक ही बार में पूरी करें।',
+    },
+    {
+      q_en: 'Can I get a Mudra loan without GST registration?',
+      a_en:
+        'GST registration is not a condition of the scheme — the lender needs proof that the business exists, and Udyam registration, a shop licence, a municipal receipt or a trade licence can serve that purpose. A business with no verifiable proof and only cash sales is the file most likely to be refused, so register on Udyam first.',
+      q_hi: 'क्या बिना जीएसटी पंजीकरण के मुद्रा लोन मिल सकता है?',
+      a_hi:
+        'जीएसटी पंजीकरण योजना की शर्त नहीं है — ऋणदाता को व्यवसाय मौजूद होने का प्रमाण चाहिए, जिसके लिए उद्यम पंजीकरण, दुकान लाइसेंस, नगर निगम रसीद या व्यापार लाइसेंस काम आ सकता है। जिस व्यवसाय का कोई सत्यापित प्रमाण नहीं और केवल नकद बिक्री है, उसकी फाइल सबसे ज्यादा अस्वीकृत होती है, इसलिए पहले उद्यम पर पंजीकरण कराएं।',
+    },
+    {
       q_en: 'Is MUDRA money a subsidy or a loan?',
       a_en:
         'It is a loan. MUDRA loans are given by banks, NBFCs and MFIs and must be repaid with interest; the scheme only removes the collateral requirement for micro enterprises. If you are looking for money that is never returned, a scholarship or an assistance scheme is the right route.',

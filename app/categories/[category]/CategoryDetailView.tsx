@@ -11,6 +11,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SchemeCard from '@/components/SchemeCard';
 import SearchModal from '@/components/SearchModal';
+import DocumentSlipModal from '@/components/DocumentSlipModal';
 import {
   Tag,
   ChevronRight,
@@ -31,6 +32,7 @@ import {
   CircleHelp,
   ExternalLink,
   Info,
+  Printer,
 } from 'lucide-react';
 
 interface CategoryDetailViewProps {
@@ -70,6 +72,7 @@ export default function CategoryDetailView({
   const isHi = initialLang === 'hi';
   const { isDark, toggleTheme } = useTheme();
   const [searchModalOpen, setSearchModalOpen] = useState(false);
+  const [slipModalOpen, setSlipModalOpen] = useState(false);
 
   const IconComp = CATEGORY_ICON_MAP[categoryInfo.id] || Tag;
   const content = CATEGORY_CONTENT[categoryInfo.id];
@@ -416,6 +419,35 @@ export default function CategoryDetailView({
                   </li>
                 ))}
               </ul>
+
+              <button
+                type="button"
+                onClick={() => setSlipModalOpen(true)}
+                className="mt-5 inline-flex w-full sm:w-auto items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-sm font-bold shadow-sm transition-colors cursor-pointer"
+              >
+                <Printer className="h-4 w-4" />
+                {isHi ? 'चेकलिस्ट प्रिंट करें / PDF सेव करें' : 'Print checklist / Save PDF'}
+              </button>
+
+              <DocumentSlipModal
+                isOpen={slipModalOpen}
+                onClose={() => setSlipModalOpen(false)}
+                isHi={isHi}
+                subject={{
+                  titleEn: content.h1_en,
+                  titleHi: content.h1_hi,
+                  shortTitleEn: content.h1_en,
+                  shortTitleHi: content.h1_hi,
+                  stateLabelEn: 'All India',
+                  stateLabelHi: 'अखिल भारतीय',
+                  benefitEn: `${content.documents_en.length} documents checked for ${content.h1_en}`,
+                  benefitHi: `${content.h1_hi} के लिए ${content.documents_hi.length} जरूरी दस्तावेज`,
+                  officialUrl: content.sources[0]?.url || 'https://janlabh.in',
+                  pageUrl: `https://janlabh.in${prefix}/categories/${categoryInfo.id}`,
+                }}
+                documentsEn={content.documents_en}
+                documentsHi={content.documents_hi}
+              />
             </div>
 
             <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6">

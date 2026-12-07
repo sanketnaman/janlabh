@@ -209,6 +209,22 @@ export const WOMEN_CONTENT: CategoryContent = {
   ],
   faqs: [
     {
+      q_en: 'What if my Aadhaar is not linked to my bank account for a women’s scheme?',
+      a_en:
+        'The monthly transfer will fail or bounce back until the account is Aadhaar-seeded, so go to the branch with the Aadhaar and passbook and ask for NPCI seeding, not just Aadhaar linking. Check that the name and spelling match the Aadhaar exactly — a mismatch is the second most common reason an instalment does not arrive.',
+      q_hi: 'महिला योजना में आधार बैंक खाते से लिंक नहीं है तो क्या करें?',
+      a_hi:
+        'जब तक खाता आधार से सीडेड नहीं होगा, मासिक राशि फेल या वापस होती रहेगी, इसलिए आधार और पासबुक लेकर शाखा जाएं और केवल आधार लिंकिंग नहीं, एनपीसीआई सीडिंग मांगें। देखें कि नाम और स्पेलिंग आधार से बिल्कुल मेल खाती है — यह किस्त न आने की दूसरी सबसे आम वजह है।',
+    },
+    {
+      q_en: 'How many women from one family can get a monthly women’s scheme?',
+      a_en:
+        'That is decided by the state scheme, not by a single national rule: some states allow one beneficiary per family, others allow every eligible woman, and a few count the husband’s income or government job as a bar. Read the current state guideline before applying, because a second application that breaks the family rule is rejected.',
+      q_hi: 'एक परिवार से कितनी महिलाएं मासिक महिला योजना का लाभ ले सकती हैं?',
+      a_hi:
+        'यह राज्य की योजना तय करती है, कोई एक राष्ट्रीय नियम नहीं: कुछ राज्य एक परिवार में एक लाभार्थी देते हैं, कुछ हर पात्र महिला को, और कुछ पति की आय या सरकारी नौकरी को अपात्रता मानते हैं। आवेदन से पहले मौजूदा राज्य गाइडलाइन पढ़ें, क्योंकि पारिवारिक नियम तोड़ने वाला दूसरा आवेदन अस्वीकृत होता है।',
+    },
+    {
       q_en: 'Is there a central scheme that pays ₹1,000 or more every month to women?',
       a_en:
         'There is no universal central monthly transfer to women. Monthly payments come from state schemes such as Jharkhand Maiya Samman, Madhya Pradesh Ladli Behna and Maharashtra Ladki Bahin. Central support for women runs through Ujjwala, Sukanya Samriddhi, maternity benefit and SHG livelihood programmes instead.',

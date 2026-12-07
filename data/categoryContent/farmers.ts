@@ -188,6 +188,22 @@ export const FARMERS_CONTENT: CategoryContent = {
   ],
   faqs: [
     {
+      q_en: 'Can I use a Kisan Credit Card and PM Fasal Bima together?',
+      a_en:
+        'Yes, they are separate products and are meant to work together: KCC gives the crop loan and PMFBY insures the yield. A farmer who takes a crop loan is enrolled in PMFBY by the lending bank for the notified crop, so check the premium debit and the policy schedule instead of assuming the cover exists.',
+      q_hi: 'क्या किसान क्रेडिट कार्ड और पीएम फसल बीमा साथ ले सकते हैं?',
+      a_hi:
+        'हां, दोनों अलग उत्पाद हैं और साथ चलने के लिए बने हैं: केसीसी फसल ऋण देता है और पीएमएफबीवाई उपज का बीमा करता है। फसल ऋण लेने वाले किसान का नामांकन ऋणदाता बैंक अधिसूचित फसल के लिए करता है, इसलिए कवर मानने के बजाय प्रीमियम डेबिट और पॉलिसी शेड्यूल जांचें।',
+    },
+    {
+      q_en: 'What should I do if the khata or survey number on my farmer scheme application is wrong?',
+      a_en:
+        'Get the land record corrected first at the patwari or tehsil office, because every scheme ties the benefit to the survey number. Reapply only after the corrected record is reflected online; a mismatch between the application and the land record is rejected at verification even when the farmer is genuinely eligible.',
+      q_hi: 'किसान योजना आवेदन में खसरा या सर्वे संख्या गलत हो तो क्या करें?',
+      a_hi:
+        'पहले पटवारी या तहसील कार्यालय से भूमि रिकॉर्ड ठीक कराएं, क्योंकि हर योजना लाभ को सर्वे संख्या से जोड़ती है। सुधरा रिकॉर्ड ऑनलाइन दिखने के बाद ही दोबारा आवेदन करें; आवेदन और भूमि रिकॉर्ड में अंतर सत्यापन में अस्वीकृत हो जाता है, चाहे किसान सच में पात्र हो।',
+    },
+    {
       q_en: 'Can tenant farmers and sharecroppers get PM-Kisan?',
       a_en:
         'No. PM-Kisan is limited to landholding families whose names are in the land records, so tenants and sharecroppers are not eligible. They can still get a Kisan Credit Card against a tenancy certificate and can enrol in PM Fasal Bima as non-loanee farmers.',

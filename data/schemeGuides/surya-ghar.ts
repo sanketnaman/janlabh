@@ -256,6 +256,30 @@ export const SURYA_GHAR_GUIDE: SchemeGuide = {
   ],
   faqs: [
     {
+      q_en: 'How many days does the Surya Ghar subsidy take to reach the bank account?',
+      a_en:
+        'The subsidy is credited only after the plant is commissioned, the net meter is installed and the discom verifies the installation. In practice that takes a few weeks to a few months depending on the discom and how complete the documents are, and the portal dashboard shows which stage is pending rather than a promised date.',
+      q_hi: 'सूर्य घर की सब्सिडी बैंक खाते में कितने दिन में आती है?',
+      a_hi:
+        'सब्सिडी प्लांट कमीशन होने, नेट मीटर लगने और डिस्कॉम द्वारा सत्यापन के बाद ही जमा होती है। व्यवहार में इसमें कुछ हफ्तों से कुछ महीनों तक लग सकते हैं, यह डिस्कॉम और दस्तावेजों की पूर्णता पर निर्भर है, और पोर्टल डैशबोर्ड तय तारीख के बजाय यह दिखाता है कि कौन सा चरण लंबित है।',
+    },
+    {
+      q_en: 'How many units does a 3 kW rooftop solar system generate?',
+      a_en:
+        'Roughly 12 to 15 units a day in most of India, which is about 360 to 450 units a month. The “up to 300 free units” figure is the scheme’s promise to households, not a guaranteed generation number, so a 3 kW plant usually covers a 300-unit bill and exports the rest at the net-metering rate.',
+      q_hi: '3 किलोवाट का रूफटॉप सोलर सिस्टम कितनी यूनिट बनाता है?',
+      a_hi:
+        'भारत के अधिकांश हिस्सों में रोज लगभग 12 से 15 यूनिट, यानी महीने में करीब 360 से 450 यूनिट। “300 मुफ्त यूनिट तक” योजना का घरों से वादा है, उत्पादन की गारंटी नहीं, इसलिए 3 किलोवाट प्लांट आमतौर पर 300 यूनिट का बिल कवर करता है और बाकी नेट-मीटरिंग दर पर निर्यात होता है।',
+    },
+    {
+      q_en: 'Is a loan available under PM Surya Ghar for the rooftop system?',
+      a_en:
+        'Yes. The scheme provides for collateral-free residential rooftop solar loans up to ₹2 lakh at concessional interest, with a lower rate for households in the eligible income band. The loan is sanctioned by a bank or NBFC and is separate from the subsidy, which is credited after commissioning.',
+      q_hi: 'क्या पीएम सूर्य घर में रूफटॉप सिस्टम के लिए लोन मिलता है?',
+      a_hi:
+        'हां। योजना में ₹2 लाख तक का बिना गारंटी आवासीय रूफटॉप सोलर लोन रियायती ब्याज पर उपलब्ध है, और पात्र आय वर्ग के घरों के लिए दर कम है। लोन बैंक या एनबीएफसी स्वीकृत करता है और यह सब्सिडी से अलग है, जो कमीशनिंग के बाद जमा होती है।',
+    },
+    {
       q_en: 'How much subsidy will I get for a 3 kW rooftop system?',
       a_en:
         'A 3 kW residential system gets ₹78,000: ₹30,000 per kW for the first 2 kW and ₹18,000 for the third. Systems larger than 3 kW stay capped at ₹78,000 under the residential slab, and special category states get an additional 10% per kW.',

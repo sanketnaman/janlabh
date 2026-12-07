@@ -165,6 +165,22 @@ export const HEALTH_CONTENT: CategoryContent = {
   ],
   faqs: [
     {
+      q_en: 'How do I add a new family member to the Ayushman card?',
+      a_en:
+        'Newborns and newly married members are added through the Ayushman portal at a Common Service Centre or through the hospital’s Arogya Mitra, with eKYC and a relationship proof. The addition is not automatic, so a family that never added a daughter-in-law or a newborn finds them missing at admission.',
+      q_hi: 'आयुष्मान कार्ड में नया परिवार सदस्य कैसे जोड़ें?',
+      a_hi:
+        'नवजात और नई शादी से जुड़े सदस्य आयुष्मान पोर्टल पर सीएससी से या अस्पताल के आरोग्य मित्र के जरिए ई-केवाईसी और संबंध प्रमाण के साथ जोड़े जाते हैं। यह अपने आप नहीं जुड़ता, इसलिए जिस परिवार ने बहू या नवजात को नहीं जोड़ा, उसे भर्ती के समय नाम गायब मिलता है।',
+    },
+    {
+      q_en: 'The hospital asked for money even after showing the Ayushman card — what can I do?',
+      a_en:
+        'Some items are outside the package, such as implants, certain diagnostics, attendant charges and food, and those can be charged. If the hospital demands money for a covered procedure, ask for a written bill with the package name, call the Ayushman helpline 14555 and raise a grievance against the hospital on the portal.',
+      q_hi: 'आयुष्मान कार्ड दिखाने के बाद भी अस्पताल ने पैसे मांगे — क्या करें?',
+      a_hi:
+        'कुछ मदें पैकेज से बाहर होती हैं, जैसे इम्प्लांट, कुछ जांच, अटेंडेंट शुल्क और खाना, और उनके पैसे लिए जा सकते हैं। अगर अस्पताल कवर प्रक्रिया के पैसे मांगे तो पैकेज का नाम सहित लिखित बिल मांगें, आयुष्मान हेल्पलाइन 14555 पर कॉल करें और पोर्टल पर अस्पताल के खिलाफ शिकायत दर्ज करें।',
+    },
+    {
       q_en: 'Does the Ayushman card work in any hospital?',
       a_en:
         'Only in hospitals empanelled under PM-JAY. A private hospital that has not signed up cannot process the card, and the family would have to pay. Check the empanelled list on the PM-JAY portal or ask the hospital’s Ayushman Mitra desk before admission.',

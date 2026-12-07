@@ -252,6 +252,30 @@ export const SUKANYA_GUIDE: SchemeGuide = {
   ],
   faqs: [
     {
+      q_en: 'If I deposit ₹1 lakh a year, how much will the Sukanya account be worth at maturity?',
+      a_en:
+        'At 8.2% a yearly ₹1 lakh deposit for 15 years is projected at roughly ₹45–48 lakh when the account matures at 21 years. That is an illustration, not a guarantee: the rate is reset every quarter, so use the India Post or bank calculator with the current rate before planning around a figure.',
+      q_hi: 'सालाना ₹1 लाख जमा करने पर सुकन्या खाता परिपक्वता पर कितना बनेगा?',
+      a_hi:
+        '8.2% पर 15 साल तक सालाना ₹1 लाख जमा करने पर 21 साल की परिपक्वता पर लगभग ₹45–48 लाख का अनुमान बनता है। यह उदाहरण है, गारंटी नहीं: दर हर तिमाही बदलती है, इसलिए किसी आंकड़े पर योजना बनाने से पहले इंडिया पोस्ट या बैंक के कैलकुलेटर में मौजूदा दर डालें।',
+    },
+    {
+      q_en: 'Can I transfer a Sukanya Samriddhi account to another city or post office?',
+      a_en:
+        'Yes. Submit a transfer request at the post office or bank branch where you want the account, with the passbook and guardian KYC. The account number stays the same, the interest continues without a break, and the transfer usually takes a few weeks during which deposits can still be made at the original branch.',
+      q_hi: 'क्या सुकन्या समृद्धि खाता दूसरे शहर या डाकघर में ट्रांसफर हो सकता है?',
+      a_hi:
+        'हां। जिस डाकघर या बैंक शाखा में खाता चाहिए वहां पासबुक और संरक्षक केवाईसी के साथ ट्रांसफर अनुरोध दें। खाता संख्या वही रहती है, ब्याज बिना रुकावट चलता रहता है, और ट्रांसफर में आमतौर पर कुछ हफ्ते लगते हैं, जिनमें जमा पुरानी शाखा में भी की जा सकती है।',
+    },
+    {
+      q_en: 'Can the full Sukanya Samriddhi amount be withdrawn at 18?',
+      a_en:
+        'No. At 18, or after class 10, only up to 50% of the balance at the end of the previous financial year can be withdrawn, and only for higher education against an admission offer or fee slip. The full amount is available at maturity 21 years after opening, or on marriage after 18.',
+      q_hi: 'क्या 18 साल पर सुकन्या समृद्धि की पूरी राशि निकाली जा सकती है?',
+      a_hi:
+        'नहीं। 18 वर्ष पर या कक्षा 10 के बाद केवल पिछले वित्त वर्ष के अंत की शेष राशि का 50% तक निकाला जा सकता है, और वह भी उच्च शिक्षा के लिए प्रवेश प्रस्ताव या फीस पर्ची के आधार पर। पूरी राशि खाता खुलने से 21 साल बाद परिपक्वता पर, या 18 के बाद विवाह पर मिलती है।',
+    },
+    {
       q_en: 'What is the Sukanya Samriddhi interest rate now?',
       a_en:
         'The rate is 8.2% per annum for October–December 2026, compounded annually and credited at the end of each financial year. The rate is reviewed every quarter, so the whole 21-year balance earns whatever is notified from time to time, not a fixed 8.2%.',

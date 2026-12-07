@@ -156,6 +156,22 @@ export const SCHOLARSHIPS_CONTENT: CategoryContent = {
   ],
   faqs: [
     {
+      q_en: 'Where do I make an income certificate for a scholarship and how long is it valid?',
+      a_en:
+        'It is issued by the tehsil or SDM office, and in most states it can be applied for online through the state e-district portal with Aadhaar, ration card and a self-declaration. Validity is usually one financial year, so an old certificate attached to a new application is one of the common reasons for rejection.',
+      q_hi: 'छात्रवृत्ति के लिए आय प्रमाण पत्र कहां बनता है और कितने समय तक मान्य है?',
+      a_hi:
+        'यह तहसील या एसडीएम कार्यालय से जारी होता है और अधिकांश राज्यों में आधार, राशन कार्ड और स्व-घोषणा के साथ राज्य के ई-डिस्ट्रिक्ट पोर्टल से ऑनलाइन आवेदन हो सकता है। मान्यता आमतौर पर एक वित्त वर्ष की होती है, इसलिए नए आवेदन के साथ पुराना प्रमाण पत्र लगाना अस्वीकृति की आम वजह है।',
+    },
+    {
+      q_en: 'My NSP application is marked defective — what happens next?',
+      a_en:
+        'A defective application is not rejected yet; it is returned to the institute or student to fix a specific field within the given window. Open the application, read the defect remark, correct that one item and resubmit before the deadline — an untouched defect turns into a rejection after the window closes.',
+      q_hi: 'एनएसपी आवेदन “डिफेक्टिव” दिख रहा है — आगे क्या होगा?',
+      a_hi:
+        'डिफेक्टिव आवेदन अभी अस्वीकृत नहीं हुआ; यह दिए गए समय में किसी खास खाने को ठीक करने के लिए संस्थान या विद्यार्थी को लौटाया जाता है। आवेदन खोलकर डिफेक्ट टिप्पणी पढ़ें, उसी मद को सुधारें और समय से पहले फिर जमा करें — समय बीतने पर बिना सुधार वाला आवेदन अस्वीकृत हो जाता है।',
+    },
+    {
       q_en: 'What is OTR and is it compulsory?',
       a_en:
         'OTR stands for One Time Registration, a 14-digit identifier created once on the National Scholarship Portal from Aadhaar or the enrolment ID. It is compulsory for every NSP application, it is free, and it stays valid for all future years. A CSC may charge around ₹30 for assisted registration.',

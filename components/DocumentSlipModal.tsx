@@ -17,10 +17,25 @@ import {
   Sparkles
 } from 'lucide-react';
 
+export interface SlipSubject {
+  titleEn: string;
+  titleHi: string;
+  shortTitleEn: string;
+  shortTitleHi: string;
+  stateLabelEn: string;
+  stateLabelHi: string;
+  benefitEn: string;
+  benefitHi: string;
+  officialUrl: string;
+  pageUrl: string;
+}
+
 interface DocumentSlipModalProps {
   isOpen: boolean;
   onClose: () => void;
-  scheme: Scheme;
+  scheme?: Scheme;
+  /** Alternative to `scheme` for pages that are not a single scheme page. */
+  subject?: SlipSubject;
   isHi: boolean;
   checkedDocs?: Record<number, boolean>;
   lastCheckedLabel?: string;
@@ -35,6 +50,7 @@ export default function DocumentSlipModal({
   isOpen,
   onClose,
   scheme,
+  subject,
   isHi,
   checkedDocs = {},
   lastCheckedLabel,
@@ -44,8 +60,21 @@ export default function DocumentSlipModal({
   documentsEn,
   documentsHi,
 }: DocumentSlipModalProps) {
-  const docsEn = documentsEn || scheme.requiredDocuments_en || [];
-  const docsHi = documentsHi || scheme.requiredDocuments_hi || [];
+  const docsEn = documentsEn || scheme?.requiredDocuments_en || [];
+  const docsHi = documentsHi || scheme?.requiredDocuments_hi || [];
+  const info: SlipSubject = subject || {
+    titleEn: scheme?.title_en || '',
+    titleHi: scheme?.title_hi || '',
+    shortTitleEn: scheme?.shortTitle_en || scheme?.title_en || 'JanLabh',
+    shortTitleHi: scheme?.shortTitle_hi || scheme?.title_hi || 'जनलाभ',
+    stateLabelEn: scheme?.stateLabel_en || 'All India',
+    stateLabelHi: scheme?.stateLabel_hi || 'अखिल भारतीय',
+    benefitEn: scheme?.benefitAmount_en || '',
+    benefitHi: scheme?.benefitAmount_hi || scheme?.benefitAmount_en || '',
+    officialUrl:
+      scheme?.officialSources?.[0]?.url || scheme?.officialStatusUrl || 'https://janlabh.in',
+    pageUrl: scheme ? `https://janlabh.in/schemes/${scheme.slug}` : 'https://janlabh.in',
+  };
   const [copied, setCopied] = useState(false);
   const [printing, setPrinting] = useState(false);
   const slipRef = useRef<HTMLDivElement>(null);
@@ -60,7 +89,7 @@ export default function DocumentSlipModal({
   });
 
   // Primary Official Portal URL
-  const officialUrl = scheme.officialSources?.[0]?.url || scheme.officialStatusUrl || 'https://janlabh.in';
+  const officialUrl = info.officialUrl;
   const docsToRender = cleanPrepMode
     ? isHi
       ? docsHi
@@ -73,10 +102,10 @@ export default function DocumentSlipModal({
   // Copy structured checklist formatted for WhatsApp / SMS
   const handleCopyForWhatsApp = async () => {
     const lines = [
-      `📋 *${scheme.shortTitle_hi || scheme.shortTitle_en} - आवश्यक दस्तावेज़ चेकलिस्ट*`,
-      `🏛️ *राज्य/क्षेत्र:* ${scheme.stateLabel_hi} (${scheme.stateLabel_en})`,
-      `💰 *मुख्य लाभ:* ${scheme.benefitAmount_hi || scheme.benefitAmount_en}`,
-      ...(scheme.applicationMode_hi ? [`🌐 *आवेदन मोड:* ${scheme.applicationMode_hi}`] : []),
+      `📋 *${info.shortTitleHi || info.shortTitleEn} - आवश्यक दस्तावेज़ चेकलिस्ट*`,
+      `🏛️ *राज्य/क्षेत्र:* ${info.stateLabelHi} (${info.stateLabelEn})`,
+      `💰 *मुख्य लाभ:* ${info.benefitHi || info.benefitEn}`,
+      ...(scheme?.applicationMode_hi ? [`🌐 *आवेदन मोड:* ${scheme.applicationMode_hi}`] : []),
       '',
       `✅ *अनिवार्य दस्तावेज़ों की सूची:*`,
     ];
@@ -96,7 +125,7 @@ export default function DocumentSlipModal({
     lines.push(`2. बैंक खाता NPCI / Aadhaar DBT से सक्रिय (Seeded) होना अनिवार्य है।`);
     lines.push(`3. 2 नवीनतम पासपोर्ट साइज रंगीन फोटो एवं आधार से लिंक चालू मोबाइल नंबर साथ ले जाएं।`);
     lines.push('');
-    lines.push(`🔗 *पूरी जानकारी व ऑनलाइन पोर्टल लिंक:* https://janlabh.in/schemes/${scheme.slug}`);
+    lines.push(`🔗 *पूरी जानकारी व ऑनलाइन पोर्टल लिंक:* ${info.pageUrl}`);
     lines.push(`📢 *JanLabh WhatsApp चैनल:* ${COMMUNITY_CONFIG.whatsappChannelUrl}`);
     lines.push(`📱 *JanLabh Telegram चैनल:* ${COMMUNITY_CONFIG.telegramChannelUrl}`);
     lines.push(`🌐 *जनलाभ पोर्टल:* https://janlabh.in (भारत का विश्वसनीय जन-कल्याण मंच)`);
@@ -136,7 +165,7 @@ export default function DocumentSlipModal({
       <html lang="${isHi ? 'hi' : 'en'}">
         <head>
           <meta charset="utf-8" />
-          <title>${isHi ? `जनलाभ दस्तावेज़ चेकलिस्ट - ${scheme.shortTitle_hi || scheme.shortTitle_en}` : `JanLabh Document Checklist - ${scheme.shortTitle_en}`}</title>
+          <title>${isHi ? `जनलाभ दस्तावेज़ चेकलिस्ट - ${info.shortTitleHi || info.shortTitleEn}` : `JanLabh Document Checklist - ${info.shortTitleEn}`}</title>
           <style>
             @page {
               size: A4 portrait;
@@ -483,21 +512,21 @@ export default function DocumentSlipModal({
                     : 'आवश्यक दस्तावेज़ चेकलिस्ट पर्ची (Required Documents Checklist)'}
                 </div>
                 <h4 className="scheme-title-hi text-base sm:text-lg font-extrabold text-slate-950 leading-snug">
-                  {isHi ? scheme.title_hi || scheme.title_en : scheme.title_en || scheme.title_hi}
+                  {isHi ? info.titleHi || info.titleEn : info.titleEn || info.titleHi}
                 </h4>
                 {!cleanPrepMode && (
                   <div className="scheme-title-en text-xs font-semibold text-slate-600 mt-0.5">
-                    {scheme.title_en}
+                    {info.titleEn}
                   </div>
                 )}
                 <div className="scheme-meta-pills flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-700 font-semibold mt-2 pt-2 border-t border-slate-200/80">
                   <span>
                     🏛️ <strong>{isHi ? 'राज्य:' : 'State:'}</strong>{' '}
-                    {isHi ? `${scheme.stateLabel_hi} (${scheme.stateLabel_en})` : scheme.stateLabel_en}
+                    {isHi ? `${info.stateLabelHi} (${info.stateLabelEn})` : info.stateLabelEn}
                   </span>
                   <span>
                     💰 <strong>{isHi ? 'लाभ:' : 'Benefit:'}</strong>{' '}
-                    {isHi ? scheme.benefitAmount_hi || scheme.benefitAmount_en : scheme.benefitAmount_en}
+                    {isHi ? info.benefitHi || info.benefitEn : info.benefitEn}
                   </span>
                   <span>
                     🌐 <strong>{isHi ? 'आधिकारिक पोर्टल:' : 'Official portal:'}</strong> {officialUrl.replace(/^https?:\/\//, '')}

@@ -268,6 +268,30 @@ export const PM_INTERNSHIP_GUIDE: SchemeGuide = {
   ],
   faqs: [
     {
+      q_en: 'Do I need a resume to apply for the PM Internship Scheme?',
+      a_en:
+        'The portal profile asks for your education and preferences, and a one-page CV is worth uploading because companies shortlist on their own criteria and often look for project or skill details the profile fields do not capture. Keep the CV factual — dates, marksheets, software or tools you can actually use.',
+      q_hi: 'पीएम इंटर्नशिप के लिए रिज्यूमे चाहिए?',
+      a_hi:
+        'पोर्टल प्रोफाइल में शिक्षा और पसंद दर्ज होती है, और एक पेज का सीवी अपलोड करना उपयोगी है क्योंकि कंपनियां अपनी कसौटी पर शॉर्टलिस्ट करती हैं और अक्सर प्रोजेक्ट या कौशल की जानकारी देखती हैं जो प्रोफाइल के खानों में नहीं आती। सीवी तथ्यों पर आधारित रखें — तारीखें, अंकतालिका, और जो सॉफ्टवेयर या औजार आप सच में चला सकते हैं।',
+    },
+    {
+      q_en: 'How does a company select candidates for the PM Internship?',
+      a_en:
+        'Each company shortlists on its own criteria — usually course fit, marks, preferred location and the sectors you selected — and may hold a short interview or assessment. There is no common entrance test and no fee, so an offer depends on the company’s requirement rather than on a ranking list.',
+      q_hi: 'पीएम इंटर्नशिप में कंपनी उम्मीदवार कैसे चुनती है?',
+      a_hi:
+        'हर कंपनी अपनी कसौटी पर शॉर्टलिस्ट करती है — आमतौर पर कोर्स की उपयुक्तता, अंक, पसंदीदा स्थान और आपके चुने क्षेत्र — और छोटा साक्षात्कार या मूल्यांकन ले सकती है। कोई सामान्य प्रवेश परीक्षा और कोई शुल्क नहीं है, इसलिए ऑफर रैंकिंग सूची पर नहीं, कंपनी की आवश्यकता पर निर्भर करता है।',
+    },
+    {
+      q_en: 'Do I get a certificate after completing the PM Internship?',
+      a_en:
+        'Yes, the company issues a completion certificate for the tenure you actually served, which is why leaving before 6 or 9 months is a poor trade. The certificate is not a job offer; any regular employment depends on the company’s own vacancies and selection process.',
+      q_hi: 'पीएम इंटर्नशिप पूरी करने पर सर्टिफिकेट मिलता है?',
+      a_hi:
+        'हां, कंपनी उतनी अवधि का पूर्णता प्रमाण पत्र देती है जितनी आपने वास्तव में की, इसीलिए 6 या 9 महीने से पहले छोड़ना घाटे का सौदा है। प्रमाण पत्र नौकरी का ऑफर नहीं है; कोई भी नियमित रोजगार कंपनी के अपने रिक्त पदों और चयन प्रक्रिया पर निर्भर है।',
+    },
+    {
       q_en: 'How much does the PM Internship Scheme pay?',
       a_en:
         '₹9,000 a month for the whole internship — ₹900 from the company and ₹8,100 by government DBT — plus a one-time ₹6,000 grant in two tranches of ₹3,000. Life and personal accident insurance equivalent to PMJJBY and PMSBY is also provided.',

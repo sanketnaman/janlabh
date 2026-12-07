@@ -182,6 +182,22 @@ export const STUDENTS_CONTENT: CategoryContent = {
   ],
   faqs: [
     {
+      q_en: 'Who can be the guarantor for a student credit card?',
+      a_en:
+        'Usually a parent or legal guardian, and some schemes accept a relative with a stable income. The exact rule is set by the state scheme or the bank, so ask the branch for its guarantor form and income proof requirement before the student submits the application.',
+      q_hi: 'स्टूडेंट क्रेडिट कार्ड में गारंटर कौन बन सकता है?',
+      a_hi:
+        'आमतौर पर माता-पिता या कानूनी संरक्षक, और कुछ योजनाएं स्थिर आय वाले रिश्तेदार को भी स्वीकार करती हैं। सटीक नियम राज्य योजना या बैंक तय करता है, इसलिए विद्यार्थी के आवेदन से पहले शाखा से गारंटर फॉर्म और आय प्रमाण की शर्त पूछें।',
+    },
+    {
+      q_en: 'Can a student take a scholarship and a paid internship at the same time?',
+      a_en:
+        'In most cases yes, because a scholarship is a study benefit and an internship is a paid training engagement, not employment. Check the scholarship’s own conditions though: some schemes bar a beneficiary who is in full-time employment, and a paid internship is not full-time employment under PMIS.',
+      q_hi: 'क्या विद्यार्थी छात्रवृत्ति और सशुल्क इंटर्नशिप साथ ले सकता है?',
+      a_hi:
+        'अधिकांश मामलों में हां, क्योंकि छात्रवृत्ति अध्ययन लाभ है और इंटर्नशिप सशुल्क प्रशिक्षण, रोजगार नहीं। फिर भी छात्रवृत्ति की शर्तें देखें: कुछ योजनाएं पूर्णकालिक नौकरी वाले लाभार्थी को रोकती हैं, और पीएमआईएस में सशुल्क इंटर्नशिप पूर्णकालिक नौकरी नहीं मानी जाती।',
+    },
+    {
       q_en: 'Is a student credit card a credit card in the usual sense?',
       a_en:
         'No. Despite the name it is an education loan sanctioned as a limit for the whole course. The bank pays the institution and you repay the principal with interest after the course or after you are placed — there is no revolving credit and no minimum monthly payment during study.',

@@ -173,6 +173,22 @@ export const EMPLOYMENT_CONTENT: CategoryContent = {
   ],
   faqs: [
     {
+      q_en: 'Is EDP training compulsory before the PMEGP subsidy is released?',
+      a_en:
+        'Yes. The margin money is adjusted into the loan account only after the beneficiary completes the Entrepreneurship Development Programme training arranged by KVIC, KVIB or the District Industries Centre. The subsidy is kept in a TDR until then, so skipping the training delays the benefit rather than the loan.',
+      q_hi: 'पीएमईजीपी सब्सिडी मिलने से पहले ईडीपी प्रशिक्षण अनिवार्य है?',
+      a_hi:
+        'हां। मार्जिन मनी ऋण खाते में तभी समायोजित होती है जब लाभार्थी केवीआईसी, केवीआईबी या जिला उद्योग केंद्र द्वारा कराए गए उद्यमिता विकास कार्यक्रम का प्रशिक्षण पूरा कर ले। तब तक सब्सिडी टीडीआर में रहती है, इसलिए प्रशिक्षण छोड़ने से ऋण नहीं, लाभ में देरी होती है।',
+    },
+    {
+      q_en: 'When can a street vendor get the second PM SVANidhi loan?',
+      a_en:
+        'After the first loan is repaid on time, the vendor can apply for the next cycle at a higher limit — the scheme steps up from ₹10,000 to ₹20,000 and then ₹50,000. Repayment behaviour and the digital transaction record decide the enhancement, so keep taking payments on the QR code and repay before the due date.',
+      q_hi: 'रेहड़ी विक्रेता दूसरा पीएम स्वनिधि ऋण कब ले सकता है?',
+      a_hi:
+        'पहला ऋण समय पर चुकाने के बाद विक्रेता अगले चक्र में अधिक सीमा पर आवेदन कर सकता है — योजना ₹10,000 से ₹20,000 और फिर ₹50,000 तक बढ़ती है। भुगतान व्यवहार और डिजिटल लेनदेन रिकॉर्ड ही वृद्धि तय करते हैं, इसलिए क्यूआर कोड पर भुगतान लेते रहें और तारीख से पहले चुकाएं।',
+    },
+    {
       q_en: 'What is the difference between MUDRA and PMEGP?',
       a_en:
         'MUDRA is a plain collateral-free loan up to ₹20 lakh that you repay in full with interest. PMEGP is a bank loan with a government margin money subsidy of 15% to 35% of project cost, so you borrow less overall — but it requires a new unit, a project report and EDP training.',

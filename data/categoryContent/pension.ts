@@ -163,6 +163,22 @@ export const PENSION_CONTENT: CategoryContent = {
   ],
   faqs: [
     {
+      q_en: 'What happens if an Atal Pension Yojana auto-debit fails?',
+      a_en:
+        'The account is not closed immediately. Pay the overdue contribution through the bank along with the applicable charges to keep the pension amount intact; repeated failures over a long period can reduce the pension or lead to closure under the scheme rules.',
+      q_hi: 'अटल पेंशन योजना की ऑटो-डेबिट फेल हो जाए तो क्या होता है?',
+      a_hi:
+        'खाता तुरंत बंद नहीं होता। पेंशन राशि बनी रहे इसके लिए बैंक से बकाया अंशदान लागू शुल्क के साथ जमा करें; लंबे समय तक बार-बार फेल होने पर योजना नियमों के तहत पेंशन घट सकती है या खाता बंद हो सकता है।',
+    },
+    {
+      q_en: 'Can a person receive a state old-age pension and PM-SYM together?',
+      a_en:
+        'Usually yes, because a state old-age pension is a welfare assistance payment and PM-SYM is a contributory pension funded by the subscriber and the Centre. State rules differ and some states count the central pension while fixing assistance, so confirm with the social welfare office before assuming both will continue.',
+      q_hi: 'क्या राज्य वृद्धावस्था पेंशन और पीएम-एसवाईएम साथ मिल सकते हैं?',
+      a_hi:
+        'आमतौर पर हां, क्योंकि राज्य वृद्धावस्था पेंशन कल्याण सहायता है और पीएम-एसवाईएम अंशदायी पेंशन है जिसे ग्राहक और केंद्र मिलकर देते हैं। राज्य नियम अलग हैं और कुछ राज्य सहायता तय करते समय केंद्रीय पेंशन जोड़कर देखते हैं, इसलिए दोनों जारी रहेंगे मानने से पहले समाज कल्याण कार्यालय से पुष्टि करें।',
+    },
+    {
       q_en: 'Can I join Atal Pension Yojana after 40?',
       a_en:
         'No. The entry age for APY is 18 to 40, and the window does not reopen. A person above 40 can look at other options such as NPS or a state pension scheme, but APY itself cannot be started after the fortieth birthday.',

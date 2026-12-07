@@ -237,6 +237,30 @@ export const SHRAM_YOGI_GUIDE: SchemeGuide = {
   ],
   faqs: [
     {
+      q_en: 'How much do I pay in total for the ₹3,000 PM-SYM pension?',
+      a_en:
+        'It depends on the age you join at. At 18 the contribution is ₹55 a month for 42 years, which is about ₹27,700 in total from you, and the government pays an equal amount. Joining at 40 means ₹200 a month for 20 years, about ₹48,000. These are illustrative totals; the pension stays ₹3,000 either way.',
+      q_hi: '₹3,000 पीएम-एसवाईएम पेंशन के लिए कुल कितना देना होता है?',
+      a_hi:
+        'यह जिस आयु में जुड़ते हैं उस पर निर्भर है। 18 पर अंशदान ₹55 मासिक है, 42 साल तक, यानी आपकी ओर से कुल लगभग ₹27,700, और सरकार बराबर राशि देती है। 40 पर जुड़ने का मतलब ₹200 मासिक, 20 साल तक, लगभग ₹48,000। ये उदाहरण हैं; पेंशन दोनों स्थितियों में ₹3,000 ही रहती है।',
+    },
+    {
+      q_en: 'How do I check my PM-SYM contribution and pension status?',
+      a_en:
+        'Log in on maandhan.in with the mobile number used at enrolment to see the contribution history and nominee details. The bank passbook is the second record: check that the monthly debit carries the scheme name, and that the government’s matching contribution appears at least once a year.',
+      q_hi: 'पीएम-एसवाईएम का अंशदान और पेंशन स्टेटस कैसे देखें?',
+      a_hi:
+        'पंजीकरण में दिए मोबाइल नंबर से maandhan.in पर लॉगिन करके अंशदान इतिहास और नामांकन विवरण देखें। बैंक पासबुक दूसरा रिकॉर्ड है: देखें कि मासिक कटौती में योजना का नाम है और सरकार का बराबर अंशदान कम से कम साल में एक बार जुड़ता है।',
+    },
+    {
+      q_en: 'Can I change the nominee in PM Shram Yogi Maan-dhan?',
+      a_en:
+        'Yes, nominee details can be updated through the bank or CSC where the account is registered, with the new nominee’s Aadhaar and relationship proof. Keep the spouse as nominee if you want the ₹1,500 family pension to reach them without a dispute.',
+      q_hi: 'क्या पीएम श्रम योगी मान-धन में नामांकित व्यक्ति बदला जा सकता है?',
+      a_hi:
+        'हां, जिस बैंक या सीएससी पर खाता पंजीकृत है वहां नए नामांकित के आधार और संबंध प्रमाण के साथ विवरण बदला जा सकता है। अगर ₹1,500 पारिवारिक पेंशन बिना विवाद के जीवनसाथी को मिलनी है तो उन्हें ही नामांकित रखें।',
+    },
+    {
       q_en: 'How much pension does PM-SYM pay and from when?',
       a_en:
         'It pays ₹3,000 a month from the age of 60, for life. If the subscriber dies after 60, the spouse gets ₹1,500 a month as family pension. The amount is fixed and does not rise automatically with inflation.',

@@ -254,6 +254,30 @@ export const FASAL_BIMA_GUIDE: SchemeGuide = {
   ],
   faqs: [
     {
+      q_en: 'How is the crop insurance premium calculated for my field?',
+      a_en:
+        'Multiply the scale of finance for your crop and district by the area sown to get the sum insured, then apply 2% for kharif food and oilseed crops, 1.5% for rabi, or 5% for commercial and horticultural crops — whichever is lower between that and the actuarial rate. The PMFBY portal has a premium calculator that does this with your notified crop and district.',
+      q_hi: 'मेरे खेत का फसल बीमा प्रीमियम कैसे निकाला जाता है?',
+      a_hi:
+        'अपनी फसल और जिले का स्केल ऑफ फाइनेंस बोए गए क्षेत्र से गुणा कर बीमित राशि निकालें, फिर खरीफ खाद्य व तिलहन पर 2%, रबी पर 1.5% या वाणिज्यिक व बागवानी फसलों पर 5% लगाएं — इस प्रतिशत और एक्चुरियल दर में जो कम हो। पीएमएफबीवाई पोर्टल के प्रीमियम कैलकुलेटर में अधिसूचित फसल और जिला डालकर यह गणना हो जाती है।',
+    },
+    {
+      q_en: 'How long does the Fasal Bima claim take to be credited?',
+      a_en:
+        'There is no fixed number of days. For area-based losses the payout waits for the crop-cutting yield data and then for the state’s subsidy share to be released before the insurer settles; in practice it often runs into several months. Keep the policy number and premium receipt, and follow up with both the insurer and the bank.',
+      q_hi: 'फसल बीमा का दावा कितने दिन में जमा होता है?',
+      a_hi:
+        'कोई तय दिन संख्या नहीं है। क्षेत्र आधारित नुकसान में भुगतान फसल कटाई की उपज रिपोर्ट और फिर राज्य की सब्सिडी जारी होने का इंतजार करता है, इसके बाद बीमाकर्ता निपटान करता है; व्यवहार में इसमें अक्सर कई महीने लगते हैं। पॉलिसी संख्या और प्रीमियम रसीद संभालें और बीमाकर्ता तथा बैंक दोनों से फॉलो-अप करें।',
+    },
+    {
+      q_en: 'Can I take crop insurance online without going to the bank?',
+      a_en:
+        'A non-loanee farmer can enrol on pmfby.gov.in or through a Common Service Centre, without visiting the bank, as long as the crop and village are notified and the application is submitted before the state cut-off. Loanee farmers are enrolled by the bank itself and cannot bypass that route.',
+      q_hi: 'क्या बैंक जाए बिना ऑनलाइन फसल बीमा हो सकता है?',
+      a_hi:
+        'गैर-ऋणी किसान pmfby.gov.in या कॉमन सर्विस सेंटर से बैंक जाए बिना नामांकन करा सकता है, बशर्ते फसल और गांव अधिसूचित हों और आवेदन राज्य की अंतिम तिथि से पहले जमा हो। ऋणी किसानों का नामांकन बैंक खुद करता है और उस मार्ग को छोड़ा नहीं जा सकता।',
+    },
+    {
       q_en: 'What is the last date for PM Fasal Bima this season?',
       a_en:
         'There is no single national last date. Each state notifies the cut-off for every crop and season, generally 31 July for kharif and 31 December for rabi, with an indicative farmer deadline about two weeks earlier. Confirm the date in your state notification before paying the premium.',

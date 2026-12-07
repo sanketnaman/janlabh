@@ -229,6 +229,30 @@ export const ANUPRITI_GUIDE: SchemeGuide = {
   ],
   faqs: [
     {
+      q_en: 'How do I choose a coaching institute under Rajasthan Anupriti?',
+      a_en:
+        'Pick only an institute on the state’s approved list for the current year, because the grant is released to a registered institute or reimbursed against its fee receipt. Confirm in writing that the institute will upload attendance against your name, since the next instalment depends on it.',
+      q_hi: 'राजस्थान अनुप्रति में कोचिंग संस्थान कैसे चुनें?',
+      a_hi:
+        'मौजूदा वर्ष की राज्य स्वीकृत सूची में शामिल संस्थान ही चुनें, क्योंकि अनुदान पंजीकृत संस्थान को जारी होता है या उसकी फीस रसीद पर प्रतिपूर्ति होती है। लिखित में पुष्टि कराएं कि संस्थान आपके नाम पर उपस्थिति अपलोड करेगा, क्योंकि अगली किस्त इसी पर निर्भर है।',
+    },
+    {
+      q_en: 'Which documents are needed for the Anupriti application form?',
+      a_en:
+        'Jan Aadhaar of the family, the income certificate, Rajasthan domicile proof, the last qualifying marksheet, Aadhaar and the SSO login, the student’s bank passbook and proof of admission to the approved institute. Keep the income figure identical on the certificate and in Jan Aadhaar.',
+      q_hi: 'अनुप्रति आवेदन फॉर्म के लिए कौन से दस्तावेज चाहिए?',
+      a_hi:
+        'परिवार का जन आधार, आय प्रमाण पत्र, राजस्थान मूल निवास प्रमाण, अंतिम योग्यता की अंकतालिका, आधार और एसएसओ लॉगिन, विद्यार्थी का बैंक पासबुक और स्वीकृत संस्थान में प्रवेश का प्रमाण। आय प्रमाण पत्र और जन आधार में राशि एक जैसी रखें।',
+    },
+    {
+      q_en: 'For how many years can I get the Anupriti benefit?',
+      a_en:
+        'The grant is per year of preparation, not a one-time payment for a whole course. It can be renewed for the next year subject to seat availability, satisfactory attendance and the age and attempt rules of the examination you are preparing for, so a renewal application has to be filed within the window each year.',
+      q_hi: 'अनुप्रति का लाभ कितने साल तक मिल सकता है?',
+      a_hi:
+        'अनुदान तैयारी के प्रति वर्ष है, पूरे कोर्स के लिए एकमुश्त नहीं। सीट उपलब्धता, संतोषजनक उपस्थिति और जिस परीक्षा की तैयारी है उसके आयु व प्रयास नियमों के अधीन अगले वर्ष के लिए नवीनीकरण हो सकता है, इसलिए हर साल समय के भीतर नवीनीकरण आवेदन देना होता है।',
+    },
+    {
       q_en: 'How much money does Rajasthan Anupriti give?',
       a_en:
         'It gives ₹75,000 a year for UPSC and equivalent exam coaching and ₹50,000 a year for other competitive exams, plus up to ₹40,000 a year for accommodation and a free tablet. The amount is per year of preparation and is released on the scheme’s allotment conditions.',

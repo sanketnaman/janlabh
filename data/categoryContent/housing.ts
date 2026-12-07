@@ -167,6 +167,22 @@ export const HOUSING_CONTENT: CategoryContent = {
   ],
   faqs: [
     {
+      q_en: 'When is the next PMAY-Gramin instalment released?',
+      a_en:
+        'The grant is released in instalments tied to construction stages, and each stage is verified through a geo-tagged photograph uploaded by the beneficiary or the block office. There is no fixed calendar date; an instalment moves only after the previous stage is verified, so a photo pending upload is the usual reason for a long gap.',
+      q_hi: 'पीएमएवाई-ग्रामीण की अगली किस्त कब आती है?',
+      a_hi:
+        'अनुदान निर्माण चरणों से जुड़ी किस्तों में जारी होता है और हर चरण की पुष्टि लाभार्थी या ब्लॉक कार्यालय द्वारा अपलोड जियो-टैग फोटो से होती है। कोई तय तारीख नहीं है; पिछला चरण सत्यापित होने पर ही किस्त आगे बढ़ती है, इसलिए फोटो अपलोड लंबित रहना ही लंबे अंतराल की आम वजह है।',
+    },
+    {
+      q_en: 'My name is missing from the Awas list — where do I complain?',
+      a_en:
+        'First check the beneficiary list on the state housing portal or the panchayat noticeboard under the correct gram panchayat and block. If a genuinely eligible household is left out, submit a written application to the gram sabha and the block housing officer, and keep the acknowledgement — a list correction follows that route, not a fresh online application.',
+      q_hi: 'आवास सूची में मेरा नाम नहीं है — शिकायत कहां करें?',
+      a_hi:
+        'पहले राज्य आवास पोर्टल या पंचायत नोटिस बोर्ड पर सही ग्राम पंचायत और ब्लॉक के तहत लाभार्थी सूची देखें। यदि सच में पात्र घर छूट गया है तो ग्राम सभा और ब्लॉक आवास अधिकारी को लिखित आवेदन दें और पावती रखें — सूची सुधार इसी मार्ग से होता है, नए ऑनलाइन आवेदन से नहीं।',
+    },
+    {
       q_en: 'Is the PMAY-Gramin amount paid in one go?',
       a_en:
         'No. It is released in three or four instalments, each linked to a construction stage verified through geo-tagged photographs. The final instalment usually requires a completed house with a functional toilet.',
