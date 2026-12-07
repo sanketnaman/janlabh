@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { SCHEMES } from '@/data/schemes';
-import { STATES } from '@/data/categories';
+import { STATES, CATEGORIES } from '@/data/categories';
 import { UPDATES } from '@/data/updates';
 import { ARTICLES } from '@/data/articles';
 
@@ -26,8 +26,8 @@ export async function GET() {
   const DATES = {
     // State hubs: last significantly updated 2026-11-17 (e-governance revamp)
     stateHub: '2026-11-17',
-    // Category hubs: stable since launch, minor tweaks 2026-11-10
-    categoryHub: '2026-11-10',
+    // Category hubs: rewritten with long-form guides on 2026-12-07
+    categoryHub: '2026-12-07',
     // Legal/trust pages: rarely edited
     legal: '2026-11-05',
   };
@@ -127,7 +127,35 @@ export async function GET() {
     });
   });
 
-  // 4. Dynamic State Hub Pages (EN & HI)
+  // 4. Category Hub & Category Pages (EN & HI)
+  entries.push({
+    loc: `${baseUrl}/categories`,
+    lastmod: DATES.categoryHub,
+    changefreq: 'weekly',
+    priority: '0.85',
+  });
+  entries.push({
+    loc: `${baseUrl}/hi/categories`,
+    lastmod: DATES.categoryHub,
+    changefreq: 'weekly',
+    priority: '0.85',
+  });
+  CATEGORIES.forEach((cat) => {
+    entries.push({
+      loc: `${baseUrl}/categories/${cat.id}`,
+      lastmod: DATES.categoryHub,
+      changefreq: 'weekly',
+      priority: '0.85',
+    });
+    entries.push({
+      loc: `${baseUrl}/hi/categories/${cat.id}`,
+      lastmod: DATES.categoryHub,
+      changefreq: 'weekly',
+      priority: '0.85',
+    });
+  });
+
+  // 5. Dynamic State Hub Pages (EN & HI)
   // lastmod = DATES.stateHub (last major content update: 2026-11-17 e-governance revamp)
   STATES.forEach((st) => {
     entries.push({

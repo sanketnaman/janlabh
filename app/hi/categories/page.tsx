@@ -2,19 +2,23 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { CATEGORIES } from '@/data/categories';
 import { SCHEMES } from '@/data/schemes';
+import { CATEGORY_HUB } from '@/data/categoryContent';
+import { toIstIsoDatetime } from '@/lib/utils';
 import CategoriesDirectoryClient from '@/app/categories/CategoriesDirectoryClient';
 
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'सरकारी योजना श्रेणियां: किसान, महिला, छात्र, स्वास्थ्य व आवास',
-  description: 'सरकारी जनकल्याण योजनाओं की संपूर्ण श्रेणी सूची। किसान कल्याण, महिला सशक्तिकरण, छात्रवृत्ति, आयुष्मान भारत स्वास्थ्य कार्ड, आवास योजना एवं पेंशन की जानकारी हिंदी में।',
+  title: CATEGORY_HUB.seoTitle_hi,
+  description: CATEGORY_HUB.metaDescription_hi,
   robots: {
-    index: false,
+    index: true,
     follow: true,
     googleBot: {
-      index: false,
+      index: true,
       follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
     },
   },
   keywords: [
@@ -25,7 +29,7 @@ export const metadata: Metadata = {
     'स्वास्थ्य बीमा योजना',
     'आवास योजना',
     'पेंशन योजना',
-    'sarkari yojana categories'
+    'रोजगार योजना',
   ],
   alternates: {
     canonical: 'https://janlabh.in/hi/categories',
@@ -36,8 +40,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'सरकारी योजना श्रेणियां: किसान, महिला, छात्र, स्वास्थ्य व आवास',
-    description: 'अपनी आवश्यकता के अनुसार सरकारी योजनाएं खोजें। किसानों, महिलाओं, छात्रों और बुजुर्गों के लिए प्रमुख योजनाएं।',
+    title: CATEGORY_HUB.seoTitle_hi,
+    description: CATEGORY_HUB.metaDescription_hi,
     url: 'https://janlabh.in/hi/categories',
     siteName: 'JanLabh India',
     locale: 'hi_IN',
@@ -68,9 +72,10 @@ export default function HindiCategoriesDirectoryPage() {
       },
       {
         '@type': 'CollectionPage',
-        'name': 'सरकारी योजना श्रेणियां',
+        'name': CATEGORY_HUB.h1_hi,
         'url': 'https://janlabh.in/hi/categories',
-        'description': 'भारत सरकार एवं राज्य सरकारों की कल्याणकारी योजनाओं की श्रेणी सूची।',
+        'description': CATEGORY_HUB.metaDescription_hi,
+        'inLanguage': 'hi-IN',
         'mainEntity': {
           '@type': 'ItemList',
           'numberOfItems': CATEGORIES.length,
@@ -80,6 +85,42 @@ export default function HindiCategoriesDirectoryPage() {
             'name': cat.name_hi || cat.name_en,
             'url': `https://janlabh.in/hi/categories/${cat.id}`,
           })),
+        },
+      },
+      {
+        '@type': 'FAQPage',
+        'inLanguage': 'hi-IN',
+        'mainEntity': CATEGORY_HUB.faqs.map((faq) => ({
+          '@type': 'Question',
+          'name': faq.q_hi,
+          'acceptedAnswer': {
+            '@type': 'Answer',
+            'text': faq.a_hi,
+          },
+        })),
+      },
+      {
+        '@type': 'Article',
+        'headline': CATEGORY_HUB.h1_hi,
+        'description': CATEGORY_HUB.metaDescription_hi,
+        'inLanguage': 'hi-IN',
+        'datePublished': toIstIsoDatetime('2026-01-01'),
+        'dateModified': toIstIsoDatetime('2026-12-07'),
+        'mainEntityOfPage': 'https://janlabh.in/hi/categories',
+        'author': {
+          '@type': 'Person',
+          'name': 'Sanket Sinha',
+          'jobTitle': 'Founder & Editor',
+          'url': 'https://janlabh.in/about',
+        },
+        'publisher': {
+          '@type': 'Organization',
+          'name': 'JanLabh',
+          'url': 'https://janlabh.in',
+          'logo': {
+            '@type': 'ImageObject',
+            'url': 'https://janlabh.in/favicon.ico',
+          },
         },
       },
     ],

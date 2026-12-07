@@ -138,6 +138,63 @@ export interface CategoryInfo {
   priorityCriteria_hi: string;
 }
 
+export interface CategoryStat {
+  value_en: string;
+  value_hi: string;
+  label_en: string;
+  label_hi: string;
+}
+
+export interface CategorySection {
+  id: string;
+  heading_en: string;
+  heading_hi: string;
+  paragraphs_en: string[];
+  paragraphs_hi: string[];
+  bullets_en?: string[];
+  bullets_hi?: string[];
+}
+
+export interface CategoryEligibilityRow {
+  scheme_en: string;
+  scheme_hi: string;
+  who_en: string;
+  who_hi: string;
+  proof_en: string;
+  proof_hi: string;
+  slug?: string;
+}
+
+export interface CategoryFaq {
+  q_en: string;
+  a_en: string;
+  q_hi: string;
+  a_hi: string;
+}
+
+export interface CategoryContent {
+  h1_en: string;
+  h1_hi: string;
+  seoTitle_en: string;
+  seoTitle_hi: string;
+  metaDescription_en: string;
+  metaDescription_hi: string;
+  intro_en: string[];
+  intro_hi: string[];
+  stats: CategoryStat[];
+  sections: CategorySection[];
+  eligibilityRows: CategoryEligibilityRow[];
+  documents_en: string[];
+  documents_hi: string[];
+  steps_en: string[];
+  steps_hi: string[];
+  faqs: CategoryFaq[];
+  keywords: string[];
+  sources: OfficialSource[];
+  lastUpdated: string;
+}
+
+
 export interface StateInfo {
   id: SchemeState;
   name_en: string;

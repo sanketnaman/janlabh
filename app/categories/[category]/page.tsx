@@ -2,7 +2,9 @@ import React from 'react';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { CATEGORIES } from '@/data/categories';
+import { CATEGORY_CONTENT } from '@/data/categoryContent';
 import { SCHEMES } from '@/data/schemes';
+import { toIstIsoDatetime } from '@/lib/utils';
 import CategoryDetailView from './CategoryDetailView';
 
 interface CategoryPageProps {
@@ -25,27 +27,29 @@ export async function generateMetadata({ params }: CategoryPageProps): Promise<M
     };
   }
 
-  const pageTitle = `${categoryInfo.name_en} Government Schemes: List & Apply`;
-  const pageDescription = `Explore all government schemes for ${categoryInfo.name_en}. Check eligibility criteria, direct cash subsidies, required documents, and official application portals.`;
+  const content = CATEGORY_CONTENT[categoryInfo.id];
+  const pageTitle = content?.seoTitle_en || `${categoryInfo.name_en} Government Schemes: List & Apply`;
+  const pageDescription =
+    content?.metaDescription_en ||
+    `Explore all government schemes for ${categoryInfo.name_en}. Check eligibility criteria, direct cash subsidies, required documents, and official application portals.`;
+  const keywords = content
+    ? [...content.keywords, `${categoryInfo.name_en} schemes`, `${categoryInfo.name_en} yojana list`]
+    : [`${categoryInfo.name_en} schemes`, 'sarkari yojana'];
 
   return {
     title: pageTitle,
     description: pageDescription,
+    keywords,
     robots: {
-      index: false,
+      index: true,
       follow: true,
       googleBot: {
-        index: false,
+        index: true,
         follow: true,
+        'max-image-preview': 'large',
+        'max-snippet': -1,
       },
     },
-    keywords: [
-      `${categoryInfo.name_en} schemes`,
-      `${categoryInfo.name_en} yojana list 2026`,
-      `${categoryInfo.name_hi} सरकारी योजनाएं`,
-      `${categoryInfo.name_en} government subsidies`,
-      'sarkari yojana'
-    ],
     alternates: {
       canonical: `https://janlabh.in/categories/${categoryInfo.id}`,
       languages: {
@@ -74,6 +78,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   }
 
   const categorySchemes = SCHEMES.filter((s) => s.category === categoryInfo.id);
+  const content = CATEGORY_CONTENT[categoryInfo.id];
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -103,9 +108,10 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
       },
       {
         '@type': 'CollectionPage',
-        'name': `${categoryInfo.name_en} Government Schemes`,
+        'name': content?.h1_en || `${categoryInfo.name_en} Government Schemes`,
         'url': `https://janlabh.in/categories/${categoryInfo.id}`,
-        'description': categoryInfo.description_en,
+        'description': content?.metaDescription_en || categoryInfo.description_en,
+        'inLanguage': 'en-IN',
         'mainEntity': {
           '@type': 'ItemList',
           'numberOfItems': categorySchemes.length,
@@ -117,6 +123,44 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
           })),
         },
       },
+      ...(content
+        ? [
+            {
+              '@type': 'FAQPage',
+              'mainEntity': content.faqs.map((faq) => ({
+                '@type': 'Question',
+                'name': faq.q_en,
+                'acceptedAnswer': {
+                  '@type': 'Answer',
+                  'text': faq.a_en,
+                },
+              })),
+            },
+            {
+              '@type': 'Article',
+              'headline': content.h1_en,
+              'description': content.metaDescription_en,
+              'datePublished': toIstIsoDatetime('2026-01-01'),
+              'dateModified': toIstIsoDatetime('2026-12-07'),
+              'mainEntityOfPage': `https://janlabh.in/categories/${categoryInfo.id}`,
+              'author': {
+                '@type': 'Person',
+                'name': 'Sanket Sinha',
+                'jobTitle': 'Founder & Editor',
+                'url': 'https://janlabh.in/about',
+              },
+              'publisher': {
+                '@type': 'Organization',
+                'name': 'JanLabh',
+                'url': 'https://janlabh.in',
+                'logo': {
+                  '@type': 'ImageObject',
+                  'url': 'https://janlabh.in/favicon.ico',
+                },
+              },
+            },
+          ]
+        : []),
     ],
   };
 
