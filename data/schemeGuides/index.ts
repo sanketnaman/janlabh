@@ -5,6 +5,7 @@ import { SUKANYA_GUIDE } from './sukanya';
 import { FASAL_BIMA_GUIDE } from './fasal-bima';
 import { SHRAM_YOGI_GUIDE } from './shram-yogi';
 import { ANUPRITI_GUIDE } from './anupriti';
+import { PM_INTERNSHIP_GUIDE } from './pm-internship';
 
 export const SCHEME_GUIDES: Record<string, SchemeGuide> = {
   [MUDRA_GUIDE.slug]: MUDRA_GUIDE,
@@ -13,6 +14,7 @@ export const SCHEME_GUIDES: Record<string, SchemeGuide> = {
   [FASAL_BIMA_GUIDE.slug]: FASAL_BIMA_GUIDE,
   [SHRAM_YOGI_GUIDE.slug]: SHRAM_YOGI_GUIDE,
   [ANUPRITI_GUIDE.slug]: ANUPRITI_GUIDE,
+  [PM_INTERNSHIP_GUIDE.slug]: PM_INTERNSHIP_GUIDE,
 };
 
 export function getSchemeGuide(slug: string): SchemeGuide | undefined {

@@ -4678,10 +4678,10 @@ export const SCHEMES: Scheme[] = [
 {
   "id": "pm-internship-scheme",
   "slug": "pm-internship-scheme-youth-employment",
-  "title_en": "Prime Minister's Internship Scheme – Top 500 Companies Youth Training",
-    "seoTitle_en": "PM Internship Scheme: Top 500 Companies Youth Training",
-  "title_hi": "प्रधानमंत्री इंटर्नशिप योजना – शीर्ष 500 कंपनियों में युवाओं हेतु ₹5000 मासिक मानदेय",
-    "seoTitle_hi": "पीएम इंटर्नशिप योजना: युवाओं हेतु ₹5000 मासिक मानदेय",
+  "title_en": "Prime Minister's Internship Scheme – Paid Internship in Top Companies",
+    "seoTitle_en": "PM Internship Scheme: ₹9,000 a Month for Youth",
+  "title_hi": "प्रधानमंत्री इंटर्नशिप योजना – शीर्ष कंपनियों में युवाओं हेतु सशुल्क इंटर्नशिप",
+    "seoTitle_hi": "पीएम इंटर्नशिप योजना: युवाओं हेतु ₹9,000 मासिक",
   "shortTitle_en": "PM Internship Scheme",
   "shortTitle_hi": "पीएम इंटर्नशिप योजना",
   "category": "students",
@@ -4689,104 +4689,134 @@ export const SCHEMES: Scheme[] = [
   "stateLabel_en": "Central Scheme (All India)",
   "stateLabel_hi": "केंद्रीय योजना (अखिल भारतीय)",
   "status": "Active",
-  "lastVerified": "October 19, 2026",
-  "benefitSummary_en": "12-month paid internship opportunity in India's top 500 companies with ₹5,000 monthly stipend (₹4,500 from Government + ₹500 from Company CSR) plus a ₹6,000 one-time incidentals grant.",
-  "benefitSummary_hi": "भारत की शीर्ष 500 कंपनियों में 12 महीने की इंटर्नशिप, ₹5,000 मासिक स्टाइपेंड तथा ₹6,000 का एकमुश्त आकस्मिक सहायता अनुदान।",
-  "benefitAmount_en": "₹5,000 monthly stipend + ₹6,000 one-time grant",
-  "benefitAmount_hi": "₹5,000 प्रति माह स्टाइपेंड + ₹6,000 एकमुश्त अनुदान",
-  "whoCanApply_en": "Youth aged 21 to 24 years who have passed Class 10th, 12th, ITI, Polytechnic Diploma, or Graduation (BA, B.Sc, B.Com, BBA, Pharmacy).",
-  "whoCanApply_hi": "21 से 24 वर्ष के युवा जिन्होंने 10वीं, 12वीं, आईटीआई, पॉलिटेक्निक डिप्लोमा अथवा स्नातक उत्तीर्ण किया हो।",
+  "lastVerified": "December 07, 2026",
+  "benefitSummary_en": "Paid internship in top companies for 6 or 9 months with ₹9,000 monthly assistance (₹900 from the company + ₹8,100 government DBT), a ₹6,000 joining grant and insurance, open to ages 18 to 25.",
+  "benefitSummary_hi": "शीर्ष कंपनियों में 6 या 9 महीने की सशुल्क इंटर्नशिप, ₹9,000 मासिक सहायता (₹900 कंपनी + ₹8,100 सरकारी डीबीटी), ₹6,000 जॉइनिंग ग्रांट और बीमा, आयु 18 से 25 वर्ष।",
+  "benefitAmount_en": "₹9,000 monthly assistance + ₹6,000 one-time grant",
+  "benefitAmount_hi": "₹9,000 प्रति माह सहायता + ₹6,000 एकमुश्त ग्रांट",
+  "whoCanApply_en": "Indian youth aged 18 to 25 who have passed Class 10 or 12, or hold an ITI certificate, polytechnic diploma, graduation or post-graduation; final-year students with an institutional NOC.",
+  "whoCanApply_hi": "18 से 25 वर्ष के भारतीय युवा जिन्होंने 10वीं या 12वीं, आईटीआई सर्टिफिकेट, पॉलिटेक्निक डिप्लोमा, स्नातक या परास्नातक पूरा किया हो; अंतिम वर्ष के विद्यार्थी संस्थान की एनओसी के साथ।",
   "applicationMode": "Online via pminternship.mca.gov.in portal",
   "applicationMode_hi": "ऑनलाइन, pminternship.mca.gov.in पोर्टल से",
     "bannerImage": "/images/schemes/pm-internship-scheme.webp",
     "secondaryImage": "/images/schemes/pm-internship-scheme-secondary.webp",
-  "whatIsThis_en": "PM Internship Scheme bridges the academia-industry gap by offering real corporate work exposure to 1 crore youth over 5 years in leading private and public corporations.",
-  "whatIsThis_hi": "प्रधानमंत्री इंटर्नशिप योजना देश के युवाओं को देश की अग्रणी कंपनियों में काम का व्यावहारिक अनुभव और मासिक वजीफा देने की ऐतिहासिक राष्ट्रीय योजना है।",
+  "whatIsThis_en": "PM Internship Scheme is a pilot project of the Ministry of Corporate Affairs that places youth in companies for real work exposure with a monthly assistance of ₹9,000. It began in October 2024 and has been extended to December 2026 with a target of 1.10 lakh internship opportunities. Selection is done by the companies, at least half the tenure must be spent in actual work rather than classroom training, and there is no guarantee of a job at the end.",
+  "whatIsThis_hi": "प्रधानमंत्री इंटर्नशिप योजना कॉर्पोरेट कार्य मंत्रालय का पायलट प्रोजेक्ट है, जो युवाओं को कंपनियों में वास्तविक कार्य अनुभव देता है और ₹9,000 मासिक सहायता देता है। यह अक्टूबर 2024 में शुरू हुई और दिसंबर 2026 तक बढ़ाई गई है, जिसमें 1.10 लाख इंटर्नशिप अवसरों का लक्ष्य है। चयन कंपनियां करती हैं, कम से कम आधी अवधि क्लासरूम प्रशिक्षण के बजाय असली काम में बितनी होती है, और अंत में नौकरी की कोई गारंटी नहीं है।",
   "benefitsList_en": [
-    "₹5,000 monthly stipend credited directly via DBT (₹4,500 Government + ₹500 Company CSR).",
-    "One-time grant of ₹6,000 upon joining the internship for living expenses.",
-    "Comprehensive insurance coverage under PM Jeevan Jyoti Bima and PM Suraksha Bima Yojana.",
-    "Hands-on experience and prestigious certification from India's top 500 corporations."
+    "₹9,000 monthly assistance for the full internship — ₹900 from the company and ₹8,100 by government DBT.",
+    "One-time grant of ₹6,000, paid in two tranches of ₹3,000 after joining and after about three months.",
+    "Life and personal accident insurance equivalent to PMJJBY and PMSBY for the internship period.",
+    "Real work experience and a completion certificate from a leading company, plus any additional benefits listed on the posting."
   ],
   "benefitsList_hi": [
-    "प्रति माह ₹5,000 का स्टाइपेंड (₹4,500 केंद्र सरकार + ₹500 कंपनी CSR द्वारा)।",
-    "इंटर्नशिप में योगदान करने पर ₹6,000 की एकमुश्त आकस्मिक सहायता राशि।",
-    "पीएम जीवन ज्योति और सुरक्षा बीमा योजना के तहत पूर्ण बीमा कवर।",
-    "शीर्ष 500 कंपनियों से प्रशिक्षण व कार्य अनुभव का मूल्यवान प्रमाण पत्र।"
+    "पूरी इंटर्नशिप के लिए ₹9,000 मासिक सहायता — ₹900 कंपनी से और ₹8,100 सरकारी डीबीटी से।",
+    "एकमुश्त ₹6,000 ग्रांट, जॉइनिंग के बाद और लगभग तीन महीने बाद ₹3,000 की दो किस्तों में।",
+    "इंटर्नशिप अवधि के लिए पीएमजेजेबीवाई व पीएमएसबीवाई के समकक्ष जीवन व दुर्घटना बीमा।",
+    "अग्रणी कंपनी में वास्तविक कार्य अनुभव और पूर्णता प्रमाण पत्र, साथ में पोस्टिंग पर दिए अतिरिक्त लाभ।"
   ],
   "eligibility": {
     "eligibleIf_en": [
-      "Age between 21 and 24 years on the application deadline.",
-      "Qualifications: Class 10, 12, ITI certificate, Polytechnic diploma, or Non-professional graduation.",
-      "Indian citizen not engaged in full-time employment."
+      "Indian citizen aged 18 to 25 years on the date of application.",
+      "Class 10 or 12 pass, ITI certificate, polytechnic diploma, graduation or post-graduation.",
+      "Final-year undergraduate or postgraduate students, with an institutional No Objection Certificate.",
+      "Not engaged in full-time employment; distance and online learners are allowed."
     ],
     "eligibleIf_hi": [
-      "आयु 21 से 24 वर्ष के बीच हो।",
-      "शैक्षणिक योग्यता: 10वीं, 12वीं, आईटीआई, पॉलिटेक्निक अथवा सामान्य स्नातक (BA/B.Sc/B.Com)।",
-      "आवेदक वर्तमान में पूर्णकालिक नौकरी में न हो।"
+      "आवेदन तिथि पर 18 से 25 वर्ष का भारतीय नागरिक।",
+      "10वीं या 12वीं पास, आईटीआई सर्टिफिकेट, पॉलिटेक्निक डिप्लोमा, स्नातक या परास्नातक।",
+      "अंतिम वर्ष के स्नातक या परास्नातक विद्यार्थी, संस्थान के अनापत्ति प्रमाण पत्र के साथ।",
+      "पूर्णकालिक नौकरी में न हो; दूरस्थ और ऑनलाइन शिक्षार्थी पात्र हैं।"
     ],
     "notEligibleIf_en": [
-      "Graduates from IITs, IIMs, IISERs, National Law Universities, or holding CA/CMA/MBBS/B.Tech/MBA degrees.",
-      "Family income exceeds ₹8 Lakh per annum.",
-      "Family member is a permanent government employee."
+      "Family member (self, parents or spouse) with income above ₹12 lakh in the preceding financial year.",
+      "A permanent or regular government employee in the family; contractual staff are excluded from this bar.",
+      "Already enrolled in another Central or State skilling, apprenticeship or internship scheme.",
+      "Completed an apprenticeship or training under NATS or NAPS at any point."
     ],
     "notEligibleIf_hi": [
-      "आईआईटी, आईआईएम, एनएलयू अथवा सीए/सीएमए/एमबीबीएस/बीटेक/एमबीए डिग्री धारक।",
-      "परिवार की वार्षिक आय ₹8 लाख से अधिक हो।",
-      "परिवार में कोई स्थायी सरकारी कर्मचारी हो।"
+      "परिवार में (स्वयं, माता-पिता या जीवनसाथी) किसी की आय पिछले वित्त वर्ष में ₹12 लाख से अधिक।",
+      "परिवार में स्थायी या नियमित सरकारी कर्मचारी; संविदा कर्मचारी इस शर्त से बाहर हैं।",
+      "किसी अन्य केंद्रीय या राज्य कौशल, अप्रेंटिसशिप या इंटर्नशिप योजना में पहले से नामांकित।",
+      "कभी भी एनएटीएस या एनएपीएस के तहत अप्रेंटिसशिप या प्रशिक्षण पूरा किया हुआ।"
     ]
   },
   "requiredDocuments_en": [
-    "Aadhaar card",
-    "Educational certificates & marksheets (10th/12th/ITI/Diploma/Degree)",
-    "Self-declaration of family income (below ₹8 Lakh)",
-    "Aadhaar-seeded bank account details",
-    "Curriculum Vitae / Resume"
+    "Aadhaar card, with a linked mobile number",
+    "Educational certificates and marksheets (10th/12th/ITI/Diploma/Degree)",
+    "Self-declaration of family income (not above ₹12 lakh)",
+    "Aadhaar-seeded bank account details for the DBT credit",
+    "No Objection Certificate from the institution, for final-year students",
+    "Passport-size photograph and a one-page CV"
   ],
   "requiredDocuments_hi": [
-    "आधार कार्ड",
-    "शैक्षणिक अंकतालिका व प्रमाण पत्र (10वीं/12वीं/डिप्लोमा/डिग्री)",
-    "पारिवारिक आय का स्व-घोषणा पत्र (सालाना ₹8 लाख से कम)",
-    "डीबीटी-सक्षम बैंक खाता पासबुक",
-    "बायोडाटा / रिज्यूमे"
+    "आधार कार्ड, जिससे मोबाइल नंबर जुड़ा हो",
+    "शैक्षणिक अंकतालिका व प्रमाण पत्र (10वीं/12वीं/आईटीआई/डिप्लोमा/डिग्री)",
+    "पारिवारिक आय का स्व-घोषणा पत्र (₹12 लाख से अधिक नहीं)",
+    "डीबीटी के लिए आधार से जुड़े बैंक खाते का विवरण",
+    "अंतिम वर्ष के विद्यार्थियों के लिए संस्थान का अनापत्ति प्रमाण पत्र",
+    "पासपोर्ट साइज फोटो और एक पेज का सीवी"
   ],
   "howToApply_en": [
     "Visit the dedicated portal pminternship.mca.gov.in and click \"Register Candidate\".",
-    "Verify mobile and Aadhaar via OTP.",
-    "Upload educational qualifications, preferred locations, and industry sectors.",
-    "Browse matching internship openings from top 500 companies and submit your application."
+    "Verify mobile and Aadhaar via OTP and complete the profile with every marksheet.",
+    "Select preferred sectors and nearby districts within a realistic travel distance.",
+    "Apply to individual internship listings, since each posting closes when its seats are filled."
   ],
   "howToApply_hi": [
     "आधिकारिक पोर्टल pminternship.mca.gov.in पर जाकर \"Register Candidate\" पर क्लिक करें।",
-    "मोबाइल व आधार ओटीपी से पंजीकरण पूर्ण करें।",
-    "शैक्षणिक योग्यता, पसंदीदा राज्य/जिले और उद्योग क्षेत्र का चयन करें।",
-    "उपलब्ध कंपनियों के इंटर्नशिप पदों पर ऑनलाइन आवेदन सबमिट करें।"
+    "मोबाइल व आधार ओटीपी से सत्यापन कर प्रोफाइल में हर अंकतालिका भरें।",
+    "वास्तविक यात्रा दूरी के भीतर पसंदीदा क्षेत्र और आसपास के जिले चुनें।",
+    "हर इंटर्नशिप पोस्टिंग पर अलग आवेदन करें, क्योंकि सीटें भरने पर वह पोस्टिंग बंद हो जाती है।"
   ],
-  "statusCheckGuide_en": "Log in on pminternship.mca.gov.in to track application shortlisting, company interview calls, and selection offers.",
-  "statusCheckGuide_hi": "pminternship.mca.gov.in पर लॉगिन कर अपनी शॉर्टलिस्टिंग, इंटरव्यू कॉल और चयन की स्थिति देखें।",
+  "statusCheckGuide_en": "Log in on pminternship.mca.gov.in to track profile status, application shortlisting, company interview calls and offers, and to see the company payment upload and DBT credit.",
+  "statusCheckGuide_hi": "pminternship.mca.gov.in पर लॉगिन कर प्रोफाइल स्थिति, आवेदन की शॉर्टलिस्टिंग, इंटरव्यू कॉल व ऑफर, तथा कंपनी का भुगतान अपलोड और डीबीटी क्रेडिट देखें।",
   "officialStatusUrl": "https://pminternship.mca.gov.in",
   "commonProblems_en": [
     {
-      "problem": "Application rejected due to family income above ₹8 Lakh",
-      "solution": "Ensure family income self-declaration complies strictly with EWS income threshold guidelines."
+      "problem": "Application rejected because a family member's income is above ₹12 lakh",
+      "solution": "Re-check the self-declaration for self, parents and spouse against the preceding financial year. The limit is ₹12 lakh, not ₹8 lakh, and only regular government employment in the family is a separate bar."
+    },
+    {
+      "problem": "Company paid ₹900 but the ₹8,100 government share did not arrive",
+      "solution": "The DBT is released against the company's monthly upload and an Aadhaar-seeded account. Ask the internship coordinator to confirm the upload and get the bank to verify DBT and Aadhaar seeding."
     }
   ],
   "commonProblems_hi": [
     {
-      "problem": "पारिवारिक आय सीमा के कारण अपात्रता",
-      "solution": "परिवार की कुल आय सभी स्रोतों से ₹8 लाख से कम होनी चाहिए।"
+      "problem": "परिवार में किसी की आय ₹12 लाख से अधिक होने पर आवेदन अस्वीकृत",
+      "solution": "स्वयं, माता-पिता और जीवनसाथी के लिए पिछले वित्त वर्ष की स्व-घोषणा दोबारा जांचें। सीमा ₹12 लाख है, ₹8 लाख नहीं, और परिवार में नियमित सरकारी नौकरी एक अलग शर्त है।"
+    },
+    {
+      "problem": "कंपनी ने ₹900 दिए पर ₹8,100 सरकारी हिस्सा नहीं आया",
+      "solution": "डीबीटी कंपनी के मासिक अपलोड और आधार से जुड़े खाते पर जारी होती है। इंटर्नशिप समन्वयक से अपलोड की पुष्टि कराएं और बैंक से डीबीटी व आधार सीडिंग जांचें।"
     }
   ],
   "faqs_en": [
     {
-      "q": "What is the duration of the PM Internship?",
-      "a": "The internship program is structured for a period of 12 months with hands-on corporate training."
+      "q": "How much does the PM Internship Scheme pay?",
+      "a": "₹9,000 a month for the whole internship — ₹900 from the company and ₹8,100 by government DBT — plus a one-time ₹6,000 grant in two tranches of ₹3,000."
+    },
+    {
+      "q": "What is the age limit for PM Internship Scheme?",
+      "a": "18 to 25 years on the date of application. The earlier pilot rounds used 21 to 24 years, which the revised guidelines of 12 March 2026 relaxed."
+    },
+    {
+      "q": "How long is the internship?",
+      "a": "Either 6 or 9 months depending on the role, sector and company requirement, with at least half the period in actual work rather than classroom training."
     }
   ],
   "faqs_hi": [
     {
-      "q": "प्रधानमंत्री इंटर्नशिप योजना की अवधि कितनी है?",
-      "a": "यह इंटर्नशिप कार्यक्रम 12 महीने (1 वर्ष) की अवधि के लिए आयोजित किया जाता है।"
+      "q": "पीएम इंटर्नशिप योजना में कितना मिलता है?",
+      "a": "पूरी इंटर्नशिप के लिए ₹9,000 मासिक — ₹900 कंपनी से और ₹8,100 सरकारी डीबीटी से — साथ में ₹6,000 की एकमुश्त ग्रांट ₹3,000 की दो किस्तों में।"
+    },
+    {
+      "q": "पीएम इंटर्नशिप योजना की आयु सीमा क्या है?",
+      "a": "आवेदन तिथि पर 18 से 25 वर्ष। पुराने पायलट राउंड में 21 से 24 वर्ष थी, जिसे 12 मार्च 2026 के संशोधित दिशानिर्देशों में बदला गया।"
+    },
+    {
+      "q": "इंटर्नशिप कितने समय की होती है?",
+      "a": "भूमिका, क्षेत्र और कंपनी की आवश्यकता के अनुसार 6 या 9 महीने, जिसमें कम से कम आधी अवधि क्लासरूम प्रशिक्षण के बजाय असली काम में बितनी होती है।"
     }
   ],
   "officialSources": [
@@ -4794,19 +4824,26 @@ export const SCHEMES: Scheme[] = [
       "name": "Ministry of Corporate Affairs (MCA)",
       "authority": "Government of India",
       "url": "https://pminternship.mca.gov.in",
-      "verificationDate": "October 19, 2026"
+      "verificationDate": "December 07, 2026"
+    },
+    {
+      "name": "MCA expands PMIS eligibility to final-year graduate and postgraduate students",
+      "authority": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254498",
+      "verificationDate": "December 07, 2026"
     }
   ],
   "keywords": [
     "pm internship scheme",
     "pminternship mca gov in",
-    "internship 5000 stipend",
-    "pm internship eligibility",
+    "pm internship 9000 stipend",
+    "pm internship eligibility age",
+    "pm internship family income 12 lakh",
     "प्रधानमंत्री इंटर्नशिप योजना",
     "पीएम इंटर्नशिप आवेदन"
   ],
-  "metaDescription_en": "PM Internship Scheme: 12-month paid training in top 500 companies with ₹5,000 monthly stipend and ₹6,000 grant. Eligibility criteria and registration portal.",
-  "metaDescription_hi": "प्रधानमंत्री इंटर्नशिप योजना: शीर्ष 500 कंपनियों में 12 महीने का प्रशिक्षण, ₹5000 मासिक मानदेय, ₹6000 अनुदान व ऑनलाइन आवेदन।"
+  "metaDescription_en": "PM Internship Scheme: 6 or 9-month paid internship in top companies with ₹9,000 monthly assistance and a ₹6,000 grant. Eligibility from age 18 to 25 and portal registration.",
+  "metaDescription_hi": "प्रधानमंत्री इंटर्नशिप योजना: शीर्ष कंपनियों में 6 या 9 महीने की सशुल्क इंटर्नशिप, ₹9,000 मासिक सहायता, ₹6,000 ग्रांट, आयु 18 से 25 वर्ष और ऑनलाइन पंजीकरण।"
 },
 
 {
