@@ -4,6 +4,7 @@ import type { Metadata } from 'next';
 import { SCHEMES } from '@/data/schemes';
 import { toIstIsoDatetime } from '@/lib/utils';
 import SchemeDetailView from '@/app/schemes/[slug]/SchemeDetailView';
+import { getSchemeGuide } from '@/data/schemeGuides';
 
 interface HindiSchemePageProps {
   params: Promise<{ slug: string }>;
@@ -25,22 +26,26 @@ export async function generateMetadata({ params }: HindiSchemePageProps): Promis
     };
   }
 
-  const pageTitle = scheme.seoTitle_hi
-    ? scheme.seoTitle_hi
+  const guide = getSchemeGuide(scheme.slug);
+  const primaryTitle = guide ? guide.seoTitle_hi : scheme.seoTitle_hi;
+  const pageTitle = primaryTitle
+    ? primaryTitle
     : scheme.title_hi.includes('JanLabh')
       ? scheme.title_hi
       : `${scheme.title_hi} | JanLabh`;
-  const ogTitle = scheme.seoTitle_hi
-    ? scheme.seoTitle_hi
+  const ogTitle = primaryTitle
+    ? primaryTitle
     : `${scheme.shortTitle_hi} – पात्रता, लाभ और ऑनलाइन आवेदन | JanLabh`;
-  const pageDescription = scheme.metaDescription_hi || scheme.benefitSummary_hi;
+  const pageDescription = guide
+    ? guide.metaDescription_hi
+    : scheme.metaDescription_hi || scheme.benefitSummary_hi;
   const bannerImgUrl = scheme.bannerImage || '/images/schemes/default-banner.svg';
   const fullImgUrl = bannerImgUrl.startsWith('http') ? bannerImgUrl : `https://janlabh.in${bannerImgUrl}`;
 
   return {
     title: pageTitle,
     description: pageDescription,
-    keywords: scheme.keywords,
+    keywords: guide ? guide.keywords : scheme.keywords,
     alternates: {
       canonical: `https://janlabh.in/hi/schemes/${scheme.slug}`,
       languages: {
@@ -84,6 +89,12 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
   if (!scheme) {
     notFound();
   }
+
+  const guide = getSchemeGuide(scheme.slug);
+  const faqEntries = guide
+    ? guide.faqs.map((f) => ({ q: f.q_hi, a: f.a_hi }))
+    : scheme.faqs_hi;
+  const applicationSteps = guide ? guide.steps_hi : scheme.howToApply_hi;
 
   // Schema.org structured data for SEO & Google Rich Snippets in Hindi
   const jsonLd = {
@@ -140,7 +151,7 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
       },
       {
         '@type': 'FAQPage',
-        'mainEntity': scheme.faqs_hi.map((faq) => ({
+        'mainEntity': faqEntries.map((faq) => ({
           '@type': 'Question',
           'name': faq.q,
           'acceptedAnswer': {
@@ -151,14 +162,16 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
       },
       {
         '@type': 'Article',
-        'headline': scheme.title_hi,
-        'description': scheme.benefitSummary_hi,
+        'headline': guide ? guide.h1_hi : scheme.title_hi,
+        'description': guide ? guide.metaDescription_hi : scheme.benefitSummary_hi,
         'image': scheme.bannerImage ? `https://janlabh.in${scheme.bannerImage}` : 'https://janlabh.in/images/schemes/default-banner.svg',
         'datePublished':
           scheme.slug === 'guruji-student-credit-card-jharkhand'
             ? toIstIsoDatetime('2026-12-07')
             : toIstIsoDatetime('2026-01-01'),
-        'dateModified': toIstIsoDatetime(scheme.lastVerified, '2026-11-01'),
+        'dateModified': guide
+          ? toIstIsoDatetime('2026-12-07')
+          : toIstIsoDatetime(scheme.lastVerified, '2026-11-01'),
         'mainEntityOfPage': `https://janlabh.in/hi/schemes/${scheme.slug}`,
         'author': {
           '@type': 'Person',
@@ -183,7 +196,7 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
               '@type': 'HowTo',
               'name': `${scheme.shortTitle_hi} के लिए ऑनलाइन व ऑफलाइन आवेदन कैसे करें?`,
               'description': `${scheme.shortTitle_hi} हेतु संपूर्ण चरणबद्ध आवेदन प्रक्रिया और नियम।`,
-              'step': scheme.howToApply_hi.map((stepText, idx) => {
+              'step': applicationSteps.map((stepText, idx) => {
                 if (
                   scheme.slug === 'bihar-student-credit-card-yojana' ||
                   scheme.slug === 'guruji-student-credit-card-jharkhand'

@@ -27,6 +27,8 @@ interface DocumentSlipModalProps {
   nonGovFooterText?: string;
   forceEmptyPrintBoxes?: boolean;
   cleanPrepMode?: boolean;
+  documentsEn?: string[];
+  documentsHi?: string[];
 }
 
 export default function DocumentSlipModal({
@@ -39,7 +41,11 @@ export default function DocumentSlipModal({
   nonGovFooterText,
   forceEmptyPrintBoxes = false,
   cleanPrepMode = false,
+  documentsEn,
+  documentsHi,
 }: DocumentSlipModalProps) {
+  const docsEn = documentsEn || scheme.requiredDocuments_en || [];
+  const docsHi = documentsHi || scheme.requiredDocuments_hi || [];
   const [copied, setCopied] = useState(false);
   const [printing, setPrinting] = useState(false);
   const slipRef = useRef<HTMLDivElement>(null);
@@ -57,15 +63,12 @@ export default function DocumentSlipModal({
   const officialUrl = scheme.officialSources?.[0]?.url || scheme.officialStatusUrl || 'https://janlabh.in';
   const docsToRender = cleanPrepMode
     ? isHi
-      ? scheme.requiredDocuments_hi || []
-      : scheme.requiredDocuments_en || []
+      ? docsHi
+      : docsEn
     : [];
 
   // Number of required documents
-  const docCount = Math.max(
-    scheme.requiredDocuments_hi?.length || 0,
-    scheme.requiredDocuments_en?.length || 0
-  );
+  const docCount = Math.max(docsHi.length, docsEn.length);
 
   // Copy structured checklist formatted for WhatsApp / SMS
   const handleCopyForWhatsApp = async () => {
@@ -79,8 +82,8 @@ export default function DocumentSlipModal({
     ];
 
     for (let i = 0; i < docCount; i++) {
-      const docHi = scheme.requiredDocuments_hi?.[i] || '';
-      const docEn = scheme.requiredDocuments_en?.[i] || '';
+      const docHi = docsHi[i] || '';
+      const docEn = docsEn[i] || '';
       lines.push(`[ ] ${i + 1}. ${docHi}`);
       if (docEn && docEn !== docHi) {
         lines.push(`     (${docEn})`);
@@ -519,8 +522,8 @@ export default function DocumentSlipModal({
 
                 <div className="docs-list space-y-1.5">
                   {(cleanPrepMode ? docsToRender : Array.from({ length: docCount })).map((item, idx) => {
-                    const docHi = scheme.requiredDocuments_hi?.[idx];
-                    const docEn = scheme.requiredDocuments_en?.[idx];
+                    const docHi = docsHi[idx];
+                    const docEn = docsEn[idx];
                     const isChecked = !forceEmptyPrintBoxes && !!checkedDocs[idx];
 
                     return (

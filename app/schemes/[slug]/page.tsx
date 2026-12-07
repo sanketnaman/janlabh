@@ -4,6 +4,7 @@ import type { Metadata } from 'next';
 import { SCHEMES } from '@/data/schemes';
 import { toIstIsoDatetime } from '@/lib/utils';
 import SchemeDetailView from './SchemeDetailView';
+import { getSchemeGuide } from '@/data/schemeGuides';
 
 interface SchemePageProps {
   params: Promise<{ slug: string }>;
@@ -25,22 +26,26 @@ export async function generateMetadata({ params }: SchemePageProps): Promise<Met
     };
   }
 
-  const pageTitle = scheme.seoTitle_en
-    ? scheme.seoTitle_en
+  const guide = getSchemeGuide(scheme.slug);
+  const primaryTitle = guide ? guide.seoTitle_en : scheme.seoTitle_en;
+  const pageTitle = primaryTitle
+    ? primaryTitle
     : scheme.title_en.includes('JanLabh')
       ? scheme.title_en
       : `${scheme.title_en} | JanLabh`;
-  const ogTitle = scheme.seoTitle_en
-    ? scheme.seoTitle_en
+  const ogTitle = primaryTitle
+    ? primaryTitle
     : `${scheme.shortTitle_en} – Eligibility, Benefits & Apply | JanLabh`;
-  const pageDescription = scheme.metaDescription_en || scheme.benefitSummary_en;
+  const pageDescription = guide
+    ? guide.metaDescription_en
+    : scheme.metaDescription_en || scheme.benefitSummary_en;
   const bannerImgUrl = scheme.bannerImage || '/images/schemes/default-banner.svg';
   const fullImgUrl = bannerImgUrl.startsWith('http') ? bannerImgUrl : `https://janlabh.in${bannerImgUrl}`;
 
   return {
     title: pageTitle,
     description: pageDescription,
-    keywords: scheme.keywords,
+    keywords: guide ? guide.keywords : scheme.keywords,
     alternates: {
       canonical: `https://janlabh.in/schemes/${scheme.slug}`,
       languages: {
@@ -84,6 +89,12 @@ export default async function SchemePage({ params }: SchemePageProps) {
   if (!scheme) {
     notFound();
   }
+
+  const guide = getSchemeGuide(scheme.slug);
+  const faqEntries = guide
+    ? guide.faqs.map((f) => ({ q: f.q_en, a: f.a_en }))
+    : scheme.faqs_en;
+  const applicationSteps = guide ? guide.steps_en : scheme.howToApply_en;
 
   // Schema.org structured data for SEO & Google Rich Snippets
   const jsonLd = {
@@ -140,7 +151,7 @@ export default async function SchemePage({ params }: SchemePageProps) {
       },
       {
         '@type': 'FAQPage',
-        'mainEntity': scheme.faqs_en.map((faq) => ({
+        'mainEntity': faqEntries.map((faq) => ({
           '@type': 'Question',
           'name': faq.q,
           'acceptedAnswer': {
@@ -151,14 +162,16 @@ export default async function SchemePage({ params }: SchemePageProps) {
       },
       {
         '@type': 'Article',
-        'headline': scheme.title_en,
-        'description': scheme.benefitSummary_en,
+        'headline': guide ? guide.h1_en : scheme.title_en,
+        'description': guide ? guide.metaDescription_en : scheme.benefitSummary_en,
         'image': scheme.bannerImage ? `https://janlabh.in${scheme.bannerImage}` : 'https://janlabh.in/images/schemes/default-banner.svg',
         'datePublished':
           scheme.slug === 'guruji-student-credit-card-jharkhand'
             ? toIstIsoDatetime('2026-12-07')
             : toIstIsoDatetime('2026-01-01'),
-        'dateModified': toIstIsoDatetime(scheme.lastVerified, '2026-11-01'),
+        'dateModified': guide
+          ? toIstIsoDatetime('2026-12-07')
+          : toIstIsoDatetime(scheme.lastVerified, '2026-11-01'),
         'mainEntityOfPage': `https://janlabh.in/schemes/${scheme.slug}`,
         'author': {
           '@type': 'Person',
@@ -183,7 +196,7 @@ export default async function SchemePage({ params }: SchemePageProps) {
               '@type': 'HowTo',
               'name': `How to Apply for ${scheme.shortTitle_en}`,
               'description': `Official step-by-step application procedure for ${scheme.shortTitle_en}.`,
-              'step': scheme.howToApply_en.map((stepText, idx) => {
+              'step': applicationSteps.map((stepText, idx) => {
                 if (
                   scheme.slug === 'bihar-student-credit-card-yojana' ||
                   scheme.slug === 'guruji-student-credit-card-jharkhand'

@@ -138,6 +138,69 @@ export interface CategoryInfo {
   priorityCriteria_hi: string;
 }
 
+export interface GuideQuickFact {
+  label_en: string;
+  label_hi: string;
+  value_en: string;
+  value_hi: string;
+}
+
+export interface GuideSection {
+  id: string;
+  heading_en: string;
+  heading_hi: string;
+  paragraphs_en: string[];
+  paragraphs_hi: string[];
+  bullets_en?: string[];
+  bullets_hi?: string[];
+}
+
+export interface GuideTable {
+  title_en: string;
+  title_hi: string;
+  note_en?: string;
+  note_hi?: string;
+  columns_en: string[];
+  columns_hi: string[];
+  rows_en: string[][];
+  rows_hi: string[][];
+}
+
+export interface GuideProblem {
+  problem_en: string;
+  problem_hi: string;
+  solution_en: string;
+  solution_hi: string;
+}
+
+export interface SchemeGuide {
+  slug: string;
+  seoTitle_en: string;
+  seoTitle_hi: string;
+  metaDescription_en: string;
+  metaDescription_hi: string;
+  h1_en: string;
+  h1_hi: string;
+  lastUpdated: string;
+  quickFacts: GuideQuickFact[];
+  sections: GuideSection[];
+  tables?: GuideTable[];
+  eligible_en: string[];
+  eligible_hi: string[];
+  notEligible_en: string[];
+  notEligible_hi: string[];
+  documents_en: string[];
+  documents_hi: string[];
+  steps_en: string[];
+  steps_hi: string[];
+  statusCheck_en: string;
+  statusCheck_hi: string;
+  problems: GuideProblem[];
+  faqs: { q_en: string; a_en: string; q_hi: string; a_hi: string }[];
+  sources: OfficialSource[];
+  keywords: string[];
+}
+
 export interface CategoryStat {
   value_en: string;
   value_hi: string;
