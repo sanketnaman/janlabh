@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { Scheme, Language, SchemeGuide } from '@/types';
 import { useTheme } from '@/hooks/useTheme';
@@ -115,6 +116,20 @@ export default function SchemeGuideView({ scheme, initialLang, guide }: SchemeGu
             {isHi ? scheme.shortTitle_hi : scheme.shortTitle_en}
           </span>
         </nav>
+
+        {/* Hero Banner */}
+        {scheme.bannerImage && (
+          <div className="relative w-full overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm mb-6">
+            <Image
+              src={scheme.bannerImage}
+              alt={isHi ? guide.h1_hi : guide.h1_en}
+              width={1200}
+              height={630}
+              priority
+              className="w-full h-auto rounded-2xl block"
+            />
+          </div>
+        )}
 
         {/* Hero */}
         <header className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm mb-6">
