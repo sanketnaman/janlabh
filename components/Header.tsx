@@ -21,7 +21,7 @@ export default function Header({
   onOpenSearch,
   onSelectNav,
   activeNav,
-  isDark,
+
   onToggleTheme
 }: HeaderProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -56,7 +56,7 @@ export default function Header({
   return (
     <header className="sticky top-0 z-40 w-full border-b border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md">
       {/* Top Bar Contract: Zone 1, Zone 2, Zone 3 */}
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-8 px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-2 sm:gap-8 px-4 sm:px-6 lg:px-8">
         
         {/* Zone 1: Pure Brand Logo (Transparent SVG, No English text) */}
         <Link
@@ -69,12 +69,12 @@ export default function Header({
           <img
             src="/icons/janlabh-logo-dark.svg"
             alt="जनलाभ"
-            className="hidden dark:block h-10 sm:h-11 w-auto object-contain transition-transform group-hover:scale-105"
+            className="hidden dark:block h-8 sm:h-11 w-auto object-contain transition-transform group-hover:scale-105"
           />
           <img
             src="/icons/janlabh-logo.svg"
             alt="जनलाभ"
-            className="block dark:hidden h-10 sm:h-11 w-auto object-contain transition-transform group-hover:scale-105"
+            className="block dark:hidden h-8 sm:h-11 w-auto object-contain transition-transform group-hover:scale-105"
           />
         </Link>
 
@@ -96,11 +96,11 @@ export default function Header({
         </nav>
 
         {/* Zone 3: 1 primary action cluster - Uniform h-10 height for all controls across mobile, tablet & desktop */}
-        <div className="flex items-center gap-2 shrink-0">
+        <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
           {/* 1. Search Trigger Button */}
           <button
             onClick={onOpenSearch}
-            className="h-10 flex items-center gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 text-xs font-medium text-slate-700 dark:text-slate-200 hover:border-slate-300 dark:hover:border-slate-600 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 shadow-xs shrink-0"
+            className="h-10 flex items-center gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-2 sm:px-3 text-xs font-medium text-slate-700 dark:text-slate-200 hover:border-slate-300 dark:hover:border-slate-600 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 shadow-xs shrink-0"
             aria-label="Search schemes"
           >
             <Search className="h-4 w-4 text-slate-500 dark:text-slate-400 shrink-0" />
@@ -116,14 +116,12 @@ export default function Header({
           <button
             onClick={onToggleTheme}
             className="h-10 w-10 flex items-center justify-center rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 shadow-xs shrink-0"
-            aria-label={isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
-            title={isDark ? (lang === 'hi' ? 'लाइट मोड चालू करें' : 'Switch to Light Mode') : (lang === 'hi' ? 'डार्क मोड चालू करें' : 'Switch to Dark Mode')}
+            aria-label={lang === 'hi' ? 'डार्क या लाइट मोड बदलें' : 'Toggle dark or light mode'}
+            title={lang === 'hi' ? 'डार्क या लाइट मोड बदलें' : 'Toggle dark or light mode'}
           >
-            {isDark ? (
-              <Sun className="h-4.5 w-4.5 text-amber-400" />
-            ) : (
-              <Moon className="h-4.5 w-4.5 text-slate-600" />
-            )}
+            {/* CSS-switched icons keep server and client HTML identical (no hydration mismatch) */}
+            <Sun className="hidden dark:block h-4.5 w-4.5 text-amber-400" />
+            <Moon className="block dark:hidden h-4.5 w-4.5 text-slate-600" />
           </button>
 
           {/* 3. Bilingual switcher with English & Hindi icons - Exact h-10 matching height */}
