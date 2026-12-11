@@ -62,6 +62,16 @@ export const CATEGORIES: CategoryInfo[] = [
     priorityCriteria_hi: 'कच्चा मकान होना, परिवार में कोई सरकारी नौकरी या चार पहिया वाहन न होना।'
   },
   {
+    id: 'food',
+    name_en: 'Food Security & Ration Card',
+    name_hi: 'खाद्य सुरक्षा व राशन कार्ड',
+    iconName: 'Wheat',
+    description_en: 'NFSA priority and AAY grain quotas, state Green cards for families outside the national quota, free grain under PMGKAY, and linked ration-card benefits.',
+    description_hi: 'NFSA प्राथमिकता व AAY अनाज कोटा, राष्ट्रीय कोटे से बाहर के परिवारों का राज्य हरा कार्ड, पीएमजीकेवाई मुफ्त अनाज और राशन कार्ड से जुड़े लाभ।',
+    priorityCriteria_en: 'Jharkhand residence, Aadhaar e-KYC of every member, and no exclusion condition (no income tax, government job, four-wheeler, 5 acres irrigated land or 3+ room pucca house).',
+    priorityCriteria_hi: 'झारखंड निवास, हर सदस्य की आधार e-KYC, और कोई अपवर्जन शर्त न हो (आयकर, सरकारी नौकरी, चार-पहिया वाहन, 5 एकड़ सिंचित भूमि या 3+ कमरे का पक्का मकान)।'
+  },
+  {
     id: 'pension',
     name_en: 'Social Security & Pension',
     name_hi: 'पेंशन व सामाजिक सुरक्षा',
@@ -102,11 +112,11 @@ export const STATES: StateInfo[] = [
     name_hi: 'झारखंड',
     capital_en: 'Ranchi',
     capital_hi: 'राँची',
-    activeSchemesCount: 21,
+    activeSchemesCount: 22,
     description_en: 'Comprehensive state-funded welfare programs focusing on tribal welfare, women monthly support, and housing.',
     description_hi: 'महिला सम्मान, अबुआ आवास, मरांग गोमके छात्रवृत्ति और सर्वजन पेंशन जैसे प्रमुख राज्य कल्याणकारी कार्यक्रम।',
-    flagshipPrograms_en: ['Mukhyamantri Maiya Samman', 'Abua Awas Yojana', 'PM-Kisan', 'Ayushman Bharat'],
-    flagshipPrograms_hi: ['मुख्यमंत्री मंईयां सम्मान योजना', 'अबुआ आवास योजना', 'पीएम किसान', 'आयुष्मान भारत']
+    flagshipPrograms_en: ['Mukhyamantri Maiya Samman', 'Abua Awas Yojana', 'Jharkhand Ration Card', 'PM-Kisan', 'Ayushman Bharat'],
+    flagshipPrograms_hi: ['मुख्यमंत्री मंईयां सम्मान योजना', 'अबुआ आवास योजना', 'झारखंड राशन कार्ड', 'पीएम किसान', 'आयुष्मान भारत']
   },
   {
     id: 'bihar',

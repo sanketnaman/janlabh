@@ -326,5 +326,47 @@ export function evaluateEligibility(input: UserEligibilityInput): EligibilityRes
     }
   }
 
+  // 10. Jharkhand Ration Card (Aahar & JSFSS Green Card)
+  const jhRation = SCHEMES.find(s => s.id === 'jharkhand-ration-card');
+  if (jhRation && input.state === 'jharkhand') {
+    if (isTaxpayer) {
+      results.push({
+        schemeId: jhRation.id,
+        schemeTitle: jhRation.shortTitle_en,
+        schemeSlug: jhRation.slug,
+        rating: 'unlikely',
+        reason_en: 'Income tax payers are excluded from subsidised NFSA (AAY/PHH) and JSFSS Green Ration Cards under Jharkhand rules.',
+        reason_hi: 'झारखंड नियमों के अनुसार आयकरदाता परिवार सस्ते/मुफ्त राशन वाले AAY, PHH और ग्रीन कार्ड के लिए अपात्र हैं।',
+        benefit_en: jhRation.benefitAmount_en,
+        benefit_hi: jhRation.benefitAmount_hi,
+        officialUrl: 'https://aahar.jharkhand.gov.in'
+      });
+    } else if (isLowIncome || input.housingType === 'kutcha-dilapidated') {
+      results.push({
+        schemeId: jhRation.id,
+        schemeTitle: jhRation.shortTitle_en,
+        schemeSlug: jhRation.slug,
+        rating: 'eligible',
+        reason_en: 'Jharkhand resident in low-income / vulnerable bracket (eligible for AAY, PHH, or Green Card JSFSS subject to exclusion check).',
+        reason_hi: 'झारखंड के कम आय / कमजोर वर्ग के निवासी (अपवर्जन मानकों के अधीन AAY, PHH या ग्रीन कार्ड हेतु संभावित पात्र)।',
+        benefit_en: jhRation.benefitAmount_en,
+        benefit_hi: jhRation.benefitAmount_hi,
+        officialUrl: 'https://aahar.jharkhand.gov.in'
+      });
+    } else {
+      results.push({
+        schemeId: jhRation.id,
+        schemeTitle: jhRation.shortTitle_en,
+        schemeSlug: jhRation.slug,
+        rating: 'verify',
+        reason_en: 'Check Jharkhand exclusion rules (4-wheeler, 5+ acres irrigated land, govt job); non-excluded families may qualify for Green/PHH or White ID card.',
+        reason_hi: 'झारखंड अपवर्जन मानक (4-पहिया, 5+ एकड़ सिंचित भूमि, सरकारी नौकरी) जांचें; अपात्र न होने पर ग्रीन/सफेद कार्ड विकल्प देखें।',
+        benefit_en: jhRation.benefitAmount_en,
+        benefit_hi: jhRation.benefitAmount_hi,
+        officialUrl: 'https://aahar.jharkhand.gov.in'
+      });
+    }
+  }
+
   return results;
 }

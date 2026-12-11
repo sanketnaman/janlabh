@@ -7211,5 +7211,352 @@ export const SCHEMES: Scheme[] = [
     ],
     metaDescription_en: 'Collateral-free loan up to ₹15 lakh for Jharkhand students with 4% or 3% net simple interest via state support. Check eligibility, documents, and apply online.',
     metaDescription_hi: 'झारखंड के छात्रों के लिए ₹15 लाख तक का कोलैटरल-मुक्त शिक्षा लोन, शर्तों के साथ 4% या 3% प्रभावी साधारण ब्याज। पात्रता, दस्तावेज़ और ऑनलाइन आवेदन जानें।'
+  },
+  {
+    id: 'jharkhand-ration-card',
+    slug: 'jharkhand-ration-card',
+    title_en: 'Jharkhand Ration Card (Aahar & JSFSS): Status Check, Pending at BSO Fix, 4 Card Types & Download',
+    title_hi: 'झारखंड राशन कार्ड (आहार झारखंड): स्टेटस चेक, Pending at BSO समाधान, 4 कार्ड के फायदे व डाउनलोड',
+    seoTitle_en: 'Jharkhand Ration Card: Status Check, 4 Cards & BSO Fix',
+    seoTitle_hi: 'झारखंड राशन कार्ड: स्टेटस चेक, 4 कार्ड व Pending at BSO समाधान',
+    shortTitle_en: 'Jharkhand Ration Card (Aahar & JSFSS)',
+    shortTitle_hi: 'झारखंड राशन कार्ड (आहार व ग्रीन कार्ड)',
+    category: 'food',
+    state: 'jharkhand',
+    stateLabel_en: 'Jharkhand State',
+    stateLabel_hi: 'झारखंड राज्य',
+    status: 'Active',
+    lastVerified: '11 Dec 2026',
+
+    benefitSummary_en: 'Free monthly foodgrains across four Jharkhand ration card types (AAY Yellow 35 kg/family, PHH Pink/Red 5 kg/member, Green JSFSS 5 kg rice/member, White non-NFSA ID), plus 1 kg free Chana Dal and 1 kg free salt per card, ₹10 Sona Sobran dhoti-saree twice a year, and up to ₹15 lakh cashless health cover.',
+    benefitSummary_hi: 'झारखंड के चारों राशन कार्ड प्रकारों (पीला AAY 35 kg/परिवार, गुलाबी/लाल PHH 5 kg/सदस्य, हरा JSFSS 5 kg चावल/सदस्य, सफेद गैर-NFSA पहचान) पर मुफ्त अनाज, प्रति कार्ड 1 kg मुफ्त चना दाल व 1 kg मुफ्त नमक, साल में दो बार ₹10 धोती-साड़ी और ₹15 लाख तक का स्वास्थ्य कवर।',
+    benefitAmount_en: 'Up to 35 kg/family free grain + ₹15L health cover',
+    benefitAmount_hi: '35 kg/परिवार मुफ्त अनाज + ₹15 लाख स्वास्थ्य कवर',
+    whoCanApply_en: 'Permanent resident households of Jharkhand who do not fall under the Food Department exclusion criteria (no income tax payer, no regular government/PSU job, no four-wheeler, under 5 acres irrigated land).',
+    whoCanApply_hi: 'झारखंड के स्थायी निवासी परिवार जो खाद्य विभाग के अपवर्जन मानक (आयकरदाता, नियमित सरकारी/PSU नौकरी, चार-पहिया वाहन, 5 एकड़ सिंचित भूमि आदि) में नहीं आते।',
+    applicationMode: 'Online (aahar.jharkhand.gov.in / jsfss.jharkhand.gov.in) & Block Supply Office (BSO)',
+    applicationMode_hi: 'ऑनलाइन (aahar.jharkhand.gov.in / jsfss.jharkhand.gov.in) व प्रखंड आपूर्ति कार्यालय (BSO)',
+    bannerImage: '/images/schemes/jharkhand-ration-card.webp',
+
+    whatIsThis_en: 'The Jharkhand Ration Card system is managed by the Department of Food, Public Distribution and Consumer Affairs through the Aahar Jharkhand portal (aahar.jharkhand.gov.in) and the Electronic Ration Card Management System (ERCMS). Depending on household eligibility, the state issues four distinct card types: Yellow (AAY — Antyodaya Anna Yojana), Pink/Red (PHH — Priority Household under NFSA), Green (JSFSS — Jharkhand State Food Security Scheme for poor families left out of NFSA), and White (Non-NFSA / ID and address proof). Active AAY, PHH, and Green cards also unlock linked state welfare benefits including Mukhyamantri Abua Swasthya Suraksha Yojana (up to ₹15 lakh annual health cover), Sona Sobran Dhoti-Saree (₹10 per piece twice a year), 1 kg free Chana Dal and 1 kg free salt per card each month. Note: new Yellow (AAY) and Pink/Red (PHH) cards are not open for fresh application right now — only Green and White cards are accepted online, and a Green card can be converted to NFSA if the family is found eligible.',
+    whatIsThis_hi: 'झारखंड राशन कार्ड प्रणाली का संचालन खाद्य, सार्वजनिक वितरण एवं उपभोक्ता मामले विभाग द्वारा आहार झारखंड पोर्टल (aahar.jharkhand.gov.in) और ERCMS के माध्यम से किया जाता है। पात्रता के आधार पर राज्य में चार प्रकार के कार्ड जारी होते हैं: पीला (AAY — अंत्योदय), गुलाबी/लाल (PHH — प्राथमिकता परिवार), हरा (JSFSS — NFSA से छूटे गरीब परिवारों के लिए ग्रीन कार्ड), और सफेद (Non-NFSA / पहचान व पता प्रमाण)। सक्रिय AAY, PHH और ग्रीन कार्ड से मुख्यमंत्री अबुआ स्वास्थ्य सुरक्षा योजना (₹15 लाख तक इलाज), सोना सोबरन धोती-साड़ी (साल में दो बार ₹10 प्रति वस्त्र) और हर महीने प्रति कार्ड 1 kg मुफ्त चना दाल व 1 kg मुफ्त नमक जैसी योजनाएं भी मिलती हैं। ध्यान दें: नया पीला (AAY) और गुलाबी/लाल (PHH) कार्ड अभी नहीं बन रहा — ऑनलाइन आवेदन केवल हरा और सफेद कार्ड के लिए है, और पात्र पाए जाने पर हरा कार्ड NFSA में बदलवाया जा सकता है।',
+
+    benefitsList_en: [
+      'Yellow Card (AAY): 28 kg fortified rice + 7 kg wheat (35 kg) free per family per month under NFSA/PMGKAY, plus 1 kg free Chana Dal, 1 kg free salt, and 1 kg sugar at a subsidised rate.',
+      'Pink / Red Card (PHH): 4 kg fortified rice + 1 kg wheat (5 kg) free per family member per month, plus 1 kg free Chana Dal and 1 kg free salt per card.',
+      'Green Card (JSFSS): 5 kg rice per member per month, free, for eligible poor families not included in central NFSA quotas (state-funded).',
+      'White Card (Non-NFSA): No subsidised foodgrains; acts as official residence and household identity proof across state offices.',
+      'Linked Jharkhand Benefits (AAY, PHH & Green): Cashless treatment up to ₹15 lakh per family/year under Abua Swasthya Suraksha Yojana and 1 Dhoti/Lungi + 1 Saree at ₹10 each twice a year under Sona Sobran Yojana.'
+    ],
+    benefitsList_hi: [
+      'पीला कार्ड (AAY): NFSA/PMGKAY के तहत प्रति परिवार 28 kg फोर्टिफाइड चावल + 7 kg गेहूं (35 kg) मुफ्त प्रति माह, 1 kg चना दाल व 1 kg नमक मुफ्त और 1 kg चीनी अनुदानित दर पर।',
+      'गुलाबी / लाल कार्ड (PHH): प्रति सदस्य 4 kg फोर्टिफाइड चावल + 1 kg गेहूं (5 kg) मुफ्त प्रति माह, प्रति कार्ड 1 kg चना दाल व 1 kg नमक मुफ्त।',
+      'हरा कार्ड (JSFSS ग्रीन कार्ड): केंद्रीय NFSA कोटे से छूटे पात्र गरीब परिवारों को प्रति सदस्य 5 kg चावल प्रति माह मुफ्त (राज्य वित्तपोषित)।',
+      'सफेद कार्ड (Non-NFSA): इस पर सस्ता या मुफ्त राशन नहीं मिलता; यह निवास और पारिवारिक पहचान प्रमाण के रूप में काम आता है।',
+      'अतिरिक्त राज्य लाभ (AAY, PHH व ग्रीन कार्ड): अबुआ स्वास्थ्य सुरक्षा योजना में ₹15 लाख तक मुफ्त इलाज और सोना सोबरन योजना में साल में दो बार ₹10 प्रति वस्त्र धोती/लुंगी व साड़ी।'
+    ],
+
+    eligibility: {
+      eligibleIf_en: [
+        'Permanent resident household of Jharkhand.',
+        'For AAY (Yellow): Poorest-of-poor households — widows, abandoned women, transgender persons, elderly without support, persons with more than 40% disability, and Particularly Vulnerable Tribal Groups (PVTGs).',
+        'For PHH (Pink/Red): Households meeting NFSA inclusion norms and not falling under any exclusion condition.',
+        'For Green Card (JSFSS): Poor families in Jharkhand excluded from central NFSA quotas who clear the state exclusion checks (widows, abandoned women, transgender persons, PVTGs, persons with 40%+ disability, domestic workers, labourers, street vendors and the elderly are named in state criteria).',
+        'All listed family members hold valid Aadhaar numbers and complete biometric or face e-KYC.'
+      ],
+      eligibleIf_hi: [
+        'परिवार झारखंड राज्य का स्थायी निवासी हो।',
+        'पीला कार्ड (AAY): अत्यंत गरीब परिवार — विधवा, परित्यक्ता महिला, ट्रांसजेंडर, असहाय वृद्ध, 40% से अधिक दिव्यांगता वाले सदस्य और आदिम जनजाति (PVTG) परिवार।',
+        'गुलाबी/लाल कार्ड (PHH): NFSA पात्रता मानक पूरे करने वाले परिवार जो किसी अपवर्जन शर्त में न आते हों।',
+        'हरा कार्ड (JSFSS): वे गरीब परिवार जो केंद्रीय NFSA सूची में नहीं आ पाए पर राज्य के अपवर्जन मानकों में पात्र हैं (विधवा, परित्यक्ता महिला, ट्रांसजेंडर, PVTG, 40%+ दिव्यांग, घरेलू कामगार, श्रमिक, रेहड़ी-पटरी वाले और बुजुर्ग राज्य के पात्रता मानकों में नामित हैं)।',
+        'परिवार के सभी सदस्यों के पास वैध आधार नंबर हो और बायोमेट्रिक या फेस e-KYC पूर्ण हो।'
+      ],
+      notEligibleIf_en: [
+        'Any household member is a regular/retired employee of Central/State Government, PSU, or autonomous body.',
+        'Any household member pays Income Tax, Professional Tax, Service Tax, or GST.',
+        'Household owns a motorised four-wheeler (car/jeep/tractor) or heavy vehicle.',
+        'Household owns 5 acres or more of irrigated agricultural land.',
+        'Household owns a pucca concrete house with more than 3 rooms (not allotted under a government housing scheme) or a government-registered non-agricultural enterprise.'
+      ],
+      notEligibleIf_hi: [
+        'परिवार का कोई सदस्य केंद्र/राज्य सरकार, PSU या स्वायत्त निकाय में नियमित या सेवानिवृत्त कर्मचारी हो।',
+        'परिवार का कोई सदस्य आयकर (Income Tax), प्रोफेशनल टैक्स या GST दाता हो।',
+        'परिवार के पास चार-पहिया या उससे बड़ा मोटर वाहन (कार, जीप, ट्रैक्टर आदि) हो।',
+        'परिवार के पास 5 एकड़ या उससे अधिक सिंचित कृषि भूमि हो।',
+        'परिवार के पास सरकारी आवास योजना के बाहर 3 से अधिक पक्के कमरों वाला मकान या सरकार में पंजीकृत गैर-कृषि व्यवसाय हो।'
+      ]
+    },
+
+    requiredDocuments_en: [
+      'Aadhaar cards of all family members (head of family should be an adult woman aged 18+ where available)',
+      'Jharkhand residence proof (Voter ID, electricity/water bill, Khatiyan/holding receipt, or Residential Certificate)',
+      'Bank passbook front page of the female head of household (Aadhaar-seeded)',
+      'Income certificate / Self-declaration form (Swaghoshana Patra) confirming non-exclusion status',
+      'Passport-size photograph of the head of the family',
+      'Surrender or Member Deletion form (needed if a member’s Aadhaar already sits on another ration card, or after marriage/relocation)',
+      'Mobile number linked for ERCMS registration and status alerts'
+    ],
+    requiredDocuments_hi: [
+      'परिवार के सभी सदस्यों का आधार कार्ड (जहाँ संभव हो, 18+ वयस्क महिला को परिवार की मुखिया बनाएं)',
+      'झारखंड निवास प्रमाण (वोटर ID, बिजली/पानी बिल, खतियान/होल्डिंग रसीद या आवासीय प्रमाण पत्र)',
+      'महिला मुखिया के बैंक खाते की पासबुक का पहला पन्ना (आधार से जुड़ा हुआ)',
+      'आय प्रमाण पत्र व स्वघोषणा-पत्र (अपवर्जन मानक में न आने का घोषणा पत्र)',
+      'परिवार के मुखिया की पासपोर्ट साइज रंगीन फोटो',
+      'सरेंडर या सदस्य डिलीशन फॉर्म (यदि सदस्य का आधार पहले किसी दूसरे राशन कार्ड में जुड़ा है, या शादी/स्थान बदलने के बाद)',
+      'ERCMS पंजीकरण व OTP/स्टेटस के लिए सक्रिय मोबाइल नंबर'
+    ],
+
+    howToApply_en: [
+      'Step 1. Check which card is open. Right now only the Green (JSFSS) and White (non-NFSA) cards accept online applications; NFSA Yellow (AAY) and Pink/Red (PHH) have no vacancy.',
+      'Step 2. Open jsfss.jharkhand.gov.in, click "Register to Apply for Rationcard", and enter the head of family details exactly as printed on Aadhaar.',
+      'Step 3. Log in as a registered user, pick the card type (Green or White), and add the mapped PDS dealer, bank details, and every family member.',
+      'Step 4. Upload Aadhaar copies, residence proof, bank passbook, self-declaration, and photo, then submit and save the Acknowledgement Number the portal generates.',
+      'Step 5. Complete Aadhaar e-KYC (fingerprint, iris, or OTP) at your PDS dealer’s e-PoS machine with the Acknowledgement Number or Ration Card Number — it is free, and approval comes only after e-KYC.',
+      'Step 6. Print the form and Acknowledgement Slip, submit self-attested copies at your Block Supply Office (BSO), and track the file at jsfss.jharkhand.gov.in → Check Application Status. A member added to an existing card gets ration from two months after the addition.'
+    ],
+    howToApply_hi: [
+      'चरण 1. पहले देखें कौन सा कार्ड खुला है। अभी ऑनलाइन आवेदन केवल हरा (JSFSS) और सफेद (गैर-NFSA) कार्ड के लिए है; NFSA पीला (AAY) और गुलाबी/लाल (PHH) में रिक्ति नहीं है।',
+      'चरण 2. jsfss.jharkhand.gov.in खोलें, "Register to Apply for Rationcard" पर क्लिक करें और मुखिया का विवरण आधार कार्ड के अनुसार भरें।',
+      'चरण 3. पंजीकृत उपयोगकर्ता के रूप में लॉगिन करें, कार्ड प्रकार (हरा या सफेद) चुनें और राशन डीलर, बैंक खाता व सभी सदस्यों की जानकारी भरें।',
+      'चरण 4. जिला, प्रखंड, गाँव/वार्ड, आधार, स्वघोषणा और फोटो अपलोड कर सबमिट करें, और पोर्टल जो Acknowledgement Number दे उसे सुरक्षित रखें।',
+      'चरण 5. पोर्टल पर आधार कार्ड, निवास प्रमाण, बैंक पासबुक, स्वघोषणा और फोटो अपलोड करें; फिर डीलर की e-PoS मशीन पर Acknowledgement Number या राशन कार्ड नंबर से e-KYC पूरी कराएं (निःशुल्क) — e-KYC के बाद ही आवेदन स्वीकृत होता है।',
+      'चरण 6. ऑनलाइन फॉर्म व Acknowledgement Slip का प्रिंट लेकर स्व-सत्यापित दस्तावेज़ों के साथ प्रखंड आपूर्ति कार्यालय (BSO) में जमा करें और jsfss.jharkhand.gov.in → Check Application Status पर स्टेटस देखें। जोड़े गए सदस्य को दो महीने बाद से राशन मिलता है।'
+    ],
+
+    statusCheckGuide_en: 'Open jsfss.jharkhand.gov.in → Check Application Status (ERCMS Search Details) and enter either the Rationcard No or the Acknowledgement No. The result shows District, Block, Dealer, Requested For, Status (Pending at Operator / Pending at BSO / Pending at DSO / Approved), and ekyc Status. If ekyc Status shows "Not Completed (To complete Application Ekyc is Mandatory) / In Complete Application", complete e-KYC at your PDS dealer e-PoS (free) or with Face Auth on the Mera eKYC app, then submit the printout at your BSO office.',
+    statusCheckGuide_hi: 'jsfss.jharkhand.gov.in → Check Application Status (ERCMS Search Details) खोलें और Ration Card Number या Acknowledgement No में से कोई एक डालें। स्क्रीन पर District, Block, Dealer, Requested For, Status (Pending at Operator / Pending at BSO / Pending at DSO / Approved) और ekyc Status दिखेगा। यदि लाल अक्षरों में "Not Completed (To complete Application Ekyc is Mandatory) / In Complete Application" लिखा है, तो पहले PDS डीलर की e-PoS मशीन (निःशुल्क) या Mera eKYC ऐप के फेस ऑथेंटिकेशन से e-KYC पूरी कराएं और फिर हार्ड कॉपी BSO कार्यालय में जमा करें।',
+    officialStatusUrl: 'https://jsfss.jharkhand.gov.in/NfsaCardholders/ercmsSearch',
+
+    commonProblems_en: [
+      {
+        problem: 'Status shows "Pending at BSO" and red ekyc Status says "Not Completed (To complete Application Ekyc is Mandatory) / In Complete Application"',
+        solution: 'Your file has reached the Block Supply Officer (BSO), not been rejected, but ERCMS marks it incomplete until e-KYC is done. Visit your mapped PDS dealer’s e-PoS machine (₹0 free) or use the Mera eKYC + AadhaarFaceRD apps for Face Auth e-KYC, then submit the printed Acknowledgement Slip and documents at your BSO office.'
+      },
+      {
+        problem: 'Status stays stuck at "Pending at BSO" or "Pending at DSO" even after e-KYC',
+        solution: 'Check if a family member’s Aadhaar is linked to another ration card (a deletion form is needed first), submit physical copies at the Block/District Supply Office, or file a complaint on pgms.dfcajharkhand.in / call 1967, 1800-212-5512, or the portal helpline 1800-345-6598. AGRS WhatsApp 9868200445 and IVRS 14457 also take ration complaints.'
+      },
+      {
+        problem: 'Fingerprint mismatch on PDS e-PoS machine for senior citizens or manual workers',
+        solution: 'Complete Aadhaar Face Authentication e-KYC through the official Mera eKYC app with AadhaarFaceRD installed, or ask a Pragya Kendra (CSC) / PDS dealer for face/iris authentication.'
+      }
+    ],
+    commonProblems_hi: [
+      {
+        problem: 'Status "Pending at BSO" और लाल अक्षरों में ekyc Status "Not Completed (To complete Application Ekyc is Mandatory) / In Complete Application" दिख रहा है',
+        solution: 'आपका आवेदन रद्द नहीं हुआ है, वह प्रखंड आपूर्ति पदाधिकारी (BSO) के पास है, लेकिन e-KYC अधूरी होने से ERCMS में अपूर्ण (Incomplete) दिख रहा है। पहले अपने मैप्ड PDS डीलर की e-PoS मशीन (निःशुल्क) या Mera eKYC + AadhaarFaceRD ऐप से e-KYC पूरी करें, फिर Acknowledgement Slip और कागज़ात BSO कार्यालय में जमा करें।'
+      },
+      {
+        problem: 'e-KYC के बाद भी काफी दिनों तक "Pending at BSO" या "Pending at DSO" अटका है',
+        solution: 'जांचें कि किसी सदस्य का आधार पहले किसी पुराने कार्ड में तो नहीं जुड़ा (Deletion Slip जरूरी है)। प्रिंटेड फॉर्म के साथ BSO/DSO कार्यालय में संपर्क करें या pgms.dfcajharkhand.in तथा हेल्पलाइन 1967 / 1800-212-5512 पर शिकायत दर्ज करें।'
+      },
+      {
+        problem: 'बुजुर्ग या मजदूर सदस्य का e-PoS मशीन पर अंगूठा (फिंगरप्रिंट) नहीं आ रहा',
+        solution: 'Mera eKYC और AadhaarFaceRD ऐप से फेस ऑथेंटिकेशन (चेहरे से e-KYC) पूरा करें या प्रज्ञा केंद्र (CSC) / डीलर से आइरिस/फेस सत्यापन कराएं।'
+      }
+    ],
+
+    faqs_en: [
+      {
+        q: 'What does "Pending at BSO" mean in Jharkhand Ration Card status?',
+        a: 'BSO stands for Block Supply Officer. "Pending at BSO" (often searched as "Pending with BSO") means your online ERCMS application has cleared initial submission and is awaiting verification and forwarding by your block supply office. It does not mean rejection. [Source 1]'
+      },
+      {
+        q: 'Why does my status show "Pending at BSO" along with "Not Completed (To complete Application Ekyc is Mandatory) / In Complete Application"?',
+        a: 'On the jsfss.jharkhand.gov.in "Check Application Status" (ERCMS Search Details) screen, this red e-KYC message means your file cannot be approved by the BSO until Aadhaar e-KYC is completed for the member or application. Visit your mapped PDS dealer’s e-PoS machine (free) or complete Face Auth on the Mera eKYC app, then submit your printed slip at the BSO office. [Source 1] [Source 3]'
+      },
+      {
+        q: 'How many types/colors of ration cards exist in Jharkhand and what are their benefits?',
+        a: 'Jharkhand has four card types: Yellow (AAY — 35 kg free grain/family/month: 28 kg fortified rice + 7 kg wheat), Pink/Red (PHH — 5 kg free grain/member/month: 4 kg rice + 1 kg wheat), Green (JSFSS — 5 kg free rice/member/month for poor families outside NFSA), and White (Non-NFSA — no foodgrain subsidy, used as ID/address proof). AAY, PHH and Green cards also get 1 kg free Chana Dal + 1 kg free salt per card each month, ₹10 Sona Sobran dhoti-saree twice a year, and up to ₹15 lakh health cover under Abua Swasthya Suraksha Yojana. [Source 3] [Source 4] [Source 5] [Source 10]'
+      },
+      {
+        q: 'How do I check my Jharkhand Ration Card status and download my e-ration card?',
+        a: 'Open jsfss.jharkhand.gov.in → Check Application Status (ERCMS Search Details) and enter the Rationcard No or Acknowledgement No to see the stage and ekyc Status. For card details and printing, open aahar.jharkhand.gov.in/secc-cardholders/search-ration with your Ration Card Number. The Mera Ration app also shows these details. [Source 1] [Source 2] [Source 3]'
+      },
+      {
+        q: 'What is the official helpline number for Jharkhand Ration Card complaints?',
+        a: 'Call the PGMS helpline 1967 or 1800-212-5512, the department portal helpline 1800-345-6598, send "Hi" on the AGRS WhatsApp number 9868200445 or call IVRS 14457, or lodge a ticket at pgms.dfcajharkhand.in. [Source 6]'
+      },
+      {
+        q: 'Is a Ration Card mandatory to get an Ayushman Card in Jharkhand?',
+        a: 'Not for everyone. Senior citizens aged 70 years and above across India qualify for the Ayushman Vaya Vandana Card (₹5 lakh/year) using only Aadhaar, with no ration card or income limit required. [Source 9] For citizens under 70, central PM-JAY covers families listed in SECC 2011 or holding an active NFSA Ration Card. [Source 9] In Jharkhand specifically, if your family is under 70 and not in SECC 2011, an active state Ration Card (Yellow, Pink/Red, or Green) is the main family document used to verify and link members on bis.jharkhand.gov.in under Mukhyamantri Abua Swasthya Suraksha Yojana (up to ₹15 lakh/year cover). [Source 5]'
+      },
+      {
+        q: 'Which color Ration Card holders can apply for an Ayushman or Abua Swasthya Card in Jharkhand?',
+        a: 'Yellow (AAY), Pink/Red (PHH), and Green (JSFSS) Ration Card holders in Jharkhand are all eligible — Yellow and Pink/Red qualify under central PM-JAY (₹5 lakh) and state Abua Swasthya Suraksha (up to ₹15 lakh), while Green Card holders are covered up to ₹15 lakh under Mukhyamantri Abua Swasthya Suraksha Yojana via bis.jharkhand.gov.in. [Source 5] [Source 9] White (Non-NFSA) Ration Card holders are not eligible for Ayushman/Abua Swasthya on the basis of their ration card alone, unless a family member separately qualifies under SECC 2011 or the universal 70+ Vaya Vandana category. [Source 5] [Source 9]'
+      },
+      {
+        q: 'Can I apply for a new Yellow (AAY) or Pink (PHH) ration card in Jharkhand right now?',
+        a: 'No. The department states that only Green (JSFSS) and White (non-NFSA) cards can be applied online at present, because NFSA Yellow (AAY) and Pink/Red (PHH) quotas have no vacancy. A family found eligible can later apply to convert its Green card to an NFSA card. [Source 3]'
+      },
+      {
+        q: 'How much rice, dal and salt does a Green Card holder get in Jharkhand?',
+        a: 'A Green card gives 5 kg rice per member per month plus 1 kg Chana Dal and 1 kg salt per card every month, all free, and one dhoti/lungi and one saree at ₹10 each twice a year. A member added to an existing card starts getting ration two months after the addition. [Source 3] [Source 10]'
+      },
+      {
+        q: 'Can I change my ration dealer (Fair Price Shop) in Jharkhand?',
+        a: 'Yes. A cardholder can request a change of dealer in the ERCMS portal or at the Block Supply Office, and the request moves to the new dealer for acceptance after the BSO verifies the card. Until the new dealer accepts it, collect your monthly quota from the old shop — a pending dealer-change request does not stop the entitlement. [Source 1] [Source 3]'
+      },
+      {
+        q: 'Can I use my Jharkhand ration card in another state or draw ration after shifting?',
+        a: 'An NFSA card (Yellow AAY or Pink/Red PHH) works at any e-PoS enabled Fair Price Shop in the country under One Nation One Ration Card, so a migrant worker can draw the family quota where he works. The Green (JSFSS) card is state funded and works only inside Jharkhand. [Source 3] [Source 4]'
+      },
+      {
+        q: 'Is the physical ration card necessary, or can I show a digital copy at the shop?',
+        a: 'The dealer authenticates the family on the e-PoS machine through Aadhaar, so a missing plastic card does not block the monthly quota — but the card number and a printout help at the counter. You can search the cardholder record with the ration card number on aahar.jharkhand.gov.in and keep a printout. If the card is lost, apply for a duplicate at the Block Supply Office with an FIR or lost-card declaration. [Source 2] [Source 3]'
+      }
+    ],
+    faqs_hi: [
+      {
+        q: 'झारखंड राशन कार्ड स्टेटस में "Pending at BSO" का क्या मतलब है?',
+        a: 'BSO का मतलब प्रखंड आपूर्ति पदाधिकारी (Block Supply Officer) होता है। "Pending at BSO" (जिसे लोग "Pending with BSO" भी सर्च करते हैं) का अर्थ है कि आपका ऑनलाइन आवेदन प्रखंड कार्यालय के सत्यापन स्तर पर लंबित है — यह आवेदन रद्द नहीं हुआ है। [Source 1]'
+      },
+      {
+        q: '"Pending at BSO" के साथ लाल रंग में "Not Completed (To complete Application Ekyc is Mandatory) / In Complete Application" क्यों दिखता है?',
+        a: 'jsfss.jharkhand.gov.in के "Check Application Status" (ERCMS Search Details) पेज पर यह लाल संदेश बताता है कि आवेदन की e-KYC अभी पूरी नहीं हुई है और बिना e-KYC के BSO इसे अप्रूव नहीं कर सकते। अपने मैप्ड PDS डीलर की e-PoS मशीन (निःशुल्क) या Mera eKYC ऐप के फेस ऑथेंटिकेशन से e-KYC कराएं और प्रिंटेड रसीद BSO कार्यालय में जमा करें। [Source 1] [Source 3]'
+      },
+      {
+        q: 'झारखंड में कितने रंग के राशन कार्ड होते हैं और किस कार्ड पर क्या फायदा मिलता है?',
+        a: 'झारखंड में चार प्रकार के कार्ड होते हैं: पीला (AAY — 35 kg मुफ्त अनाज/परिवार: 28 kg फोर्टिफाइड चावल + 7 kg गेहूं), गुलाबी/लाल (PHH — 5 kg मुफ्त अनाज/सदस्य: 4 kg चावल + 1 kg गेहूं), हरा (JSFSS — NFSA से बाहर के गरीब परिवारों को 5 kg चावल/सदस्य मुफ्त), और सफेद (Non-NFSA — अनाज नहीं, केवल पहचान व पता प्रमाण)। AAY, PHH व ग्रीन कार्ड पर हर महीने प्रति कार्ड 1 kg चना दाल व 1 kg नमक मुफ्त, साल में 2 बार ₹10 में धोती-साड़ी (सोना सोबरन योजना) और अबुआ स्वास्थ्य सुरक्षा योजना में ₹15 लाख तक इलाज भी मिलता है। [Source 3] [Source 4] [Source 5] [Source 10]'
+      },
+      {
+        q: 'झारखंड राशन कार्ड स्टेटस चेक और डाउनलोड कैसे करें?',
+        a: 'स्टेटस के लिए jsfss.jharkhand.gov.in → Check Application Status (ERCMS Search Details) पर राशन कार्ड नंबर या Acknowledgement No डालें। कार्ड विवरण व प्रिंट के लिए aahar.jharkhand.gov.in/secc-cardholders/search-ration पर अपना राशन कार्ड नंबर डालें। यही जानकारी Mera Ration ऐप में भी दिखती है। [Source 1] [Source 2] [Source 3]'
+      },
+      {
+        q: 'झारखंड राशन कार्ड शिकायत के लिए आधिकारिक हेल्पलाइन नंबर क्या है?',
+        a: 'PGMS हेल्पलाइन 1967 या 1800-212-5512, विभाग का पोर्टल हेल्पलाइन 1800-345-6598, अन्न सहायता WhatsApp 9868200445 पर "Hi" या IVRS 14457 पर कॉल करें, अथवा pgms.dfcajharkhand.in पर शिकायत दर्ज करें। [Source 6]'
+      },
+      {
+        q: 'क्या आयुष्मान कार्ड बनवाने के लिए राशन कार्ड ज़रूरी है?',
+        a: 'सभी के लिए ज़रूरी नहीं है। 70 वर्ष या उससे अधिक आयु के सभी वरिष्ठ नागरिक बिना किसी राशन कार्ड या आय सीमा के केवल आधार से आयुष्मान वय वंदना कार्ड (₹5 लाख/वर्ष) बनवा सकते हैं। [Source 9] 70 वर्ष से कम उम्र वालों के लिए केंद्रीय PM-JAY में या तो SECC 2011 सूची में नाम होना चाहिए या सक्रिय NFSA राशन कार्ड होना चाहिए। [Source 9] झारखंड में यदि आपकी उम्र 70 से कम है और नाम SECC 2011 में नहीं है, तो मुख्यमंत्री अबुआ स्वास्थ्य सुरक्षा योजना (₹15 लाख/वर्ष तक कवर) का लाभ लेने के लिए सक्रिय पीला, गुलाबी/लाल या हरा राशन कार्ड होना मुख्य दस्तावेज़ है, जिससे bis.jharkhand.gov.in पर परिवार का सत्यापन होता है। [Source 5]'
+      },
+      {
+        q: 'किस रंग के राशन कार्ड वाले आयुष्मान कार्ड / अबुआ स्वास्थ्य कार्ड के लिए आवेदन कर सकते हैं?',
+        a: 'झारखंड में पीला (AAY), गुलाबी/लाल (PHH) और हरा (JSFSS ग्रीन कार्ड) — तीनों रंग के राशन कार्ड धारक पात्र हैं। पीला व गुलाबी/लाल कार्ड वाले केंद्रीय PM-JAY (₹5 लाख) और राज्य की अबुआ स्वास्थ्य सुरक्षा योजना (₹15 लाख तक) दोनों में आते हैं, जबकि ग्रीन कार्ड धारक bis.jharkhand.gov.in पर ₹15 लाख तक अबुआ स्वास्थ्य सुरक्षा कार्ड के लिए पात्र हैं। [Source 5] [Source 9] सफेद (Non-NFSA) राशन कार्ड के आधार पर आयुष्मान या अबुआ स्वास्थ्य कार्ड नहीं बनता — सफेद कार्ड वाले केवल तभी आवेदन कर सकते हैं जब परिवार SECC 2011 सूची में हो या सदस्य की आयु 70+ (वय वंदना श्रेणी) हो। [Source 5] [Source 9]'
+      },
+      {
+        q: 'क्या झारखंड में अभी नया पीला (AAY) या गुलाबी (PHH) राशन कार्ड बनवाया जा सकता है?',
+        a: 'नहीं। विभाग के अनुसार अभी ऑनलाइन आवेदन केवल हरा (JSFSS) और सफेद (गैर-NFSA) कार्ड के लिए होता है, क्योंकि NFSA पीला (AAY) और गुलाबी/लाल (PHH) कार्ड में रिक्ति नहीं है। पात्र पाए जाने पर हरा कार्ड बाद में NFSA कार्ड में बदलवाने के लिए आवेदन किया जा सकता है। [Source 3]'
+      },
+      {
+        q: 'झारखंड में हरा कार्ड धारक को कितना चावल, दाल और नमक मिलता है?',
+        a: 'हरा कार्ड पर प्रति सदस्य 5 kg चावल प्रति माह और प्रति कार्ड 1 kg चना दाल व 1 kg नमक प्रति माह मुफ्त मिलता है, तथा साल में दो बार ₹10 प्रति वस्त्र धोती/लुंगी व साड़ी मिलती है। पुराने कार्ड में जोड़े गए सदस्य को दो महीने बाद से राशन मिलता है। [Source 3] [Source 10]'
+      },
+      {
+        q: 'क्या झारखंड में राशन डीलर (उचित दर दुकान) बदला जा सकता है?',
+        a: 'हां। कार्डधारक ERCMS पोर्टल पर या प्रखंड आपूर्ति कार्यालय में डीलर बदलने का अनुरोध दे सकता है। BSO द्वारा कार्ड सत्यापित होने के बाद अनुरोध नए डीलर के पास स्वीकृति के लिए जाता है। जब तक नया डीलर स्वीकार न करे, पुरानी दुकान से ही महीने का कोटा लेते रहें — डीलर बदलने का लंबित अनुरोध राशन नहीं रोकता। [Source 1] [Source 3]'
+      },
+      {
+        q: 'क्या झारखंड का राशन कार्ड दूसरे राज्य में चलेगा या स्थान बदलने पर राशन मिलेगा?',
+        a: 'NFSA कार्ड (पीला AAY या गुलाबी/लाल PHH) वन नेशन वन राशन कार्ड के तहत देश की किसी भी e-PoS वाली उचित दर दुकान पर चलता है, इसलिए काम के लिए बाहर गया श्रमिक वहीं से परिवार का कोटा ले सकता है। हरा (JSFSS) कार्ड राज्य वित्तपोषित है और केवल झारखंड के भीतर चलता है। [Source 3] [Source 4]'
+      },
+      {
+        q: 'क्या दुकान पर राशन लेने के लिए प्लास्टिक कार्ड जरूरी है या डिजिटल कॉपी चलेगी?',
+        a: 'डीलर e-PoS मशीन पर आधार से परिवार सत्यापित करता है, इसलिए प्लास्टिक कार्ड न होने पर भी महीने का कोटा नहीं रुकता — पर काउंटर पर कार्ड नंबर और प्रिंटआउट मदद करता है। आहार झारखंड पोर्टल पर राशन कार्ड नंबर से कार्डधारक रिकॉर्ड खोजकर प्रिंट रखें। कार्ड खो जाने पर प्रखंड आपूर्ति कार्यालय में एफआईआर या कार्ड खोने की घोषणा के साथ डुप्लीकेट कार्ड के लिए आवेदन करें। [Source 2] [Source 3]'
+      }
+    ],
+
+    officialSources: [
+      {
+        name: 'Aahar Jharkhand Official Portal (ERCMS & PDS)',
+        authority: 'Department of Food, Public Distribution and Consumer Affairs, Government of Jharkhand',
+        url: 'https://aahar.jharkhand.gov.in',
+        verificationDate: 'December 11, 2026'
+      },
+      {
+        name: 'Aahar Jharkhand Cardholder Search & Transaction Portal',
+        authority: 'Department of Food, Public Distribution and Consumer Affairs, Government of Jharkhand',
+        url: 'https://aahar.jharkhand.gov.in/secc-cardholders/search-ration',
+        verificationDate: 'December 11, 2026'
+      },
+      {
+        name: 'JSFSS Green Ration Card Official Portal',
+        authority: 'Department of Food, Public Distribution and Consumer Affairs, Government of Jharkhand',
+        url: 'https://jsfss.jharkhand.gov.in',
+        verificationDate: 'December 11, 2026'
+      },
+      {
+        name: 'National Food Security Portal (NFSA / PMGKAY)',
+        authority: 'Department of Food and Public Distribution, Government of India',
+        url: 'https://nfsa.gov.in',
+        verificationDate: 'December 11, 2026'
+      },
+      {
+        name: 'Mukhyamantri Abua Swasthya Suraksha Yojana Portal',
+        authority: 'Jharkhand State Arogya Society (JSAS), Government of Jharkhand',
+        url: 'https://bis.jharkhand.gov.in',
+        verificationDate: 'December 11, 2026'
+      },
+      {
+        name: 'Jharkhand Food Department PGMS Grievance Portal',
+        authority: 'Department of Food, Public Distribution and Consumer Affairs, Government of Jharkhand',
+        url: 'https://pgms.dfcajharkhand.in',
+        verificationDate: 'December 11, 2026'
+      },
+      {
+        name: 'Jharkhand Food Department FAQ (Card Entitlements, e-KYC, Eligibility & Helplines)',
+        authority: 'Department of Food, Public Distribution and Consumer Affairs, Government of Jharkhand',
+        url: 'https://aahar.jharkhand.gov.in/policy-temps/faq-pgms-aahar',
+        verificationDate: 'December 11, 2026'
+      },
+      {
+        name: 'ERCMS Application Status Search (Rationcard No / Acknowledgement No)',
+        authority: 'Department of Food, Public Distribution and Consumer Affairs, Government of Jharkhand',
+        url: 'https://jsfss.jharkhand.gov.in/NfsaCardholders/ercmsSearch',
+        verificationDate: 'December 11, 2026'
+      },
+      {
+        name: 'Sona Sobran Dhoti-Saari Vitran Yojna',
+        authority: 'District Administration Seraikela Kharsawan, Government of Jharkhand',
+        url: 'https://seraikela.nic.in/scheme/sona-sobran-dhoti-saari-vitran-yojna',
+        verificationDate: 'December 11, 2026'
+      },
+      {
+        name: 'Ayushman Bharat PM-JAY Beneficiary Portal',
+        authority: 'National Health Authority (NHA), Government of India',
+        url: 'https://beneficiary.nha.gov.in',
+        verificationDate: 'December 11, 2026'
+      }
+    ],
+    keywords: [
+      'jharkhand ration card',
+      'aahar jharkhand',
+      'ration card status jharkhand',
+      'ration card check status jharkhand',
+      'jharkhand ration card download',
+      'e ration card jharkhand',
+      'aahar jharkhand gov in',
+      'jharkhand ration card status check',
+      'jharkhand ration card list',
+      'ercms jharkhand',
+      'jsfss jharkhand',
+      'types of ration card in jharkhand',
+      'jharkhand green ration card',
+      'white ration card jharkhand',
+      'jharkhand ration card online apply',
+      'jharkhand ration card ekyc',
+      'ration card add member jharkhand',
+      'jharkhand ration card helpline number',
+      'pending at bso jharkhand ration card',
+      'pending with bso jharkhand ration card',
+      'to complete application ekyc is mandatory jharkhand',
+      'sona sobran dhoti saree ration card jharkhand',
+      'abua swasthya suraksha yojana ration card',
+      'आहार झारखंड',
+      'झारखंड राशन कार्ड',
+      'आहार झारखंड राशन कार्ड लिस्ट',
+      'jharkhand ration card free rice',
+      'jharkhand green card 5 kg rice',
+      'jharkhand ration card new card kab banega',
+      'jharkhand ration card 2 months member addition',
+      'jharkhand ration card dealer change',
+      'ration card onorc jharkhand other state',
+      'jharkhand ration card duplicate card lost',
+      'झारखंड राशन कार्ड मुफ्त चावल',
+      'झारखंड ग्रीन कार्ड 5 किलो चावल'
+    ],
+    metaDescription_en: 'Check Jharkhand Ration Card status with Rationcard or Acknowledgement No, fix Pending at BSO and e-KYC alerts, and see what each card gives free.',
+    metaDescription_hi: 'झारखंड राशन कार्ड स्टेटस (राशन कार्ड / Acknowledgement No) चेक करें, Pending at BSO व अधूरी e-KYC ठीक करें और जानें हर कार्ड पर क्या मुफ्त मिलता है।'
   }
 ];

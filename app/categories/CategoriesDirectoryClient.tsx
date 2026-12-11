@@ -21,6 +21,7 @@ import {
   GraduationCap,
   Award,
   ShieldPlus,
+  Wheat,
   Briefcase,
   UserCheck,
   ListChecks,
@@ -53,6 +54,7 @@ const CATEGORY_ICON_MAP: Record<string, React.ElementType> = {
   scholarships: Award,
   health: ShieldPlus,
   housing: Home,
+  food: Wheat,
   pension: UserCheck,
   employment: Briefcase,
 };

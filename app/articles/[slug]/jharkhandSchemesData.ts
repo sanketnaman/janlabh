@@ -333,6 +333,7 @@ export const JHARKHAND_PAGE_COPY = {
       anchor: 'green-ration-card',
       title_en: 'Green Ration Card',
       title_hi: 'हरा राशन कार्ड',
+      internalHref: '/schemes/jharkhand-ration-card',
       intro_en: 'A separate ration card for families that are not on the National Food Security Act list. Holders of this green card are also eligible for Maiya Samman Yojana.',
       intro_hi: 'उन परिवारों के लिए अलग राशन कार्ड जो राष्ट्रीय खाद्य सुरक्षा अधिनियम (NFSA) की सूची में नहीं हैं। यह हरा कार्ड रखने वाले परिवार की महिलाएँ मंईयां सम्मान योजना के लिए भी पात्र हैं।',
       paras_en: [

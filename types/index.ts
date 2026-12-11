@@ -7,6 +7,7 @@ export type SchemeCategory =
   | 'scholarships'
   | 'health'
   | 'housing'
+  | 'food'
   | 'pension'
   | 'employment';
 

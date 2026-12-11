@@ -25,6 +25,7 @@ import {
   Award,
   ShieldPlus,
   Home,
+  Wheat,
   UserCheck,
   Briefcase,
   CheckCircle2,
@@ -132,6 +133,7 @@ export default function HomePageClient({ initialLang = 'en' }: HomePageClientPro
       case 'Award': return <Award className="h-5 w-5 text-indigo-700 dark:text-indigo-400" />;
       case 'ShieldPlus': return <ShieldPlus className="h-5 w-5 text-emerald-700 dark:text-emerald-400" />;
       case 'Home': return <Home className="h-5 w-5 text-amber-800 dark:text-amber-300" />;
+      case 'Wheat': return <Wheat className="h-5 w-5 text-lime-700 dark:text-lime-400" />;
       case 'UserCheck': return <UserCheck className="h-5 w-5 text-teal-700 dark:text-teal-400" />;
       case 'Briefcase': return <Briefcase className="h-5 w-5 text-purple-700 dark:text-purple-400" />;
       default: return <Building className="h-5 w-5 text-slate-700 dark:text-slate-300" />;
@@ -335,12 +337,12 @@ export default function HomePageClient({ initialLang = 'en' }: HomePageClientPro
                 href={isHi ? '/hi/categories' : '/categories'}
                 className="text-xs font-bold text-amber-700 dark:text-amber-400 hover:text-amber-800 dark:hover:text-amber-300 transition-colors flex items-center gap-1"
               >
-                <span>{isHi ? 'सभी 8 श्रेणियां देखें' : 'View All 8 Categories'}</span>
+                <span>{isHi ? 'सभी 9 श्रेणियां देखें' : 'View All 9 Categories'}</span>
                 <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
               {CATEGORIES.map((cat) => {
                 const customIcon = CATEGORY_CUSTOM_ICONS[cat.id];
                 return (

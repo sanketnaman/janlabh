@@ -54,6 +54,7 @@ import SurakshaBimaView from './SurakshaBimaView';
 import PmegpView from './PmegpView';
 import NspView from './NspView';
 import GurujiStudentCreditCardView from './GurujiStudentCreditCardView';
+import JharkhandRationCardView from './JharkhandRationCardView';
 import SchemeGuideView from './SchemeGuideView';
 import { getSchemeGuide } from '@/data/schemeGuides';
 
@@ -247,6 +248,10 @@ export default function SchemeDetailView({ scheme, initialLang = 'en' }: SchemeD
 
   if (scheme.slug === 'guruji-student-credit-card-jharkhand') {
     return <GurujiStudentCreditCardView scheme={scheme} initialLang={initialLang} />;
+  }
+
+  if (scheme.slug === 'jharkhand-ration-card') {
+    return <JharkhandRationCardView scheme={scheme} initialLang={initialLang} />;
   }
 
   const guide = getSchemeGuide(scheme.slug);

@@ -1509,6 +1509,187 @@ export const SCHEME_ELIGIBILITY_CONFIGS: Record<string, SchemeEligibilityConfig>
         ]
       };
     }
+  },
+
+  // 28. JHARKHAND RATION CARD (AAHAR & JSFSS)
+  'jharkhand-ration-card': {
+    schemeId: 'jharkhand-ration-card',
+    schemeSlug: 'jharkhand-ration-card',
+    schemeTitle_en: 'Jharkhand Ration Card (Aahar NFSA & JSFSS Green Card)',
+    schemeTitle_hi: 'झारखंड राशन कार्ड (आहार NFSA व ग्रीन कार्ड)',
+    questions: [
+      {
+        id: 'jharkhand_resident',
+        question_en: 'Is your household a permanent resident of Jharkhand?',
+        question_hi: 'क्या आपका परिवार झारखंड राज्य का स्थायी निवासी है?',
+        helpText_en: 'You will need local residence proof such as Voter ID, electricity/water bill, Khatiyan/holding receipt, or Residential Certificate.',
+        helpText_hi: 'आवेदन के लिए वोटर ID, बिजली/पानी बिल, खतियान/होल्डिंग रसीद या आवासीय प्रमाण पत्र जरूरी होता है।',
+        options: [
+          { label_en: 'Yes (Permanent resident of Jharkhand)', label_hi: 'हाँ (झारखंड के स्थायी निवासी हैं)', value: 'yes' },
+          { label_en: 'No (Resident of another state)', label_hi: 'नहीं (किसी अन्य राज्य के निवासी हैं)', value: 'no' },
+          { label_en: 'Not sure / Recently shifted to Jharkhand', label_hi: 'निश्चित नहीं / हाल ही में झारखंड शिफ्ट हुए हैं', value: 'not-sure' }
+        ]
+      },
+      {
+        id: 'exclusion_criteria',
+        question_en: 'Does any member of your household fall under Jharkhand’s Exclusion Criteria (Apvarjan Manak): regular/retired govt or PSU employee, Income Tax/GST payer, 4-wheeler vehicle owner, 5+ acres irrigated land, or 3+ room concrete pucca house (outside govt housing)?',
+        question_hi: 'क्या परिवार का कोई सदस्य झारखंड के अपवर्जन मानक (Exclusion Criteria) में आता है: नियमित/सेवानिवृत्त सरकारी या PSU नौकरी, आयकर/GST दाता, 4-पहिया मोटर वाहन, 5+ एकड़ सिंचित भूमि, या 3+ कमरों का पक्का मकान (सरकारी आवास के बाहर)?',
+        isExclusionCheck: true,
+        helpText_en: 'Meeting any exclusion condition disqualifies a household from subsidised AAY (Yellow), PHH (Pink/Red), and Green (JSFSS) ration cards.',
+        helpText_hi: 'इनमें से कोई भी शर्त लागू होने पर परिवार को सस्ता/मुफ्त अनाज देने वाला पीला, गुलाबी या हरा राशन कार्ड नहीं मिलता।',
+        options: [
+          { label_en: 'No (None of these exclusions apply to our household)', label_hi: 'नहीं (इनमें से कोई भी शर्त हमारे परिवार पर लागू नहीं है)', value: 'no' },
+          { label_en: 'Yes (At least one exclusion applies)', label_hi: 'हाँ (परिवार में कम से कम एक शर्त लागू होती है)', value: 'yes' },
+          { label_en: 'Not sure about land or house classification', label_hi: 'निश्चित नहीं / भूमि या मकान सीमा की स्पष्ट जानकारी नहीं है', value: 'not-sure' }
+        ]
+      },
+      {
+        id: 'household_need',
+        question_en: 'Are you applying for subsidised foodgrain ration benefits (AAY Yellow, PHH Pink/Red, or JSFSS Green Card) rather than only a White non-subsidised ID card?',
+        question_hi: 'क्या आप सस्ते/मुफ्त राशन लाभ (पीला AAY, गुलाबी/लाल PHH या हरा JSFSS कार्ड) के लिए आवेदन कर रहे हैं, न कि केवल सफेद पहचान कार्ड के लिए?',
+        helpText_en: 'AAY covers poorest/PVTG/widow/destitute families (35 kg/family). PHH & Green Card cover low-income families (5 kg/member). White card gives no grain subsidy.',
+        helpText_hi: 'AAY अत्यंत गरीब परिवारों (35 kg/परिवार), PHH व ग्रीन कार्ड पात्र गरीब परिवारों (5 kg/सदस्य) के लिए है; सफेद कार्ड पर अनाज नहीं मिलता।',
+        options: [
+          { label_en: 'Yes (Need subsidised foodgrain card — AAY/PHH/Green)', label_hi: 'हाँ (राशन लाभ वाला पीला/गुलाबी/हरा कार्ड चाहिए)', value: 'yes' },
+          { label_en: 'No (Only need a White non-NFSA ID/address card)', label_hi: 'नहीं (केवल सफेद गैर-NFSA पहचान कार्ड चाहिए)', value: 'no' },
+          { label_en: 'Not sure which card type fits our household', label_hi: 'निश्चित नहीं कि कौन सा कार्ड हमारे परिवार के लिए सही है', value: 'not-sure' }
+        ]
+      },
+      {
+        id: 'existing_nfsa_card',
+        question_en: 'Is your household completely outside any existing active NFSA (Yellow AAY or Pink/Red PHH) ration card?',
+        question_hi: 'क्या आपका परिवार अभी किसी सक्रिय NFSA (पीला AAY या गुलाबी/लाल PHH) राशन कार्ड में शामिल नहीं है?',
+        helpText_en: 'If your Aadhaar is already active on a parental/other ration card, you must obtain a Deletion Slip before applying for a separate card.',
+        helpText_hi: 'यदि आपका आधार पहले से किसी अन्य राशन कार्ड में जुड़ा है, तो अलग कार्ड के लिए पहले डिलीशन स्लिप लेना जरूरी है।',
+        options: [
+          { label_en: 'Yes (Not on any active NFSA ration card)', label_hi: 'हाँ (किसी सक्रिय NFSA राशन कार्ड में नाम नहीं है)', value: 'yes' },
+          { label_en: 'No (Already on an active NFSA card — need add/delete/correction)', label_hi: 'नहीं (पहले से कार्ड है — केवल नाम जोड़ना/हटाना/सुधार करना है)', value: 'no' },
+          { label_en: 'Not sure / Need to check Aahar Jharkhand portal', label_hi: 'निश्चित नहीं / आहार पोर्टल पर जांच करनी है', value: 'not-sure' }
+        ]
+      },
+      {
+        id: 'aadhaar_ekyc_ready',
+        question_en: 'Do all family members have Aadhaar cards (with Deletion Slip if transferring) and can complete biometric or face e-KYC?',
+        question_hi: 'क्या परिवार के सभी सदस्यों के पास आधार कार्ड हैं (ट्रांसफर पर डिलीशन स्लिप सहित) और वे डीलर e-PoS या Mera eKYC से e-KYC कर सकते हैं?',
+        helpText_en: 'Without e-KYC, ERCMS shows "Not Completed (To complete Application Ekyc is Mandatory) / In Complete Application" and stalls at BSO.',
+        helpText_hi: 'e-KYC के बिना पोर्टल पर आवेदन Incomplete दिखता है और BSO स्तर पर अटका रहता है।',
+        options: [
+          { label_en: 'Yes (All Aadhaar cards ready & e-KYC possible)', label_hi: 'हाँ (सभी आधार तैयार हैं व e-KYC करा सकते हैं)', value: 'yes' },
+          { label_en: 'No (Missing Aadhaar or pending Deletion Slip)', label_hi: 'नहीं (आधार या डिलीशन स्लिप अधूरी है)', value: 'no' },
+          { label_en: 'Not sure of e-KYC status', label_hi: 'निश्चित नहीं / e-KYC स्थिति स्पष्ट नहीं है', value: 'not-sure' }
+        ]
+      }
+    ],
+    evaluate: (answers) => {
+      const {
+        jharkhand_resident,
+        exclusion_criteria,
+        household_need,
+        existing_nfsa_card,
+        aadhaar_ekyc_ready
+      } = answers;
+
+      if (jharkhand_resident === 'no') {
+        return {
+          resultState: 'potentially_not_eligible',
+          explanation_en: 'Jharkhand Ration Cards (NFSA AAY/PHH, JSFSS Green Card, and White Card) are issued only to households residing permanently in Jharkhand.',
+          explanation_hi: 'झारखंड राशन कार्ड (AAY, PHH, ग्रीन कार्ड व सफेद कार्ड) केवल झारखंड के स्थायी निवासियों को जारी किए जाते हैं।',
+          whatThisMeans_en: 'If you hold a valid NFSA card from another state, you can still draw subsidised ration in Jharkhand via One Nation One Ration Card (ONORC) portability without applying for a duplicate state card.',
+          whatThisMeans_hi: 'यदि आपके पास किसी अन्य राज्य का सक्रिय NFSA राशन कार्ड है, तो आप One Nation One Ration Card (ONORC) के तहत झारखंड में भी राशन ले सकते हैं।',
+          nextSteps_en: [
+            'Use your home-state NFSA card at any Jharkhand e-PoS PDS shop via ONORC if migrating temporarily.',
+            'If permanently relocated, obtain a Surrender/Deletion Certificate from your previous state before applying in Jharkhand.'
+          ],
+          nextSteps_hi: [
+            'अस्थायी प्रवास पर अपने मूल राज्य के NFSA कार्ड से ONORC के जरिए झारखंड में राशन लें।',
+            'स्थायी रूप से बसने पर पहले पुराने राज्य से सरेंडर/डिलीशन सर्टिफिकेट लें।'
+          ]
+        };
+      }
+
+      if (exclusion_criteria === 'yes' || household_need === 'no') {
+        return {
+          resultState: 'potentially_not_eligible',
+          explanation_en: exclusion_criteria === 'yes'
+            ? 'You indicated that a household member meets one or more Jharkhand Exclusion Criteria (government/PSU job, Income Tax/GST, 4-wheeler, 5+ acres irrigated land, or 3+ room concrete pucca house), which excludes the household from subsidised AAY, PHH, and Green (JSFSS) ration cards.'
+            : 'You selected a White (Non-NFSA) card, which does not provide free or subsidised foodgrains and serves only as identity/address proof.',
+          explanation_hi: exclusion_criteria === 'yes'
+            ? 'आपने बताया कि परिवार में अपवर्जन मानक (सरकारी/PSU नौकरी, आयकर/GST, 4-पहिया वाहन, 5+ एकड़ सिंचित भूमि या 3+ कमरों का पक्का मकान) लागू होता है, इसलिए परिवार सस्ते/मुफ्त अनाज वाले AAY, PHH व ग्रीन कार्ड के पात्र नहीं है।'
+            : 'आपने केवल सफेद (Non-NFSA) कार्ड चुना है — इस कार्ड पर मुफ्त या सस्ता राशन नहीं मिलता, यह केवल पहचान और पता प्रमाण के रूप में उपयोग होता है।',
+          whatThisMeans_en: 'While subsidised foodgrain cards (Yellow, Pink/Red, and Green) and Abua Swasthya Suraksha cover are not available under exclusion rules, non-excluded or general households may still request a White (Non-NFSA) card strictly for address/identity purposes on aahar.jharkhand.gov.in.',
+          whatThisMeans_hi: 'अपवर्जन श्रेणी में आने पर पीला, गुलाबी या हरा कार्ड तथा अबुआ स्वास्थ्य सुरक्षा कवर नहीं मिलता; केवल पते व पहचान प्रमाण के लिए aahar.jharkhand.gov.in से सफेद (Non-NFSA) कार्ड हेतु आवेदन किया जा सकता है।',
+          nextSteps_en: [
+            'Verify whether your specific asset (e.g. govt-allotted PMAY/Abua house or non-irrigated land) falls under an exemption at your Block Supply Office (BSO).',
+            'If you only need a household identity/address card, apply for a White Card via ERCMS on aahar.jharkhand.gov.in.'
+          ],
+          nextSteps_hi: [
+            'यदि मकान सरकारी आवास योजना (PMAY/अबुआ आवास) से बना है या भूमि असिंचित है, तो BSO कार्यालय से नियम की पुष्टि करें।',
+            'केवल पहचान/पता प्रमाण के लिए aahar.jharkhand.gov.in पर ERCMS से सफेद कार्ड के लिए आवेदन कर सकते हैं।'
+          ]
+        };
+      }
+
+      if (existing_nfsa_card === 'no') {
+        return {
+          resultState: 'needs_verification',
+          explanation_en: 'Because your household already holds an active NFSA (Yellow AAY or Pink/Red PHH) ration card, you should not submit a duplicate new-card application. Use ERCMS modification services instead.',
+          explanation_hi: 'चूंकि आपका परिवार पहले से सक्रिय NFSA (पीला या गुलाबी) राशन कार्ड से जुड़ा है, इसलिए नया डुप्लीकेट कार्ड आवेदन न करें — ERCMS के माध्यम से सदस्य जोड़ने/हटाने या सुधार की सेवा चुनें।',
+          whatThisMeans_en: 'If a member is splitting into a new household or moving after marriage, complete member deletion from the old card first to get a Deletion Slip, then apply or add the member.',
+          whatThisMeans_hi: 'यदि अलग परिवार के लिए नया कार्ड बनवाना है या शादी के बाद नाम जोड़ना है, तो पहले पुराने कार्ड से नाम हटवाकर Deletion Slip प्राप्त करें।',
+          nextSteps_en: [
+            'Log into aahar.jharkhand.gov.in -> Online Services -> ERCMS using your Ration Card Number and last 8 digits of the head’s Aadhaar.',
+            'Choose Add Member, Rationcard Delete, or Card Transfer, then complete e-KYC at your PDS dealer so the file does not stall at BSO.'
+          ],
+          nextSteps_hi: [
+            'aahar.jharkhand.gov.in -> Online Services -> ERCMS में राशन कार्ड नंबर व मुखिया के आधार के अंतिम 8 अंकों से लॉगिन करें।',
+            'Add Member, Rationcard Delete या सुधार चुनें और डीलर पर e-KYC पूरी कराएं ताकि आवेदन BSO स्तर पर न अटके।'
+          ]
+        };
+      }
+
+      if (
+        jharkhand_resident === 'not-sure' ||
+        exclusion_criteria === 'not-sure' ||
+        household_need === 'not-sure' ||
+        existing_nfsa_card === 'not-sure' ||
+        aadhaar_ekyc_ready === 'no' ||
+        aadhaar_ekyc_ready === 'not-sure'
+      ) {
+        return {
+          resultState: 'needs_verification',
+          explanation_en: 'Your basic eligibility looks positive, but Aadhaar seeding, Deletion Slip, e-KYC readiness, or exclusion details must be confirmed before submitting on aahar.jharkhand.gov.in.',
+          explanation_hi: 'आपकी प्रारंभिक पात्रता सकारात्मक दिखती है, लेकिन आवेदन से पहले आधार सीडिंग, डिलीशन स्लिप, e-KYC या अपवर्जन विवरण की पुष्टि जरूरी है।',
+          whatThisMeans_en: 'ERCMS rejects duplicate Aadhaar entries and marks applications incomplete at BSO if e-KYC is missing.',
+          whatThisMeans_hi: 'यदि आधार पहले किसी कार्ड में जुड़ा है या e-KYC अधूरी है, तो ERCMS में आवेदन "In Complete Application" बनकर BSO स्तर पर रुक जाता है।',
+          nextSteps_en: [
+            'Check your Ration Card / Aadhaar status at aahar.jharkhand.gov.in/secc-cardholders/search-ration.',
+            'Ensure every member has Aadhaar and a Deletion Slip (if previously on another card), then complete e-KYC at your PDS dealer or Mera eKYC app.'
+          ],
+          nextSteps_hi: [
+            'aahar.jharkhand.gov.in/secc-cardholders/search-ration पर जाकर पुराने कार्ड या नाम की जांच करें।',
+            'सभी सदस्यों के आधार कार्ड (और पुराने कार्ड से डिलीशन स्लिप) तैयार कर डीलर e-PoS या Mera eKYC ऐप से e-KYC कराएं।'
+          ]
+        };
+      }
+
+      return {
+        resultState: 'potentially_eligible',
+        explanation_en: 'Based on your answers, your household appears eligible for a Jharkhand Ration Card — either under NFSA (Yellow AAY or Pink/Red PHH, subject to district quota) or the state-funded Green Ration Card (JSFSS, 5 kg free rice per member). New AAY/PHH cards are not open at present, so a Green or White card is the practical option today.',
+        explanation_hi: 'आपके उत्तरों के अनुसार आपका परिवार झारखंड के राशन कार्ड — जिला कोटे के अनुसार NFSA (पीला AAY या गुलाबी/लाल PHH) अथवा राज्य की ग्रीन राशन कार्ड योजना (JSFSS — प्रति सदस्य 5 kg चावल मुफ्त) — के लिए संभावित रूप से पात्र है। अभी नया AAY/PHH कार्ड नहीं बन रहा, इसलिए आज व्यवहार में हरा या सफेद कार्ड ही विकल्प है।',
+        whatThisMeans_en: 'Once approved (AAY, PHH, or Green Card), your family also gets 1 kg free Chana Dal and 1 kg free salt every month, Sona Sobran ₹10 dhoti-saree twice a year, and up to ₹15 lakh health cover under Mukhyamantri Abua Swasthya Suraksha Yojana. Final approval rests with the BSO and DSO after verification and e-KYC.',
+        whatThisMeans_hi: 'AAY, PHH या ग्रीन कार्ड स्वीकृत होने पर परिवार को हर महीने 1 kg चना दाल व 1 kg नमक मुफ्त, साल में दो बार ₹10 धोती-साड़ी और अबुआ स्वास्थ्य सुरक्षा योजना (₹15 लाख तक इलाज) का लाभ भी मिलता है। अंतिम स्वीकृति BSO व DSO के सत्यापन व e-KYC के बाद होती है।',
+        nextSteps_en: [
+          'Keep Aadhaar cards of all members, female head’s bank passbook, residence proof, photo, and self-declaration ready.',
+          'Apply online at jsfss.jharkhand.gov.in (Green or White card) and save the Acknowledgement Number the portal gives.',
+          'Submit the printed form + documents at your Block Supply Office (BSO) and complete biometric/face e-KYC at your PDS dealer so it does not stall as Pending at BSO.'
+        ],
+        nextSteps_hi: [
+          'सभी सदस्यों के आधार, महिला मुखिया की बैंक पासबुक, निवास प्रमाण, फोटो और स्वघोषणा-पत्र तैयार रखें।',
+          'jsfss.jharkhand.gov.in (हरा या सफेद कार्ड) पर ऑनलाइन आवेदन कर पोर्टल जो Acknowledgement Number दे उसे सुरक्षित रखें।',
+          'प्रिंटेड फॉर्म व कागज़ात BSO कार्यालय में जमा करें और PDS डीलर से e-KYC पूरी कराएं ताकि आवेदन Pending at BSO पर न रुके।'
+        ]
+      };
+    }
   }
 };
 

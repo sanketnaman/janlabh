@@ -144,7 +144,7 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
         },
         'serviceType': scheme.category,
         'areaServed':
-          scheme.slug === 'guruji-student-credit-card-jharkhand'
+          scheme.state === 'jharkhand'
             ? { '@type': 'AdministrativeArea', 'name': 'Jharkhand' }
             : { '@type': 'Country', 'name': 'India' },
         'url': scheme.officialSources[0]?.url,
@@ -168,7 +168,9 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
         'datePublished':
           scheme.slug === 'guruji-student-credit-card-jharkhand'
             ? toIstIsoDatetime('2026-12-07')
-            : toIstIsoDatetime('2026-01-01'),
+            : scheme.slug === 'jharkhand-ration-card'
+              ? toIstIsoDatetime('2026-12-11')
+              : toIstIsoDatetime('2026-01-01'),
         'dateModified': guide
           ? toIstIsoDatetime('2026-12-07')
           : toIstIsoDatetime(scheme.lastVerified, '2026-11-01'),
@@ -199,7 +201,8 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
               'step': applicationSteps.map((stepText, idx) => {
                 if (
                   scheme.slug === 'bihar-student-credit-card-yojana' ||
-                  scheme.slug === 'guruji-student-credit-card-jharkhand'
+                  scheme.slug === 'guruji-student-credit-card-jharkhand' ||
+                  scheme.slug === 'jharkhand-ration-card'
                 ) {
                   const m = stepText.match(/^(चरण\s+\d+\.\s+[^।]+।)\s+([\s\S]+)$/);
                   if (m) {
