@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://janlabh.in/images/schemes/pm-kisan-samman-nidhi.png',
+        url: 'https://janlabh.in/images/schemes/pm-kisan-samman-nidhi.webp',
         width: 1200,
         height: 630,
         alt: 'JanLabh – Government Schemes & Citizen Benefits Guidance Platform',
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'JanLabh – Government Schemes & Citizen Benefits in India',
     description: 'Independent civic guidance platform for Central & State welfare benefits.',
-    images: ['https://janlabh.in/images/schemes/pm-kisan-samman-nidhi.png'],
+    images: ['https://janlabh.in/images/schemes/pm-kisan-samman-nidhi.webp'],
   },
   robots: {
     index: true,

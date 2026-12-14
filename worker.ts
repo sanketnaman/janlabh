@@ -11,6 +11,8 @@ const REDIRECTS: Record<string, string> = {
   '/hi/updates/pm-kisan-24th-installment-released-25th-status': '/hi/updates/pm-kisan-installment-status',
 };
 
+// Cache headers for static files live in public/_headers. Cloudflare serves
+// static assets without calling this Worker, so headers set here would not apply.
 const worker = {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);

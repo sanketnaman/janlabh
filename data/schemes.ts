@@ -25,7 +25,7 @@ export const SCHEMES: Scheme[] = [
     whoCanApply_hi: 'छोटे व सीमांत किसान परिवार जिनके नाम पर कृषि योग्य भूमि के वैध राजस्व दस्तावेज (खतियान/जमाबंदी) दर्ज हैं।',
     applicationMode: 'Online (pmkisan.gov.in) & Offline (CSC Center)',
     applicationMode_hi: 'ऑनलाइन (pmkisan.gov.in) और ऑफलाइन (CSC केंद्र)',
-    bannerImage: '/images/schemes/pm-kisan-samman-nidhi.png',
+    bannerImage: '/images/schemes/pm-kisan-samman-nidhi.webp',
     
     whatIsThis_en: 'PM Kisan Samman Nidhi is a 100% Central Government funded flagship initiative providing ₹6,000 annual direct income support to landholding farmer families across India. The 24th installment was released on 30 October 2026 from Banaskantha, Gujarat, transferring over ₹18,690 crore directly to more than 9.34 crore eligible farmers. As of 9 November 2026, the 25th installment date has not been officially announced. Beneficiaries must maintain active e-KYC, Land Seeding (YES), and Aadhaar-Bank NPCI mapping. In participating states where digital registries are active, linking the unique AgriStack Farmer ID is being rolled out to streamline ongoing verifications.',
     whatIsThis_hi: 'प्रधानमंत्री किसान सम्मान निधि भारत सरकार की 100% केंद्र-पोषित फ्लैगशिप योजना है, जिसके तहत पात्र भूमिधारक किसान परिवारों को ₹6,000 प्रति वर्ष (₹2,000 की 3 किस्तों में) प्रत्यक्ष आर्थिक सहायता दी जाती है। योजना की 24वीं किस्त 30 अक्टूबर 2026 को बनासकांठा (गुजरात) से जारी की गई, जिसके तहत 9.34 करोड़ से अधिक किसानों को ₹18,690 करोड़ से ज्यादा सीधे डीबीटी द्वारा भेजे गए। 9 नवंबर 2026 की स्थिति के अनुसार 25वीं किस्त की आधिकारिक तारीख घोषित नहीं हुई है। योजना की निरंतरता हेतु ई-केवाईसी, लैंड सीडिंग (YES) और एनपीसीआई बैंक सीडिंग प्राथमिक अनिवार्य शर्तें हैं। जिन राज्यों में डिजिटल फार्मर रजिस्ट्री सक्रिय हो रही है, वहां सत्यापन को सुगम बनाने के लिए एग्रीस्टैक फार्मर आईडी को चरणबद्ध तरीके से जोड़ा जा रहा है।',
@@ -269,8 +269,8 @@ export const SCHEMES: Scheme[] = [
     whoCanApply_hi: 'एसईसीसी 2011 सूची में दर्ज अथवा सक्रिय एनएफएसए राशन कार्ड (अंत्योदय AAY / प्राथमिकता PHH) धारक परिवार। 70 वर्ष से अधिक उम्र के बुजुर्ग समर्पित आयुष्मान वय वंदना कार्ड के तहत आवेदन करें।',
     applicationMode: 'Online (beneficiary.nha.gov.in / Ayushman App) & Offline (CSC / Hospital)',
     applicationMode_hi: 'ऑनलाइन (beneficiary.nha.gov.in / आयुष्मान ऐप) और ऑफलाइन (CSC / अस्पताल)',
-    bannerImage: '/images/schemes/ayushman-bharat-pmjay-health-card.png',
-    secondaryImage: '/images/schemes/ayushman-bharat-pmjay-en.png',
+    bannerImage: '/images/schemes/ayushman-bharat-pmjay-health-card.webp',
+    secondaryImage: '/images/schemes/ayushman-bharat-pmjay-en.webp',
     
     whatIsThis_en: 'Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (PM-JAY) is the world’s largest government-financed health assurance scheme. It covers secondary and tertiary hospitalization costs, medicines, diagnostics, surgical packages, ICU charges, and pre/post-hospitalization expenses without any out-of-pocket costs at 28,000+ empanelled public and private hospitals across India.',
     whatIsThis_hi: 'आयुष्मान भारत प्रधानमंत्री जन आरोग्य योजना (PM-JAY) विश्व की सबसे बड़ी सरकारी स्वास्थ्य आश्वासन योजना है। इसके अंतर्गत गंभीर बीमारियों के ऑपरेशन, दवाएं, आईसीयू, जांच और अस्पताल में भर्ती के 3 दिन पहले तथा 15 दिन बाद तक का संपूर्ण खर्च देश के 28,000+ सूचीबद्ध सरकारी और निजी अस्पतालों में 100% कैशलेस कवर होता है।',
