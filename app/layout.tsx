@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import AnalyticsLoader from '@/components/AnalyticsLoader';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -109,8 +110,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        {/* Google tag (gtag.js / GTM) */}
-        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NM3KWCTG" />
+        {/* Google Tag Manager: the dataLayer is set up here, the script itself
+            loads from AnalyticsLoader after the page is idle. */}
         <script
           dangerouslySetInnerHTML={{
             __html: `
@@ -151,6 +152,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased selection:bg-amber-100 selection:text-amber-900 dark:selection:bg-amber-900 dark:selection:text-amber-100" suppressHydrationWarning>
+        <AnalyticsLoader />
         {children}
       </body>
     </html>

@@ -8,7 +8,7 @@ import { Article, Language, Scheme } from '@/types';
 import { useTheme } from '@/hooks/useTheme';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import SearchModal from '@/components/SearchModal';
+import SearchModal from '@/components/LazySearchModal';
 import {
   Calendar,
   Clock,
@@ -32,61 +32,7 @@ import {
 import { ARTICLES } from '@/data/articles';
 import CommunityCallout from '@/components/CommunityCallout';
 import JharkhandSchemesArticleView from './JharkhandSchemesArticleView';
-
-const EN_MONTHS = [
-  'January', 'February', 'March', 'April', 'May', 'June',
-  'July', 'August', 'September', 'October', 'November', 'December',
-];
-
-const HI_MONTHS = [
-  'जनवरी', 'फरवरी', 'मार्च', 'अप्रैल', 'मई', 'जून',
-  'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर',
-];
-
-function parseDateParts(dateStr: string): { year: number; month: number; day: number } | null {
-  const iso = dateStr.trim().match(/^(\d{4})-(\d{2})-(\d{2})$/);
-  if (iso) {
-    return { year: Number(iso[1]), month: Number(iso[2]), day: Number(iso[3]) };
-  }
-  const ms = Date.parse(`${dateStr.trim()} UTC`);
-  if (Number.isNaN(ms)) return null;
-  const d = new Date(ms);
-  return { year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate() };
-}
-
-function formatReadableDate(parts: { year: number; month: number; day: number }, isHi: boolean): string {
-  if (isHi) {
-    return `${parts.day} ${HI_MONTHS[parts.month - 1]} ${parts.year}`;
-  }
-  return `${EN_MONTHS[parts.month - 1]} ${parts.day}, ${parts.year}`;
-}
-
-export function formatArticleDate(dateStr: string, isHi: boolean): string {
-  const parts = parseDateParts(dateStr);
-  return parts ? formatReadableDate(parts, isHi) : dateStr;
-}
-
-export function formatArticleMetaDates(
-  publishedDate: string,
-  updatedDate: string | undefined,
-  isHi: boolean
-): string {
-  const pub = parseDateParts(publishedDate);
-  const pubText = pub ? formatReadableDate(pub, isHi) : publishedDate;
-  const pubLabel = isHi ? `प्रकाशित: ${pubText}` : `Published: ${pubText}`;
-
-  if (!updatedDate || !pub) return pubLabel;
-  const upd = parseDateParts(updatedDate);
-  if (!upd) return pubLabel;
-
-  const pubKey = pub.year * 10000 + pub.month * 100 + pub.day;
-  const updKey = upd.year * 10000 + upd.month * 100 + upd.day;
-  if (updKey > pubKey) {
-    const updText = formatReadableDate(upd, isHi);
-    return isHi ? `${pubLabel} · अपडेट: ${updText}` : `${pubLabel} · Updated: ${updText}`;
-  }
-  return pubLabel;
-}
+import { formatArticleMetaDates } from '@/lib/utils';
 
 interface ArticleDetailViewProps {
   article: Article;

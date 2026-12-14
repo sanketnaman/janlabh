@@ -8,7 +8,7 @@ import { useTheme } from '@/hooks/useTheme';
 import { Language } from '@/types';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import SearchModal from '@/components/SearchModal';
+import SearchModal from '@/components/LazySearchModal';
 
 interface StaticPageLayoutProps {
   children: (lang: Language) => React.ReactNode;

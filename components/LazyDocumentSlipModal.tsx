@@ -1,0 +1,10 @@
+'use client';
+
+import dynamic from 'next/dynamic';
+
+const LazyDocumentSlipModal = dynamic(() => import('./DocumentSlipModal'), {
+  ssr: false,
+  loading: () => null,
+});
+
+export default LazyDocumentSlipModal;

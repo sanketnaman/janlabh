@@ -9,7 +9,7 @@ import { useTheme } from '@/hooks/useTheme';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SchemeCard from '@/components/SchemeCard';
-import SearchModal from '@/components/SearchModal';
+import SearchModal from '@/components/LazySearchModal';
 import {
   MapPin,
   Building2,

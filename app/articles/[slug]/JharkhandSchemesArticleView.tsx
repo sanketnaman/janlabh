@@ -7,10 +7,10 @@ import { Article, Language } from '@/types';
 import { useTheme } from '@/hooks/useTheme';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import SearchModal from '@/components/SearchModal';
+import SearchModal from '@/components/LazySearchModal';
 import CommunityCallout from '@/components/CommunityCallout';
 import { ARTICLES } from '@/data/articles';
-import { formatArticleMetaDates } from './ArticleDetailView';
+import { formatArticleMetaDates } from '@/lib/utils';
 import { JHARKHAND_PAGE_COPY } from './jharkhandSchemesData';
 import {
   Calendar,

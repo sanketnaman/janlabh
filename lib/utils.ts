@@ -93,3 +93,50 @@ export function formatLastCheckedMonthYear(lastVerified: string | undefined, isH
   const monthName = isHi ? HI_MONTHS[monthIdx] : EN_MONTHS[monthIdx];
   return isHi ? `आखिरी बार जाँचा गया: ${monthName} ${year}` : `Last checked: ${monthName} ${year}`;
 }
+
+// Article dates live here, not in the article view, so pages that only need a
+// date do not download the whole article renderer.
+function parseArticleDateParts(dateStr: string): { year: number; month: number; day: number } | null {
+  const iso = dateStr.trim().match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (iso) {
+    return { year: Number(iso[1]), month: Number(iso[2]), day: Number(iso[3]) };
+  }
+  const ms = Date.parse(`${dateStr.trim()} UTC`);
+  if (Number.isNaN(ms)) return null;
+  const d = new Date(ms);
+  return { year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate() };
+}
+
+function formatArticleDateParts(parts: { year: number; month: number; day: number }, isHi: boolean): string {
+  if (isHi) {
+    return `${parts.day} ${HI_MONTHS[parts.month - 1]} ${parts.year}`;
+  }
+  return `${EN_MONTHS[parts.month - 1]} ${parts.day}, ${parts.year}`;
+}
+
+export function formatArticleDate(dateStr: string, isHi: boolean): string {
+  const parts = parseArticleDateParts(dateStr);
+  return parts ? formatArticleDateParts(parts, isHi) : dateStr;
+}
+
+export function formatArticleMetaDates(
+  publishedDate: string,
+  updatedDate: string | undefined,
+  isHi: boolean
+): string {
+  const pub = parseArticleDateParts(publishedDate);
+  const pubText = pub ? formatArticleDateParts(pub, isHi) : publishedDate;
+  const pubLabel = isHi ? `प्रकाशित: ${pubText}` : `Published: ${pubText}`;
+
+  if (!updatedDate || !pub) return pubLabel;
+  const upd = parseArticleDateParts(updatedDate);
+  if (!upd) return pubLabel;
+
+  const pubKey = pub.year * 10000 + pub.month * 100 + pub.day;
+  const updKey = upd.year * 10000 + upd.month * 100 + upd.day;
+  if (updKey > pubKey) {
+    const updText = formatArticleDateParts(upd, isHi);
+    return isHi ? `${pubLabel} · अपडेट: ${updText}` : `${pubLabel} · Updated: ${updText}`;
+  }
+  return pubLabel;
+}

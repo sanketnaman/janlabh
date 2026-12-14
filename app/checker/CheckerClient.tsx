@@ -8,7 +8,7 @@ import { useTheme } from '@/hooks/useTheme';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SchemeEligibilityChecker from '@/components/SchemeEligibilityChecker';
-import SearchModal from '@/components/SearchModal';
+import SearchModal from '@/components/LazySearchModal';
 import { ChevronRight, Home, CheckCircle2 } from 'lucide-react';
 
 interface CheckerClientProps {

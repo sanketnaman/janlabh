@@ -9,9 +9,9 @@ import { SCHEMES } from '@/data/schemes';
 import { useTheme } from '@/hooks/useTheme';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import SearchModal from '@/components/SearchModal';
+import SearchModal from '@/components/LazySearchModal';
 import CommunityCallout from '@/components/CommunityCallout';
-import DocumentSlipModal from '@/components/DocumentSlipModal';
+import DocumentSlipModal from '@/components/LazyDocumentSlipModal';
 import {
   AlertTriangle,
   ArrowRight,

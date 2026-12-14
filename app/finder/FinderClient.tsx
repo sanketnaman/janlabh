@@ -9,7 +9,7 @@ import { useTheme } from '@/hooks/useTheme';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SchemeFinder from '@/components/SchemeFinder';
-import SearchModal from '@/components/SearchModal';
+import SearchModal from '@/components/LazySearchModal';
 import {
   EVALUATION_PILLARS,
   QUICK_CATEGORY_GROUPS,

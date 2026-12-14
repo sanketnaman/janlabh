@@ -7,8 +7,8 @@ import { Article, ArticleCategory, Language } from '@/types';
 import { useTheme } from '@/hooks/useTheme';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import SearchModal from '@/components/SearchModal';
-import { formatArticleDate } from './[slug]/ArticleDetailView';
+import SearchModal from '@/components/LazySearchModal';
+import { formatArticleDate } from '@/lib/utils';
 import {
   FileText,
   Search,

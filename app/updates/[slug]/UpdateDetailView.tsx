@@ -7,7 +7,7 @@ import { UpdateArticle, Language, Scheme } from '@/types';
 import { useTheme } from '@/hooks/useTheme';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import SearchModal from '@/components/SearchModal';
+import SearchModal from '@/components/LazySearchModal';
 import {
   Calendar,
   ExternalLink,

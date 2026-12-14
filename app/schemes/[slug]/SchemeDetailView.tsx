@@ -2,17 +2,17 @@
 
 import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
+import dynamic from 'next/dynamic';
 import { useRouter } from 'next/navigation';
 import { useTheme } from '@/hooks/useTheme';
 import { Scheme, Language } from '@/types';
-import { SCHEMES } from '@/data/schemes';
 import { formatLastCheckedMonthYear } from '@/lib/utils';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import SearchModal from '@/components/SearchModal';
+import SearchModal from '@/components/LazySearchModal';
 import AdBannerSlot from '@/components/AdBannerSlot';
 import CommunityCallout from '@/components/CommunityCallout';
-import DocumentSlipModal from '@/components/DocumentSlipModal';
+import DocumentSlipModal from '@/components/LazyDocumentSlipModal';
 import {
   ShieldCheck,
   CheckCircle2,
@@ -45,25 +45,32 @@ import {
   PhoneCall
 } from 'lucide-react';
 import { ARTICLES } from '@/data/articles';
-import BiharStudentCreditCardView from './BiharStudentCreditCardView';
-import KisanCreditCardView from './KisanCreditCardView';
-import UjjwalaYojanaView from './UjjwalaYojanaView';
-import LakhpatiDidiView from './LakhpatiDidiView';
-import JeevanJyotiBimaView from './JeevanJyotiBimaView';
-import SurakshaBimaView from './SurakshaBimaView';
-import PmegpView from './PmegpView';
-import NspView from './NspView';
-import GurujiStudentCreditCardView from './GurujiStudentCreditCardView';
-import JharkhandRationCardView from './JharkhandRationCardView';
-import SchemeGuideView from './SchemeGuideView';
+const BiharStudentCreditCardView = dynamic(() => import('./BiharStudentCreditCardView'));
+const KisanCreditCardView = dynamic(() => import('./KisanCreditCardView'));
+const UjjwalaYojanaView = dynamic(() => import('./UjjwalaYojanaView'));
+const LakhpatiDidiView = dynamic(() => import('./LakhpatiDidiView'));
+const JeevanJyotiBimaView = dynamic(() => import('./JeevanJyotiBimaView'));
+const SurakshaBimaView = dynamic(() => import('./SurakshaBimaView'));
+const PmegpView = dynamic(() => import('./PmegpView'));
+const NspView = dynamic(() => import('./NspView'));
+const GurujiStudentCreditCardView = dynamic(() => import('./GurujiStudentCreditCardView'));
+const JharkhandRationCardView = dynamic(() => import('./JharkhandRationCardView'));
+const SchemeGuideView = dynamic(() => import('./SchemeGuideView'));
 import { getSchemeGuide } from '@/data/schemeGuides';
 
 interface SchemeDetailViewProps {
   scheme: Scheme;
   initialLang?: Language;
+  // Related pages are picked on the server so the full scheme list is not
+  // shipped inside this page's JavaScript.
+  relatedSchemes?: Scheme[];
 }
 
-export default function SchemeDetailView({ scheme, initialLang = 'en' }: SchemeDetailViewProps) {
+export default function SchemeDetailView({
+  scheme,
+  initialLang = 'en',
+  relatedSchemes = [],
+}: SchemeDetailViewProps) {
   const router = useRouter();
   const currentLang = initialLang;
   const lang = currentLang;
@@ -209,10 +216,6 @@ export default function SchemeDetailView({ scheme, initialLang = 'en' }: SchemeD
   const toggleDoc = (index: number) => {
     setCheckedDocs((prev) => ({ ...prev, [index]: !prev[index] }));
   };
-
-  const relatedSchemes = SCHEMES.filter(
-    (s) => s.id !== scheme.id && (s.category === scheme.category || s.state === scheme.state)
-  ).slice(0, 3);
 
   if (scheme.slug === 'bihar-student-credit-card-yojana') {
     return <BiharStudentCreditCardView scheme={scheme} initialLang={initialLang} />;
@@ -2362,7 +2365,6 @@ export default function SchemeDetailView({ scheme, initialLang = 'en' }: SchemeD
           const prefix = isHi ? '/hi' : '';
           router.push(prefix || '/');
         }}
-        allSchemes={SCHEMES}
       />
     </div>
   );

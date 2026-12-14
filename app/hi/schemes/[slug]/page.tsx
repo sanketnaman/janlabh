@@ -91,6 +91,9 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
   }
 
   const guide = getSchemeGuide(scheme.slug);
+  const relatedSchemes = SCHEMES.filter(
+    (s) => s.id !== scheme.id && (s.category === scheme.category || s.state === scheme.state)
+  ).slice(0, 3);
   const faqEntries = guide
     ? guide.faqs.map((f) => ({ q: f.q_hi, a: f.a_hi }))
     : scheme.faqs_hi;
@@ -232,7 +235,7 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <SchemeDetailView scheme={scheme} initialLang="hi" />
+      <SchemeDetailView scheme={scheme} initialLang="hi" relatedSchemes={relatedSchemes} />
     </>
   );
 }

@@ -8,8 +8,8 @@ import { Scheme, Language, SchemeGuide } from '@/types';
 import { useTheme } from '@/hooks/useTheme';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import SearchModal from '@/components/SearchModal';
-import DocumentSlipModal from '@/components/DocumentSlipModal';
+import SearchModal from '@/components/LazySearchModal';
+import DocumentSlipModal from '@/components/LazyDocumentSlipModal';
 import {
   ChevronRight,
   Home,

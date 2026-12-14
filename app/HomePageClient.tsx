@@ -10,13 +10,13 @@ import { getStateSchemeCounts, formatStateSchemeCountBadge } from '@/lib/utils';
 import { UPDATES } from '@/data/updates';
 import { CATEGORIES, STATES } from '@/data/categories';
 import { ARTICLES } from '@/data/articles';
-import { formatArticleDate } from './articles/[slug]/ArticleDetailView';
+import { formatArticleDate } from '@/lib/utils';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import HeroSection from '@/components/HeroSection';
 import SchemeCard from '@/components/SchemeCard';
-import SearchModal from '@/components/SearchModal';
-import AdminCmsModal from '@/components/AdminCmsModal';
+import SearchModal from '@/components/LazySearchModal';
+import dynamic from 'next/dynamic';
 import AdBannerSlot from '@/components/AdBannerSlot';
 import {
   Tractor,
@@ -47,6 +47,12 @@ import {
   Download,
   Clock
 } from 'lucide-react';
+
+// Admin dashboard is for the editor only. Load it when it is actually opened.
+const AdminCmsModal = dynamic(() => import('@/components/AdminCmsModal'), {
+  ssr: false,
+  loading: () => null,
+});
 
 interface HomePageClientProps {
   initialLang?: Language;
