@@ -579,8 +579,8 @@ IPPB का सीधा डिजिटल कनेक्शन NPCI सर्
       {
         heading_en: 'Understanding Status Badges: Approved, Pending, or Action Required',
         heading_hi: 'स्टेटस का मतलब समझें: Approved, Pending या Action Required',
-        content_en: 'The portal displays one of three distinct status badges:\n• Approved (Green): Your e-KYC has been successfully matched and validated by the State Health Authority. The card is fully active, and you can download the PDF immediately.\n• Pending Approval (Yellow): Your application is submitted and undergoing automated matching or district verification. This usually resolves within 24 to 72 hours.\n• Action Required / e-KYC Pending (Red/Orange): Your Aadhaar e-KYC was not submitted or encountered an authentication error. You must click "e-KYC" to re-authenticate with live photo capture.',
-        content_hi: 'सर्च परिणाम में तीन प्रकार के स्टेटस दिखाई देते हैं:\n• Approved (हरा): आपकी ई-केवाईसी पूरी तरह सही पाई गई है और कार्ड सक्रिय है। आप इसे तुरंत डाउनलोड कर सकते हैं।\n• Pending Approval (पीला): आवेदन जमा हो चुका है और सत्यापन प्रक्रिया में है। यह आमतौर पर 24 से 72 घंटों में अप्रूव हो जाता है।\n• Action Required / e-KYC Pending (लाल/नारंगी): ई-केवाईसी अधूरी है या फोटो/ओटीपी मिलान नहीं हो सका। आपको "e-KYC" बटन पर क्लिक करके दोबारा सत्यापन करना होगा।'
+        content_en: 'The portal displays one of three distinct status badges:\n• Approved (Green): Your e-KYC has been successfully matched and validated by the State Health Authority. The card is fully active, and you can download the PDF immediately.\n• Pending Approval (Yellow): Your application is submitted and is in automated matching or district verification. NHA has not published a fixed approval time; do not treat any number you read elsewhere as a deadline.\n• Action Required / e-KYC Pending (Red/Orange): Your Aadhaar e-KYC was not submitted or encountered an authentication error. You must click "e-KYC" to re-authenticate with live photo capture.',
+        content_hi: 'सर्च परिणाम में तीन प्रकार के स्टेटस दिखाई देते हैं:\n• Approved (हरा): आपकी ई-केवाईसी पूरी तरह सही पाई गई है और कार्ड सक्रिय है। आप इसे तुरंत डाउनलोड कर सकते हैं।\n• Pending Approval (पीला): आवेदन जमा हो चुका है और सत्यापन प्रक्रिया में है। NHA ने अप्रूवल का कोई तय समय प्रकाशित नहीं किया है, इसलिए कहीं पढ़ा कोई भी समय-दावा पक्का न मानें।\n• Action Required / e-KYC Pending (लाल/नारंगी): ई-केवाईसी अधूरी है या फोटो/ओटीपी मिलान नहीं हो सका। आपको "e-KYC" बटन पर क्लिक करके दोबारा सत्यापन करना होगा।'
       },
       {
         heading_en: 'How to Download the Official PDF Golden Card',
@@ -616,7 +616,7 @@ IPPB का सीधा डिजिटल कनेक्शन NPCI सर्
       },
       {
         q: 'How long does it take for Ayushman card approval after e-KYC?',
-        a: 'Under the standard automated algorithm, approval is typically instant or processed within 24 to 48 hours. If pending longer than 7 days, check our troubleshooting guide or contact helpline 14555.'
+        a: 'NHA has not published a fixed approval time. If the match score is above the auto-approval mark, the card can be downloaded at once. If the request goes to an authority for approval, keep the reference ID and call helpline 14555 if it stays stuck.'
       },
       {
         q: 'Is the downloaded PDF card valid for cashless hospital admission?',
@@ -642,7 +642,7 @@ IPPB का सीधा डिजिटल कनेक्शन NPCI सर्
       },
       {
         q: 'e-KYC करने के बाद आयुष्मान कार्ड कितने समय में अप्रूव होता है?',
-        a: 'स्वचालित प्रणाली में कार्ड तुरंत या 24 से 48 घंटे में अप्रूव हो जाता है। यदि 7 दिनों से अधिक समय से पेंडिंग है, तो हमारा समस्या समाधान गाइड देखें या 14555 पर संपर्क करें।'
+        a: 'NHA ने अप्रूवल का कोई तय समय प्रकाशित नहीं किया है। मैच स्कोर ऑटो-अप्रूवल से ऊपर हो तो कार्ड तुरंत डाउनलोड हो जाता है। अप्रूवल के लिए भेजा गया आवेदन अटके तो रेफरेंस ID संभालें और 14555 पर संपर्क करें।'
       },
       {
         q: 'क्या मोबाइल से डाउनलोड किया गया पीडीएफ कार्ड अस्पताल में इलाज हेतु मान्य है?',
@@ -678,143 +678,501 @@ IPPB का सीधा डिजिटल कनेक्शन NPCI सर्
   {
     id: 'ayushman-card-pending-rejection-ekyc-solution',
     slug: 'ayushman-card-pending-rejection-ekyc-solution',
-    title_en: 'Ayushman Card Pending or Rejected: Fix e-KYC Errors',
-    title_hi: 'आयुष्मान कार्ड रिजेक्ट या पेंडिंग? e-KYC ऐसे सुधारें',
+    title_en: 'Ayushman Card e-KYC Pending or Not Matching? Reasons and How to Fix It',
+    title_hi: 'आयुष्मान कार्ड e-KYC Pending या Details Match नहीं हो रही? कारण और समाधान',
+    seoTitle_en: 'Ayushman Card e-KYC Pending or Not Matching? Fix It',
+    seoTitle_hi: 'आयुष्मान कार्ड e-KYC पेंडिंग या डिटेल्स मैच नहीं? समाधान',
     category: 'problem-solution',
     categoryLabel_en: 'Fix Errors & Solutions',
     categoryLabel_hi: 'समस्या व समाधान',
     publishedDate: 'November 18, 2026',
-    updatedDate: 'November 18, 2026',
-    lastVerified: 'November 18, 2026',
-    readTime_en: '6 min read',
-    readTime_hi: '6 मिनट पढ़ें',
-    summary_en: 'Solutions for failed Ayushman card e-KYC, Aadhaar photo/name mismatch, and prolonged pending approval status. Official grievance steps via helpline 14555 and CGRMS portal.',
-    summary_hi: 'आयुष्मान कार्ड व 70+ वय वंदना आवेदन में e-KYC फेल, नाम व फोटो मिसमैच, या पेंडिंग अप्रूवल की समस्या का प्रमाणित समाधान। हेल्पलाइन 14555 व CGRMS पर शिकायत की विधि।',
-    metaDescription_en: 'Ayushman application pending or e-KYC failed? Learn how to fix Aadhaar name mismatch, redo biometric verification, and file grievances on 14555 or CGRMS.',
-    metaDescription_hi: 'आयुष्मान कार्ड e-KYC फेल, नाम मिसमैच या पेंडिंग अप्रूवल का समाधान। आधार री-वेरिफिकेशन और CGRMS / 14555 पर शिकायत दर्ज करने की आधिकारिक प्रक्रिया।',
+    updatedDate: 'December 14, 2026',
+    lastVerified: 'December 14, 2026',
+    readTime_en: '8 min read',
+    readTime_hi: '8 मिनट पढ़ें',
+    summary_en: `Your e-KYC was submitted, but the card did not come. Or the portal says your details do not match. Both problems have the same root: e-KYC is not one step. It is authentication, then a score, then approval.
+
+This guide uses National Health Authority documents to explain what each status means, which field causes the mismatch, and the exact steps that fix it. Where NHA has not published an answer, it says so instead of guessing.`,
+    summary_hi: `e-KYC जमा कर दिया, पर कार्ड नहीं आया। या पोर्टल कह रहा है कि डिटेल्स मैच नहीं हो रहीं। दोनों की जड़ एक है — e-KYC एक स्टेप नहीं, तीन स्टेप हैं: पहले पहचान सत्यापन, फिर स्कोर, फिर अप्रूवल।
+
+यह गाइड राष्ट्रीय स्वास्थ्य प्राधिकरण (NHA) के दस्तावेज़ों के आधार पर हर स्टेटस का मतलब, मिसमैच की असली वजह और सुधार का क्रम बताती है। जहाँ NHA ने कुछ प्रकाशित नहीं किया, वहाँ यह साफ़ लिखा गया है।`,
+    metaDescription_en: 'Ayushman Card e-KYC pending or details not matching? Verified reasons, the four e-KYC methods, correction steps and official helpline 14555. No agent needed.',
+    metaDescription_hi: 'आयुष्मान कार्ड e-KYC पेंडिंग या नाम-जन्म वर्ष मैच नहीं हो रहा? सत्यापित कारण, चार e-KYC तरीके, सुधार के स्टेप और आधिकारिक हेल्पलाइन 14555 की जानकारी।',
     keywords: [
-      'ayushman card 70 plus apply kiya par approve nahi hua',
-      'ayushman vay vandana e-kyc fail',
-      'ayushman card naam mismatch',
+      'ayushman card e-kyc pending',
+      'ayushman card e-kyc not matching',
       'ayushman card pending approval',
-      'ayushman card rejection reason',
-      'ayushman card e-kyc problem solution',
-      'cgrms pmjay grievance'
+      'ayushman card e-kyc rejected',
+      'ayushman card naam mismatch',
+      'pmjay e-kyc problem solution',
+      'ayushman card aadhaar authentication failed',
+      'ayushman card e-kyc kaise theek kare',
+      'आयुष्मान कार्ड e-KYC पेंडिंग',
+      'आयुष्मान कार्ड ई-केवाईसी पेंडिंग',
+      'आयुष्मान कार्ड नाम मैच नहीं',
+      'आयुष्मान कार्ड e-KYC रिजेक्ट',
+      'आयुष्मान कार्ड आधार ऑथेंटिकेशन फेल'
     ],
-    bannerImage: '/images/schemes/ayushman-bharat-pmjay-health-card.png',
-    problemHighlight_en: 'Applicants frequently encounter e-KYC photo matching failures, Aadhaar name mismatches, or status stuck in "Pending Approval" for weeks without knowing how to rectify the error.',
-    problemHighlight_hi: 'आयुष्मान कार्ड या वय वंदना आवेदन के दौरान फोटो मिलान न होना, आधार व राशन कार्ड में नाम की स्पेलिंग में अंतर, या हफ्तों तक "Pending Approval" में फंसे रहने की समस्या आम है।',
-    solutionSummary_en: 'Understand the root cause of rejection, redo facial authentication via the Aadhaar FaceRD app, update Aadhaar demographic details at a local enrolment center, or escalate via CGRMS and helpline 14555.',
-    solutionSummary_hi: 'रिजेक्शन का कारण समझें, "Aadhaar FaceRD" ऐप से दोबारा सही रोशनी में फेस स्कैन करें, आधार सेवा केंद्र पर नाम सुधारें, अथवा 14555 और CGRMS पोर्टल पर आधिकारिक शिकायत दर्ज करें।',
+    bannerImage: '/images/articles/ayushman-ekyc-pending-hero.webp',
+    problemHighlight_en: 'e-KYC pending is not the same as rejection. The portal compares your Aadhaar name, year of birth and gender with the scheme record. A gender mismatch gives a score of zero; other gaps send the request to the state health agency for approval.',
+    problemHighlight_hi: 'e-KYC पेंडिंग का मतलब रिजेक्शन नहीं है। पोर्टल आधार के नाम, जन्म वर्ष और लिंग को सरकारी रिकॉर्ड से मिलाता है। लिंग गलत हो तो स्कोर शून्य हो जाता है; बाकी अंतर पर आवेदन राज्य स्वास्थ्य एजेंसी के पास अप्रूवल के लिए जाता है।',
+    solutionSummary_en: 'Find the wrong field, correct it at its source (Aadhaar if Aadhaar is wrong, an operator if the scheme record is wrong), then use Redo e-KYC. If the record stays stuck or is rejected, call 14555 or file a CGRMS grievance with the reference ID.',
+    solutionSummary_hi: 'गलत फ़ील्ड पहचानें, उसे जड़ से सुधारें (आधार गलत है तो आधार, सरकारी रिकॉर्ड गलत है तो ऑपरेटर के ज़रिए), फिर Redo e-KYC इस्तेमाल करें। रिकॉर्ड अटका रहे या रिजेक्ट हो जाए तो रेफरेंस ID के साथ 14555 या CGRMS पर शिकायत दर्ज करें।',
     sections: [
       {
-        heading_en: 'Common Reasons for Ayushman Card Application Rejection & Delays',
-        heading_hi: 'आयुष्मान कार्ड पेंडिंग या रिजेक्ट होने के प्रमुख कारण',
-        content_en: 'When applying for general PM-JAY or the 70+ Ayushman Vay Vandana Card, applications are typically flagged or held in pending status due to three core issues:\n1. Demographic Name Mismatch: The spelling of the beneficiary\'s name in the SECC/ration database differs significantly from the name in their Aadhaar card.\n2. Photo Match Score Below Threshold: The live photograph captured during mobile registration does not sufficiently match the historical biometric image stored in UIDAI records.\n3. Age Determination Below 70 Years: For Ayushman Vay Vandana, the Aadhaar birth year reflects 1957 or later, meaning the applicant has not yet officially completed 70 years.',
-        content_hi: 'सामान्य आयुष्मान या 70+ वय वंदना कार्ड आवेदन के समय फॉर्म पेंडिंग रहने या रिजेक्ट होने के तीन मुख्य कारण होते हैं:\n1. नाम की स्पेलिंग में अंतर: सरकारी रिकॉर्ड (राशन कार्ड/एसईसीसी) में दर्ज नाम और आधार कार्ड के नाम में अंतर होना।\n2. फोटो मैच स्कोर कम होना: मोबाइल कैमरे से ली गई लाइव सेल्फी का आधार में दर्ज पुरानी फोटो से पर्याप्त मिलान न होना।\n3. आयु 70 वर्ष से कम होना: वय वंदना योजना में आधार में दर्ज जन्म वर्ष 1956 के बाद (जैसे 1957 या 1958) होने पर सिस्टम आवेदन स्वीकार नहीं करता।'
+        heading_en: 'Why is Ayushman Card e-KYC pending?',
+        heading_hi: 'आयुष्मान कार्ड की e-KYC पेंडिंग क्यों रहती है?',
+        content_en: `PM-JAY does not decide eligibility from your form. Your family is already on a government list — SECC 2011 or a state list. e-KYC only proves that the person at the screen is the person on that list. [Source 1]
+
+The portal does that with a match score. **The score uses three fields: your Aadhaar name, year of birth and gender.** [Source 1]
+
+| Match score | What happens | What you get |
+|---|---|---|
+| Above 80% | Auto-approved | You can download the card at once |
+| 80% or below | Sent to the ISA, then the SHA, for approval | A reference ID for the request |
+
+So these are the verified reasons a card sits pending.
+
+1. **The score did not cross 80%.** Most often a name spelling difference or a wrong year of birth.
+2. **Gender does not match.** NHA's manual is blunt: gender carries the highest weight, and a gender mismatch makes the score zero.
+3. **Aadhaar authentication failed.** OTP, fingerprint, iris or face did not go through, so the request never reached scoring.
+4. **The request is with a human approver.** ISA and SHA officers review the record and approve or reject it.
+5. **e-KYC was never submitted for that member.** Every family member needs their own e-KYC.
+
+**What is not a verified reason:** a photo match score. Many pages say the live photo is scored and rejected. NHA's [BIS 2.0 manual](https://sha.kerala.gov.in/wp-content/uploads/2025/12/BIS-2.0-Web-Usermanual_English_ver7.0.pdf) scores name, year of birth and gender. Your photo is captured, but no photo threshold is published. [Source 1]
+
+**Why e-KYC exists at all:** NHA verifies beneficiaries through Aadhaar e-KYC when the card is created, and authenticates them again when they take treatment. [Source 4]`,
+        content_hi: `PM-JAY आपके फॉर्म से पात्रता तय नहीं करता। आपका परिवार पहले से किसी सरकारी सूची में होता है — SECC 2011 या राज्य की सूची। e-KYC सिर्फ़ यह साबित करता है कि स्क्रीन के सामने जो व्यक्ति है, वही सूची में दर्ज व्यक्ति है। [Source 1]
+
+यह काम पोर्टल मैच स्कोर से करता है। **स्कोर तीन फ़ील्ड से बनता है: आधार का नाम, जन्म वर्ष और लिंग।** [Source 1]
+
+| मैच स्कोर | क्या होता है | आपको क्या मिलता है |
+|---|---|---|
+| 80% से ऊपर | ऑटो-अप्रूव | कार्ड तुरंत डाउनलोड कर सकते हैं |
+| 80% या कम | ISA, फिर SHA के पास अप्रूवल हेतु | आवेदन का रेफरेंस ID |
+
+इसलिए पेंडिंग के ये कारण सत्यापित हैं।
+
+1. **स्कोर 80% तक नहीं पहुँचा।** ज़्यादातर नाम की स्पेलिंग या जन्म वर्ष का फ़र्क़।
+2. **लिंग मेल नहीं खा रहा।** NHA का मैनुअल कहता है: सबसे ज़्यादा वेटेज लिंग का है, और लिंग गलत होने पर स्कोर शून्य हो जाता है।
+3. **आधार ऑथेंटिकेशन फेल।** OTP, फिंगरप्रिंट, आइरिस या फेस पास नहीं हुआ, तो रिकॉर्ड स्कोरिंग तक पहुँचा ही नहीं।
+4. **आवेदन किसी अधिकारी के पास है।** ISA और SHA के अधिकारी रिकॉर्ड देखकर अप्रूव या रिजेक्ट करते हैं।
+5. **उस सदस्य की e-KYC हुई ही नहीं।** परिवार के हर सदस्य की e-KYC अलग होती है।
+
+**जो कारण सत्यापित नहीं है:** फोटो मैच स्कोर। कई पेज लिखते हैं कि लाइव फोटो का स्कोर कम होने पर रिजेक्शन होता है। NHA का [BIS 2.0 मैनुअल](https://sha.kerala.gov.in/wp-content/uploads/2025/12/BIS-2.0-Web-Usermanual_English_ver7.0.pdf) नाम, जन्म वर्ष और लिंग पर स्कोर बताता है। फोटो ली जाती है, पर उसका कोई थ्रेशोल्ड प्रकाशित नहीं है। [Source 1]
+
+**e-KYC है क्यों:** NHA कार्ड बनते समय आधार e-KYC से लाभार्थी सत्यापित करता है, और इलाज के समय दोबारा आधार ऑथेंटिकेशन कराता है। [Source 4]`
       },
       {
-        heading_en: 'Fix 1: How to Resolve e-KYC Photo Mismatch & FaceRD Errors',
-        heading_hi: 'समाधान 1: e-KYC फोटो मिसमैच व फेस आरडी (FaceRD) एरर कैसे ठीक करें',
-        content_en: 'If your e-KYC fails with a photo mismatch error:\n• Install the official "Aadhaar FaceRD" app developed by UIDAI from Google Play Store alongside the "Ayushman App". Do not open FaceRD directly; it functions as a background verification service for the Ayushman App.\n• Position the applicant in a well-lit room facing natural daylight against a plain white or light-colored wall. Avoid shadows, hats, or dark spectacles.\n• When prompted during the camera scan, ensure the applicant blinks naturally to register liveliness.\n• If facial authentication continues to fail due to elderly facial changes, visit a Common Service Centre (CSC) or hospital Ayushman Mitra desk for Biometric Fingerprint or Iris authentication.',
-        content_hi: 'यदि e-KYC के दौरान फोटो मिसमैच का एरर आता है:\n• गूगल प्ले स्टोर से UIDAI का आधिकारिक "Aadhaar FaceRD" ऐप इंस्टॉल करें। इसे अलग से खोलने की जरूरत नहीं है, यह आयुष्मान ऐप के बैकग्राउंड में काम करता है।\n• बुजुर्ग को अच्छी रोशनी वाले कमरे में सादे बैकग्राउंड के सामने बैठाएं। चेहरे पर परछाईं या चश्मा न हो।\n• कैमरा स्कैन के दौरान आंखें झपकाने (Blink) को कहें ताकि लाइवनेस डिटेक्ट हो सके।\n• यदि चेहरे से ऑथेंटिकेशन बार-बार फेल हो, तो नजदीकी प्रज्ञा केंद्र (CSC) या अस्पताल के आयुष्मान मित्र काउंटर पर जाकर फिंगरप्रिंट या आइरिस (आंखों की पुतली) से बायोमेट्रिक सत्यापन कराएं।'
+        heading_en: 'What does pending status actually mean?',
+        heading_hi: '"पेंडिंग" स्टेटस का असल मतलब क्या है?',
+        content_en: `Four different situations get called "pending" by users. They need four different actions. This table uses NHA's own vocabulary. [Source 1]
+
+| What the system is doing | What it means | What you do |
+|---|---|---|
+| e-KYC not done for a member | No e-KYC exists for that person | Complete e-KYC |
+| Aadhaar authentication failed | UIDAI did not confirm identity | Retry, or use another method |
+| Completed, request sent for approval | Score below the auto-approval mark, or the record needs review | Keep the reference ID, then escalate if stuck |
+| Approved | The card can be downloaded | Download the card |
+| Rejected | A reviewer found a mismatch in the e-KYC details | Get the reason, fix the field, redo e-KYC |
+| No records found | The person is not in the list for that state and scheme, or the search field was wrong | Search by another field, then call 14555 |
+
+The formal chain is in NHA's manual: the request is auto-approved above the match threshold; otherwise it goes to the ISA, and the ISA either approves it or recommends rejection to the SHA, which takes the final decision. [Source 1]
+
+That is why pending is not a verdict. It is a queue.`,
+        content_hi: `लोग चार अलग हालतों को "पेंडिंग" कहते हैं। चारों का इलाज अलग है। नीचे NHA की शब्दावली के हिसाब से टेबल है। [Source 1]
+
+| सिस्टम क्या कर रहा है | मतलब | आपको क्या करना है |
+|---|---|---|
+| सदस्य की e-KYC हुई नहीं | उस व्यक्ति का कोई e-KYC रिकॉर्ड नहीं | e-KYC पूरी करें |
+| आधार ऑथेंटिकेशन फेल | UIDAI ने पहचान कन्फ़र्म नहीं की | दोबारा या दूसरा तरीका |
+| e-KYC पूरी, आवेदन अप्रूवल हेतु भेजा | स्कोर ऑटो-अप्रूवल से कम, या समीक्षा बाकी | रेफरेंस ID संभालें, अटके तो आगे बढ़ाएँ |
+| अप्रूव्ड | कार्ड डाउनलोड हो सकता है | कार्ड डाउनलोड करें |
+| रिजेक्टेड | अधिकारी ने e-KYC डिटेल्स में मिसमैच पाया | कारण जानें, फ़ील्ड सुधारें, e-KYC दोबारा करें |
+| कोई रिकॉर्ड नहीं मिला | उस राज्य-योजना की सूची में नाम नहीं, या सर्च फ़ील्ड गलत | दूसरे फ़ील्ड से खोजें, फिर 14555 |
+
+पूरी चेन NHA के मैनुअल में है: थ्रेशोल्ड से ऊपर होने पर आवेदन ऑटो-अप्रूव, वरना ISA के पास जाता है। ISA या तो अप्रूव करता है या SHA को रिजेक्शन की सिफ़ारिश भेजता है, और अंतिम फ़ैसला SHA का होता है। [Source 1]
+
+इसीलिए पेंडिंग कोई फ़ैसला नहीं, बस कतार है।`
       },
       {
-        heading_en: 'Fix 2: Resolving Name and Date of Birth Differences with Aadhaar',
-        heading_hi: 'समाधान 2: आधार में नाम और जन्मतिथि का अंतर कैसे सुधारें',
-        content_en: 'The NHA portal algorithm pulls identity data directly from UIDAI. If an applicant is legally 70 years old but their Aadhaar records an incorrect birth year (e.g., 1958 instead of 1954), the portal will reject the Vay Vandana application automatically.\nTo rectify this: visit an official Aadhaar Seva Kendra with valid age documentation (such as a PAN card, voter ID, school leaving certificate, or birth certificate) to update the date of birth in UIDAI records. Once the updated Aadhaar is generated, re-apply on beneficiary.nha.gov.in.',
-        content_hi: 'एनएचए पोर्टल सीधे आधार डेटाबेस से आयु पढ़ता है। यदि बुजुर्ग वास्तव में 70 वर्ष के हैं लेकिन आधार में जन्म वर्ष गलती से 1956 के बाद का दर्ज है, तो पोर्टल आवेदन तुरंत रोक देगा।\nइसे सुधारने के लिए: नजदीकी आधार सेवा केंद्र जाकर वैध दस्तावेज (पैन कार्ड, वोटर आईडी, या जन्म प्रमाण पत्र) देकर आधार में सही जन्मतिथि अपडेट कराएं। आधार अपडेट होते ही beneficiary.nha.gov.in पर दोबारा आवेदन करें।'
+        heading_en: 'Ayushman Card e-KYC not matching – the real reasons',
+        heading_hi: 'आयुष्मान कार्ड e-KYC में डिटेल्स मैच न होने के असली कारण',
+        content_en: `Check these five things in this order. They cover almost every mismatch case.
+
+1. **Name spelling.** "Sunita Devi" and "Sunita Devi Yadav" are not the same string. A missing surname, a transposed letter or an extra middle name lowers the score. Short names suffer more, because one wrong letter is a bigger share of the string.
+2. **Year of birth.** The system compares the year, not the full date. If Aadhaar says 1958 and the list says 1954, that is a mismatch even when the day and month are right.
+3. **Gender.** This is the hard stop. A male record marked female in Aadhaar — or the reverse — scores zero, and retrying will not change that. The field itself has to be corrected. [Source 1]
+4. **Aadhaar is not linked to a mobile number.** The Aadhaar OTP goes to the mobile number registered with UIDAI, not to any number you type. No linked mobile means no OTP. [Source 11]
+5. **Wrong state, scheme or search field.** The portal asks for state, scheme, sub-scheme and district before you search. A family listed in one state will not appear under another. For the 70+ card, choose the senior-citizen scheme, not the family scheme. [Source 1] [Source 3]
+
+A sixth case is common and is not a mismatch at all: the person is a genuine family member but is **missing from the record**. An operator can add a member to an existing family with documents — birth certificate, marriage certificate, ration card or a government-certified member list. A beneficiary cannot add a member on their own login. [Source 1]`,
+        content_hi: `इन पाँच चीज़ों को इसी क्रम में देखें। लगभग हर मिसमैच इन्हीं में से एक होता है।
+
+1. **नाम की स्पेलिंग।** "सुनीता देवी" और "सुनीता देवी यादव" एक नहीं हैं। सरनेम छूटना, एक अक्षर आगे-पीछे होना या बीच में नाम जुड़ना स्कोर घटा देता है। छोटे नामों पर एक अक्षर का असर ज़्यादा पड़ता है।
+2. **जन्म वर्ष।** सिस्टम साल मिलाता है, पूरी तारीख़ नहीं। आधार में 1958 और सूची में 1954, तो दिन-महीना सही होने पर भी मिसमैच रहेगा।
+3. **लिंग।** यहाँ कोई समझौता नहीं। आधार में पुरुष के बदले महिला (या उलटा) दर्ज हो, तो स्कोर शून्य हो जाता है, बार-बार कोशिश से कुछ नहीं बदलेगा। फ़ील्ड ही सुधारना पड़ेगा। [Source 1]
+4. **आधार से मोबाइल जुड़ा नहीं।** आधार OTP उसी नंबर पर जाता है जो UIDAI में आधार से रजिस्टर्ड है। नंबर जुड़ा नहीं तो OTP नहीं आएगा। [Source 11]
+5. **राज्य, योजना या सर्च फ़ील्ड गलत।** पोर्टल पहले राज्य, योजना, सब-स्कीम और ज़िला पूछता है। एक राज्य की सूची दूसरे राज्य में नहीं दिखेगी। 70+ कार्ड के लिए सीनियर सिटीज़न योजना चुनें, परिवार वाली नहीं। [Source 1] [Source 3]
+
+छठा मामला आम है और मिसमैच है ही नहीं: व्यक्ति परिवार का असली सदस्य है, पर **रिकॉर्ड में नहीं है**। ऑपरेटर दस्तावेज़ों के साथ सदस्य जोड़ सकता है — जन्म प्रमाण पत्र, विवाह प्रमाण पत्र, राशन कार्ड या सरकार से सत्यापित सदस्य सूची। लाभार्थी अपने लॉगिन से सदस्य नहीं जोड़ सकता। [Source 1]`,
+        image: {
+          src: '/images/articles/ayushman-ekyc-match-score.webp',
+          alt_en: 'An Aadhaar card next to a government family register, with a finger pointing at the name column',
+          alt_hi: 'आधार कार्ड और सरकारी परिवार रजिस्टर साथ रखे, उँगली नाम वाले खाने पर',
+          caption_en: 'The portal compares name, year of birth and gender. One wrong field is enough to hold the card.',
+          caption_hi: 'पोर्टल नाम, जन्म वर्ष और लिंग मिलाता है। एक गलत फ़ील्ड भी कार्ड रोक देता है।',
+        }
       },
       {
-        heading_en: 'Fix 3: What to Do If Status Is Stuck in "Pending Approval"',
-        heading_hi: 'समाधान 3: आवेदन कई दिनों से "Pending Approval" में अटका हो तो क्या करें',
-        content_en: 'When a card displays "Pending Approval", it is waiting in the digital queue of the State Health Authority (SHA) or district verification officer. While most applications clear within 48 hours, high application volumes can cause backlogs of 7 to 14 days.\nIf your status remains pending beyond 7 business days:\n1. Log in to beneficiary.nha.gov.in and confirm no "Redo e-KYC" action alert is displayed.\n2. Call the National Health Authority toll-free helpline at 14555, provide your Aadhaar number, and request a status escalation.\n3. If unresolved, register a formal complaint on the official Central Grievance Redressal Management System (CGRMS) at cgrms.pmjay.gov.in.',
-        content_hi: 'यदि स्टेटस "Pending Approval" दिखा रहा है, तो आवेदन राज्य स्वास्थ्य एजेंसी (SHA) या जिला सत्यापन अधिकारी के स्तर पर कतार में है। आमतौर पर 48 घंटे में अप्रूवल मिल जाता है, लेकिन भीड़ के समय 7 से 10 दिन लग सकते हैं।\nयदि 7 दिनों से अधिक समय से पेंडिंग रहे:\n1. beneficiary.nha.gov.in पर लॉगिन कर देखें कि कहीं "Redo e-KYC" का विकल्प तो नहीं आया है।\n2. राष्ट्रीय टोल-फ्री हेल्पलाइन 14555 पर कॉल करें, अपना आधार नंबर बताएं और शिकायत दर्ज कराएं।\n3. इसके अलावा आधिकारिक शिकायत पोर्टल cgrms.pmjay.gov.in पर जाकर ऑनलाइन ग्रीवेंस दर्ज करें।'
+        heading_en: 'How to fix e-KYC not matching (step by step)',
+        heading_hi: 'e-KYC मिसमैच कैसे ठीक करें: स्टेप बाय स्टेप',
+        content_en: `Do these steps in order. Stop as soon as the status changes.
+
+1. **Find out which field is wrong.** Log in at [beneficiary.nha.gov.in](https://beneficiary.nha.gov.in) as a beneficiary with your mobile OTP. Choose state, scheme and district, then search by Aadhaar number, Family ID or ration card. Open the member's row and compare the e-KYC details with the Aadhaar card in your hand. Note which of the three fields differs. [Source 1] [Source 2]
+2. **Redo e-KYC if the portal allows it.** The beneficiary portal has a **Redo e-KYC** feature. NHA describes its purpose as updating the latest photo and address. Use it after any correction, in good light and against a plain background. [Source 2]
+3. **Change the authentication method.** If Aadhaar OTP fails again and again, do not keep pressing the same button. NHA accepts four methods: Aadhaar OTP, fingerprint, iris scan and face authentication. [Source 1] Fingerprint and iris need an authorised operator with a registered device — a Common Service Centre (CSC) or a hospital's Ayushman Mitra desk. Face authentication works on your own phone through the Ayushman App, with UIDAI's Aadhaar Face RD app installed. [Source 12]
+4. **Correct the wrong document at its source.** If Aadhaar itself is wrong, PM-JAY cannot fix it. Correct the name, year of birth or gender at an Aadhaar Seva Kendra or through UIDAI, then redo e-KYC on the PM-JAY portal. The Aadhaar update rules are UIDAI's, not NHA's.
+5. **Ask an operator to add a missing member.** Only an operator can add a family member, and only with supporting documents. [Source 1] Go to a CSC or an empanelled hospital with the documents and the family's ration card.
+6. **If it is still rejected, use the grievance route.** Do not start from zero. Register the case with the reference ID so an officer can open the actual record.
+
+**Do not pay anyone for e-KYC or approval.** NHA's own manual says the card is free of cost. [Source 1] Since 1 March 2021, service agents have been told not to charge beneficiaries for the PVC card. [Source 14] Overcharging for card issue is a listed grievance, and so is charging money to print a card. [Source 5]
+
+**Do not share an OTP with any caller, agent or WhatsApp number.** The OTP reaches your own phone for your own authentication. [Source 1]`,
+        content_hi: `यह क्रम अपनाएँ। स्टेटस बदलते ही रुक जाएँ।
+
+1. **पता करें कौन-सा फ़ील्ड गलत है।** [beneficiary.nha.gov.in](https://beneficiary.nha.gov.in) पर Beneficiary के रूप में मोबाइल OTP से लॉगिन करें। राज्य, योजना और ज़िला चुनकर आधार नंबर, Family ID या राशन कार्ड से खोजें। सदस्य की लाइन खोलें और e-KYC डिटेल्स को हाथ में रखे आधार कार्ड से मिलाएँ। तीन में से कौन-सा फ़ील्ड अलग है, लिख लें। [Source 1] [Source 2]
+2. **पोर्टल इजाज़त दे तो e-KYC दोबारा करें।** लाभार्थी पोर्टल में **Redo e-KYC** सुविधा है। NHA के मुताबिक़ इसका काम नई फोटो और पता अपडेट करना है। सुधार के बाद इसे अच्छी रोशनी और सादे बैकग्राउंड में इस्तेमाल करें। [Source 2]
+3. **ऑथेंटिकेशन का तरीका बदलें।** आधार OTP बार-बार फेल हो तो वही बटन दबाते न रहें। NHA चार तरीके मानता है: आधार OTP, फिंगरप्रिंट, आइरिस स्कैन और फेस ऑथेंटिकेशन। [Source 1] फिंगरप्रिंट और आइरिस के लिए अधिकृत ऑपरेटर और रजिस्टर्ड डिवाइस चाहिए — CSC या अस्पताल का आयुष्मान मित्र डेस्क। फेस ऑथेंटिकेशन अपने फोन पर आयुष्मान ऐप से होता है, साथ में UIDAI का Aadhaar Face RD ऐप होना चाहिए। [Source 12]
+4. **गलत दस्तावेज़ जड़ से सुधारें।** आधार ही गलत है तो PM-JAY उसे नहीं बदल सकता। नाम, जन्म वर्ष या लिंग आधार सेवा केंद्र या UIDAI के ज़रिए सुधारें, फिर PM-JAY पोर्टल पर e-KYC दोबारा करें। आधार अपडेट के नियम UIDAI के हैं, NHA के नहीं।
+5. **छूटे सदस्य के लिए ऑपरेटर से जोड़ें।** सदस्य सिर्फ़ ऑपरेटर जोड़ सकता है, और वह भी दस्तावेज़ों के साथ। [Source 1] राशन कार्ड और कागज़ात लेकर CSC या सूचीबद्ध अस्पताल जाएँ।
+6. **रिजेक्ट हुआ तो शिकायत का रास्ता लें।** शून्य से शुरू न करें। रेफरेंस ID के साथ शिकायत दर्ज करें ताकि अधिकारी असली रिकॉर्ड खोल सके।
+
+**e-KYC या अप्रूवल के लिए किसी को पैसा न दें।** NHA का मैनुअल कहता है कार्ड मुफ़्त है। [Source 1] 1 मार्च 2021 से सर्विस एजेंट को PVC कार्ड के पैसे न लेने का निर्देश है। [Source 14] कार्ड बनाने में ज़्यादा पैसा वसूलना और कार्ड प्रिंट के पैसे माँगना, दोनों शिकायत-सूची में हैं। [Source 5]
+
+**OTP किसी कॉलर, एजेंट या WhatsApp नंबर को न बताएँ।** OTP आपके ऑथेंटिकेशन के लिए आपके फोन पर आता है। [Source 1]`
       },
       {
-        heading_en: 'Cross-Verification & Related Guides',
-        heading_hi: 'संबंधित सत्यापन व कार्ड गाइड',
-        content_en: 'To check whether your application status has moved to approved, refer to our step-by-step check Vay Vandana card status and download guide. To review the universal eligibility and enrollment guidelines for senior citizens, see our Ayushman Vay Vandana Card for seniors 70+ hub. For general family coverage rules, read our Ayushman Bharat PM-JAY (general family cover) guide.',
-        content_hi: 'अपना लाइव स्टेटस दोबारा जांचने हेतु हमारा आयुष्मान कार्ड स्टेटस चेक और आधार से PDF डाउनलोड गाइड देखें। 70+ बुजुर्गों के सार्वभौमिक नियमों के लिए 70+ बुजुर्गों के लिए आयुष्मान वय वंदना कार्ड हब देखें। परिवार के सामान्य कोटे की जानकारी हेतु आयुष्मान भारत PM-JAY (सामान्य योजना) पढ़ें।'
+        heading_en: 'How to complete PM-JAY e-KYC',
+        heading_hi: 'PM-JAY e-KYC कैसे पूरी करें',
+        content_en: `Four authentication methods are supported, and all of them feed the same e-KYC record. [Source 1]
+
+| Method | Who can use it | What it needs |
+|---|---|---|
+| Aadhaar OTP | You, on the portal or app; also an operator | Mobile number registered with Aadhaar |
+| Fingerprint | Operator-assisted only | Authorised operator and registered fingerprint device |
+| Iris scan | Operator-assisted only | Authorised operator and iris device |
+| Face authentication | You, in the Ayushman App; also an operator | Smartphone camera and the Aadhaar Face RD app |
+
+What happens during e-KYC, in the manual's own order: authenticate with Aadhaar; match the source details against Aadhaar data; capture a live photo; fill relation, pin code, district and rural or urban; submit; read the score. [Source 1]
+
+Two practical points decide success.
+
+- **Operator-assisted e-KYC uses two OTPs.** One goes to the beneficiary's Aadhaar-linked mobile and one to the operator's own mobile, for dual verification. If either phone is unavailable, the transaction will not complete. [Source 1]
+- **Face authentication needs the right app and phone.** UIDAI requires two applications: the requesting app and UIDAI's Aadhaar Face RD. UIDAI's stated minimum is Android 9 and above, 4 GB RAM, a 5.5-inch or larger display and a 13 MP or better camera. [Source 12]
+
+For senior citizens aged 70 and above, Aadhaar-based e-KYC is mandatory for enrolment and card issue, and Aadhaar is the only document needed. [Source 3] If both parents are 70+, the second one is added through the **Add Member** feature, not a fresh enrolment. [Source 3] NHA also publishes e-KYC and card-download videos in English and Hindi on the [official PM-JAY site](https://pmjay.gov.in/). [Source 13]`,
+        content_hi: `चार ऑथेंटिकेशन तरीके मान्य हैं, और चारों एक ही e-KYC रिकॉर्ड में जाते हैं। [Source 1]
+
+| तरीका | कौन कर सकता है | क्या चाहिए |
+|---|---|---|
+| आधार OTP | आप, पोर्टल या ऐप पर; ऑपरेटर भी | आधार से जुड़ा मोबाइल नंबर |
+| फिंगरप्रिंट | सिर्फ़ ऑपरेटर के ज़रिए | अधिकृत ऑपरेटर और रजिस्टर्ड डिवाइस |
+| आइरिस स्कैन | सिर्फ़ ऑपरेटर के ज़रिए | अधिकृत ऑपरेटर और आइरिस डिवाइस |
+| फेस ऑथेंटिकेशन | आप, आयुष्मान ऐप में; ऑपरेटर भी | स्मार्टफोन कैमरा और Aadhaar Face RD ऐप |
+
+मैनुअल के क्रम में e-KYC ऐसे होती है: आधार से ऑथेंटिकेशन; सरकारी रिकॉर्ड की डिटेल्स को आधार डेटा से मिलाना; लाइव फोटो; रिश्ता, पिन कोड, ज़िला और ग्रामीण/शहरी भरना; सबमिट; स्कोर देखना। [Source 1]
+
+दो व्यावहारिक बातें सफलता तय करती हैं।
+
+- **ऑपरेटर वाली e-KYC में दो OTP लगते हैं।** एक लाभार्थी के आधार वाले मोबाइल पर, दूसरा ऑपरेटर के मोबाइल पर — डुअल वेरिफिकेशन के लिए। एक फोन भी उपलब्ध न हो तो प्रक्रिया पूरी नहीं होगी। [Source 1]
+- **फेस ऑथेंटिकेशन के लिए सही ऐप और फोन चाहिए।** UIDAI के मुताबिक़ दो ऐप चाहिए — जिस ऐप से e-KYC हो रही है, और UIDAI का Aadhaar Face RD। UIDAI का न्यूनतम: Android 9 या ऊपर, 4 GB RAM, 5.5 इंच या बड़ी स्क्रीन, 13 MP या बेहतर कैमरा। [Source 12]
+
+70 वर्ष और उससे ऊपर के बुजुर्गों के लिए आधार आधारित e-KYC अनिवार्य है, और आधार ही एकमात्र दस्तावेज़ है। [Source 3] माता-पिता दोनों 70+ हों तो दूसरे को **Add Member** से जोड़ा जाता है, नई रजिस्ट्रेशन की ज़रूरत नहीं। [Source 3] NHA ने [आधिकारिक PM-JAY साइट](https://pmjay.gov.in/) पर e-KYC और कार्ड डाउनलोड के वीडियो हिंदी और अंग्रेज़ी में दिए हैं। [Source 13]`,
+        image: {
+          src: '/images/articles/ayushman-ekyc-csc-operator.webp',
+          alt_en: 'A CSC operator helping an elderly couple complete biometric e-KYC at a desk',
+          alt_hi: 'CSC ऑपरेटर डेस्क पर बुजुर्ग दंपती की बायोमेट्रिक e-KYC में मदद करता हुआ',
+          caption_en: 'Fingerprint and iris e-KYC need an authorised operator, usually at a CSC or a hospital help desk.',
+          caption_hi: 'फिंगरप्रिंट और आइरिस e-KYC के लिए अधिकृत ऑपरेटर चाहिए — आमतौर पर CSC या अस्पताल के डेस्क पर।',
+        }
+      },
+      {
+        heading_en: 'e-KYC pending for a long time – what to do',
+        heading_hi: 'e-KYC बहुत दिनों से पेंडिंग है — अब क्या करें?',
+        content_en: `There is no official "wait this many days" rule, so this is a sequence, not a deadline. Move through it in order and keep a record of each step.
+
+1. **Re-check the status, do not re-submit.** Log in and look for the member's current status and any reference ID. Submitting e-KYC again and again does not speed up a record that is already in the approval queue.
+2. **Confirm nothing is waiting on you.** A "Redo e-KYC" prompt, an unfinished OTP, or a member with no e-KYC at all will hold the family back while looking like a system delay.
+3. **Call 14555.** This is NHA's 24x7 toll-free call centre. Keep your Aadhaar number, the family's ration card or Family ID, and the reference ID ready. [Source 6] [Source 7]
+4. **Use Ayushman Sarathi on WhatsApp.** NHA launched this chatbot on 29 June 2026. Send "Hi" to **+91 72908 23838**. It runs 24x7 and gives API-based access to PM-JAY services. [Source 8]
+5. **Visit an Ayushman Mitra desk or a CSC.** An operator can see the same record, redo e-KYC on the spot with a different method, and add a missing member. [Source 1]
+6. **Register a grievance on CGRMS.** This is the formal step, and it creates a tracked case. Use [cgrms.pmjay.gov.in](https://cgrms.pmjay.gov.in). You get a Unique Grievance Number, plus SMS and email updates. [Source 5]
+7. **Know the escalation clock.** Grievance timelines are published, unlike e-KYC timelines. The District Grievance Nodal Officer is expected to resolve within **15 days**. If not, the case moves to the District or State Grievance Redressal Committee, which has **30 days**. If the officer takes no action within 15 days, the system auto-escalates to the State Grievance Nodal Officer. [Source 5]
+
+One caution about CGRMS: the portal asks beneficiaries to confirm the family exists in the 2011 SECC data before filing an e-card grievance. If the family is genuinely on no list, a grievance cannot create eligibility — that needs the state's list correction route. [Source 5]`,
+        content_hi: `e-KYC अप्रूवल के लिए कोई आधिकारिक "इतने दिन रुकें" नियम नहीं है। इसलिए यहाँ समय-सीमा नहीं, क्रम है। क्रम से आगे बढ़ें और हर स्टेप का रिकॉर्ड रखें।
+
+1. **स्टेटस दोबारा देखें, बार-बार सबमिट न करें।** लॉगिन कर सदस्य का मौजूदा स्टेटस और रेफरेंस ID देखें। जो रिकॉर्ड अप्रूवल कतार में है, उसे बार-बार सबमिट करने से तेज़ी नहीं आएगी।
+2. **देखें कि कहीं कुछ आपसे रुका तो नहीं।** "Redo e-KYC" का नोटिस, अधूरा OTP, या कोई सदस्य जिसकी e-KYC हुई ही नहीं — ये सिस्टम की देरी जैसे दिखते हैं, पर आपकी तरफ़ से बाकी हैं।
+3. **14555 पर कॉल करें।** यह NHA का 24x7 टोल-फ्री कॉल सेंटर है। आधार नंबर, राशन कार्ड या Family ID और रेफरेंस ID साथ रखें। [Source 6] [Source 7]
+4. **WhatsApp पर आयुष्मान सारथी आज़माएँ।** NHA ने यह चैटबॉट 29 जून 2026 को शुरू किया। **+91 72908 23838** पर "Hi" भेजें। यह 24x7 चलता है। [Source 8]
+5. **आयुष्मान मित्र डेस्क या CSC जाएँ।** ऑपरेटर वही रिकॉर्ड देख सकता है, मौक़े पर दूसरे तरीक़े से e-KYC कर सकता है, और छूटा सदस्य जोड़ सकता है। [Source 1]
+6. **CGRMS पर शिकायत दर्ज करें।** यह औपचारिक स्टेप है और ट्रैक होने वाला केस बनता है। [cgrms.pmjay.gov.in](https://cgrms.pmjay.gov.in) पर जाएँ। यूनिक ग्रीवांस नंबर मिलता है, साथ में SMS और ईमेल अपडेट। [Source 5]
+7. **एस्केलेशन की समय-सीमा जानें।** शिकायत की समय-सीमा प्रकाशित है, e-KYC की नहीं। ज़िला ग्रीवांस नोडल अधिकारी से **15 दिन** में समाधान अपेक्षित है। न हो तो मामला ज़िला या राज्य ग्रीवांस कमेटी के पास जाता है, जिसके पास **30 दिन** हैं। अधिकारी 15 दिन में कुछ न करे तो सिस्टम खुद राज्य नोडल अधिकारी को एस्केलेट कर देता है। [Source 5]
+
+CGRMS पर एक बात: पोर्टल ई-कार्ड शिकायत से पहले पुष्टि करने को कहता है कि परिवार 2011 की SECC सूची में है। परिवार किसी सूची में है ही नहीं, तो शिकायत से पात्रता नहीं बनेगी — उसके लिए राज्य की सूची-सुधार प्रक्रिया चाहिए। [Source 5]`
+      },
+      {
+        heading_en: 'e-KYC rejected – how to resolve it',
+        heading_hi: 'e-KYC रिजेक्ट हो गई — कैसे सुधारें?',
+        content_en: `A rejection is a decision on the e-KYC details, not a ban on the family. NHA's workflow: the ISA reviews the captured e-KYC against the source record and either approves it or recommends rejection; the SHA then approves or rejects. Rejection happens when the review finds the e-KYC details do not match. [Source 1]
+
+1. **Get the reason, in writing if you can.** Ask the CSC, hospital desk or helpline which field was flagged — name, year of birth, gender, or the document used for a member addition. Without that, you are guessing.
+2. **Fix the field at its source.** Aadhaar errors go to UIDAI. A missing or wrong family member goes to the operator's Add Member flow with documents. [Source 1]
+3. **Redo e-KYC after the correction.** The portal's Redo e-KYC exists for exactly this. [Source 2]
+4. **If you believe the rejection is wrong, escalate with evidence.** Register on CGRMS with the reference ID, the Aadhaar number and a copy of the rejection message. A card-eligibility grievance is handled by the District Grievance Nodal Officer, with a 15-day target and a committee appeal after that. [Source 5]
+
+NHA's own FAQ for 70+ beneficiaries shows how ordinary a redo is: a man over 70 in an existing Ayushman family is eligible for the additional top-up, but "he will need to redo his Aadhaar eKYC". [Source 3] Redoing e-KYC is a normal step, not a failure.`,
+        content_hi: `रिजेक्शन e-KYC डिटेल्स पर लिया गया फ़ैसला है, परिवार पर रोक नहीं। NHA का क्रम: ISA ऑपरेटर द्वारा भरी e-KYC को सरकारी रिकॉर्ड से मिलाकर अप्रूव करता है या रिजेक्शन की सिफ़ारिश करता है; फिर SHA अप्रूव या रिजेक्ट करता है। डिटेल्स मेल न खाने पर रिजेक्शन होता है। [Source 1]
+
+1. **कारण लिखित में लें।** CSC, अस्पताल डेस्क या हेल्पलाइन से पूछें कि कौन-सा फ़ील्ड पकड़ा गया — नाम, जन्म वर्ष, लिंग, या सदस्य जोड़ने वाला दस्तावेज़। कारण के बिना आप अंदाज़े लगा रहे हैं।
+2. **फ़ील्ड जड़ से सुधारें।** आधार की गलती UIDAI के पास जाती है। परिवार का छूटा या गलत सदस्य ऑपरेटर के Add Member फ़्लो में दस्तावेज़ों के साथ जुड़ता है। [Source 1]
+3. **सुधार के बाद e-KYC दोबारा करें।** पोर्टल की Redo e-KYC इसी के लिए है। [Source 2]
+4. **रिजेक्शन गलत लगे तो सबूत के साथ आगे बढ़ाएँ।** रेफरेंस ID, आधार नंबर और रिजेक्शन मैसेज की कॉपी के साथ CGRMS पर शिकायत दर्ज करें। कार्ड-पात्रता की शिकायत ज़िले का ग्रीवांस नोडल अधिकारी देखता है, 15 दिन का लक्ष्य और उसके बाद कमेटी में अपील। [Source 5]
+
+NHA का 70+ FAQ दिखाता है कि दोबारा e-KYC कितनी आम बात है: पहले से आयुष्मान परिवार में शामिल 70+ व्यक्ति को अतिरिक्त टॉप-अप मिलता है, पर "उसे आधार eKYC दोबारा करनी होगी"। [Source 3] दोबारा e-KYC विफलता नहीं, सामान्य स्टेप है।`
+      },
+      {
+        heading_en: 'How to check Ayushman Card application status',
+        heading_hi: 'आयुष्मान कार्ड आवेदन का स्टेटस कैसे चेक करें',
+        content_en: `1. Open [beneficiary.nha.gov.in](https://beneficiary.nha.gov.in), or the Ayushman App from the National Health Authority. [Source 2] [Source 3]
+2. Choose **Beneficiary** and log in with your 10-digit mobile number and OTP.
+3. Select state, scheme and district. Choose the right scheme — the 70+ card is a separate scheme. [Source 1] [Source 3]
+4. Search by Aadhaar number, Family ID, ration card number or PM-JAY ID.
+5. Open the member's row and read the status. **Check Status** is a listed portal feature, and so are **Redo e-KYC** and **Link Aadhaar**. [Source 2]
+
+If the portal shows no record, try a second search field before concluding anything. A family can be reachable by Family ID but not by a name search. For the download steps, see our [status check and PDF download guide](/articles/ayushman-card-status-check-download-online).`,
+        content_hi: `1. [beneficiary.nha.gov.in](https://beneficiary.nha.gov.in) खोलें, या राष्ट्रीय स्वास्थ्य प्राधिकरण का आयुष्मान ऐप। [Source 2] [Source 3]
+2. **Beneficiary** चुनें और 10 अंकों के मोबाइल नंबर व OTP से लॉगिन करें।
+3. राज्य, योजना और ज़िला चुनें। सही योजना चुनें — 70+ कार्ड अलग योजना है। [Source 1] [Source 3]
+4. आधार नंबर, Family ID, राशन कार्ड नंबर या PM-JAY ID से खोजें।
+5. सदस्य की लाइन खोलकर स्टेटस पढ़ें। **Check Status** पोर्टल की सूचीबद्ध सुविधा है, और **Redo e-KYC** तथा **Link Aadhaar** भी। [Source 2]
+
+कोई रिकॉर्ड न दिखे तो नतीजा मानने से पहले दूसरे फ़ील्ड से खोजें। कई परिवार Family ID से मिल जाते हैं, नाम से नहीं। डाउनलोड के स्टेप हमारी [स्टेटस चेक व PDF डाउनलोड गाइड](/hi/articles/ayushman-card-status-check-download-online) में हैं।`
+      },
+      {
+        heading_en: 'Where to get help for PM-JAY e-KYC problems',
+        heading_hi: 'PM-JAY e-KYC की समस्या में कहाँ मदद मिलेगी',
+        content_en: `| Channel | What it is for | Detail |
+|---|---|---|
+| 14555 | NHA's 24x7 toll-free call centre: eligibility, card, hospital issues, complaints | [Source 6] |
+| 1800-11-1565 | Second helpline number listed by PM-JAY technical support | [Source 7] |
+| 1800-011-770 | Missed call number for the Ayushman Vay Vandana Card (70+) | [Source 6] |
+| +91 72908 23838 | Ayushman Sarathi WhatsApp chatbot, 24x7, launched 29 June 2026 | [Source 8] |
+| cgrms.pmjay.gov.in | Formal grievance with a tracking number | [Source 5] |
+| Ayushman Mitra desk | In-person help inside an empanelled hospital; can redo e-KYC | [Source 1] |
+| CSC | Operator-assisted e-KYC with fingerprint or iris; can add members | [Source 1] |
+| State Health Agency | The authority that approves or rejects e-KYC in your state | [Source 1] |
+
+Government answers in Parliament confirm that grievances can be filed through CGRMS, the 14555 call centre, the Ayushman App and the Ayushman Sarathi chatbot. [Source 9] Enrolment runs all year through the app, the portal, an empanelled hospital or a CSC. [Source 10]`,
+        content_hi: `| माध्यम | किस काम के लिए | जानकारी |
+|---|---|---|
+| 14555 | NHA का 24x7 टोल-फ्री कॉल सेंटर: पात्रता, कार्ड, अस्पताल, शिकायत | [Source 6] |
+| 1800-11-1565 | PM-JAY तकनीकी सहायता का दूसरा हेल्पलाइन नंबर | [Source 7] |
+| 1800-011-770 | आयुष्मान वय वंदना कार्ड (70+) के लिए मिस्ड कॉल नंबर | [Source 6] |
+| +91 72908 23838 | आयुष्मान सारथी WhatsApp चैटबॉट, 24x7, 29 जून 2026 से | [Source 8] |
+| cgrms.pmjay.gov.in | ट्रैकिंग नंबर वाली औपचारिक शिकायत | [Source 5] |
+| आयुष्मान मित्र डेस्क | सूचीबद्ध अस्पताल में मौक़े पर मदद; e-KYC दोबारा | [Source 1] |
+| CSC | ऑपरेटर से फिंगरप्रिंट या आइरिस e-KYC; सदस्य जोड़ना | [Source 1] |
+| राज्य स्वास्थ्य एजेंसी | आपके राज्य में e-KYC अप्रूव या रिजेक्ट करने वाली संस्था | [Source 1] |
+
+संसद में दिए सरकारी जवाब पुष्टि करते हैं कि शिकायत CGRMS, 14555 कॉल सेंटर, आयुष्मान ऐप और आयुष्मान सारथी से दर्ज हो सकती है। [Source 9] नामांकन सालभर ऐप, पोर्टल, सूचीबद्ध अस्पताल या CSC से चलता है। [Source 10]`
+      },
+      {
+        heading_en: 'Is there an official approval timeline?',
+        heading_hi: 'क्या अप्रूवल की कोई आधिकारिक समय-सीमा है?',
+        content_en: `**No universal timeline is published.** This is worth saying plainly, because many pages invent one.
+
+We checked NHA's BIS manual, the NHA senior-citizen FAQ, the PM-JAY portal, the PM-JAY technical support site and the CGRMS guidelines. None of them states how many hours or days an e-KYC approval takes. The manual says only that a non-auto-approved request goes to the competent authority and the beneficiary awaits approval. [Source 1]
+
+What is published are grievance timelines: 15 days at nodal-officer level, 30 days at committee level, and automatic escalation if the officer does not act. [Source 5] Use those numbers as your escalation clock, not as an approval promise.
+
+If any website tells you "approval in 24 to 72 hours", ask it for the NHA document that says so. We could not find one.
+
+**What we could not verify.** NHA does not publish a single list of the exact status labels and colours shown on the portal. This article therefore describes statuses by meaning. Some state portals and the Ayushman App may show different wording for the same state of the record.`,
+        content_hi: `**कोई सार्वभौमिक समय-सीमा प्रकाशित नहीं है।** यह साफ़ कहना ज़रूरी है, क्योंकि बहुत सी वेबसाइटें मनगढ़ंत समय लिखती हैं।
+
+हमने NHA का BIS मैनुअल, NHA का सीनियर सिटीज़न FAQ, PM-JAY पोर्टल, PM-JAY तकनीकी सहायता साइट और CGRMS गाइडलाइन देखी। किसी में नहीं लिखा है कि e-KYC अप्रूवल में कितने घंटे या दिन लगते हैं। मैनुअल सिर्फ़ कहता है कि ऑटो-अप्रूव न होने पर आवेदन सक्षम अधिकारी के पास जाता है और लाभार्थी को मंज़ूरी का इंतज़ार करना होता है। [Source 1]
+
+जो प्रकाशित है वह शिकायत की समय-सीमा है: नोडल अधिकारी स्तर पर 15 दिन, कमेटी स्तर पर 30 दिन, और कार्य न करने पर स्वतः एस्केलेशन। [Source 5] इन्हें अपनी एस्केलेशन घड़ी मानें, अप्रूवल का वादा नहीं।
+
+कोई वेबसाइट कहे "24 से 72 घंटे में अप्रूवल", तो उससे NHA का वह दस्तावेज़ माँगें जिसमें यह लिखा हो। हमें वह नहीं मिला।
+
+**जो सत्यापित नहीं हो सका।** NHA पोर्टल पर दिखने वाले सभी स्टेटस लेबल और उनके रंगों की एक सूची प्रकाशित नहीं करता। इसलिए यह लेख स्टेटस को उनके अर्थ से समझाता है। कुछ राज्य पोर्टल और आयुष्मान ऐप एक ही स्थिति के लिए अलग शब्द दिखा सकते हैं।`
+      },
+      {
+        heading_en: 'Official sources and references',
+        heading_hi: 'आधिकारिक स्रोत और संदर्भ',
+        content_en: `Numbers in square brackets, such as [Source 1], point to this list. Click one to jump to the matching item. Each item also says what it supports.
+
+1. [Beneficiary Identification System (BIS) 2.0 Web User Manual, version 7.0](https://sha.kerala.gov.in/wp-content/uploads/2025/12/BIS-2.0-Web-Usermanual_English_ver7.0.pdf) — National Health Authority. **Used for:** Match score fields, 80% auto-approval, gender zero score, four methods, ISA and SHA flow, reference ID, Redo e-KYC, free card.
+2. [PM-JAY Beneficiary Portal](https://beneficiary.nha.gov.in) — National Health Authority. **Used for:** Link Aadhaar, Add Member, Redo e-KYC, Check Status.
+3. [FAQs on benefits for senior citizens under AB-PMJAY](https://nha.gov.in/img/resources/English_FAQs_related_to_the_benefits_for_senior_citizens.pdf) — National Health Authority. **Used for:** Aadhaar e-KYC mandatory, Add Member route, redo e-KYC for the 70+ top-up.
+4. [Measures taken to prevent misuse of AB-PMJAY](https://www.mohfw.gov.in/?q=en/pressrelease-195) — Ministry of Health and Family Welfare, 6 February 2025. **Used for:** Aadhaar e-KYC at card creation and Aadhaar authentication at treatment.
+5. [AB PM-JAY Grievance Redressal Guidelines (CGRMS)](https://cgrms.nha.gov.in/images/d3e874c5064b96e58d3f.pdf) — National Health Authority, December 2021. **Used for:** Grievance modes, tracking number, 15-day and 30-day timelines, auto-escalation, overcharging complaints.
+6. [Contact Us](https://nha.gov.in/Contact-Us) — National Health Authority. **Used for:** 14555; 1800-011-770 for the Vay Vandana Card.
+7. [PM-JAY Technical Support Centre](https://support.pmjay.gov.in/) — helpline 14555 / 1800-11-1565, 24x7 tickets. **Used for:** raising a technical ticket when e-KYC or the portal fails.
+8. [Ayushman Sarathi — PM-JAY WhatsApp Chatbot launched](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278994) — Press Information Bureau, 29 June 2026. **Used for:** the Ayushman Sarathi WhatsApp number +91 72908 23838 and its helpline.
+9. [Rajya Sabha Starred Question No. 245, 11 August 2026](https://sansad.in/getFile/annex/271/AS245_uQPv7w.pdf?source=pqars) — Ministry of Health and Family Welfare. **Used for:** Grievance channels.
+10. [Lok Sabha Unstarred Question No. 3633, 21 March 2025](https://sansad.in/getFile/loksabhaquestions/annex/184/AU3633_Ii2GRc.pdf?source=pqals) — Ministry of Health and Family Welfare. **Used for:** Enrolment channels and self-registration.
+11. [Aadhaar Authentication — FAQs](https://uidai.gov.in/authentication) — UIDAI. **Used for:** Face authentication is 1:1; OTP goes to the UIDAI-registered mobile.
+12. [Authentication User Agencies — FAQs](https://uidai.gov.in/en/ecosystem/authentication-ecosystem/authentication-user-agencies.html) — UIDAI. **Used for:** Aadhaar Face RD app and device minimums.
+13. [Ayushman Bharat PM-JAY official website](https://pmjay.gov.in/) — National Health Authority. **Used for:** Official e-KYC and download videos; advisory on fake websites.
+14. [Ayushman Bharat eCard (BIS)](https://www.pmjay.utiitsl.com/) — UTIITSL. **Used for:** No charge to beneficiaries from 1 March 2021; PVC card free.
+
+JanLabh is an independent information website and is not affiliated with the National Health Authority or any government department. We have not checked any individual beneficiary's application.`,
+        content_hi: `वर्ग कोष्ठक में दिए नंबर, जैसे [Source 1], इस सूची की ओर इशारा करते हैं। किसी पर क्लिक करें और सीधे उसी स्रोत पर पहुँचें। हर आइटम के आगे लिखा है कि वह किस काम का है।
+
+1. [Beneficiary Identification System (BIS) 2.0 Web User Manual, version 7.0](https://sha.kerala.gov.in/wp-content/uploads/2025/12/BIS-2.0-Web-Usermanual_English_ver7.0.pdf) — राष्ट्रीय स्वास्थ्य प्राधिकरण। **किसके लिए:** मैच स्कोर के फ़ील्ड, 80% ऑटो-अप्रूवल, लिंग पर शून्य स्कोर, चार तरीके, ISA और SHA चेन, रेफरेंस ID, Redo e-KYC, कार्ड मुफ़्त।
+2. [PM-JAY लाभार्थी पोर्टल](https://beneficiary.nha.gov.in) — राष्ट्रीय स्वास्थ्य प्राधिकरण। **किसके लिए:** Link Aadhaar, Add Member, Redo e-KYC, Check Status।
+3. [AB-PMJAY में वरिष्ठ नागरिकों के लाभ — FAQ](https://nha.gov.in/img/resources/English_FAQs_related_to_the_benefits_for_senior_citizens.pdf) — राष्ट्रीय स्वास्थ्य प्राधिकरण। **किसके लिए:** आधार e-KYC अनिवार्य, Add Member, 70+ टॉप-अप के लिए दोबारा e-KYC।
+4. [AB-PMJAY के दुरुपयोग को रोकने के उपाय](https://www.mohfw.gov.in/?q=en/pressrelease-195) — स्वास्थ्य एवं परिवार कल्याण मंत्रालय, 6 फ़रवरी 2025। **किसके लिए:** कार्ड बनते समय आधार e-KYC और इलाज के समय आधार ऑथेंटिकेशन।
+5. [AB PM-JAY शिकायत निवारण दिशानिर्देश (CGRMS)](https://cgrms.nha.gov.in/images/d3e874c5064b96e58d3f.pdf) — राष्ट्रीय स्वास्थ्य प्राधिकरण, दिसंबर 2021। **किसके लिए:** शिकायत के माध्यम, ट्रैकिंग नंबर, 15 और 30 दिन की समय-सीमा, स्वतः एस्केलेशन, ज़्यादा पैसा वसूलने की शिकायतें।
+6. [Contact Us](https://nha.gov.in/Contact-Us) — राष्ट्रीय स्वास्थ्य प्राधिकरण। **किसके लिए:** 14555; वय वंदना कार्ड के लिए 1800-011-770।
+7. [PM-JAY तकनीकी सहायता केंद्र](https://support.pmjay.gov.in/) — हेल्पलाइन 14555 / 1800-11-1565, 24x7 टिकट। **किसके लिए:** e-KYC या पोर्टल फेल होने पर तकनीकी टिकट दर्ज करना।
+8. [आयुष्मान सारथी — PM-JAY WhatsApp चैटबॉट शुरू](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278994) — पत्र सूचना कार्यालय, 29 जून 2026। **किसके लिए:** आयुष्मान सारथी WhatsApp नंबर +91 72908 23838 और हेल्पलाइन।
+9. [राज्यसभा तारांकित प्रश्न संख्या 245, 11 अगस्त 2026](https://sansad.in/getFile/annex/271/AS245_uQPv7w.pdf?source=pqars) — स्वास्थ्य एवं परिवार कल्याण मंत्रालय। **किसके लिए:** शिकायत के माध्यम।
+10. [लोकसभा अतारांकित प्रश्न संख्या 3633, 21 मार्च 2025](https://sansad.in/getFile/loksabhaquestions/annex/184/AU3633_Ii2GRc.pdf?source=pqals) — स्वास्थ्य एवं परिवार कल्याण मंत्रालय। **किसके लिए:** नामांकन के माध्यम और सेल्फ-रजिस्ट्रेशन।
+11. [आधार ऑथेंटिकेशन — FAQ](https://uidai.gov.in/authentication) — UIDAI। **किसके लिए:** फेस ऑथेंटिकेशन 1:1; OTP UIDAI में रजिस्टर्ड मोबाइल पर।
+12. [Authentication User Agencies — FAQ](https://uidai.gov.in/en/ecosystem/authentication-ecosystem/authentication-user-agencies.html) — UIDAI। **किसके लिए:** Aadhaar Face RD ऐप और डिवाइस की न्यूनतम जानकारी।
+13. [आयुष्मान भारत PM-JAY आधिकारिक वेबसाइट](https://pmjay.gov.in/) — राष्ट्रीय स्वास्थ्य प्राधिकरण। **किसके लिए:** e-KYC और डाउनलोड वीडियो; नकली वेबसाइटों पर चेतावनी।
+14. [आयुष्मान भारत eCard (BIS)](https://www.pmjay.utiitsl.com/) — UTIITSL। **किसके लिए:** 1 मार्च 2021 से लाभार्थियों से कोई शुल्क नहीं; PVC कार्ड मुफ़्त।
+
+JanLabh एक स्वतंत्र सूचना वेबसाइट है। इसका राष्ट्रीय स्वास्थ्य प्राधिकरण या किसी सरकारी विभाग से कोई संबंध नहीं है। हमने किसी लाभार्थी का आवेदन खुद जाँचा नहीं है।`
       }
     ],
     steps_en: [
-      'Identify the error message on beneficiary.nha.gov.in (Photo mismatch, Name mismatch, or SHA pending).',
-      'For photo issues: use Aadhaar FaceRD app in bright lighting or complete biometric verification at CSC.',
-      'For date of birth issues: update birth year at an Aadhaar Seva Kendra prior to portal re-submission.',
-      'If pending over 7 days: call NHA national helpline 14555 with your 12-digit Aadhaar number.',
-      'File an online escalation ticket at cgrms.pmjay.gov.in if the application remains blocked.'
+      'Check which of the three fields is wrong: Aadhaar name, year of birth or gender.',
+      'If Aadhaar is wrong, correct it at an Aadhaar Seva Kendra first, then return to the PM-JAY portal.',
+      'Use Redo e-KYC on beneficiary.nha.gov.in after the correction, in good light.',
+      'If Aadhaar OTP fails, use fingerprint or iris at a CSC or hospital Ayushman Mitra desk, or face authentication in the Ayushman App.',
+      'If the record stays stuck, call 14555 or message Ayushman Sarathi on +91 72908 23838 with your reference ID.',
+      'If it is still unresolved, file a CGRMS grievance and keep the grievance number for escalation.'
     ],
     steps_hi: [
-      'beneficiary.nha.gov.in पर एरर का कारण जांचें (फोटो मिसमैच, नाम का अंतर या पेंडिंग अप्रूवल)।',
-      'फोटो समस्या हेतु: दिन की रोशनी में Aadhaar FaceRD ऐप इस्तेमाल करें या CSC पर फिंगरप्रिंट सत्यापन कराएं।',
-      'उम्र की गड़बड़ी हेतु: आधार सेवा केंद्र पर जन्म वर्ष सही कराने के बाद ही पुनः आवेदन करें।',
-      '7 दिन से अधिक पेंडिंग होने पर: 14555 पर आधार नंबर देकर स्टेटस शिकायत दर्ज कराएं।',
-      'समस्या न सुलझने पर cgrms.pmjay.gov.in पोर्टल पर आधिकारिक ऑनलाइन टिकट दर्ज करें।'
+      'तीन में से कौन-सा फ़ील्ड गलत है, पहले वह देखें: आधार का नाम, जन्म वर्ष या लिंग।',
+      'आधार गलत है तो पहले आधार सेवा केंद्र पर सुधारें, फिर PM-JAY पोर्टल पर लौटें।',
+      'सुधार के बाद beneficiary.nha.gov.in पर Redo e-KYC इस्तेमाल करें, अच्छी रोशनी में।',
+      'आधार OTP फेल हो तो CSC या अस्पताल के आयुष्मान मित्र डेस्क पर फिंगरप्रिंट/आइरिस, या आयुष्मान ऐप में फेस ऑथेंटिकेशन करें।',
+      'रिकॉर्ड अटका रहे तो रेफरेंस ID के साथ 14555 पर कॉल करें या +91 72908 23838 पर आयुष्मान सारथी को मैसेज करें।',
+      'फिर भी हल न हो तो CGRMS पर शिकायत दर्ज करें और ग्रीवांस नंबर एस्केलेशन के लिए संभालें।'
     ],
     faqs_en: [
       {
-        q: 'Why does Ayushman Card e-KYC say "Photo Matching Failed"?',
-        a: 'The portal requires an algorithmic match between your live captured selfie and your official Aadhaar database photograph. Poor lighting, shadows, or major physical changes can cause this. Retake in daylight against a white wall or visit a CSC for fingerprint authentication.'
+        q: 'Why is my Ayushman Card e-KYC pending?',
+        a: 'Because the match score did not cross the auto-approval mark, or the record is waiting with an approver. The score uses your Aadhaar name, year of birth and gender. A gender mismatch scores zero; other gaps send the request to the ISA and SHA for approval.'
       },
       {
-        q: 'How can I fix a name spelling difference between my ration card and Aadhaar?',
-        a: 'If the name difference is minor, the biometric e-KYC algorithm can often validate the record. If the spelling difference is substantial, update your name at an Aadhaar Seva Kendra or apply through a CSC operator where demographic override can be submitted with supporting documents.'
+        q: 'How long does Ayushman Card e-KYC approval take?',
+        a: 'NHA has not published a fixed approval time. Grievance timelines are published (15 days at district nodal-officer level, 30 days at committee level), but those are complaint deadlines, not e-KYC deadlines.'
       },
       {
-        q: 'What should I do if my 70+ Vay Vandana application shows rejected?',
-        a: 'Check the rejection reason displayed on the portal. The most common cause is an Aadhaar birth year after 1956. Correct your birth year in Aadhaar or call 14555 for specific state nodal office instructions.'
+        q: 'What should I do if my e-KYC details are not matching?',
+        a: 'Compare three fields — name, year of birth, gender. Correct the wrong field at its source. If Aadhaar is wrong, correct Aadhaar at an Aadhaar Seva Kendra, then redo e-KYC. If the scheme record is wrong or a member is missing, an operator must fix it with documents.'
       },
       {
-        q: 'How do I lodge a complaint for a delayed Ayushman card?',
-        a: 'Visit the official Central Grievance Redressal Management System at cgrms.pmjay.gov.in, select "Register Grievance AB-PMJAY", input your details, or call toll-free 14555.'
+        q: 'Can I complete Ayushman Card e-KYC again?',
+        a: 'Yes. The beneficiary portal has a Redo e-KYC feature, and NHA\'s own 70+ FAQ tells existing beneficiaries to redo Aadhaar e-KYC when they claim the senior top-up.'
       },
       {
-        q: 'Can I re-apply if my initial e-KYC was rejected?',
-        a: 'Yes. You can re-open beneficiary.nha.gov.in at any time, log in with mobile OTP, and submit fresh e-KYC once demographic or photo issues are resolved.'
+        q: 'Can I correct my Aadhaar details after submission?',
+        a: 'PM-JAY cannot edit Aadhaar. Demographic corrections happen at UIDAI\'s Aadhaar Seva Kendra. After the Aadhaar is updated, redo e-KYC on the PM-JAY portal so the new data is captured.'
       },
       {
-        q: 'Is there any fee to fix Ayushman e-KYC errors?',
-        a: 'No. Enrolment and e-KYC correction on beneficiary.nha.gov.in and the official Ayushman App are completely free of cost.'
+        q: 'What happens if Ayushman Card e-KYC is rejected?',
+        a: 'The request is closed as rejected, not the family\'s eligibility. Ask which field was flagged, correct it, and redo e-KYC. If the rejection looks wrong, file a CGRMS grievance with the reference ID.'
+      },
+      {
+        q: 'How can I check my PM-JAY e-KYC status?',
+        a: 'Log in at beneficiary.nha.gov.in as a beneficiary with mobile OTP, choose state, scheme and district, search by Aadhaar number, Family ID or ration card, and open the member\'s row.'
+      },
+      {
+        q: 'Can I complete e-KYC without visiting a hospital?',
+        a: 'Yes. Enrolment is application-based and runs all year through the Ayushman App, the beneficiary portal, an empanelled hospital or a CSC. Self-registration is available on the app and portal.'
+      },
+      {
+        q: 'Is Aadhaar OTP mandatory for e-KYC?',
+        a: 'No. NHA lists four methods: Aadhaar OTP, fingerprint, iris and face authentication. Aadhaar OTP is the method the web portal uses for self e-KYC, so if your mobile is not linked to Aadhaar, a CSC or hospital operator with a fingerprint or iris device is your route.'
+      },
+      {
+        q: 'Where can I complain about an Ayushman Card verification problem?',
+        a: 'Call 14555, message the Ayushman Sarathi WhatsApp chatbot on +91 72908 23838, or register on cgrms.pmjay.gov.in and keep the grievance number.'
       }
     ],
     faqs_hi: [
       {
-        q: 'आयुष्मान कार्ड e-KYC में "Photo Matching Failed" एरर क्यों आता है?',
-        a: 'सिस्टम आपकी लाइव सेल्फी का आधार डेटाबेस की पुरानी फोटो से मिलान करता है। खराब रोशनी, परछाईं या उम्र के बदलाव से मिलान स्कोर कम हो सकता है। दिन की रोशनी में दोबारा फोटो लें या सीएससी पर फिंगरप्रिंट से कराएं।'
+        q: 'मेरी आयुष्मान कार्ड e-KYC पेंडिंग क्यों है?',
+        a: 'क्योंकि मैच स्कोर ऑटो-अप्रूवल की सीमा तक नहीं पहुँचा, या रिकॉर्ड किसी अप्रूवर के पास बाकी है। स्कोर आधार के नाम, जन्म वर्ष और लिंग से बनता है। लिंग गलत हो तो शून्य; बाकी अंतर पर आवेदन ISA और SHA के पास जाता है।'
       },
       {
-        q: 'राशन कार्ड और आधार में नाम की स्पेलिंग अलग होने पर क्या करें?',
-        a: 'यदि अंतर मामूली है, तो बायोमेट्रिक ई-केवाईसी से सत्यापन हो जाता है। यदि अंतर ज्यादा है, तो आधार केंद्र जाकर नाम सुधरवाएं अथवा सीएससी पर संबंधित पहचान पत्र देकर फॉर्म अग्रसारित कराएं।'
+        q: 'आयुष्मान कार्ड e-KYC अप्रूवल में कितना समय लगता है?',
+        a: 'NHA ने कोई निश्चित समय प्रकाशित नहीं किया। शिकायत की समय-सीमा प्रकाशित है (ज़िला नोडल अधिकारी स्तर पर 15 दिन, कमेटी स्तर पर 30 दिन), पर वे शिकायत की सीमाएँ हैं, e-KYC की नहीं।'
       },
       {
-        q: '70+ वय वंदना कार्ड रिजेक्ट होने पर क्या करना चाहिए?',
-        a: 'पोर्टल पर रिजेक्शन का कारण देखें। इसका 95% कारण आधार में जन्म वर्ष 1956 के बाद का होना होता है। आधार में जन्मतिथि सही कराएं या 14555 पर शिकायत दर्ज कराएं।'
+        q: 'डिटेल्स मैच नहीं हो रहीं, तो क्या करें?',
+        a: 'तीन फ़ील्ड देखें — नाम, जन्म वर्ष, लिंग। जो गलत है उसे जड़ से सुधारें। आधार गलत है तो आधार सेवा केंद्र पर सुधारें, फिर e-KYC दोबारा करें। सरकारी रिकॉर्ड गलत है या सदस्य छूटा है, तो ऑपरेटर दस्तावेज़ों के साथ सुधारेगा।'
       },
       {
-        q: 'आयुष्मान कार्ड बनने में देरी होने पर ऑनलाइन शिकायत कहां करें?',
-        a: 'आधिकारिक निवारण पोर्टल cgrms.pmjay.gov.in पर जाकर "Register Grievance AB-PMJAY" चुनें या टोल-फ्री 14555 पर सीधे कॉल करें।'
+        q: 'क्या मैं आयुष्मान कार्ड e-KYC दोबारा कर सकता हूँ?',
+        a: 'हाँ। लाभार्थी पोर्टल में Redo e-KYC सुविधा है, और NHA का 70+ FAQ भी पुराने लाभार्थियों से आधार e-KYC दोबारा करने को कहता है।'
       },
       {
-        q: 'क्या रिजेक्ट होने के बाद दोबारा e-KYC की जा सकती है?',
-        a: 'हाँ, बिल्कुल। आप beneficiary.nha.gov.in पर कभी भी लॉगिन करके दोबारा e-KYC सबमिट कर सकते हैं।'
+        q: 'सबमिट करने के बाद आधार की डिटेल्स सुधार सकते हैं?',
+        a: 'PM-JAY आधार नहीं बदल सकता। जनसांख्यिकीय सुधार UIDAI के आधार सेवा केंद्र पर होते हैं। आधार अपडेट होने के बाद PM-JAY पोर्टल पर e-KYC दोबारा करें।'
       },
       {
-        q: 'e-KYC त्रुटि सुधारने के लिए कोई सरकारी शुल्क लगता है?',
-        a: 'नहीं। आधिकारिक पोर्टल और आयुष्मान ऐप पर e-KYC व कार्ड निर्माण पूर्णतः निःशुल्क (Free) है।'
+        q: 'e-KYC रिजेक्ट हो गई तो क्या होगा?',
+        a: 'आवेदन रिजेक्ट बंद होता है, परिवार की पात्रता नहीं। पूछें कौन-सा फ़ील्ड पकड़ा गया, उसे सुधारें और e-KYC दोबारा करें। रिजेक्शन गलत लगे तो रेफरेंस ID के साथ CGRMS पर शिकायत डालें।'
+      },
+      {
+        q: 'PM-JAY e-KYC स्टेटस कैसे देखें?',
+        a: 'beneficiary.nha.gov.in पर मोबाइल OTP से Beneficiary लॉगिन करें, राज्य-योजना-ज़िला चुनें, आधार नंबर/Family ID/राशन कार्ड से खोजें और सदस्य की लाइन खोलें।'
+      },
+      {
+        q: 'अस्पताल जाए बिना e-KYC हो सकती है?',
+        a: 'हाँ। नामांकन आवेदन-आधारित और सालभर चलने वाला है — आयुष्मान ऐप, लाभार्थी पोर्टल, सूचीबद्ध अस्पताल या CSC से। ऐप और पोर्टल पर सेल्फ-रजिस्ट्रेशन उपलब्ध है।'
+      },
+      {
+        q: 'क्या आधार OTP e-KYC के लिए अनिवार्य है?',
+        a: 'नहीं। NHA चार तरीके मानता है: आधार OTP, फिंगरप्रिंट, आइरिस और फेस ऑथेंटिकेशन। वेब पोर्टल पर सेल्फ e-KYC आधार OTP से होती है, इसलिए आधार से मोबाइल जुड़ा न हो तो CSC या अस्पताल का ऑपरेटर फिंगरप्रिंट/आइरिस से करेगा।'
+      },
+      {
+        q: 'आयुष्मान कार्ड वेरिफिकेशन की शिकायत कहाँ करें?',
+        a: '14555 पर कॉल करें, +91 72908 23838 पर आयुष्मान सारथी WhatsApp चैटबॉट को मैसेज करें, या cgrms.pmjay.gov.in पर शिकायत दर्ज कर ग्रीवांस नंबर संभालें।'
       }
     ],
-    relatedSchemeSlug: 'senior-citizen-ayushman-card-70-plus',
+    relatedSchemeSlug: 'ayushman-bharat-pmjay-health-card',
     officialLinks: [
+      {
+        title_en: 'Official NHA Beneficiary Portal (e-KYC, status, download)',
+        title_hi: 'राष्ट्रीय स्वास्थ्य प्राधिकरण आधिकारिक लाभार्थी पोर्टल (e-KYC, स्टेटस, डाउनलोड)',
+        url: 'https://beneficiary.nha.gov.in'
+      },
       {
         title_en: 'Central Grievance Redressal Management System (CGRMS)',
         title_hi: 'केंद्रीय शिकायत निवारण प्रबंधन प्रणाली (CGRMS)',
         url: 'https://cgrms.pmjay.gov.in'
       },
       {
-        title_en: 'Official NHA Beneficiary Verification Portal',
-        title_hi: 'राष्ट्रीय स्वास्थ्य प्राधिकरण आधिकारिक लाभार्थी पोर्टल',
-        url: 'https://beneficiary.nha.gov.in'
+        title_en: 'NHA FAQ for senior citizens (70+ card)',
+        title_hi: 'राष्ट्रीय स्वास्थ्य प्राधिकरण FAQ — वरिष्ठ नागरिक (70+ कार्ड)',
+        url: 'https://nha.gov.in/img/resources/English_FAQs_related_to_the_benefits_for_senior_citizens.pdf'
+      },
+      {
+        title_en: 'NHA BIS 2.0 User Manual (e-KYC rules and match score)',
+        title_hi: 'NHA BIS 2.0 यूज़र मैनुअल (e-KYC नियम और मैच स्कोर)',
+        url: 'https://sha.kerala.gov.in/wp-content/uploads/2025/12/BIS-2.0-Web-Usermanual_English_ver7.0.pdf'
       }
     ]
   }

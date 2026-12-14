@@ -94,7 +94,46 @@ interface ArticleDetailViewProps {
   initialLang?: Language;
 }
 
-function FormattedArticleContent({ content }: { content: string }) {
+function FormattedArticleContent({
+  content,
+  sourceAnchors = false,
+}: {
+  content: string;
+  sourceAnchors?: boolean;
+}) {
+  const renderSourceRefs = (text: string, keyPrefix: string) => {
+    const sourceParts = text.split(/(\[Source\s*\d+\])/g);
+    return sourceParts.map((part, i) => {
+      const match = part.match(/^\[Source\s*(\d+)\]$/);
+      if (!match) return part;
+      const sourceNumber = match[1];
+      const highlight = (on: boolean) => {
+        const target = document.getElementById(`source-${sourceNumber}`);
+        if (!target) return;
+        ['bg-amber-100', 'dark:bg-amber-900/40', 'ring-1', 'ring-amber-400'].forEach((cls) =>
+          on ? target.classList.add(cls) : target.classList.remove(cls)
+        );
+      };
+      return (
+        <a
+          key={`${keyPrefix}-src-${i}`}
+          href={`#source-${sourceNumber}`}
+          onClick={(event) => {
+            event.preventDefault();
+            const target = document.getElementById(`source-${sourceNumber}`);
+            if (!target) return;
+            target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            highlight(true);
+            window.setTimeout(() => highlight(false), 2200);
+          }}
+          className="text-[11px] font-bold text-amber-700 dark:text-amber-400 hover:underline align-baseline whitespace-nowrap"
+        >
+          [Source {sourceNumber}]
+        </a>
+      );
+    });
+  };
+
   const renderLinks = (text: string, keyPrefix: string) => {
     const linkParts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
     return linkParts.map((part, i) => {
@@ -124,7 +163,11 @@ function FormattedArticleContent({ content }: { content: string }) {
           </a>
         );
       }
-      return part;
+      return (
+        <React.Fragment key={`${keyPrefix}-txt-${i}`}>
+          {renderSourceRefs(part, `${keyPrefix}-txt-${i}`)}
+        </React.Fragment>
+      );
     });
   };
 
@@ -216,7 +259,11 @@ function FormattedArticleContent({ content }: { content: string }) {
       const num = numMatch ? numMatch[1] : '';
       const rest = trimmed.replace(/^\d+\.\s*/, '');
       elements.push(
-        <div key={idx} className="flex items-start gap-2.5 pt-2 pb-0.5">
+        <div
+          key={idx}
+          id={sourceAnchors ? `source-${num}` : undefined}
+          className="flex items-start gap-2.5 pt-2 pb-0.5 rounded-lg scroll-mt-28 transition-colors duration-300"
+        >
           <span className="flex items-center justify-center h-5 w-5 rounded-md bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 text-xs font-bold shrink-0 mt-0.5">
             {num}
           </span>
@@ -511,7 +558,29 @@ function StandardArticleDetailView({
                 <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white flex items-start gap-2">
                   <span>{isHi ? section.heading_hi : section.heading_en}</span>
                 </h2>
-                <FormattedArticleContent content={isHi ? section.content_hi : section.content_en} />
+                <FormattedArticleContent
+                  content={isHi ? section.content_hi : section.content_en}
+                  sourceAnchors={/sources|स्रोत/i.test(isHi ? section.heading_hi : section.heading_en)}
+                />
+                {section.image && (
+                  <figure className="my-3">
+                    <div className="overflow-hidden rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800">
+                      <Image
+                        src={section.image.src}
+                        alt={isHi ? section.image.alt_hi : section.image.alt_en}
+                        width={1200}
+                        height={675}
+                        sizes="(max-width: 768px) 100vw, 800px"
+                        className="w-full h-auto"
+                      />
+                    </div>
+                    {(isHi ? section.image.caption_hi : section.image.caption_en) && (
+                      <figcaption className="mt-2 text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">
+                        {isHi ? section.image.caption_hi : section.image.caption_en}
+                      </figcaption>
+                    )}
+                  </figure>
+                )}
                 {section.callout_hi && (
                   <div className="p-4 bg-sky-50 dark:bg-sky-950/40 rounded-xl border border-sky-200 dark:border-sky-800 text-xs sm:text-sm text-sky-900 dark:text-sky-200 flex items-start gap-2.5">
                     <AlertCircle className="h-4 w-4 text-sky-600 shrink-0 mt-0.5" />

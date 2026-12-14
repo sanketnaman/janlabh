@@ -370,6 +370,14 @@ export type ArticleCategory =
   | 'documents'
   | 'status-guide';
 
+export interface ArticleImage {
+  src: string;
+  alt_en: string;
+  alt_hi: string;
+  caption_en?: string;
+  caption_hi?: string;
+}
+
 export interface ArticleSection {
   heading_en: string;
   heading_hi: string;
@@ -377,6 +385,7 @@ export interface ArticleSection {
   content_hi: string;
   callout_en?: string;
   callout_hi?: string;
+  image?: ArticleImage;
 }
 
 export interface ArticleDownloadablePdf {

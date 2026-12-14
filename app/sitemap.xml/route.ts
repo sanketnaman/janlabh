@@ -54,7 +54,10 @@ export async function GET() {
     lastmod: string;
     changefreq: 'daily' | 'weekly' | 'monthly';
     priority: string;
+    images?: string[];
   }
+
+  const toImageUrl = (src: string) => (src.startsWith('http') ? src : `${baseUrl}${src}`);
 
   const entries: SitemapEntry[] = [];
 
@@ -111,11 +114,14 @@ export async function GET() {
     const schemeDate = toIsoDate(scheme.lastVerified);
 
     // EN scheme
+    const schemeImages = scheme.bannerImage ? [toImageUrl(scheme.bannerImage)] : [];
+
     entries.push({
       loc: `${baseUrl}/schemes/${scheme.slug}`,
       lastmod: schemeDate,
       changefreq: 'weekly',
       priority: '0.9',
+      images: schemeImages,
     });
 
     // HI scheme
@@ -124,6 +130,7 @@ export async function GET() {
       lastmod: schemeDate,
       changefreq: 'weekly',
       priority: '0.9',
+      images: schemeImages,
     });
   });
 
@@ -196,6 +203,10 @@ export async function GET() {
   // 7. Dynamic Citizen Guides & Problem Solving Articles (EN & HI)
   ARTICLES.forEach((art) => {
     const artDate = toIsoDate(art.updatedDate);
+    const artImages = [
+      ...(art.bannerImage ? [art.bannerImage] : []),
+      ...art.sections.map((section) => section.image?.src).filter((src): src is string => Boolean(src)),
+    ].map(toImageUrl);
 
     // EN article
     entries.push({
@@ -203,6 +214,7 @@ export async function GET() {
       lastmod: artDate,
       changefreq: 'weekly',
       priority: '0.85',
+      images: artImages,
     });
 
     // HI article
@@ -211,21 +223,28 @@ export async function GET() {
       lastmod: artDate,
       changefreq: 'weekly',
       priority: '0.85',
+      images: artImages,
     });
   });
 
   // Build XML string matching standard Sitemap 0.9 protocol (no XHTML namespace)
   const xmlUrls = entries
-    .map((e) => `  <url>
+    .map((e) => {
+      const imageXml = (e.images || [])
+        .map((img) => `    <image:image>\n      <image:loc>${img}</image:loc>\n    </image:image>`)
+        .join('\n');
+
+      return `  <url>
     <loc>${e.loc}</loc>
     <lastmod>${e.lastmod}</lastmod>
     <changefreq>${e.changefreq}</changefreq>
-    <priority>${e.priority}</priority>
-  </url>`)
+    <priority>${e.priority}</priority>${imageXml ? `\n${imageXml}` : ''}
+  </url>`;
+    })
     .join('\n');
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${xmlUrls}
 </urlset>`;
 

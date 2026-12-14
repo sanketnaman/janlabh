@@ -86,6 +86,11 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
     ? SCHEMES.find((s) => s.slug === article.relatedSchemeSlug)
     : null;
 
+  const articleImageUrls = [
+    ...(article.bannerImage ? [article.bannerImage] : []),
+    ...article.sections.map((section) => section.image?.src).filter((src): src is string => Boolean(src)),
+  ].map((src) => (src.startsWith('http') ? src : `https://janlabh.in${src}`));
+
   const jsonLdGraph: any[] = [
     {
       '@type': 'BreadcrumbList',
@@ -114,7 +119,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
       '@type': 'Article',
       'headline': article.title_en,
       'description': article.metaDescription_en || article.summary_en,
-      ...(article.bannerImage ? { 'image': `https://janlabh.in${article.bannerImage}` } : {}),
+      ...(articleImageUrls.length > 0 ? { 'image': articleImageUrls } : {}),
       'inLanguage': 'en-IN',
       'mainEntityOfPage': `https://janlabh.in/articles/${article.slug}`,
       'datePublished': toIstIsoDatetime(article.publishedDate),
