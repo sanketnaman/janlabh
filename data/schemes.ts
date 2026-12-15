@@ -1891,10 +1891,10 @@ export const SCHEMES: Scheme[] = [
   {
     id: 'atal-pension-yojana',
     slug: 'atal-pension-yojana-apy-retirement',
-    title_en: 'Atal Pension Yojana (APY): Benefits, Contribution Chart & ₹5,000 Rules',
-    title_hi: 'अटल पेंशन योजना (APY): फायदे (Benefits), प्रीमियम चार्ट व ₹5000 नियम',
-    seoTitle_en: 'Atal Pension Yojana (APY): Benefits, Chart & ₹5,000 Rules',
-    seoTitle_hi: 'अटल पेंशन योजना (APY): फायदे, प्रीमियम चार्ट व ₹5000 नियम',
+    title_en: 'Atal Pension Yojana (APY): Calculator, Chart, Statement & ₹5,000 Rules',
+    title_hi: 'अटल पेंशन योजना (APY): कैलकुलेटर, चार्ट, स्टेटमेंट व ₹5000 नियम',
+    seoTitle_en: 'Atal Pension Yojana: Calculator, Chart, Statement & Rules',
+    seoTitle_hi: 'अटल पेंशन योजना: कैलकुलेटर, चार्ट, स्टेटमेंट व नियम',
     shortTitle_en: 'Atal Pension Yojana (APY)',
     shortTitle_hi: 'अटल पेंशन योजना (APY)',
     category: 'pension',
@@ -1923,7 +1923,7 @@ export const SCHEMES: Scheme[] = [
       'Return of Full Pension Corpus to Nominee: Upon the demise of both subscriber and spouse, the total accumulated pension wealth (up to ₹8.5 Lakh for ₹5,000 pension) is handed over to the nominee.',
       'Tax Deduction under Section 80CCD(1B): Eligible subscribers enjoy tax deductions up to ₹50,000, over and above the standard Section 80C limit of ₹1.5 Lakh.',
       'Affordable Entry from ₹42/Month: Start saving as low as ₹42/month (at age 18) with hassle-free auto-debit directly from your savings bank account.',
-      'Instant e-PRAN & Online Statement: Download your official e-PRAN card and monitor transaction statements anytime on Protean CRA (npscra.nsdl.co.in) without login password.'
+      'Instant e-PRAN & Online Statement: Download your official e-PRAN card and monitor transaction statements anytime on the Protean APY portal (apy.nps-proteantech.in) without login password.'
     ],
     benefitsList_hi: [
       '100% सरकारी गारंटीड मासिक पेंशन: बाजार के उतार-चढ़ाव से पूरी तरह सुरक्षित, 60 वर्ष की आयु से आजीवन ₹1,000 से ₹5,000 प्रति माह की पक्की पेंशन।',
@@ -1931,7 +1931,7 @@ export const SCHEMES: Scheme[] = [
       'नॉमिनी को ₹8.5 लाख का संपूर्ण संचित कोष वापस: दोनों के निधन के बाद जमा संपूर्ण पेंशन कॉर्पस (₹1.7 लाख से ₹8.5 लाख) कानूनी उत्तराधिकारी/नॉमिनी को वापस।',
       'Section 80CCD(1B) के तहत ₹50,000 तक की अतिरिक्त टैक्स छूट: 80C की ₹1.5 लाख की सीमा से अलग ₹50,000 तक की आयकर छूट का लाभ।',
       'मात्र ₹42 प्रति माह से शुरुआत: 18 वर्ष की आयु में मामूली अंशदान और बैंक बचत खाते से ऑटो-डेबिट (Auto-Debit) की आसान सुविधा।',
-      'डिजिटल ई-प्रान व ऑनलाइन स्टेटमेंट: Protean CRA (nsdl) पोर्टल पर बिना पासवर्ड केवल प्रान नंबर या बैंक खाते से ई-कार्ड और पासबुक डाउनलोड।'
+      'डिजिटल ई-प्रान व ऑनलाइन स्टेटमेंट: Protean APY पोर्टल (apy.nps-proteantech.in) पर बिना पासवर्ड केवल प्रान नंबर या बैंक खाते से ई-कार्ड और पासबुक डाउनलोड।'
     ],
     
     eligibility: {
@@ -1985,8 +1985,8 @@ export const SCHEMES: Scheme[] = [
       'आप अपनी बैंक शाखा में जाकर भी सरल APY फॉर्म जमा कर सकते हैं।'
     ],
     
-    statusCheckGuide_en: 'How to check your Atal Pension Yojana (APY) account status and download e-PRAN card online:\n\n1. Visit the official Protean CRA portal at npscra.nsdl.co.in and navigate to "APY e-PRAN / Master View".\n\n2. Select your search mode: "Search with PRAN" (enter your 12-digit PRAN and Bank Account Number) or "Search without PRAN" (enter Subscriber Name, Bank Account Number, and Date of Birth).\n\n3. Select view type as "e-PRAN Card" or "Statement of Transaction", enter the captcha, and click Submit.\n\n4. Your digital e-PRAN card with total accumulated contribution, auto-debit dates, and nominee details will be displayed for instant PDF download.',
-    statusCheckGuide_hi: 'अटल पेंशन योजना (APY) का स्टेटस चेक करने और ई-प्रान कार्ड डाउनलोड करने का तरीका:\n\n1. आधिकारिक Protean CRA पोर्टल npscra.nsdl.co.in पर जाएं और "APY e-PRAN / Master View" विकल्प चुनें।\n\n2. सर्च मोड चुनें: "Search with PRAN" (12 अंकों का प्रान नंबर और बैंक खाता संख्या दर्ज करें) अथवा "Search without PRAN" (सब्सक्राइबर का नाम, जन्मतिथि और बैंक खाता संख्या दर्ज करें)।\n\n3. "e-PRAN Card View" या "Statement of Transaction" चुनें और कैप्चा कोड भरकर सबमिट करें।\n\n4. आपका डिजिटल ई-प्रान कार्ड, संचित अंशदान और नॉमिनी का पूरा विवरण स्क्रीन पर आ जाएगा, जिसे आप PDF के रूप में डाउनलोड व प्रिंट कर सकते हैं।',
+    statusCheckGuide_en: 'How to check your Atal Pension Yojana (APY) status, balance and e-PRAN card online:\n\n1. Open the official Protean APY portal at apy.nps-proteantech.in and choose "Search with PRAN" (12-digit PRAN and bank account number) or "Search without PRAN" (name, bank account number and date of birth).\n\n2. Under "Views for Subscriber", select "APY ePRAN and Master details view" to see your PRAN, status, monthly contribution and balance.\n\n3. Select "APY/Swavalamban Statement View" to see the contribution statement for each financial year.\n\n4. Enter the captcha and submit. Save or print the e-PRAN card or statement as a PDF.\n\nYou can also see each APY debit in your bank passbook and net banking.',
+    statusCheckGuide_hi: 'अटल पेंशन योजना (APY) का स्टेटस, बैलेंस और ई-प्रान कार्ड ऑनलाइन कैसे चेक करें:\n\n1. आधिकारिक Protean APY पोर्टल apy.nps-proteantech.in खोलें और "Search with PRAN" (12 अंकों का प्रान नंबर व बैंक खाता संख्या) या "Search without PRAN" (नाम, बैंक खाता संख्या व जन्मतिथि) चुनें।\n\n2. "Views for Subscriber" में "APY ePRAN and Master details view" चुनें, जहां आपका प्रान नंबर, स्टेटस, मासिक अंशदान और बैलेंस दिखता है।\n\n3. हर वित्तीय वर्ष का अंशदान स्टेटमेंट देखने के लिए "APY/Swavalamban Statement View" चुनें।\n\n4. कैप्चा भरकर सबमिट करें। ई-प्रान कार्ड या स्टेटमेंट को PDF में सेव या प्रिंट करें।\n\nआपकी बैंक पासबुक और नेट बैंकिंग में भी हर APY कटौती दिखती है।',
     officialStatusUrl: 'https://www.npscra.nsdl.co.in',
     
     commonProblems_en: [
@@ -2034,6 +2034,30 @@ export const SCHEMES: Scheme[] = [
       {
         q: 'What tax deduction is available under Section 80CCD for APY contributions?',
         a: 'Subscribers can claim tax deductions for their APY contributions under Section 80CCD(1) within the overall ₹1.5 Lakh limit of Section 80C. Additionally, subscribers can claim an exclusive deduction of up to ₹50,000 under Section 80CCD(1B), enabling total annual deductions up to ₹2.0 Lakh.'
+      },
+      {
+        q: 'Is there an Atal Pension Yojana calculator to find my monthly contribution?',
+        a: 'Yes. Use the Atal Pension Yojana calculator on this page: pick your entry age (18 to 40) and the pension you want (₹1,000 to ₹5,000). The table follows the PFRDA contribution chart. For example, for a ₹5,000 monthly pension you pay ₹292 at age 22, ₹577 at age 30, ₹902 at age 35 and ₹1,454 at age 40. Contributions stop at age 60.'
+      },
+      {
+        q: 'How can I download my Atal Pension Yojana statement?',
+        a: 'Open the official Protean APY portal (apy.nps-proteantech.in) and choose Search with PRAN or Search without PRAN. Enter your PRAN and bank account, or your name, bank account and date of birth. Select APY/Swavalamban Statement View, choose the financial year, fill the captcha and submit. The statement shows every contribution and can be saved as a PDF.'
+      },
+      {
+        q: 'How can I close or exit Atal Pension Yojana before 60?',
+        a: 'You can exit before age 60. Submit the account-closure request at the bank or post office branch linked to your APY account. You get back your own contributions plus the income earned on them, after account-maintenance charges. Government co-contribution (for accounts opened before 31 March 2016) and its income are not refunded.'
+      },
+      {
+        q: 'What happens to the APY account if the subscriber dies before 60?',
+        a: 'The spouse can continue the account, pay the remaining contributions till the subscriber would have turned 60, and then get the same pension for life. The spouse can also choose to take the accumulated corpus. If the subscriber is unmarried, the corpus goes to the nominee.'
+      },
+      {
+        q: 'What is the age limit for Atal Pension Yojana?',
+        a: 'You can join Atal Pension Yojana only between 18 and 40 years of age. You also need a savings bank or post office account and you must not be an income tax payer. There is no new APY account after age 40.'
+      },
+      {
+        q: 'What is the Atal Pension Yojana customer care number?',
+        a: 'The new toll-free number of Protean CRA (the APY record keeper) is 1800-210-0080. The older CRA number 1800-889-1030 is being phased out. PFRDA toll-free number for new applicants is 1800-110-069. For auto-debit or account issues, contact your bank branch.'
       }
     ],
     faqs_hi: [
@@ -2060,6 +2084,30 @@ export const SCHEMES: Scheme[] = [
       {
         q: 'अटल पेंशन योजना में टैक्स छूट (Section 80CCD) का क्या नियम है?',
         a: 'APY में जमा किए गए अंशदान पर आयकर की धारा 80CCD(1) के तहत 80C की ₹1.5 लाख की सीमा में छूट मिलती है। इसके अलावा, धारा 80CCD(1B) के तहत ₹50,000 की विशेष अतिरिक्त टैक्स छूट भी ली जा सकती है, जिससे कुल ₹2 लाख तक की आय पर टैक्स बचाया जा सकता है।'
+      },
+      {
+        q: 'अटल पेंशन योजना कैलकुलेटर से अपनी मासिक किस्त कैसे पता करें?',
+        a: 'इस पेज पर दिए अटल पेंशन योजना कैलकुलेटर में अपनी प्रवेश आयु (18 से 40 वर्ष) और इच्छित पेंशन (₹1,000 से ₹5,000) चुनें। तालिका PFRDA अंशदान चार्ट पर आधारित है। उदाहरण: ₹5,000 मासिक पेंशन के लिए 22 वर्ष में ₹292, 30 वर्ष में ₹577, 35 वर्ष में ₹902 और 40 वर्ष में ₹1,454 प्रति माह जमा करना होता है। 60 वर्ष पर अंशदान बंद हो जाता है।'
+      },
+      {
+        q: 'अटल पेंशन योजना स्टेटमेंट कैसे डाउनलोड करें?',
+        a: 'आधिकारिक Protean APY पोर्टल (apy.nps-proteantech.in) खोलें और Search with PRAN या Search without PRAN चुनें। प्रान नंबर व बैंक खाता, या नाम, खाता संख्या और जन्मतिथि भरें। APY/Swavalamban Statement View चुनें, वित्तीय वर्ष चुनें, कैप्चा भरकर सबमिट करें। स्टेटमेंट में हर अंशदान दिखता है और इसे PDF में सेव किया जा सकता है।'
+      },
+      {
+        q: '60 वर्ष से पहले अटल पेंशन योजना का खाता कैसे बंद करें?',
+        a: 'आप 60 वर्ष से पहले योजना से बाहर निकल सकते हैं। खाता बंद करने का अनुरोध उसी बैंक या डाकघर शाखा में दें जहां आपका APY खाता जुड़ा है। अपने जमा किए अंशदान और उन पर मिली आय मिलती है, जिसमें से खाता रखरखाव शुल्क कटता है। सरकारी सह-अंशदान (31 मार्च 2016 से पहले खुले खातों के लिए) और उसकी आय वापस नहीं मिलती।'
+      },
+      {
+        q: 'यदि ग्राहक की मृत्यु 60 वर्ष से पहले हो जाए तो APY खाते का क्या होता है?',
+        a: 'जीवनसाथी उसी खाते को आगे बढ़ा सकता है, ग्राहक के 60 वर्ष पूरे होने तक बाकी अंशदान जमा कर सकता है और फिर आजीवन वही पेंशन पा सकता है। जीवनसाथी संचित कॉर्पस लेने का विकल्प भी चुन सकता है। अविवाहित ग्राहक के मामले में कॉर्पस नॉमिनी को मिलता है।'
+      },
+      {
+        q: 'अटल पेंशन योजना में जुड़ने की अधिकतम आयु क्या है?',
+        a: 'अटल पेंशन योजना में केवल 18 से 40 वर्ष की आयु में जुड़ा जा सकता है। बचत बैंक या डाकघर खाता होना चाहिए और आप आयकरदाता नहीं होने चाहिए। 40 वर्ष के बाद नया APY खाता नहीं खुलता।'
+      },
+      {
+        q: 'अटल पेंशन योजना का कस्टमर केयर नंबर क्या है?',
+        a: 'Protean CRA (APY रिकॉर्ड कीपर) का नया टोल-फ्री नंबर 1800-210-0080 है। पुराना CRA नंबर 1800-889-1030 बंद किया जा रहा है। नए आवेदकों के लिए PFRDA का टोल-फ्री नंबर 1800-110-069 है। ऑटो-डेबिट या खाते की समस्या के लिए अपनी बैंक शाखा से संपर्क करें।'
       }
     ],
     
@@ -2073,6 +2121,21 @@ export const SCHEMES: Scheme[] = [
     ],
     keywords: [
       'atal pension yojana',
+      'atal pension yojana calculator',
+      'atal pension yojana chart 2026',
+      'atal pension yojana statement',
+      'atal pension yojana statement download',
+      'atal pension yojana status check',
+      'atal pension yojana balance check',
+      'atal pension yojana age limit',
+      'atal pension yojana online apply',
+      'atal pension yojana form pdf',
+      'atal pension yojana account closure form',
+      'how to close atal pension yojana',
+      'atal pension yojana customer care number',
+      'atal pension yojana death benefits',
+      'atal pension yojana kya hai',
+      'atal pension yojana scheme details',
       'atal pension yojana benefits',
       'atal pension yojana chart',
       'atal pension yojana premium chart',
@@ -2081,6 +2144,13 @@ export const SCHEMES: Scheme[] = [
       'atal pension yojana pran number',
       'atal pension yojana status',
       'अटल पेंशन योजना',
+      'अटल पेंशन योजना कैलकुलेटर',
+      'अटल पेंशन योजना चार्ट 2026',
+      'अटल पेंशन योजना स्टेटमेंट डाउनलोड',
+      'अटल पेंशन योजना स्टेटस चेक',
+      'अटल पेंशन योजना फॉर्म',
+      'अटल पेंशन योजना आयु सीमा',
+      'अटल पेंशन योजना बंद कैसे करें',
       'अटल पेंशन योजना फायदे',
       'अटल पेंशन योजना चार्ट',
       'apy chart',
@@ -2088,8 +2158,8 @@ export const SCHEMES: Scheme[] = [
       'guaranteed pension',
       'pfrda pension scheme'
     ],
-    metaDescription_en: 'Atal Pension Yojana (APY) 2026: Check benefits, age-wise monthly contribution chart, ₹1,000–₹5,000 pension rules, e-PRAN download, and tax benefits under 80CCD.',
-    metaDescription_hi: 'अटल पेंशन योजना (APY) 2026: मुख्य फायदे (Benefits), उम्र अनुसार प्रीमियम चार्ट, 60 वर्ष बाद ₹5,000 मासिक पेंशन नियम, ई-प्रान डाउनलोड और 80CCD टैक्स छूट की पूरी जानकारी।'
+    metaDescription_en: 'Use the Atal Pension Yojana calculator and age-wise chart for ₹1,000–₹5,000 pension. Download your APY statement, check status, form, age limit and closure rules.',
+    metaDescription_hi: 'अटल पेंशन योजना कैलकुलेटर व उम्र-अनुसार चार्ट से ₹1,000–₹5,000 पेंशन जानें। APY स्टेटमेंट डाउनलोड, स्टेटस चेक, फॉर्म, आयु सीमा व बंद करने के नियम।'
   },
   {
     id: 'bihar-student-credit-card',

@@ -65,6 +65,143 @@ const getCanNativeShare = () =>
   typeof navigator !== 'undefined' && typeof navigator.share === 'function';
 const getCanNativeShareServer = () => false;
 
+// PFRDA APY monthly contribution chart for entry age 18 to 40 (pension ₹1,000 to ₹5,000).
+const APY_AGES = Array.from({ length: 23 }, (_, i) => i + 18);
+const APY_MONTHLY_CONTRIBUTION: Record<number, number[]> = {
+  18: [42, 84, 126, 168, 210],
+  19: [46, 92, 138, 183, 228],
+  20: [50, 100, 150, 198, 248],
+  21: [54, 108, 162, 215, 269],
+  22: [59, 117, 177, 234, 292],
+  23: [64, 127, 192, 254, 318],
+  24: [70, 139, 208, 277, 346],
+  25: [76, 151, 226, 301, 376],
+  26: [82, 164, 246, 327, 409],
+  27: [90, 178, 268, 356, 446],
+  28: [97, 194, 292, 388, 485],
+  29: [106, 212, 318, 423, 529],
+  30: [116, 231, 347, 462, 577],
+  31: [126, 252, 379, 504, 630],
+  32: [138, 276, 414, 551, 689],
+  33: [151, 302, 453, 602, 752],
+  34: [165, 330, 495, 659, 824],
+  35: [181, 362, 543, 722, 902],
+  36: [198, 396, 594, 792, 990],
+  37: [218, 436, 654, 870, 1087],
+  38: [240, 480, 720, 957, 1196],
+  39: [264, 528, 792, 1054, 1318],
+  40: [291, 582, 873, 1164, 1454],
+};
+const APY_PENSION_SLABS = [1000, 2000, 3000, 4000, 5000];
+const APY_CORPUS_BY_PENSION = [170000, 340000, 510000, 680000, 850000];
+
+interface ApyGuideBlock {
+  heading: string;
+  body: string;
+  steps?: string[];
+  phones?: { label: string; number: string }[];
+}
+
+const APY_GUIDE_EN: ApyGuideBlock[] = [
+  {
+    heading: 'Atal Pension Yojana Statement Download (e-PRAN and Transaction Statement)',
+    body: 'Your APY statement shows every contribution debited from your bank, financial year by financial year, along with your nominee details. You can view and download it from the official Protean APY portal (apy.nps-proteantech.in).',
+    steps: [
+      'Open apy.nps-proteantech.in and choose Search with PRAN or Search without PRAN.',
+      'Enter your 12-digit PRAN and bank account number. If you do not have the PRAN, enter your name, bank account number and date of birth.',
+      'Under Views for Subscriber, select APY ePRAN and Master details view for the e-PRAN card, or APY/Swavalamban Statement View for the transaction statement.',
+      'Choose the financial year, enter the captcha and submit. Save or print the page as a PDF.'
+    ]
+  },
+  {
+    heading: 'How to Close Atal Pension Yojana Before 60 (Exit Rules and Refund)',
+    body: 'You can exit APY before age 60. Submit the account-closure request at the bank or post office branch linked to your APY account, and keep the acknowledgement.',
+    steps: [
+      'On voluntary exit, you get your own contributions plus the income earned on them, after account-maintenance charges.',
+      'Government co-contribution (for accounts opened before 31 March 2016) and its income are not refunded.',
+      'After the closure request is processed, the bank stops the auto-debit on your account.'
+    ]
+  },
+  {
+    heading: 'Atal Pension Yojana Death Benefits: Spouse Pension and Nominee Corpus',
+    body: 'If the subscriber dies before 60, the spouse can continue the same APY account and pay the remaining contributions till the subscriber would have turned 60. After that, the spouse gets the same monthly pension for life.',
+    steps: [
+      'Spouse option 1: continue the account till age 60 and then receive the same pension for life.',
+      'Spouse option 2: take the accumulated corpus (own contributions, co-contribution and income) and close the account.',
+      'If the subscriber is unmarried, the corpus is paid to the nominee.',
+      'If the subscriber dies after 60, the spouse gets the same pension for life. After both die, the nominee gets the corpus (₹1.7 lakh for ₹1,000 pension, up to ₹8.5 lakh for ₹5,000 pension).'
+    ]
+  },
+  {
+    heading: 'Atal Pension Yojana Form PDF and Online Apply',
+    body: 'There is no separate online portal for new APY registration. Join through your bank net banking or mobile banking, or submit the APY registration form at your bank or post office branch.',
+    steps: [
+      'The APY registration form asks for your Aadhaar, bank account number and IFSC, mobile number, nominee details and the auto-debit mandate.',
+      'Get the form from your bank branch or your bank website. All banks use the same PFRDA format.',
+      'After joining, your PRAN is generated. Download the e-PRAN card from the Protean APY portal.'
+    ]
+  },
+  {
+    heading: 'Atal Pension Yojana Customer Care Number and Help',
+    body: 'Use these toll-free numbers for APY account, PRAN or statement help. For auto-debit or branch issues, contact your bank branch.',
+    phones: [
+      { label: 'Protean CRA new toll-free', number: '1800-210-0080' },
+      { label: 'Protean CRA old number (being phased out)', number: '1800-889-1030' },
+      { label: 'PFRDA toll-free (new applicants)', number: '1800-110-069' }
+    ]
+  }
+];
+
+const APY_GUIDE_HI: ApyGuideBlock[] = [
+  {
+    heading: 'अटल पेंशन योजना स्टेटमेंट डाउनलोड (e-PRAN व लेन-देन विवरण)',
+    body: 'आपके APY स्टेटमेंट में हर वित्तीय वर्ष का बैंक से कटा हुआ अंशदान और नॉमिनी का विवरण दिखता है। इसे आधिकारिक Protean APY पोर्टल (apy.nps-proteantech.in) से देखा और डाउनलोड किया जा सकता है।',
+    steps: [
+      'apy.nps-proteantech.in खोलें और Search with PRAN या Search without PRAN चुनें।',
+      '12 अंकों का प्रान नंबर और बैंक खाता संख्या भरें। प्रान न हो तो नाम, बैंक खाता संख्या और जन्मतिथि भरें।',
+      'Views for Subscriber में ई-प्रान कार्ड के लिए APY ePRAN and Master details view और लेन-देन स्टेटमेंट के लिए APY/Swavalamban Statement View चुनें।',
+      'वित्तीय वर्ष चुनें, कैप्चा भरकर सबमिट करें। पेज को PDF में सेव या प्रिंट करें।'
+    ]
+  },
+  {
+    heading: '60 वर्ष से पहले अटल पेंशन योजना कैसे बंद करें (नियम व रिफंड)',
+    body: 'आप 60 वर्ष से पहले APY से बाहर निकल सकते हैं। खाता बंद करने का अनुरोध उसी बैंक या डाकघर शाखा में दें जहां आपका APY खाता जुड़ा है, और पावती संभाल कर रखें।',
+    steps: [
+      'स्वेच्छा से बाहर निकलने पर आपको अपने जमा अंशदान और उन पर मिली आय मिलती है, जिसमें से खाता रखरखाव शुल्क कटता है।',
+      'सरकारी सह-अंशदान (31 मार्च 2016 से पहले खुले खातों के लिए) और उसकी आय वापस नहीं मिलती।',
+      'खाता बंद होने के बाद बैंक आपके खाते से ऑटो-डेबिट रोक देता है।'
+    ]
+  },
+  {
+    heading: 'अटल पेंशन योजना मृत्यु लाभ: जीवनसाथी पेंशन व नॉमिनी कॉर्पस',
+    body: '60 वर्ष से पहले ग्राहक की मृत्यु होने पर जीवनसाथी उसी APY खाते को आगे बढ़ा सकता है और ग्राहक के 60 वर्ष पूरे होने तक बाकी अंशदान जमा कर सकता है। उसके बाद जीवनसाथी को आजीवन वही मासिक पेंशन मिलती है।',
+    steps: [
+      'विकल्प 1: जीवनसाथी खाता 60 वर्ष तक चलाए और फिर आजीवन वही पेंशन पाए।',
+      'विकल्प 2: जीवनसाथी संचित कॉर्पस (अपने अंशदान, सह-अंशदान और आय) लेकर खाता बंद करे।',
+      'ग्राहक अविवाहित हो तो कॉर्पस नॉमिनी को मिलता है।',
+      '60 वर्ष के बाद मृत्यु होने पर जीवनसाथी को आजीवन वही पेंशन मिलती है। दोनों के निधन के बाद नॉमिनी को कॉर्पस मिलता है (₹1,000 पेंशन पर ₹1.7 लाख, ₹5,000 पेंशन पर ₹8.5 लाख तक)।'
+    ]
+  },
+  {
+    heading: 'अटल पेंशन योजना फॉर्म PDF व ऑनलाइन आवेदन',
+    body: 'नए APY रजिस्ट्रेशन के लिए अलग ऑनलाइन पोर्टल नहीं है। अपनी बैंक नेट बैंकिंग या मोबाइल बैंकिंग से जुड़ें, या बैंक/डाकघर शाखा में APY रजिस्ट्रेशन फॉर्म जमा करें।',
+    steps: [
+      'APY रजिस्ट्रेशन फॉर्म में आधार, बैंक खाता संख्या व IFSC, मोबाइल नंबर, नॉमिनी विवरण और ऑटो-डेबिट मैंडेट भरना होता है।',
+      'फॉर्म बैंक शाखा या बैंक की वेबसाइट से मिलता है। सभी बैंक PFRDA का एक ही फॉर्मेट इस्तेमाल करते हैं।',
+      'जुड़ने के बाद आपका प्रान नंबर बनता है। ई-प्रान कार्ड Protean APY पोर्टल से डाउनलोड करें।'
+    ]
+  },
+  {
+    heading: 'अटल पेंशन योजना कस्टमर केयर नंबर व सहायता',
+    body: 'APY खाते, प्रान या स्टेटमेंट की सहायता के लिए इन टोल-फ्री नंबरों पर कॉल करें। ऑटो-डेबिट या शाखा की समस्या के लिए अपनी बैंक शाखा से संपर्क करें।',
+    phones: [
+      { label: 'Protean CRA नया टोल-फ्री', number: '1800-210-0080' },
+      { label: 'Protean CRA पुराना नंबर (बंद हो रहा है)', number: '1800-889-1030' },
+      { label: 'PFRDA टोल-फ्री (नए आवेदक)', number: '1800-110-069' }
+    ]
+  }
+];
+
 interface SchemeDetailViewProps {
   scheme: Scheme;
   initialLang?: Language;
@@ -95,6 +232,11 @@ export default function SchemeDetailView({
   const shareRef = useRef<HTMLDivElement>(null);
   const [checkedDocs, setCheckedDocs] = useState<Record<number, boolean>>({});
   const [slipModalOpen, setSlipModalOpen] = useState(false);
+  const [apyAge, setApyAge] = useState<number>(25);
+  const [apyPensionIdx, setApyPensionIdx] = useState<number>(4);
+  const apyMonthly = APY_MONTHLY_CONTRIBUTION[apyAge][apyPensionIdx];
+  const apyTotalTill60 = apyMonthly * 12 * (60 - apyAge);
+  const apyGuide = isHi ? APY_GUIDE_HI : APY_GUIDE_EN;
 
   // Dedicated State for Bihar Student Credit Card EMI & Moratorium Calculator
   const [bsccLoanAmount, setBsccLoanAmount] = useState<number>(400000);
@@ -905,18 +1047,93 @@ export default function SchemeDetailView({
                 <div>
                   <h2 className="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
                     <TrendingUp className="h-5 w-5 text-emerald-600 dark:text-emerald-400" />
-                    <span>{isHi ? 'अटल पेंशन योजना प्रीमियम चार्ट 2026 (Contribution Chart)' : 'Atal Pension Yojana Contribution Chart 2026'}</span>
+                    <span>{isHi ? 'अटल पेंशन योजना कैलकुलेटर व प्रीमियम चार्ट 2026' : 'Atal Pension Yojana Calculator and Contribution Chart 2026'}</span>
                   </h2>
                   <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
                     {isHi
-                      ? 'अपनी उम्र और इच्छित पेंशन (₹1,000 से ₹5,000) के अनुसार आवश्यक मासिक अंशदान तालिका (PFRDA अधिकृत):'
-                      : 'PFRDA-authorized monthly contribution required based on your entry age and target pension (₹1,000 to ₹5,000):'}
+                      ? 'अपनी प्रवेश आयु (18 से 40 वर्ष) और इच्छित पेंशन (₹1,000 से ₹5,000) चुनें। नीचे PFRDA मासिक अंशदान, 60 वर्ष तक कुल जमा और नॉमिनी को मिलने वाला कॉर्पस दिखेगा।'
+                      : 'Pick your entry age (18 to 40) and target pension (₹1,000 to ₹5,000). The calculator shows the PFRDA monthly contribution, total paid till age 60 and the corpus returned to your nominee.'}
                   </p>
                 </div>
                 <span className="shrink-0 px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-100 dark:bg-emerald-950/70 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">
                   {isHi ? '100% सरकारी गारंटी' : '100% Govt Guaranteed'}
                 </span>
               </div>
+
+              <h3 className="text-base font-bold text-slate-900 dark:text-white">
+                {isHi ? 'अटल पेंशन योजना कैलकुलेटर: मासिक किस्त व पेंशन गणना' : 'Atal Pension Yojana Calculator: Monthly Contribution by Age'}
+              </h3>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-800 space-y-2">
+                  <label htmlFor="apy-age" className="text-xs font-bold text-slate-700 dark:text-slate-300 block">
+                    {isHi ? 'प्रवेश आयु (18–40 वर्ष)' : 'Entry age (18–40 years)'}
+                  </label>
+                  <select
+                    id="apy-age"
+                    value={apyAge}
+                    onChange={(e) => setApyAge(Number(e.target.value))}
+                    className="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm font-semibold text-slate-900 dark:text-white"
+                  >
+                    {APY_AGES.map((age) => (
+                      <option key={age} value={age}>
+                        {age} {isHi ? 'वर्ष' : 'years'}
+                      </option>
+                    ))}
+                  </select>
+                  <label htmlFor="apy-pension" className="text-xs font-bold text-slate-700 dark:text-slate-300 block pt-2">
+                    {isHi ? 'मासिक पेंशन' : 'Monthly pension'}
+                  </label>
+                  <select
+                    id="apy-pension"
+                    value={apyPensionIdx}
+                    onChange={(e) => setApyPensionIdx(Number(e.target.value))}
+                    className="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm font-semibold text-slate-900 dark:text-white"
+                  >
+                    {APY_PENSION_SLABS.map((amount, idx) => (
+                      <option key={amount} value={idx}>
+                        ₹{amount.toLocaleString('en-IN')} / {isHi ? 'माह' : 'month'}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+                <div className="p-4 rounded-xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-900/60 space-y-2.5">
+                  <div className="flex items-baseline justify-between gap-2">
+                    <span className="text-xs font-semibold text-emerald-900 dark:text-emerald-200">
+                      {isHi ? 'आपकी मासिक किस्त' : 'Your monthly contribution'}
+                    </span>
+                    <span className="text-2xl font-extrabold text-emerald-700 dark:text-emerald-300">
+                      ₹{apyMonthly.toLocaleString('en-IN')}
+                    </span>
+                  </div>
+                  <div className="grid grid-cols-2 gap-2 text-[11px]">
+                    <div className="p-2 rounded-lg bg-white/70 dark:bg-slate-900/50 border border-emerald-100 dark:border-slate-800">
+                      <span className="block text-slate-500 dark:text-slate-400">
+                        {isHi ? '60 वर्ष तक कुल जमा' : 'Total paid till age 60'}
+                      </span>
+                      <span className="font-bold text-slate-900 dark:text-white">
+                        ₹{apyTotalTill60.toLocaleString('en-IN')}
+                      </span>
+                    </div>
+                    <div className="p-2 rounded-lg bg-white/70 dark:bg-slate-900/50 border border-emerald-100 dark:border-slate-800">
+                      <span className="block text-slate-500 dark:text-slate-400">
+                        {isHi ? 'नॉमिनी को कॉर्पस' : 'Corpus returned to nominee'}
+                      </span>
+                      <span className="font-bold text-slate-900 dark:text-white">
+                        ₹{(APY_CORPUS_BY_PENSION[apyPensionIdx] / 100000).toLocaleString('en-IN')} {isHi ? 'लाख' : 'lakh'}
+                      </span>
+                    </div>
+                  </div>
+                  <p className="text-[11px] text-slate-600 dark:text-slate-400 leading-relaxed">
+                    {isHi
+                      ? '60 वर्ष की आयु से आजीवन पेंशन। ग्राहक और जीवनसाथी दोनों के निधन के बाद पूरा कॉर्पस नॉमिनी को मिलता है।'
+                      : 'Pension for life from age 60. After both subscriber and spouse die, the full corpus goes to the nominee.'}
+                  </p>
+                </div>
+              </div>
+
+              <h3 className="text-base font-bold text-slate-900 dark:text-white">
+                {isHi ? 'अटल पेंशन योजना चार्ट 2026 (18 से 40 वर्ष, मासिक अंशदान)' : 'Atal Pension Yojana Chart 2026 (Age 18 to 40, Monthly Contribution)'}
+              </h3>
 
               <div className="overflow-x-auto">
                 <table className="w-full text-xs text-left border-collapse">
@@ -932,51 +1149,40 @@ export default function SchemeDetailView({
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 dark:divide-slate-800 text-slate-700 dark:text-slate-300">
-                    <tr className="hover:bg-slate-50 dark:hover:bg-slate-800/40">
-                      <td className="py-2.5 px-3 font-bold text-slate-900 dark:text-white">18 वर्ष</td>
-                      <td className="py-2.5 px-3">₹42 / माह</td>
-                      <td className="py-2.5 px-3">₹84 / माह</td>
-                      <td className="py-2.5 px-3">₹126 / माह</td>
-                      <td className="py-2.5 px-3">₹168 / माह</td>
-                      <td className="py-2.5 px-3 font-bold text-emerald-600 dark:text-emerald-400 bg-amber-50/50 dark:bg-amber-950/20">₹210 / माह</td>
-                      <td className="py-2.5 px-3 font-medium">₹1.7 लाख – ₹8.5 लाख</td>
-                    </tr>
-                    <tr className="hover:bg-slate-50 dark:hover:bg-slate-800/40">
-                      <td className="py-2.5 px-3 font-bold text-slate-900 dark:text-white">25 वर्ष</td>
-                      <td className="py-2.5 px-3">₹76 / माह</td>
-                      <td className="py-2.5 px-3">₹151 / माह</td>
-                      <td className="py-2.5 px-3">₹226 / माह</td>
-                      <td className="py-2.5 px-3">₹301 / माह</td>
-                      <td className="py-2.5 px-3 font-bold text-emerald-600 dark:text-emerald-400 bg-amber-50/50 dark:bg-amber-950/20">₹376 / माह</td>
-                      <td className="py-2.5 px-3 font-medium">₹1.7 लाख – ₹8.5 लाख</td>
-                    </tr>
-                    <tr className="hover:bg-slate-50 dark:hover:bg-slate-800/40">
-                      <td className="py-2.5 px-3 font-bold text-slate-900 dark:text-white">30 वर्ष</td>
-                      <td className="py-2.5 px-3">₹116 / माह</td>
-                      <td className="py-2.5 px-3">₹231 / माह</td>
-                      <td className="py-2.5 px-3">₹347 / माह</td>
-                      <td className="py-2.5 px-3">₹462 / माह</td>
-                      <td className="py-2.5 px-3 font-bold text-emerald-600 dark:text-emerald-400 bg-amber-50/50 dark:bg-amber-950/20">₹577 / माह</td>
-                      <td className="py-2.5 px-3 font-medium">₹1.7 लाख – ₹8.5 लाख</td>
-                    </tr>
-                    <tr className="hover:bg-slate-50 dark:hover:bg-slate-800/40">
-                      <td className="py-2.5 px-3 font-bold text-slate-900 dark:text-white">35 वर्ष</td>
-                      <td className="py-2.5 px-3">₹181 / माह</td>
-                      <td className="py-2.5 px-3">₹362 / माह</td>
-                      <td className="py-2.5 px-3">₹543 / माह</td>
-                      <td className="py-2.5 px-3">₹722 / माह</td>
-                      <td className="py-2.5 px-3 font-bold text-emerald-600 dark:text-emerald-400 bg-amber-50/50 dark:bg-amber-950/20">₹902 / माह</td>
-                      <td className="py-2.5 px-3 font-medium">₹1.7 लाख – ₹8.5 लाख</td>
-                    </tr>
-                    <tr className="hover:bg-slate-50 dark:hover:bg-slate-800/40">
-                      <td className="py-2.5 px-3 font-bold text-slate-900 dark:text-white">40 वर्ष (अधिकतम)</td>
-                      <td className="py-2.5 px-3">₹291 / माह</td>
-                      <td className="py-2.5 px-3">₹582 / माह</td>
-                      <td className="py-2.5 px-3">₹873 / माह</td>
-                      <td className="py-2.5 px-3">₹1,164 / माह</td>
-                      <td className="py-2.5 px-3 font-bold text-emerald-600 dark:text-emerald-400 bg-amber-50/50 dark:bg-amber-950/20">₹1,454 / माह</td>
-                      <td className="py-2.5 px-3 font-medium">₹1.7 लाख – ₹8.5 लाख</td>
-                    </tr>
+                    {APY_AGES.map((age) => {
+                      const row = APY_MONTHLY_CONTRIBUTION[age];
+                      const isSelectedAge = age === apyAge;
+                      return (
+                        <tr
+                          key={age}
+                          className={
+                            isSelectedAge
+                              ? 'bg-emerald-50/70 dark:bg-emerald-950/30'
+                              : 'hover:bg-slate-50 dark:hover:bg-slate-800/40'
+                          }
+                        >
+                          <td className="py-2.5 px-3 font-bold text-slate-900 dark:text-white">
+                            {age} {isHi ? 'वर्ष' : 'years'}
+                            {age === 40 ? (isHi ? ' (अधिकतम)' : ' (max)') : ''}
+                          </td>
+                          {row.map((value, idx) => (
+                            <td
+                              key={idx}
+                              className={
+                                idx === 4
+                                  ? 'py-2.5 px-3 font-bold text-emerald-600 dark:text-emerald-400 bg-amber-50/50 dark:bg-amber-950/20'
+                                  : 'py-2.5 px-3'
+                              }
+                            >
+                              ₹{value.toLocaleString('en-IN')}
+                            </td>
+                          ))}
+                          <td className="py-2.5 px-3 font-medium">
+                            ₹1.7 {isHi ? 'लाख' : 'lakh'} – ₹8.5 {isHi ? 'लाख' : 'lakh'}
+                          </td>
+                        </tr>
+                      );
+                    })}
                   </tbody>
                 </table>
               </div>
@@ -992,6 +1198,47 @@ export default function SchemeDetailView({
                     : 'Joining APY at a younger age locks in significantly lower lifetime monthly premiums. Contributions are automatically auto-debited until age 60. In case of subscriber death, spouse receives the same monthly pension, and upon both demises, nominee receives up to ₹8.5 Lakh.'}
                 </p>
               </div>
+            </section>
+          )}
+
+          {/* Dedicated APY Guide: Statement, Closure, Death Benefits, Form, Customer Care */}
+          {scheme.slug === 'atal-pension-yojana-apy-retirement' && (
+            <section className="bg-white dark:bg-slate-900 p-6 sm:p-8 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+              <h2 className="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                <FileText className="h-5 w-5 text-amber-600 dark:text-amber-400" />
+                <span>
+                  {isHi
+                    ? 'अटल पेंशन योजना: स्टेटमेंट डाउनलोड, खाता बंद, मृत्यु लाभ, फॉर्म व कस्टमर केयर'
+                    : 'Atal Pension Yojana: Statement Download, Closure, Death Benefits, Form & Customer Care'}
+                </span>
+              </h2>
+              {apyGuide.map((block, idx) => (
+                <div key={idx} className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-800 space-y-2">
+                  <h3 className="text-base font-bold text-slate-900 dark:text-white">{block.heading}</h3>
+                  <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">{block.body}</p>
+                  {block.steps && (
+                    <ol className="list-decimal pl-5 space-y-1.5 text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
+                      {block.steps.map((step, stepIdx) => (
+                        <li key={stepIdx}>{step}</li>
+                      ))}
+                    </ol>
+                  )}
+                  {block.phones && (
+                    <div className="flex flex-wrap gap-2 pt-1">
+                      {block.phones.map((phone) => (
+                        <a
+                          key={phone.number}
+                          href={`tel:${phone.number.replace(/-/g, '')}`}
+                          className="inline-flex flex-col px-3 py-2 rounded-lg bg-white dark:bg-slate-900 border border-amber-200 dark:border-amber-800 text-xs hover:border-amber-400 transition-colors"
+                        >
+                          <span className="text-[11px] text-slate-500 dark:text-slate-400">{phone.label}</span>
+                          <span className="font-bold text-amber-700 dark:text-amber-400">{phone.number}</span>
+                        </a>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              ))}
             </section>
           )}
 
@@ -2005,7 +2252,9 @@ export default function SchemeDetailView({
           {/* Eligibility Matrix */}
           <section className="bg-white dark:bg-slate-900 p-6 sm:p-8 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
             <h2 className="text-xl font-bold text-slate-900 dark:text-white">
-              {isHi ? 'पात्रता मानदंड (Eligibility Criteria)' : 'Eligibility Matrix'}
+              {scheme.slug === 'atal-pension-yojana-apy-retirement'
+                ? (isHi ? 'अटल पेंशन योजना पात्रता व आयु सीमा (18 से 40 वर्ष)' : 'Atal Pension Yojana Eligibility and Age Limit (18 to 40 Years)')
+                : (isHi ? 'पात्रता मानदंड (Eligibility Criteria)' : 'Eligibility Matrix')}
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div className="p-4 rounded-xl bg-emerald-50/60 dark:bg-emerald-950/20 border border-emerald-200 dark:border-emerald-900/60 space-y-2">
@@ -2108,7 +2357,9 @@ export default function SchemeDetailView({
           {/* Step-by-Step Application */}
           <section className="bg-white dark:bg-slate-900 p-6 sm:p-8 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
             <h2 className="text-xl font-bold text-slate-900 dark:text-white">
-              {isHi ? 'आवेदन कैसे करें (Step-by-Step Application Guide)' : 'How to Apply (Step-by-Step Guide)'}
+              {scheme.slug === 'atal-pension-yojana-apy-retirement'
+                ? (isHi ? 'अटल पेंशन योजना ऑनलाइन आवेदन व रजिस्ट्रेशन (स्टेप-बाय-स्टेप)' : 'Atal Pension Yojana Online Apply and Registration (Step-by-Step)')
+                : (isHi ? 'आवेदन कैसे करें (Step-by-Step Application Guide)' : 'How to Apply (Step-by-Step Guide)')}
             </h2>
             <ol className="space-y-3 text-xs">
               {(isHi ? scheme.howToApply_hi : scheme.howToApply_en).map((step, idx) => (
@@ -2126,7 +2377,11 @@ export default function SchemeDetailView({
           <section className="bg-white dark:bg-slate-900 p-6 sm:p-8 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-3">
             <h2 className="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
               <Clock className="h-5 w-5 text-blue-600 dark:text-blue-400" />
-              <span>{isHi ? 'आवेदन की स्थिति कैसे जांचें (Status Check)' : 'Application Status Tracking Guide'}</span>
+              <span>
+                {scheme.slug === 'atal-pension-yojana-apy-retirement'
+                  ? (isHi ? 'अटल पेंशन योजना स्टेटस चेक, बैलेंस व e-PRAN' : 'Atal Pension Yojana Status Check, Balance and e-PRAN')
+                  : (isHi ? 'आवेदन की स्थिति कैसे जांचें (Status Check)' : 'Application Status Tracking Guide')}
+              </span>
             </h2>
             <div className="space-y-3 text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
               {(isHi ? scheme.statusCheckGuide_hi : scheme.statusCheckGuide_en)
