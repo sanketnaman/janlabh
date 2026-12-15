@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef, useSyncExternalStore } from 'react';
 import Link from 'next/link';
 import dynamic from 'next/dynamic';
 import { useRouter } from 'next/navigation';
@@ -58,6 +58,13 @@ const JharkhandRationCardView = dynamic(() => import('./JharkhandRationCardView'
 const SchemeGuideView = dynamic(() => import('./SchemeGuideView'));
 import { getSchemeGuide } from '@/data/schemeGuides';
 
+// Native share support is read from the browser instead of being stored in
+// state from an effect, so there is no extra render after mount.
+const subscribeNoop = () => () => {};
+const getCanNativeShare = () =>
+  typeof navigator !== 'undefined' && typeof navigator.share === 'function';
+const getCanNativeShareServer = () => false;
+
 interface SchemeDetailViewProps {
   scheme: Scheme;
   initialLang?: Language;
@@ -80,7 +87,11 @@ export default function SchemeDetailView({
   const [searchModalOpen, setSearchModalOpen] = useState(false);
   const [copied, setCopied] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
-  const [canNativeShare, setCanNativeShare] = useState(false);
+  const canNativeShare = useSyncExternalStore(
+    subscribeNoop,
+    getCanNativeShare,
+    getCanNativeShareServer
+  );
   const shareRef = useRef<HTMLDivElement>(null);
   const [checkedDocs, setCheckedDocs] = useState<Record<number, boolean>>({});
   const [slipModalOpen, setSlipModalOpen] = useState(false);
@@ -100,12 +111,6 @@ export default function SchemeDetailView({
       return false;
     });
   }, [scheme.slug, scheme.state, scheme.category]);
-
-  useEffect(() => {
-    if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
-      setCanNativeShare(true);
-    }
-  }, []);
 
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
