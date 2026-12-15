@@ -305,7 +305,8 @@ export default function SchemeGuideView({ scheme, initialLang, guide }: SchemeGu
         ))}
 
         {/* Eligibility */}
-        <section id="eligibility" className="scroll-mt-24 grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+        <section id="eligibility" className="scroll-mt-24 mb-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="bg-white dark:bg-slate-900 rounded-2xl border border-emerald-200 dark:border-emerald-900/60 p-5">
             <h2 className="text-sm font-bold text-emerald-900 dark:text-emerald-300 flex items-center gap-1.5 mb-3">
               <CheckCircle2 className="h-4 w-4" />
@@ -333,6 +334,21 @@ export default function SchemeGuideView({ scheme, initialLang, guide }: SchemeGu
                 </li>
               ))}
             </ul>
+          </div>
+          </div>
+          <div className="pt-4 flex justify-start">
+            <Link
+              href={`${prefix}/checker?scheme=${scheme.slug}`}
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-emerald-950 dark:text-emerald-100 bg-emerald-100 hover:bg-emerald-200 dark:bg-emerald-950/80 dark:hover:bg-emerald-900/80 border border-emerald-400 dark:border-emerald-700 transition-colors cursor-pointer shadow-xs"
+            >
+              <img
+                src="/icons/more_icons/guarantee.svg"
+                alt=""
+                className="h-5 w-5 object-contain shrink-0"
+                aria-hidden="true"
+              />
+              <span>{isHi ? 'क्या आप पात्र हैं? अपनी पात्रता तुरंत जांचें →' : 'Are You Eligible? Test Your Eligibility Now →'}</span>
+            </Link>
           </div>
         </section>
 

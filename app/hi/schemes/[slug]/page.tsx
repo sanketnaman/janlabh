@@ -147,8 +147,8 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
         },
         'serviceType': scheme.category,
         'areaServed':
-          scheme.state === 'jharkhand'
-            ? { '@type': 'AdministrativeArea', 'name': 'Jharkhand' }
+          scheme.state === 'jharkhand' || scheme.state === 'bihar'
+            ? { '@type': 'AdministrativeArea', 'name': scheme.state === 'bihar' ? 'Bihar' : 'Jharkhand' }
             : { '@type': 'Country', 'name': 'India' },
         'url': scheme.officialSources[0]?.url,
       },
@@ -173,9 +173,9 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
             ? toIstIsoDatetime('2026-12-07')
             : scheme.slug === 'jharkhand-ration-card'
               ? toIstIsoDatetime('2026-12-11')
-              : toIstIsoDatetime('2026-01-01'),
+              : toIstIsoDatetime(scheme.slug === 'bihar-mukhyamantri-udyami-yojana' ? '2026-12-15' : '2026-01-01'),
         'dateModified': guide
-          ? toIstIsoDatetime('2026-12-07')
+          ? toIstIsoDatetime(scheme.slug === 'bihar-mukhyamantri-udyami-yojana' ? '2026-12-15' : '2026-12-07')
           : toIstIsoDatetime(scheme.lastVerified, '2026-11-01'),
         'mainEntityOfPage': `https://janlabh.in/hi/schemes/${scheme.slug}`,
         'author': {

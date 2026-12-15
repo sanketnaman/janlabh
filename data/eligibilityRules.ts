@@ -1690,6 +1690,117 @@ export const SCHEME_ELIGIBILITY_CONFIGS: Record<string, SchemeEligibilityConfig>
         ]
       };
     }
+  },
+
+  // BIHAR MUKHYAMANTRI UDYAMI YOJANA
+  'bihar-mukhyamantri-udyami-yojana': {
+    schemeId: 'bihar-mukhyamantri-udyami-yojana',
+    schemeSlug: 'bihar-mukhyamantri-udyami-yojana',
+    schemeTitle_en: 'Bihar Mukhyamantri Udyami Yojana',
+    schemeTitle_hi: 'बिहार मुख्यमंत्री उद्यमी योजना',
+    questions: [
+      {
+        id: 'residency',
+        question_en: 'Are you a permanent resident of Bihar?',
+        question_hi: 'क्या आप बिहार के स्थायी निवासी हैं?',
+        options: [
+          { label_en: 'Yes (Permanent resident of Bihar)', label_hi: 'हाँ (बिहार का स्थायी निवासी)', value: 'yes' },
+          { label_en: 'No (Other state resident)', label_hi: 'नहीं (अन्य राज्य का निवासी)', value: 'no' },
+          { label_en: 'Not sure', label_hi: 'निश्चित नहीं', value: 'not-sure' }
+        ]
+      },
+      {
+        id: 'age',
+        question_en: 'Are you 18 to 50 years old on the date of application?',
+        question_hi: 'क्या आवेदन की तारीख पर आपकी आयु 18 से 50 वर्ष के बीच है?',
+        options: [
+          { label_en: 'Yes', label_hi: 'हाँ', value: 'yes' },
+          { label_en: 'No', label_hi: 'नहीं', value: 'no' },
+          { label_en: 'Not sure', label_hi: 'निश्चित नहीं', value: 'not-sure' }
+        ]
+      },
+      {
+        id: 'qualification',
+        question_en: 'Have you passed 10+2 (Intermediate), ITI, a polytechnic diploma or an equivalent qualification?',
+        question_hi: 'क्या आपने 10+2 (इंटरमीडिएट), ITI, पॉलिटेक्निक डिप्लोमा या समकक्ष योग्यता पास की है?',
+        options: [
+          { label_en: 'Yes', label_hi: 'हाँ', value: 'yes' },
+          { label_en: 'No', label_hi: 'नहीं', value: 'no' },
+          { label_en: 'Not sure', label_hi: 'निश्चित नहीं', value: 'not-sure' }
+        ]
+      },
+      {
+        id: 'existing_benefit',
+        question_en: 'Have you already taken benefit under Mukhyamantri Udyami Yojana or Laghu Udyami Yojana?',
+        question_hi: 'क्या आप मुख्यमंत्री उद्यमी योजना या लघु उद्यमी योजना का लाभ पहले ही ले चुके हैं?',
+        isExclusionCheck: true,
+        helpText_en: 'A person can take benefit under only one of the two schemes.',
+        helpText_hi: 'एक व्यक्ति दोनों में से केवल एक योजना का लाभ ले सकता है।',
+        options: [
+          { label_en: 'No (I have not taken either scheme)', label_hi: 'नहीं (मैंने दोनों में से कोई लाभ नहीं लिया)', value: 'no' },
+          { label_en: 'Yes (I am already a beneficiary)', label_hi: 'हाँ (मैं पहले से लाभार्थी हूँ)', value: 'yes' },
+          { label_en: 'Not sure', label_hi: 'निश्चित नहीं', value: 'not-sure' }
+        ]
+      }
+    ],
+    evaluate: (answers) => {
+      const { residency, age, qualification, existing_benefit } = answers;
+      if (residency === 'no' || age === 'no' || qualification === 'no' || existing_benefit === 'yes') {
+        return {
+          resultState: 'potentially_not_eligible',
+          explanation_en: residency === 'no'
+            ? 'You must be a permanent resident of Bihar.'
+            : age === 'no'
+            ? 'The age limit for Mukhyamantri Udyami Yojana is 18 to 50 years on the date of application.'
+            : qualification === 'no'
+            ? 'You need at least 10+2 (Intermediate), ITI, a polytechnic diploma or an equivalent qualification.'
+            : 'A person who has already taken benefit under Mukhyamantri Udyami Yojana or Laghu Udyami Yojana cannot apply under either scheme again.',
+          explanation_hi: residency === 'no'
+            ? 'आपको बिहार का स्थायी निवासी होना जरूरी है।'
+            : age === 'no'
+            ? 'मुख्यमंत्री उद्यमी योजना की आयु सीमा आवेदन की तारीख पर 18 से 50 वर्ष है।'
+            : qualification === 'no'
+            ? 'कम से कम 10+2 (इंटरमीडिएट), ITI, पॉलिटेक्निक डिप्लोमा या समकक्ष योग्यता जरूरी है।'
+            : 'मुख्यमंत्री उद्यमी योजना या लघु उद्यमी योजना का लाभ ले चुका व्यक्ति दोनों में से किसी में दोबारा आवेदन नहीं कर सकता।',
+          whatThisMeans_en: 'One or more eligibility criteria for Bihar Mukhyamantri Udyami Yojana are not met.',
+          whatThisMeans_hi: 'बिहार मुख्यमंत्री उद्यमी योजना की एक या अधिक पात्रता शर्तें पूरी नहीं होतीं।',
+          nextSteps_en: [
+            'Check the eligibility rules and approved project list on udyami.bihar.gov.in.',
+            'Contact the General Manager of your District Industries Centre (DIC) or call 1800-345-6214.'
+          ],
+          nextSteps_hi: [
+            'udyami.bihar.gov.in पर पात्रता नियम और स्वीकृत प्रोजेक्ट सूची देखें।',
+            'अपने जिला उद्योग केंद्र (DIC) के महाप्रबंधक से मिलें या 1800-345-6214 पर कॉल करें।'
+          ]
+        };
+      }
+      if (residency === 'not-sure' || age === 'not-sure' || qualification === 'not-sure' || existing_benefit === 'not-sure') {
+        return {
+          resultState: 'needs_verification',
+          explanation_en: 'You may qualify, but your residence, age, qualification or earlier scheme benefit must be verified before you apply.',
+          explanation_hi: 'आप पात्र हो सकते हैं, लेकिन आवेदन से पहले निवास, आयु, योग्यता या पहले लिया गया लाभ सत्यापित करना जरूरी है।',
+          whatThisMeans_en: 'Keep your matriculation certificate (date of birth), 10+2/ITI/diploma certificate and Bihar residence certificate ready for verification.',
+          whatThisMeans_hi: 'सत्यापन के लिए मैट्रिक प्रमाण पत्र (जन्मतिथि), 10+2/ITI/डिप्लोमा प्रमाण पत्र और बिहार निवास प्रमाण पत्र तैयार रखें।',
+          nextSteps_en: ['Confirm your details at your District Industries Centre (DIC) before the application window closes.'],
+          nextSteps_hi: ['आवेदन विंडो बंद होने से पहले अपने जिला उद्योग केंद्र (DIC) पर विवरण की पुष्टि करें।']
+        };
+      }
+      return {
+        resultState: 'potentially_eligible',
+        explanation_en: 'You appear to meet the residency, age and qualification criteria for Bihar Mukhyamantri Udyami Yojana.',
+        explanation_hi: 'आप बिहार मुख्यमंत्री उद्यमी योजना की निवास, आयु और योग्यता शर्तें पूरी करते दिखते हैं।',
+        whatThisMeans_en: 'You can apply online at udyami.bihar.gov.in when the annual window opens. Selection is by computerised lottery, then document scrutiny and training.',
+        whatThisMeans_hi: 'सालाना विंडो खुलने पर आप udyami.bihar.gov.in पर ऑनलाइन आवेदन कर सकते हैं। चयन कंप्यूटराइज्ड लॉटरी से होता है, उसके बाद दस्तावेज़ जांच और प्रशिक्षण होता है।',
+        nextSteps_en: [
+          'Watch udyami.bihar.gov.in for the next application window (the FY 2026-27 window was not announced as of December 2026).',
+          'Apply free at udyami.bihar.gov.in with your category component and an approved project.'
+        ],
+        nextSteps_hi: [
+          'अगली आवेदन विंडो के लिए udyami.bihar.gov.in देखते रहें (दिसंबर 2026 तक FY 2026-27 विंडो घोषित नहीं थी)।',
+          'udyami.bihar.gov.in पर अपने श्रेणी कंपोनेंट और स्वीकृत प्रोजेक्ट के साथ मुफ्त आवेदन करें।'
+        ]
+      };
+    }
   }
 };
 

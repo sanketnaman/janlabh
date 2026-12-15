@@ -1,4 +1,5 @@
 import { Scheme } from '@/types';
+import { BIHAR_UDYAMI_SCHEME } from './biharUdyamiYojana';
 
 export const SCHEMES: Scheme[] = [
   {
@@ -7679,3 +7680,5 @@ export const SCHEMES: Scheme[] = [
     metaDescription_hi: 'झारखंड राशन कार्ड डाउनलोड करें, राशन कार्ड या Acknowledgement No से स्टेटस चेक करें, लिस्ट व ऑनलाइन फॉर्म देखें और Pending at BSO ठीक करें।'
   }
 ];
+
+SCHEMES.push(BIHAR_UDYAMI_SCHEME);
