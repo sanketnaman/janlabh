@@ -118,10 +118,10 @@ export default function SchemeGuideView({ scheme, initialLang, guide }: SchemeGu
         </nav>
 
         {/* Hero Banner */}
-        {scheme.bannerImage && (
+        {(isHi ? (scheme.bannerImage_hi || scheme.bannerImage) : (scheme.bannerImage_en || scheme.bannerImage)) && (
           <div className="relative w-full overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm mb-6">
             <Image
-              src={scheme.bannerImage}
+              src={(isHi ? (scheme.bannerImage_hi || scheme.bannerImage) : (scheme.bannerImage_en || scheme.bannerImage)) as string}
               alt={isHi ? guide.h1_hi : guide.h1_en}
               width={1200}
               height={630}

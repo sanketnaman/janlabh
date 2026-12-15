@@ -33,7 +33,8 @@ export default function SchemeCard({
     }
   };
 
-  const hasBanner = showBanner && !!scheme.bannerImage;
+  const bannerSrc = isHi ? (scheme.bannerImage_hi || scheme.bannerImage) : (scheme.bannerImage_en || scheme.bannerImage);
+  const hasBanner = showBanner && !!bannerSrc;
 
   return (
     <article
@@ -45,7 +46,7 @@ export default function SchemeCard({
         {hasBanner && (
           <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-950 border-b border-slate-100 dark:border-slate-800">
             <img
-              src={scheme.bannerImage}
+              src={bannerSrc}
               alt={isHi ? scheme.title_hi : scheme.title_en}
               className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
               loading="lazy"

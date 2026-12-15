@@ -16,6 +16,9 @@ export const BIHAR_UDYAMI_SCHEME: Scheme = {
   stateLabel_hi: 'बिहार राज्य',
   status: 'Active',
   lastVerified: '15 Dec 2026',
+  bannerImage: '/images/schemes/bihar-udyami-yojana-en.webp',
+  bannerImage_en: '/images/schemes/bihar-udyami-yojana-en.webp',
+  bannerImage_hi: '/images/schemes/bihar-udyami-yojana-hi.webp',
 
   benefitSummary_en:
     'Bihar Mukhyamantri Udyami Yojana (MMUY) gives up to ₹10 lakh to set up a new manufacturing or service unit: 50% of the project cost as a grant (up to ₹5 lakh) and 50% as a loan (up to ₹5 lakh). Open to Bihar residents aged 18 to 50.',

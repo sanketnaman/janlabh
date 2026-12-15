@@ -114,14 +114,15 @@ export async function GET() {
     const schemeDate = toIsoDate(scheme.lastVerified);
 
     // EN scheme
-    const schemeImages = scheme.bannerImage ? [toImageUrl(scheme.bannerImage)] : [];
+    const schemeImagesEn = (scheme.bannerImage_en || scheme.bannerImage) ? [toImageUrl((scheme.bannerImage_en || scheme.bannerImage) as string)] : [];
+    const schemeImagesHi = (scheme.bannerImage_hi || scheme.bannerImage) ? [toImageUrl((scheme.bannerImage_hi || scheme.bannerImage) as string)] : [];
 
     entries.push({
       loc: `${baseUrl}/schemes/${scheme.slug}`,
       lastmod: schemeDate,
       changefreq: 'weekly',
       priority: '0.9',
-      images: schemeImages,
+      images: schemeImagesEn,
     });
 
     // HI scheme
@@ -130,7 +131,7 @@ export async function GET() {
       lastmod: schemeDate,
       changefreq: 'weekly',
       priority: '0.9',
-      images: schemeImages,
+      images: schemeImagesHi,
     });
   });
 

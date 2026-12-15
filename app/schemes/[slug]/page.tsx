@@ -39,7 +39,8 @@ export async function generateMetadata({ params }: SchemePageProps): Promise<Met
   const pageDescription = guide
     ? guide.metaDescription_en
     : scheme.metaDescription_en || scheme.benefitSummary_en;
-  const bannerImgUrl = scheme.bannerImage || '/images/schemes/default-banner.svg';
+  const bannerImgPath = scheme.bannerImage_en || scheme.bannerImage;
+  const bannerImgUrl = bannerImgPath || '/images/schemes/default-banner.svg';
   const fullImgUrl = bannerImgUrl.startsWith('http') ? bannerImgUrl : `https://janlabh.in${bannerImgUrl}`;
 
   return {
@@ -90,6 +91,7 @@ export default async function SchemePage({ params }: SchemePageProps) {
     notFound();
   }
 
+  const bannerImgPath = scheme.bannerImage_en || scheme.bannerImage;
   const guide = getSchemeGuide(scheme.slug);
   const relatedSchemes = SCHEMES.filter(
     (s) => s.id !== scheme.id && (s.category === scheme.category || s.state === scheme.state)
@@ -140,7 +142,7 @@ export default async function SchemePage({ params }: SchemePageProps) {
         'name': scheme.title_en,
         'alternateName': scheme.title_hi,
         'description': scheme.benefitSummary_en,
-        'image': scheme.bannerImage ? `https://janlabh.in${scheme.bannerImage}` : undefined,
+        'image': bannerImgPath ? `https://janlabh.in${bannerImgPath}` : undefined,
         'provider': {
           '@type': 'GovernmentOrganization',
           'name': scheme.officialSources[0]?.authority || 'Government of India',
@@ -167,7 +169,7 @@ export default async function SchemePage({ params }: SchemePageProps) {
         '@type': 'Article',
         'headline': guide ? guide.h1_en : scheme.title_en,
         'description': guide ? guide.metaDescription_en : scheme.benefitSummary_en,
-        'image': scheme.bannerImage ? `https://janlabh.in${scheme.bannerImage}` : 'https://janlabh.in/images/schemes/default-banner.svg',
+        'image': bannerImgPath ? `https://janlabh.in${bannerImgPath}` : 'https://janlabh.in/images/schemes/default-banner.svg',
         'datePublished':
           scheme.slug === 'guruji-student-credit-card-jharkhand'
             ? toIstIsoDatetime('2026-12-07')
