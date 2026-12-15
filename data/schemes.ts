@@ -7217,8 +7217,8 @@ export const SCHEMES: Scheme[] = [
     slug: 'jharkhand-ration-card',
     title_en: 'Jharkhand Ration Card (Aahar & JSFSS): Status Check, Pending at BSO Fix, 4 Card Types & Download',
     title_hi: 'झारखंड राशन कार्ड (आहार झारखंड): स्टेटस चेक, Pending at BSO समाधान, 4 कार्ड के फायदे व डाउनलोड',
-    seoTitle_en: 'Jharkhand Ration Card: Status Check, 4 Cards & BSO Fix',
-    seoTitle_hi: 'झारखंड राशन कार्ड: स्टेटस चेक, 4 कार्ड व Pending at BSO समाधान',
+    seoTitle_en: 'Jharkhand Ration Card: Download, Check Status, List & Form',
+    seoTitle_hi: 'झारखंड राशन कार्ड: डाउनलोड, स्टेटस चेक, लिस्ट व फॉर्म',
     shortTitle_en: 'Jharkhand Ration Card (Aahar & JSFSS)',
     shortTitle_hi: 'झारखंड राशन कार्ड (आहार व ग्रीन कार्ड)',
     category: 'food',
@@ -7402,6 +7402,26 @@ export const SCHEMES: Scheme[] = [
         a: 'An NFSA card (Yellow AAY or Pink/Red PHH) works at any e-PoS enabled Fair Price Shop in the country under One Nation One Ration Card, so a migrant worker can draw the family quota where he works. The Green (JSFSS) card is state funded and works only inside Jharkhand. [Source 3] [Source 4]'
       },
       {
+        q: 'Is there a Jharkhand ration card download PDF?',
+        a: 'There is no separate PDF card to download. Open aahar.jharkhand.gov.in/secc-cardholders/search-ration, enter your Ration Card Number, and the portal shows the cardholder record with every member listed — print it or save it as a PDF from the browser. The Mera Ration app also shows the e-ration card details. [Source 2] [Source 3]'
+      },
+      {
+        q: 'Where can I fill the ration card form in Jharkhand?',
+        a: 'The form is filled online at jsfss.jharkhand.gov.in → "Register to Apply for Rationcard". After you submit, the portal generates the filled form and an Acknowledgement Slip — print both, attach the self-declaration (Swaghoshana Patra) and self-attested copies of Aadhaar, residence proof and bank passbook, and submit the file at your Block Supply Office (BSO). [Source 1] [Source 3]'
+      },
+      {
+        q: 'How do I check my name in the Jharkhand ration card list?',
+        a: 'Open aahar.jharkhand.gov.in/secc-districts/districts, choose your district, block, panchayat/ward and Fair Price Shop dealer, and the monthly beneficiary list for that shop opens. To check only your own family, enter your Ration Card Number at aahar.jharkhand.gov.in/secc-cardholders/search-ration instead. [Source 2]'
+      },
+      {
+        q: 'What photo is needed for a Jharkhand ration card?',
+        a: 'The application asks for one passport-size colour photograph of the head of the family, as listed in the official document checklist. The photograph is uploaded with the online form. For e-KYC, the dealer verifies each member from Aadhaar on the e-PoS machine, so make sure the photo on the Aadhaar card is also clear and recent. [Source 1] [Source 3]'
+      },
+      {
+        q: 'What is the Jharkhand Ration Card Management System (ERCMS)?',
+        a: 'It is the state Electronic Ration Card Management System (ERCMS), run by the Department of Food, Public Distribution and Consumer Affairs. On the Aahar and JSFSS portals it handles the whole life of a ration card: new card applications, acknowledgement numbers, e-KYC status, district/block/dealer lists, transactions and dealer change. The public status page on jsfss.jharkhand.gov.in is the "ERCMS Search Details" page. [Source 1] [Source 2] [Source 3]'
+      },
+      {
         q: 'Is the physical ration card necessary, or can I show a digital copy at the shop?',
         a: 'The dealer authenticates the family on the e-PoS machine through Aadhaar, so a missing plastic card does not block the monthly quota — but the card number and a printout help at the counter. You can search the cardholder record with the ration card number on aahar.jharkhand.gov.in and keep a printout. If the card is lost, apply for a duplicate at the Block Supply Office with an FIR or lost-card declaration. [Source 2] [Source 3]'
       }
@@ -7450,6 +7470,26 @@ export const SCHEMES: Scheme[] = [
       {
         q: 'क्या झारखंड का राशन कार्ड दूसरे राज्य में चलेगा या स्थान बदलने पर राशन मिलेगा?',
         a: 'NFSA कार्ड (पीला AAY या गुलाबी/लाल PHH) वन नेशन वन राशन कार्ड के तहत देश की किसी भी e-PoS वाली उचित दर दुकान पर चलता है, इसलिए काम के लिए बाहर गया श्रमिक वहीं से परिवार का कोटा ले सकता है। हरा (JSFSS) कार्ड राज्य वित्तपोषित है और केवल झारखंड के भीतर चलता है। [Source 3] [Source 4]'
+      },
+      {
+        q: 'क्या झारखंड राशन कार्ड का PDF डाउनलोड होता है?',
+        a: 'कार्ड का अलग PDF डाउनलोड नहीं होता। aahar.jharkhand.gov.in/secc-cardholders/search-ration पर अपना राशन कार्ड नंबर डालें — पोर्टल पर परिवार के सभी सदस्यों वाला कार्डधारक रिकॉर्ड दिखेगा, जिसे प्रिंट करें या ब्राउज़र से PDF में सेव करें। Mera Ration ऐप में भी ई-राशन कार्ड की जानकारी दिखती है। [Source 2] [Source 3]'
+      },
+      {
+        q: 'झारखंड में राशन कार्ड फॉर्म कहाँ भरता है?',
+        a: 'फॉर्म ऑनलाइन jsfss.jharkhand.gov.in → "Register to Apply for Rationcard" पर भरा जाता है। सबमिट करने पर पोर्टल भरा हुआ फॉर्म और Acknowledgement Slip देता है — दोनों का प्रिंट लें, स्वघोषणा-पत्र (Swaghoshana Patra) व आधार, निवास प्रमाण और बैंक पासबुक की स्व-सत्यापित कॉपी लगाएं और फाइल प्रखंड आपूर्ति कार्यालय (BSO) में जमा करें। [Source 1] [Source 3]'
+      },
+      {
+        q: 'झारखंड राशन कार्ड लिस्ट में अपना नाम कैसे देखें?',
+        a: 'aahar.jharkhand.gov.in/secc-districts/districts खोलें, अपना जिला, प्रखंड, पंचायत/वार्ड और उचित दर दुकान (डीलर) चुनें — उस दुकान की मासिक पात्रता सूची खुल जाएगी। सिर्फ अपने परिवार का नाम देखने के लिए aahar.jharkhand.gov.in/secc-cardholders/search-ration पर राशन कार्ड नंबर डालें। [Source 2]'
+      },
+      {
+        q: 'झारखंड राशन कार्ड के लिए कैसी फोटो चाहिए?',
+        a: 'आधिकारिक दस्तावेज़ सूची के अनुसार परिवार के मुखिया की एक पासपोर्ट साइज रंगीन फोटो चाहिए, जिसे ऑनलाइन फॉर्म के साथ अपलोड किया जाता है। e-KYC में डीलर e-PoS मशीन पर आधार से सदस्य का सत्यापन करता है, इसलिए ध्यान रखें कि आधार कार्ड की फोटो भी साफ और नई हो। [Source 1] [Source 3]'
+      },
+      {
+        q: 'झारखंड राशन कार्ड मैनेजमेंट सिस्टम (ERCMS) क्या है?',
+        a: 'यह राज्य का Electronic Ration Card Management System (ERCMS) है, जिसे खाद्य, सार्वजनिक वितरण एवं उपभोक्ता मामले विभाग चलाता है। आहार और JSFSS पोर्टल पर यही सिस्टम राशन कार्ड का पूरा काम संभालता है — नए कार्ड का आवेदन, Acknowledgement Number, e-KYC स्टेटस, जिला/प्रखंड/डीलर सूची, लेन-देन और डीलर बदलना। jsfss.jharkhand.gov.in का स्टेटस पेज "ERCMS Search Details" कहलाता है। [Source 1] [Source 2] [Source 3]'
       },
       {
         q: 'क्या दुकान पर राशन लेने के लिए प्लास्टिक कार्ड जरूरी है या डिजिटल कॉपी चलेगी?',
@@ -7521,6 +7561,15 @@ export const SCHEMES: Scheme[] = [
     ],
     keywords: [
       'jharkhand ration card',
+      'ration card download jharkhand',
+      'ration card check jharkhand',
+      'ration card form jharkhand',
+      'jharkhand ration card photo',
+      'jharkhand ration card management system',
+      'jharkhand ration card list 2026',
+      'झारखंड राशन कार्ड डाउनलोड',
+      'झारखंड राशन कार्ड लिस्ट 2026',
+      'झारखंड राशन कार्ड फॉर्म',
       'aahar jharkhand',
       'ration card status jharkhand',
       'ration card check status jharkhand',
@@ -7556,7 +7605,7 @@ export const SCHEMES: Scheme[] = [
       'झारखंड राशन कार्ड मुफ्त चावल',
       'झारखंड ग्रीन कार्ड 5 किलो चावल'
     ],
-    metaDescription_en: 'Check Jharkhand Ration Card status with Rationcard or Acknowledgement No, fix Pending at BSO and e-KYC alerts, and see what each card gives free.',
-    metaDescription_hi: 'झारखंड राशन कार्ड स्टेटस (राशन कार्ड / Acknowledgement No) चेक करें, Pending at BSO व अधूरी e-KYC ठीक करें और जानें हर कार्ड पर क्या मुफ्त मिलता है।'
+    metaDescription_en: 'Download Jharkhand ration card, check status with Ration Card or Acknowledgement No, see list, fill online form and fix Pending at BSO.',
+    metaDescription_hi: 'झारखंड राशन कार्ड डाउनलोड करें, राशन कार्ड या Acknowledgement No से स्टेटस चेक करें, लिस्ट व ऑनलाइन फॉर्म देखें और Pending at BSO ठीक करें।'
   }
 ];

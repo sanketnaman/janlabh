@@ -469,8 +469,8 @@ export default function JharkhandRationCardView({ scheme, initialLang }: Jharkha
         { id: 'ekyc-fix', label: 'अधूरी e-KYC ("In Complete Application") कैसे ठीक करें' },
         { id: 'eligibility', label: 'पात्रता व अपवर्जन मानक (Exclusion Criteria)' },
         { id: 'documents', label: 'आवश्यक दस्तावेज़ व चेकलिस्ट' },
-        { id: 'how-to-apply', label: 'ऑनलाइन आवेदन, नाम जोड़ना व हटाना' },
-        { id: 'status-download', label: 'स्टेटस चेक, लिस्ट देखना व कार्ड डाउनलोड' },
+        { id: 'how-to-apply', label: 'ऑनलाइन आवेदन, राशन कार्ड फॉर्म व नाम जोड़ना-हटाना' },
+        { id: 'status-download', label: 'राशन कार्ड चेक, डाउनलोड व लिस्ट' },
         { id: 'helpline', label: 'शिकायत, हेल्पलाइन नंबर व सावधानी' },
         { id: 'faq', label: 'अक्सर पूछे जाने वाले सवाल' },
       ]
@@ -481,8 +481,8 @@ export default function JharkhandRationCardView({ scheme, initialLang }: Jharkha
         { id: 'ekyc-fix', label: 'How to fix the mandatory e-KYC / Incomplete alert' },
         { id: 'eligibility', label: 'Eligibility & exclusion criteria (Apvarjan Manak)' },
         { id: 'documents', label: 'Documents required & printable checklist' },
-        { id: 'how-to-apply', label: 'How to apply online, add or delete members' },
-        { id: 'status-download', label: 'Status check, beneficiary list & card download' },
+        { id: 'how-to-apply', label: 'How to apply online, ration card form, add or delete members' },
+        { id: 'status-download', label: 'Ration card check, download & beneficiary list' },
         { id: 'helpline', label: 'Grievance helpline & fraud caution' },
         { id: 'faq', label: 'Frequently asked questions' },
       ];
@@ -581,7 +581,7 @@ export default function JharkhandRationCardView({ scheme, initialLang }: Jharkha
               {isHi ? (
                 <>
                   <p>
-                    <RichInline text="झारखंड में राशन कार्ड की पूरी सेवाएं खाद्य, सार्वजनिक वितरण एवं उपभोक्ता मामले विभाग के आहार झारखंड पोर्टल (aahar.jharkhand.gov.in) और ग्रीन कार्ड पोर्टल (jsfss.jharkhand.gov.in) पर चलती हैं। [Source 1] [Source 3] राज्य में चार रंग के कार्ड जारी होते हैं — पीला (AAY), गुलाबी/लाल (PHH), हरा (JSFSS ग्रीन कार्ड) और सफेद (गैर-NFSA) — और सक्रिय कार्ड से अनाज के अलावा हर महीने 1 kg चना दाल व 1 kg नमक मुफ्त, साल में दो बार ₹10 प्रति वस्त्र धोती-साड़ी और ₹15 लाख तक अबुआ स्वास्थ्य सुरक्षा इलाज भी मिलता है। [Source 3] [Source 5] [Source 10]" />
+                    <RichInline text="झारखंड में राशन कार्ड की पूरी सेवाएं खाद्य, सार्वजनिक वितरण एवं उपभोक्ता मामले विभाग के झारखंड राशन कार्ड मैनेजमेंट सिस्टम (ERCMS) से चलती हैं — आहार झारखंड पोर्टल (aahar.jharkhand.gov.in) और ग्रीन कार्ड पोर्टल (jsfss.jharkhand.gov.in) पर। [Source 1] [Source 3] राज्य में चार रंग के कार्ड जारी होते हैं — पीला (AAY), गुलाबी/लाल (PHH), हरा (JSFSS ग्रीन कार्ड) और सफेद (गैर-NFSA) — और सक्रिय कार्ड से अनाज के अलावा हर महीने 1 kg चना दाल व 1 kg नमक मुफ्त, साल में दो बार ₹10 प्रति वस्त्र धोती-साड़ी और ₹15 लाख तक अबुआ स्वास्थ्य सुरक्षा इलाज भी मिलता है। [Source 3] [Source 5] [Source 10]" />
                   </p>
                   <p>
                     <RichInline text="यदि आप jsfss.jharkhand.gov.in के 'Check Application Status' (ERCMS Search Details) पेज पर 'Pending at BSO' और लाल अक्षरों में 'Not Completed (To complete Application Ekyc is Mandatory) / In Complete Application' देख रहे हैं, तो घबराएं नहीं — आपका आवेदन रद्द नहीं हुआ है। नीचे हमने हर कार्ड के फायदे, पात्रता जांच (Eligibility Checker), जरूरी दस्तावेज़ और Pending at BSO व e-KYC ठीक करने का पूरा तरीका आधिकारिक स्रोतों के साथ दिया है। [Source 1] [Source 2]" />
@@ -590,7 +590,7 @@ export default function JharkhandRationCardView({ scheme, initialLang }: Jharkha
               ) : (
                 <>
                   <p>
-                    <RichInline text="Ration card services in Jharkhand are managed by the Department of Food, Public Distribution and Consumer Affairs on aahar.jharkhand.gov.in (ERCMS and NFSA) and jsfss.jharkhand.gov.in (Green Card). [Source 1] [Source 3] The state issues four card types — Yellow (AAY), Pink/Red (PHH), Green (JSFSS), and White (Non-NFSA) — where active AAY, PHH, and Green cards also unlock 1 kg free Chana Dal and 1 kg free salt every month, ₹10 Sona Sobran dhoti-saree twice a year, and up to ₹15 lakh cashless treatment under Abua Swasthya Suraksha Yojana. [Source 3] [Source 5] [Source 10]" />
+                    <RichInline text="Ration card services in Jharkhand are run by the Department of Food, Public Distribution and Consumer Affairs through the Jharkhand Ration Card Management System (ERCMS) on aahar.jharkhand.gov.in and jsfss.jharkhand.gov.in (Green Card). [Source 1] [Source 3] The state issues four card types — Yellow (AAY), Pink/Red (PHH), Green (JSFSS), and White (Non-NFSA) — where active AAY, PHH, and Green cards also unlock 1 kg free Chana Dal and 1 kg free salt every month, ₹10 Sona Sobran dhoti-saree twice a year, and up to ₹15 lakh cashless treatment under Abua Swasthya Suraksha Yojana. [Source 3] [Source 5] [Source 10]" />
                   </p>
                   <p>
                     <RichInline text="If your 'Check Application Status' result on jsfss.jharkhand.gov.in (ERCMS Search Details) shows 'Pending at BSO' along with the red message 'Not Completed (To complete Application Ekyc is Mandatory) / In Complete Application', your file is not rejected. Below you can compare all four card colors, run our eligibility checker, check documents, and follow the exact fix to clear e-KYC and BSO verification. [Source 1] [Source 2]" />
@@ -1040,6 +1040,20 @@ export default function JharkhandRationCardView({ scheme, initialLang }: Jharkha
                 ? 'ऑनलाइन आवेदन कैसे करें (नया कार्ड, ग्रीन कार्ड, नाम जोड़ना व हटाना)'
                 : 'How to Apply Online (New Card, Green Card, Add or Delete Member)'}
             </h2>
+            <div className="p-4 rounded-xl bg-amber-50/70 dark:bg-amber-950/25 border border-amber-200 dark:border-amber-900/50 space-y-1.5">
+              <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+                {isHi ? 'राशन कार्ड फॉर्म झारखंड (ऑनलाइन फॉर्म व प्रिंट)' : 'Ration Card Form Jharkhand (online form and print)'}
+              </h3>
+              {isHi ? (
+                <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                  <RichInline text="राशन कार्ड फॉर्म कोई अलग PDF नहीं है — इसे jsfss.jharkhand.gov.in पर 'Register to Apply for Rationcard' में ऑनलाइन भरें, फिर पोर्टल का भरा हुआ फॉर्म और Acknowledgement Slip प्रिंट करें। स्वघोषणा-पत्र (Swaghoshana Patra) तथा आधार, निवास प्रमाण व बैंक पासबुक की स्व-सत्यापित कॉपी लगाकर फाइल प्रखंड आपूर्ति कार्यालय में जमा करें। [Source 1] [Source 3]" />
+                </p>
+              ) : (
+                <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                  <RichInline text="The ration card form is not a separate PDF — fill it online at jsfss.jharkhand.gov.in under 'Register to Apply for Rationcard', then print the filled form and the Acknowledgement Slip the portal generates. Attach the self-declaration (Swaghoshana Patra) and self-attested Aadhaar, residence proof and bank passbook, and submit the file at your Block Supply Office. [Source 1] [Source 3]" />
+                </p>
+              )}
+            </div>
             <div className="space-y-3">
               {applySteps.map((step, i) => (
                 <div
@@ -1060,41 +1074,66 @@ export default function JharkhandRationCardView({ scheme, initialLang }: Jharkha
           >
             <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
               {isHi
-                ? 'राशन कार्ड स्टेटस चेक, पात्रता सूची और कार्ड डाउनलोड कैसे करें'
-                : 'How to Check Status, Beneficiary List, Transactions & Download Card'}
+                ? 'राशन कार्ड चेक झारखंड: स्टेटस, डाउनलोड व पात्रता सूची'
+                : 'Ration Card Check Jharkhand: Status, Download & Beneficiary List'}
             </h2>
-            <div className="space-y-3 text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-              {isHi ? (
-                <>
-                  <p>
-                    <strong className="font-bold text-slate-900 dark:text-white">1. आवेदन का लाइव स्टेटस (Acknowledgement No से):</strong>{' '}
-                    <RichInline text="jsfss.jharkhand.gov.in → Check Application Status (ERCMS Search Details) खोलें। Ration Card Number या Acknowledgement No डालें — स्क्रीन पर Status (Pending at BSO / DSO / Approved) और ekyc Status दिख जाएगा। [Source 1] [Source 3]" />
-                  </p>
-                  <p>
-                    <strong className="font-bold text-slate-900 dark:text-white">2. राशन कार्ड लिस्ट व कार्ड विवरण देखें / प्रिंट करें:</strong>{' '}
-                    <RichInline text="सीधे aahar.jharkhand.gov.in/secc-cardholders/search-ration पर जाकर अपना Ration Card Number दर्ज करें, या aahar.jharkhand.gov.in/secc-districts/districts से जिला, प्रखंड, पंचायत/वार्ड और डीलर चुनकर मासिक पात्रता सूची देखें। कार्ड की डिजिटल जानकारी 'Mera Ration' ऐप में भी दिखती है। [Source 2]" />
-                  </p>
-                  <p>
-                    <strong className="font-bold text-slate-900 dark:text-white">3. हर महीने का राशन उठाव (Transaction History) चेक करें:</strong>{' '}
-                    <RichInline text="डीलर द्वारा कितना अनाज मिला यह देखने के लिए aahar.jharkhand.gov.in/cardholder-transactions/search-transaction पर जाकर अपना राशन कार्ड नंबर, महीना और वर्ष दर्ज करें। [Source 8]" />
-                  </p>
-                </>
-              ) : (
-                <>
-                  <p>
-                    <strong className="font-bold text-slate-900 dark:text-white">1. Track live ERCMS application status:</strong>{' '}
+            <div className="space-y-4 text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+              <div className="space-y-1.5">
+                <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+                  {isHi
+                    ? '1. राशन कार्ड चेक झारखंड: आवेदन का लाइव स्टेटस (Acknowledgement No से)'
+                    : '1. Ration Card Check Jharkhand: live application status (Acknowledgement No)'}
+                </h3>
+                <p>
+                  {isHi ? (
+                    <RichInline text="jsfss.jharkhand.gov.in → Check Application Status (ERCMS Search Details) खोलें। Ration Card Number या Acknowledgement No डालें — स्क्रीन पर Status (Pending at Operator / Pending at BSO / Pending at DSO / Approved) और ekyc Status दिख जाएगा। [Source 1] [Source 3]" />
+                  ) : (
                     <RichInline text="Open jsfss.jharkhand.gov.in → Check Application Status (ERCMS Search Details). Enter either the Rationcard No or the Acknowledgement No to see your current stage (Pending at Operator / Pending at BSO / Pending at DSO) and the ekyc Status. [Source 1] [Source 3]" />
-                  </p>
-                  <p>
-                    <strong className="font-bold text-slate-900 dark:text-white">2. Search Ration Card details, monthly list & download e-card:</strong>{' '}
-                    <RichInline text="Visit aahar.jharkhand.gov.in/secc-cardholders/search-ration with your Ration Card Number to view and print the cardholder record, or browse district/block/dealer rosters at aahar.jharkhand.gov.in/secc-districts/districts. The Mera Ration app also shows your e-ration card details. [Source 2]" />
-                  </p>
-                  <p>
-                    <strong className="font-bold text-slate-900 dark:text-white">3. Check monthly ration distribution history:</strong>{' '}
+                  )}
+                </p>
+              </div>
+              <div className="space-y-1.5">
+                <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+                  {isHi
+                    ? '2. झारखंड राशन कार्ड डाउनलोड (ई-राशन कार्ड देखें व प्रिंट करें)'
+                    : '2. Jharkhand Ration Card Download: view and print e-ration card'}
+                </h3>
+                <p>
+                  {isHi ? (
+                    <RichInline text="aahar.jharkhand.gov.in/secc-cardholders/search-ration पर अपना Ration Card Number डालें — पोर्टल कार्डधारक रिकॉर्ड दिखाता है, जिसे आप देख, प्रिंट या ब्राउज़र से PDF में सेव कर सकते हैं। कार्ड की डिजिटल जानकारी 'Mera Ration' ऐप में भी दिखती है। [Source 2]" />
+                  ) : (
+                    <RichInline text="Open aahar.jharkhand.gov.in/secc-cardholders/search-ration and enter your Ration Card Number — the portal shows the cardholder record, which you can view, print or save as a PDF from the browser. The Mera Ration app also shows your e-ration card details. [Source 2]" />
+                  )}
+                </p>
+              </div>
+              <div className="space-y-1.5">
+                <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+                  {isHi
+                    ? '3. झारखंड राशन कार्ड लिस्ट 2026 (जिला, प्रखंड, पंचायत व डीलर)'
+                    : '3. Jharkhand Ration Card List 2026: district, block, panchayat and dealer'}
+                </h3>
+                <p>
+                  {isHi ? (
+                    <RichInline text="aahar.jharkhand.gov.in/secc-districts/districts खोलें और अपना जिला, प्रखंड, पंचायत/वार्ड और उचित दर दुकान (डीलर) चुनें — उस दुकान की मासिक पात्रता सूची (beneficiary list) खुल जाएगी। [Source 2]" />
+                  ) : (
+                    <RichInline text="Open aahar.jharkhand.gov.in/secc-districts/districts and choose your district, block, panchayat/ward and Fair Price Shop dealer — the monthly beneficiary list for that shop opens. [Source 2]" />
+                  )}
+                </p>
+              </div>
+              <div className="space-y-1.5">
+                <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+                  {isHi
+                    ? '4. हर महीने का राशन उठाव (Transaction History)'
+                    : '4. Monthly ration lift history (transactions)'}
+                </h3>
+                <p>
+                  {isHi ? (
+                    <RichInline text="डीलर द्वारा कितना अनाज मिला यह देखने के लिए aahar.jharkhand.gov.in/cardholder-transactions/search-transaction पर जाकर अपना राशन कार्ड नंबर, महीना और वर्ष दर्ज करें। [Source 8]" />
+                  ) : (
                     <RichInline text="Open aahar.jharkhand.gov.in/cardholder-transactions/search-transaction and enter your Ration Card Number, month, and year to verify exact quantities lifted on e-PoS. [Source 8]" />
-                  </p>
-                </>
-              )}
+                  )}
+                </p>
+              </div>
             </div>
           </section>
 
