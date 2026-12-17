@@ -116,6 +116,14 @@ export default function UpdateDetailView({
                 <Calendar className="h-3.5 w-3.5" />
                 {update.publishedDate}
               </span>
+              {update.updatedDate && update.updatedDate !== update.publishedDate && (
+                <>
+                  <span>·</span>
+                  <span className="flex items-center gap-1 text-sky-700 dark:text-sky-400 font-medium">
+                    {isHi ? `अपडेट: ${update.updatedDate}` : `Updated: ${update.updatedDate}`}
+                  </span>
+                </>
+              )}
             </div>
 
             <button
@@ -151,12 +159,12 @@ export default function UpdateDetailView({
             <div className="bg-emerald-50/70 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800/80 p-4 sm:p-5 space-y-2 text-xs sm:text-sm">
               <div className="flex flex-wrap items-center gap-2 font-bold text-emerald-900 dark:text-emerald-300">
                 <ShieldCheck className="h-4 w-4 text-emerald-600 shrink-0" />
-                <span>{isHi ? 'अंतिम सत्यापन: 1 दिसंबर 2026' : 'Last verified: 1 Dec 2026'}</span>
+                <span>{isHi ? 'अंतिम सत्यापन: 17 दिसंबर 2026' : 'Last verified: 17 Dec 2026'}</span>
               </div>
               <p className="text-slate-800 dark:text-slate-200 font-medium">
                 {isHi
-                  ? 'अगली किस्त (25वीं): दिसंबर 2026 – मार्च 2027 के बीच संभावित, आधिकारिक तिथि अभी घोषित नहीं हुई है'
-                  : 'Next installment (25th): expected Dec 2026 – Mar 2027, official date not announced yet'}
+                  ? 'अगली किस्त (25वीं): दिसंबर 2026 – मार्च 2027 चक्र में; आधिकारिक तिथि अभी घोषित नहीं हुई है (मीडिया रिपोर्टों में फरवरी 2027 की संभावना)'
+                  : 'Next installment (25th): in the Dec 2026 – Mar 2027 cycle; official date not announced yet (media reports point to February 2027 as a possibility)'}
               </p>
               {update.officialSource?.url && (
                 <a
@@ -257,7 +265,9 @@ export default function UpdateDetailView({
                           <span>{isHi ? 'दिसंबर 2026 – मार्च 2027 (संभावित)' : 'Dec 2026 – Mar 2027 (Expected)'}</span>
                         </span>
                         <div className="text-[10px] text-slate-500 mt-0.5">
-                          {isHi ? 'मंत्रालय द्वारा आधिकारिक घोषणा प्रतीक्षित' : 'Official announcement awaited from Ministry'}
+                          {isHi
+                            ? 'मंत्रालय द्वारा आधिकारिक घोषणा प्रतीक्षित; रिपोर्टों में फरवरी 2027 की संभावना'
+                            : 'Official announcement awaited from Ministry; reports point to Feb 2027 as a possibility'}
                         </div>
                       </td>
                       <td className="py-2.5 px-3 font-semibold text-slate-800 dark:text-slate-200">
@@ -454,9 +464,9 @@ export default function UpdateDetailView({
                   </span>
                 </h2>
                 <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
-                  {isHi
-                    ? 'यदि 24वीं किस्त का पैसा नहीं आया है, तो अपने स्टेटस में इन 4 बिंदुओं की जांच करें:'
-                    : 'If your 24th installment was not credited, check these 4 critical points in your portal status:'}
+                                      {isHi
+                      ? 'यदि ₹2,000 की किस्त का पैसा नहीं आया है, तो अपने स्टेटस में इन 4 बिंदुओं की जांच करें:'
+                      : 'If your ₹2,000 installment was not credited, check these 4 critical points in your portal status:'}
                 </p>
               </div>
 
@@ -604,8 +614,8 @@ export default function UpdateDetailView({
                 </h2>
                 <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
                   {isHi
-                    ? '24वीं व 25वीं किस्त, लैंड सीडिंग, रजिस्ट्रेशन नंबर और ई-केवाईसी से जुड़े जरूरी सवाल:'
-                    : 'Essential queries regarding 24th/25th installment dates, registration number retrieval, and land seeding:'}
+                    ? 'इस अपडेट से जुड़े आम सवालों के जवाब:'
+                    : 'Answers to common questions about this update:'}
                 </p>
               </div>
 

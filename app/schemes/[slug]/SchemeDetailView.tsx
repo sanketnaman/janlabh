@@ -739,13 +739,13 @@ export default function SchemeDetailView({
                   <div className="flex items-center gap-1.5 font-bold text-emerald-950 dark:text-emerald-300">
                     <Sparkles className="h-4 w-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
                     <span>
-                      {isHi ? 'मंईयां सम्मान योजना: अगली किस्त व DBT स्टेटस अपडेट' : 'Maiya Samman Yojana: Next Installment & DBT Status'}
+                      {isHi ? 'मंईयां सम्मान योजना: ₹2,500 मासिक किस्त और 28वीं किस्त का इंतजार' : 'Maiya Samman Yojana: ₹2,500 Monthly Installment & 28th Installment Awaited'}
                     </span>
                   </div>
                   <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
                     {isHi
-                      ? 'स्वीकृत लाभार्थियों के खाते में मासिक किस्त सीधे डीबीटी द्वारा ट्रांसफर की जाती है। यदि पैसा नहीं आया, तो बैंक में आधार-NPCI लिंक की स्थिति तुरंत जांचें।'
-                      : 'Monthly installments are credited directly via DBT to approved beneficiaries. If payment is delayed, verify your bank account’s Aadhaar-NPCI seeding.'}
+                      ? 'पात्र महिलाओं को हर महीने ₹2,500 (सालाना ₹30,000) DBT से मिलते हैं। 27वीं किस्त 17 नवंबर 2026 के आसपास से जमा हुई; 28वीं किस्त की तारीख अभी घोषित नहीं है। ऑनलाइन सार्वजनिक स्टेटस पेज नहीं है — बैंक पासबुक, प्रखंड/CDPO कार्यालय या हेल्पलाइन 1800-890-0215 देखें।'
+                      : 'Eligible women get ₹2,500 per month (₹30,000 a year) by DBT. The 27th installment was credited from around 17 November 2026; the 28th installment date is not announced yet. There is no public online status page — check your bank passbook, the block/CDPO office or call 1800-890-0215.'}
                   </p>
                 </div>
                 <Link
@@ -903,13 +903,13 @@ export default function SchemeDetailView({
                   <div className="flex items-center gap-1.5 font-bold text-teal-950 dark:text-teal-300">
                     <Sparkles className="h-4 w-4 text-teal-600 dark:text-teal-400 shrink-0" />
                     <span>
-                      {isHi ? 'लाड़ली बहना योजना: हर माह 10 तारीख को ₹1,250 किस्त, अंतिम सूची एवं समग्र ई-केवाईसी अपडेट' : 'Ladli Behna Yojana MP: ₹1,250 Monthly Installment on 10th, Antim Suchi & Samagra e-KYC Guide'}
+                      {isHi ? 'लाड़ली बहना योजना: अब हर माह ₹1,500 किस्त; 43वीं किस्त 13 दिसंबर 2026 को जारी' : 'Ladli Behna Yojana MP: ₹1,500 Monthly Installment; 43rd Released on 13 December 2026'}
                     </span>
                   </div>
                   <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
                     {isHi
-                      ? 'हर महीने 10 तारीख को बहनों के एकल बैंक खाते में ₹1,250 की किस्त DBT द्वारा ट्रांसफर होती है। तीसरे चरण (3rd Round) के नए आवेदन व ई-केवाईसी समग्र पोर्टल (samagra.gov.in) पर एक्टिव बायोमेट्रिक/ओटीपी से जुड़े हैं। ₹450 एलपीजी सिलेंडर रिफिल का लाभ भी प्राप्त करें।'
-                      : 'Guaranteed credit of ₹1,250 every month on the 10th directly to single Aadhaar-linked accounts via DBT. Check antim suchi name list and Samagra e-KYC status at cmladlibahna.mp.gov.in.'}
+                      ? 'नवंबर 2025 से पात्र बहनों को हर महीने ₹1,500 (सालाना ₹18,000) मिल रहे हैं। 43वीं किस्त 13 दिसंबर 2026 को सिंगरौली से जारी हुई (1.24 करोड़ महिलाओं को ₹1,831.86 करोड़)। स्टेटस और समग्र e-KYC cmladlibahna.mp.gov.in व samagra.gov.in पर देखें; दिसंबर 2026 तक नया पंजीकरण राउंड खुला नहीं है।'
+                      : 'Since November 2025 eligible women get ₹1,500 per month (₹18,000 a year). The 43rd installment was released on 13 December 2026 from Singrauli (₹1,831.86 crore to 1.24 crore women). Check status and Samagra e-KYC at cmladlibahna.mp.gov.in and samagra.gov.in; no fresh registration round is open as of December 2026.'}
                   </p>
                 </div>
                 <a
@@ -2113,14 +2113,14 @@ export default function SchemeDetailView({
                 <div>
                   <h2 className="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
                     <Sparkles className="h-5 w-5 text-teal-600 dark:text-teal-400" />
-                    <span>{isHi ? 'मुख्यमंत्री लाड़ली बहना योजना (MP): ₹1,250 मासिक किस्त, 3rd राउंड आवेदन व समग्र ई-केवाईसी गाइड' : 'MP Ladli Behna: ₹1,250 Monthly Installment, 3rd Round Camps & Samagra e-KYC Guide'}</span>
+                    <span>{isHi ? 'मुख्यमंत्री लाड़ली बहना योजना (MP): ₹1,500 मासिक किस्त, स्टेटस चेक व समग्र ई-केवाईसी गाइड' : 'MP Ladli Behna: ₹1,500 Monthly Installment, Status Check & Samagra e-KYC Guide'}</span>
                   </h2>
                   <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
-                    {isHi ? 'हर माह 10 तारीख को किस्त ट्रांसफर, समग्र आईडी से अंतिम सूची व स्टेटस चेक, ₹450 गैस सिलेंडर सब्सिडी एवं समस्या समाधान' : '10th of every month installment calendar, antim suchi name check via Samagra ID, ₹450 LPG subsidy & troubleshooting'}
+                    {isHi ? 'किस्त कैलेंडर, समग्र आईडी से अंतिम सूची व स्टेटस चेक, e-KYC व समस्या समाधान' : 'Installment calendar, antim suchi name check via Samagra ID, e-KYC & troubleshooting'}
                   </p>
                 </div>
                 <span className="self-start sm:self-auto px-3 py-1 bg-teal-100 dark:bg-teal-950/60 text-teal-800 dark:text-teal-300 font-bold text-xs rounded-full">
-                  {isHi ? 'हर माह ₹1,250 DBT' : '₹1,250 Monthly DBT'}
+                  {isHi ? 'हर माह ₹1,500 DBT' : '₹1,500 Monthly DBT'}
                 </span>
               </div>
 
@@ -2140,21 +2140,21 @@ export default function SchemeDetailView({
                         {isHi ? 'मासिक आर्थिक सहायता (किस्त कैलेंडर)' : 'Monthly Grant (Installment Calendar)'}
                       </td>
                       <td className="py-2.5 px-3 font-bold text-teal-600 dark:text-teal-400">
-                        ₹1,250 {isHi ? 'प्रति माह (हर माह 10 तारीख)' : 'Per Month (10th of every month)'}
+                        ₹1,500 {isHi ? 'प्रति माह' : 'Per Month'}
                       </td>
                       <td className="py-2.5 px-3">
-                        {isHi ? 'हर माह की 10 तारीख को बैंक खाते में सीधे ट्रांसफर। त्योहारों (जैसे रक्षाबंधन) पर अग्रिम भुगतान या अतिरिक्त बोनस भी मिलता है। सरकार का आगामी लक्ष्य इसे ₹3,000/माह करना है।' : 'Direct Aadhaar DBT transfer on the 10th of each month. Advanced or bonus payments during festive seasons. Target escalation up to ₹3,000/month.'}
+                        {isHi ? 'आधार DBT से सीधे बैंक खाते में। तारीख हर माह राज्य सरकार घोषित करती है (43वीं किस्त 13 दिसंबर 2026, 42वीं 13 नवंबर 2026)। 44वीं किस्त की तारीख अभी घोषित नहीं है।' : 'Paid by Aadhaar DBT. The date is announced each month by the state government (43rd installment 13 Dec 2026, 42nd 13 Nov 2026). The 44th installment date is not announced yet.'}
                       </td>
                     </tr>
                     <tr className="hover:bg-slate-50 dark:hover:bg-slate-800/40">
                       <td className="py-2.5 px-3 font-bold text-slate-900 dark:text-white">
-                        {isHi ? 'तीसरा चरण नया आवेदन (3rd Round)' : '3rd Round New Applications'}
+                        {isHi ? 'नया पंजीकरण (नया राउंड)' : 'Fresh Registration (New Round)'}
                       </td>
                       <td className="py-2.5 px-3 font-bold text-slate-900 dark:text-white">
-                        {isHi ? 'ग्राम पंचायत व वार्ड कैंप्स (ऑनलाइन घर बैठे नहीं)' : 'In-Person Panchayat & Ward Camps'}
+                        {isHi ? 'दिसंबर 2026 तक खुला नहीं; केवल अधिसूचित शिविरों में' : 'Not open as of Dec 2026; notified camps only'}
                       </td>
                       <td className="py-2.5 px-3">
-                        {isHi ? 'आवेदन केवल अधिकृत ग्राम पंचायत या आंगनवाड़ी कैंप में लाइव फोटो खींचकर जमा होता है। फॉर्म भरने के बाद पावती पर्ची (Acknowledgement Slip) अवश्य लें।' : 'Registrations require in-person camp attendance with live webcam photo. Do not fall for unauthorized private mobile apps or cyber cafe scams.'}
+                        {isHi ? 'नए आवेदन केवल अधिसूचित ग्राम पंचायत या वार्ड शिविरों में लाइव फोटो के साथ लिए जाते हैं। दिसंबर 2026 तक नया ऑनलाइन राउंड खुला नहीं है; मुख्यमंत्री ने कहा था कि छूटी पात्र महिलाएं अगले साल शामिल की जाएंगी। एजेंट या निजी ऐप से बचें।' : 'Fresh applications are entered only at notified Gram Panchayat or Ward camps with a live photo. No fresh online round was open as of December 2026; the Chief Minister said eligible left-out women will be included next year. Avoid agents and private apps.'}
                       </td>
                     </tr>
                     <tr className="hover:bg-slate-50 dark:hover:bg-slate-800/40">
@@ -2181,13 +2181,13 @@ export default function SchemeDetailView({
                     </tr>
                     <tr className="hover:bg-slate-50 dark:hover:bg-slate-800/40">
                       <td className="py-2.5 px-3 font-bold text-slate-900 dark:text-white">
-                        {isHi ? '₹450 घरेलू एलपीजी गैस सिलेंडर (LPG Subsidy)' : '₹450 Domestic LPG Cylinder Refill'}
+                        {isHi ? 'राशि में बढ़ोतरी (₹1,250 → ₹1,500)' : 'Amount Hike (₹1,250 → ₹1,500)'}
                       </td>
                       <td className="py-2.5 px-3 font-bold text-amber-600 dark:text-amber-400">
-                        {isHi ? 'उज्ज्वला व गैर-उज्ज्वला पात्र लाड़ली बहनें' : 'PMUY & Non-PMUY Eligible Women'}
+                        {isHi ? 'नवंबर 2025 से लागू' : 'Effective November 2025'}
                       </td>
                       <td className="py-2.5 px-3">
-                        {isHi ? 'जिन लाड़ली बहनों के नाम गैस कनेक्शन है, उन्हें ₹450 में सिलेंडर मिलता है। अपनी 17 अंकों की एलपीजी उपभोक्ता आईडी को पोर्टल पर लिंक कराएं; सब्सिडी सीधे खाते में आती है।' : 'Beneficiaries with LPG connection in their own name pay net ₹450. Link 17-digit LPG ID with Ladli Behna portal; subsidy differential is credited via DBT.'}
+                        {isHi ? 'नवंबर 2025 से मासिक सहायता ₹1,250 से बढ़ाकर ₹1,500 कर दी गई है (सालाना ₹18,000)। आधिकारिक आदेश cmladlibahna.mp.gov.in पर उपलब्ध है।' : 'From November 2025 the monthly assistance was raised from ₹1,250 to ₹1,500 (₹18,000 a year). The official order is available on cmladlibahna.mp.gov.in.'}
                       </td>
                     </tr>
                     <tr className="hover:bg-slate-50 dark:hover:bg-slate-800/40">
@@ -2214,8 +2214,8 @@ export default function SchemeDetailView({
                   </div>
                   <p className="leading-relaxed">
                     {isHi
-                      ? 'लाड़ली बहना योजना की ₹1,250 की किस्त केवल महिला के स्वयं के नाम वाले एकल (Individual) बैंक खाते में ही भेजी जाती है। यदि खाता पति या परिवार के किसी अन्य सदस्य के साथ संयुक्त (Joint) है, तो पीएफएमएस और एनपीसीआई डीबीटी क्लियरिंग सिस्टम लेनदेन को निरस्त कर देता है। समाधान: किसी भी बैंक या पोस्ट ऑफिस (IPPB) में नया एकल शून्य-शेष खाता खुलवाकर तुरंत आधार डीबीटी सीडिंग फॉर्म जमा करें।'
-                      : 'The ₹1,250 monthly installment is cleared solely into an individual (single) account in the applicant\'s own name. Joint accounts shared with spouses or family members fail DBT clearing due to name-mismatch validations. Open an individual zero-balance account (e.g. at IPPB or any public bank) and enable NPCI Aadhaar DBT mapping immediately.'}
+                      ? 'लाड़ली बहना योजना की ₹1,500 की किस्त केवल महिला के स्वयं के नाम वाले एकल (Individual) बैंक खाते में ही भेजी जाती है। यदि खाता पति या परिवार के किसी अन्य सदस्य के साथ संयुक्त (Joint) है, तो पीएफएमएस और एनपीसीआई डीबीटी क्लियरिंग सिस्टम लेनदेन को निरस्त कर देता है। समाधान: किसी भी बैंक या पोस्ट ऑफिस (IPPB) में नया एकल शून्य-शेष खाता खुलवाकर तुरंत आधार डीबीटी सीडिंग फॉर्म जमा करें।'
+                      : 'The ₹1,500 monthly installment is cleared solely into an individual (single) account in the applicant\'s own name. Joint accounts shared with spouses or family members fail DBT clearing due to name-mismatch validations. Open an individual zero-balance account (e.g. at IPPB or any public bank) and enable NPCI Aadhaar DBT mapping immediately.'}
                   </p>
                 </div>
 

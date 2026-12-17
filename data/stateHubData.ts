@@ -65,8 +65,8 @@ export const STATE_HUB_PROFILES: Record<SchemeState, StateHubProfile> = {
         name_en: 'Mukhyamantri Maiya Samman Portal',
         name_hi: 'मंईयां सम्मान पोर्टल',
         url: 'https://mmmsy.jharkhand.gov.in',
-        purpose_en: 'Official application verification, DBT payment tracker, and village list for women assistance.',
-        purpose_hi: 'मंईयां सम्मान योजना आवेदन सत्यापन, भुगतान स्थिति और लाभार्थी सूची की आधिकारिक वेबसाइट।',
+        purpose_en: 'Official portal of the Mukhyamantri Maiya Samman Yojana (operator and official login).',
+        purpose_hi: 'मुख्यमंत्री मंईयां सम्मान योजना का आधिकारिक पोर्टल (ऑपरेटर व अधिकारी लॉगिन)।',
         category: 'welfare',
       },
       {
@@ -119,8 +119,8 @@ export const STATE_HUB_PROFILES: Record<SchemeState, StateHubProfile> = {
       {
         q_en: 'How can I check my welfare DBT payment status in Jharkhand?',
         q_hi: 'झारखंड में किसी भी योजना का DBT पेमेंट स्टेटस कैसे चेक करें?',
-        a_en: 'You can check your DBT status on PFMS (pfms.nic.in) under "Know Your Payments", via the scheme portal (e.g., mmmsy.jharkhand.gov.in for Maiya Samman), or at your local Pragya Kendra using your Aadhaar number.',
-        a_hi: 'आप PFMS (pfms.nic.in) पर "Know Your Payments" में, संबंधित योजना पोर्टल (जैसे मंईयां सम्मान हेतु mmmsy.jharkhand.gov.in) पर, अथवा नजदीकी प्रज्ञा केंद्र पर अपने आधार नंबर से डीबीटी स्टेटस देख सकते हैं।',
+        a_en: 'Check PFMS (pfms.nic.in) under "Know Your Payments" or your bank passbook/SMS. For Maiya Samman there is no public online status portal; ask at the block/CDPO office with your acknowledgement receipt or call 1800-890-0215.',
+        a_hi: 'PFMS (pfms.nic.in) पर "Know Your Payments" में या अपनी बैंक पासबुक/SMS में देखें। मंईयां सम्मान के लिए सार्वजनिक ऑनलाइन स्टेटस पोर्टल नहीं है; पावती रसीद लेकर प्रखंड/CDPO कार्यालय पूछें या 1800-890-0215 पर कॉल करें।',
       },
       {
         q_en: 'What is the official turnaround time for a Domicile Certificate on Jharsewa?',
@@ -331,9 +331,9 @@ export const STATE_HUB_PROFILES: Record<SchemeState, StateHubProfile> = {
   'madhya-pradesh': {
     stateId: 'madhya-pradesh',
     welfareOverview_en:
-      'Madhya Pradesh is renowned for pioneering direct benefit transfer ecosystems built on the unified Samagra ID. Its landmark program, Mukhyamantri Ladli Behna Yojana, provides ₹1,250 every month directly to over 1.29 crore women. For unorganized workers, the Sambal 2.0 portal delivers comprehensive life insurance, maternity grants, education assistance, and electrical bill waivers. MP also tops agricultural farmer welfare through the Mukhyamantri Kisan Kalyan Yojana matching central grants.',
+      'Madhya Pradesh is renowned for pioneering direct benefit transfer ecosystems built on the unified Samagra ID. Its landmark program, Mukhyamantri Ladli Behna Yojana, provides ₹1,500 every month directly to over 1.24 crore women. For unorganized workers, the Sambal 2.0 portal delivers comprehensive life insurance, maternity grants, education assistance, and electrical bill waivers. MP also tops agricultural farmer welfare through the Mukhyamantri Kisan Kalyan Yojana matching central grants.',
     welfareOverview_hi:
-      'मध्य प्रदेश का जनकल्याण तंत्र समग्र आईडी (Samagra ID) पर आधारित पारदर्शी डीबीटी मॉडल के लिए प्रसिद्ध है। मुख्यमंत्री लाड़ली बहना योजना के अंतर्गत राज्य की 1.29 करोड़ से अधिक महिलाओं के खाते में हर माह ₹1,250 सीधे भेजे जाते हैं। असंगठित श्रमिकों के लिए संबल 2.0 योजना के तहत अनुग्रह सहायता, प्रसूति सहायता और छात्रवृत्ति मिलती है। इसके अलावा किसान कल्याण योजना के तहत किसानों को राज्य टॉप-अप दिया जाता है।',
+      'मध्य प्रदेश का जनकल्याण तंत्र समग्र आईडी (Samagra ID) पर आधारित पारदर्शी डीबीटी मॉडल के लिए प्रसिद्ध है। मुख्यमंत्री लाड़ली बहना योजना के अंतर्गत राज्य की 1.24 करोड़ से अधिक महिलाओं के खाते में हर माह ₹1,500 सीधे भेजे जाते हैं। असंगठित श्रमिकों के लिए संबल 2.0 योजना के तहत अनुग्रह सहायता, प्रसूति सहायता और छात्रवृत्ति मिलती है। इसके अलावा किसान कल्याण योजना के तहत किसानों को राज्य टॉप-अप दिया जाता है।',
     domicileRules_en:
       'Mool Niwas (Domicile) certificates in MP are issued using the Samagra Family ID, verified electricity/property bills, and 15 years proof of residence in Madhya Pradesh.',
     domicileRules_hi:
@@ -352,9 +352,9 @@ export const STATE_HUB_PROFILES: Record<SchemeState, StateHubProfile> = {
       {
         name_en: 'Mukhyamantri Ladli Behna Portal',
         name_hi: 'लाड़ली बहना योजना आधिकारिक पोर्टल',
-        url: 'https://cmladlibehna.mp.gov.in',
-        purpose_en: 'Samagra DBT status check, monthly installment credit report, and objection redressal.',
-        purpose_hi: 'समग्र आईडी से डीबीटी भुगतान स्थिति, मासिक किस्त विवरण और पावती पर्ची डाउनलोड करने का पोर्टल।',
+        url: 'https://cmladlibahna.mp.gov.in',
+        purpose_en: 'Application and payment status check by Samagra member ID or application number.',
+        purpose_hi: 'समग्र सदस्य आईडी या आवेदन नंबर से आवेदन व भुगतान स्थिति देखने का पोर्टल।',
         category: 'welfare',
       },
       {
@@ -407,8 +407,8 @@ export const STATE_HUB_PROFILES: Record<SchemeState, StateHubProfile> = {
       {
         q_en: 'How to check MP Ladli Behna installment status via Samagra ID?',
         q_hi: 'लाड़ली बहना योजना की किस्त समग्र आईडी से कैसे चेक करें?',
-        a_en: 'Visit cmladlibehna.mp.gov.in, click on "Application and Payment Status", enter your 9-digit Samagra Member ID or Application Number, verify the OTP, and view all monthly ₹1,250 credits.',
-        a_hi: 'cmladlibehna.mp.gov.in पर जाएं, "आवेदन एवं भुगतान की स्थिति" पर क्लिक करें, अपनी 9 अंकों की समग्र सदस्य आईडी या आवेदन नंबर दर्ज करें और ओटीपी डालकर हर माह के ₹1,250 का स्टेटस देखें।',
+        a_en: 'Visit cmladlibahna.mp.gov.in, click on "आवेदन एवं भुगतान की स्थिति" (Application and Payment Status), enter your 9-digit Samagra Member ID or Application Number, verify the OTP, and view all monthly ₹1,500 credits.',
+        a_hi: 'cmladlibahna.mp.gov.in पर जाएं, "आवेदन एवं भुगतान की स्थिति" पर क्लिक करें, अपनी 9 अंकों की समग्र सदस्य आईडी या आवेदन नंबर दर्ज करें और ओटीपी डालकर हर माह के ₹1,500 का स्टेटस देखें।',
       },
       {
         q_en: 'What benefits does an MP Sambal 2.0 Card provide?',

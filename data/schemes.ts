@@ -494,10 +494,10 @@ export const SCHEMES: Scheme[] = [
   {
     id: 'jharkhand-maiya-samman',
     slug: 'jharkhand-mukhyamantri-maiya-samman-yojana',
-    title_en: 'Jharkhand Maiya Samman Yojana: Status Check, Next Installment & Form PDF',
-    seoTitle_en: 'Jharkhand Maiya Samman: Status Check, Installment & Form PDF',
-    title_hi: 'मंईयां सम्मान योजना: अगली किस्त कब आएगी और स्टेटस कैसे चेक करें',
-    seoTitle_hi: 'मंईयां सम्मान योजना: अगली किस्त कब आएगी? स्टेटस ऐसे चेक करें',
+    title_en: "Jharkhand Maiya Samman Yojana 2026: ₹2,500 Payment, Status & Eligibility",
+    seoTitle_en: "Maiya Samman Yojana: ₹2,500 Payment Status & Eligibility",
+    title_hi: "मंईयां सम्मान योजना 2026: ₹2,500 भुगतान स्टेटस, पात्रता व बैंक सीडिंग",
+    seoTitle_hi: "मंईयां सम्मान योजना: ₹2,500 स्टेटस व पात्रता",
     shortTitle_en: 'Jharkhand Maiya Samman Yojana',
     shortTitle_hi: 'मुख्यमंत्री मंईयां सम्मान योजना (झारखंड)',
     category: 'women',
@@ -505,205 +505,211 @@ export const SCHEMES: Scheme[] = [
     stateLabel_en: 'Jharkhand State',
     stateLabel_hi: 'झारखंड राज्य',
     status: 'Updated',
-    lastVerified: 'November 21, 2026',
+    lastVerified: "December 17, 2026",
     
-    benefitSummary_en: 'Direct monthly financial assistance of ₹1,000 (up to ₹2,500) transferred via DBT to eligible women aged 18 to 50 in Jharkhand to support financial independence, nutrition, and family health.',
-    benefitSummary_hi: 'झारखंड की 18 से 50 वर्ष की पात्र महिलाओं के बैंक खाते में ₹1,000 से ₹2,500 प्रतिमाह सीधे डीबीटी (DBT) के माध्यम से आर्थिक सहायता।',
-    benefitAmount_en: '₹1,000 – ₹2,500 / Month (DBT Transfer)',
-    benefitAmount_hi: '₹1,000 से ₹2,500 प्रतिमाह (सीधा डीबीटी)',
-    whoCanApply_en: 'Women permanent residents of Jharkhand aged 18–50 years from non-taxpayer families holding an active Ration Card (Yellow/Pink/White) and Aadhaar-seeded DBT bank account.',
-    whoCanApply_hi: 'झारखंड की स्थायी निवासी 18 से 50 वर्ष की महिलाएं, जिनके पास राशन कार्ड और आधार से लिंक बैंक खाता हो तथा परिवार में कोई आयकरदाता न हो।',
-    applicationMode: 'Offline (Panchayat / Camp / Pragya Kendra) & Online Portal',
-    applicationMode_hi: 'ऑफलाइन (पंचायत / शिविर / प्रज्ञा केंद्र) और ऑनलाइन पोर्टल',
+    benefitSummary_en: "Direct monthly financial assistance of ₹2,500 (₹30,000 a year) transferred by DBT to eligible women in Jharkhand who have completed 18 years and are below 50. The scheme is run by the Women, Child Development and Social Security Department.",
+    benefitSummary_hi: "झारखंड की 18 वर्ष पूरी और 50 वर्ष से कम उम्र की पात्र महिलाओं के बैंक खाते में ₹2,500 प्रतिमाह (सालाना ₹30,000) सीधे DBT द्वारा भेजे जाते हैं।",
+    benefitAmount_en: "₹2,500 per month (₹30,000 a year, DBT)",
+    benefitAmount_hi: "₹2,500 प्रतिमाह (सालाना ₹30,000, सीधा DBT)",
+    whoCanApply_en: "Women residents of Jharkhand who have completed 18 years and are below 50, with an Aadhaar card, their own single Aadhaar-linked bank account and a family ration card (Antyodaya yellow, priority pink, K-Oil white or green).",
+    whoCanApply_hi: "झारखंड की 18 वर्ष पूरी और 50 वर्ष से कम उम्र की निवासी महिलाएं, जिनके पास आधार कार्ड, अपने नाम का आधार-लिंक्ड एकल बैंक खाता और परिवार का राशन कार्ड (अंत्योदय पीला/प्राथमिकता गुलाबी/के-ऑयल सफेद/हरा) हो।",
+    applicationMode: "Offline — camps and Block/Circle offices (no public online application)",
+    applicationMode_hi: "ऑफलाइन — शिविर व प्रखंड/अंचल कार्यालय (सार्वजनिक ऑनलाइन आवेदन नहीं)",
     bannerImage: '/images/schemes/jharkhand-maiya-samman.webp',
     
-    whatIsThis_en: 'Mukhyamantri Maiya Samman Yojana (JMMSY) is a flagship women empowerment initiative by the Government of Jharkhand. It provides assured monthly financial support (₹1,000 to ₹2,500) directly into beneficiaries’ bank accounts through Direct Benefit Transfer (DBT), ensuring dignity and economic security.',
-    whatIsThis_hi: 'मुख्यमंत्री मंईयां सम्मान योजना (JMMSY) झारखंड सरकार की महत्वाकांक्षी योजना है। इसके तहत राज्य की 18 से 50 वर्ष की करोड़ों महिलाओं के बैंक खाते में हर महीने निश्चित आर्थिक सहायता (₹1,000 से ₹2,500) सीधी डीबीटी के जरिए भेजी जाती है ताकि वे आर्थिक रूप से सशक्त बन सकें।',
+    whatIsThis_en: "Mukhyamantri Maiya Samman Yojana (JMMSY) is a flagship women empowerment scheme of the Government of Jharkhand. It pays ₹2,500 per month (₹30,000 a year) by Direct Benefit Transfer (DBT) to eligible women who have completed 18 years and are below 50. Applications are taken free of cost through camps held by the district and block administration and at block/circle offices. The payment goes only into the woman’s own single Aadhaar-linked bank account.",
+    whatIsThis_hi: "मुख्यमंत्री मंईयां सम्मान योजना (JMMSY) झारखंड सरकार की प्रमुख महिला सशक्तिकरण योजना है। इसके तहत 18 वर्ष पूरी और 50 वर्ष से कम उम्र की पात्र महिलाओं को प्रति माह ₹2,500 (सालाना ₹30,000) सीधे DBT द्वारा मिलते हैं। आवेदन जिला व प्रखंड प्रशासन द्वारा लगाए जाने वाले शिविरों और प्रखंड/अंचल कार्यालयों में निःशुल्क लिए जाते हैं। भुगतान केवल महिला के अपने आधार-लिंक्ड एकल बैंक खाते में आता है।",
     
     benefitsList_en: [
-      'Assured monthly assistance (₹1,000 to ₹2,500) credited directly to the woman’s personal bank account.',
-      '100% transparent Direct Benefit Transfer (DBT) with zero middleman deduction.',
-      'Statewide coverage across all 24 districts, rural Panchayats, and urban wards in Jharkhand.',
-      'Paperless recurring transfer once the initial verification and Aadhaar-NPCI seeding is complete.'
-    ],
+  "₹2,500 per month (₹30,000 a year) credited by Aadhaar DBT to the woman’s own single bank account.",
+  "100% Direct Benefit Transfer (DBT), with no middleman deduction.",
+  "Applications are taken free of cost through camps held across Jharkhand and at block/circle offices.",
+  "Payment is credited in phases; the 27th installment (November 2026) was released from around 17 November 2026.",
+  "Bank seeding helps: once the single account is Aadhaar-linked and NPCI-mapped, monthly credits continue without re-applying."
+],
     benefitsList_hi: [
-      'महिला के निजी बैंक खाते में ₹1,000 से ₹2,500 प्रतिमाह सीधे डीबीटी से भुगतान।',
-      'बिचौलियों और दलालों से पूरी तरह मुक्त, 100% पारदर्शी सरकारी सहायता।',
-      'झारखंड के सभी 24 जिलों के ग्रामीण पंचायतों और शहरी वार्डों में समान रूप से लागू।',
-      'एक बार आधार व बैंक सत्यापन होने पर हर महीने बिना दोबारा फॉर्म भरे स्वतः भुगतान।'
-    ],
+  "महिला के अपने एकल बैंक खाते में आधार DBT से ₹2,500 प्रतिमाह (सालाना ₹30,000) सीधे जमा।",
+  "100% प्रत्यक्ष लाभ अंतरण (DBT), कोई बिचौलिया या कटौती नहीं।",
+  "झारखंड भर में लगाए जाने वाले शिविरों तथा प्रखंड/अंचल कार्यालयों में आवेदन निःशुल्क लिए जाते हैं।",
+  "भुगतान चरणबद्ध रूप से जमा होता है; 27वीं किस्त (नवंबर 2026) 17 नवंबर 2026 के आसपास से जारी हुई।",
+  "बैंक सीडिंग से फायदा: एकल खाता आधार से लिंक और NPCI-सीडेड होने पर हर महीने बिना दोबारा आवेदन के राशि आती रहती है।"
+],
     
     eligibility: {
       eligibleIf_en: [
-        'Applicant woman must be a permanent resident of Jharkhand state.',
-        'Age must be between 18 and 50 years on the date of application.',
-        'Applicant must have an individual bank account mapped with Aadhaar and active NPCI DBT status.',
-        'Family must hold an Antyodaya (Yellow), Priority (Pink), or White Ration card issued by Jharkhand Government.',
-        'Family members must not be permanent government employees or income tax payers.'
-      ],
+  "Woman who is a resident of Jharkhand.",
+  "Age: 18 years completed and below 50 years.",
+  "Aadhaar card of the applicant woman.",
+  "Her own single bank account linked with Aadhaar and enabled for DBT.",
+  "Family holds an Antyodaya (yellow), priority household (pink), K-Oil (white) or green ration card.",
+  "Applicant’s name appears in the eligible ration card and details match Aadhaar and bank records."
+],
       eligibleIf_hi: [
-        'आवेदक महिला झारखंड राज्य की स्थायी निवासी होनी चाहिए।',
-        'आवेदन के समय महिला की आयु 18 वर्ष से 50 वर्ष के बीच होनी चाहिए।',
-        'महिला का स्वयं का एकल बैंक खाता हो, जो आधार कार्ड से लिंक और NPCI DBT सक्रिय हो।',
-        'परिवार के पास झारखंड का अंत्योदय (पीला), प्राथमिकता (गुलाबी) अथवा सफेद राशन कार्ड होना आवश्यक है।',
-        'परिवार का कोई भी सदस्य सरकारी नौकरी या आयकरदाता (Income Tax Payer) नहीं होना चाहिए।'
-      ],
+  "महिला झारखंड की निवासी हो।",
+  "आयु: 18 वर्ष पूरी और 50 वर्ष से कम।",
+  "आवेदिका महिला का आधार कार्ड।",
+  "महिला का अपने नाम का एकल बैंक खाता, आधार से लिंक और DBT के लिए सक्षम।",
+  "परिवार के पास अंत्योदय (पीला), प्राथमिकता (गुलाबी), के-ऑयल (सफेद) या हरा राशन कार्ड हो।",
+  "आवेदिका का नाम पात्र राशन कार्ड में दर्ज हो और विवरण आधार व बैंक से मेल खाता हो।"
+],
       notEligibleIf_en: [
-        'Applicant or family member pays income tax.',
-        'Applicant or spouse is employed in permanent Central/State Government, public sector undertaking, or drawing pension.',
-        'Women already receiving higher-value state social pensions (such as Old Age or Disability Pension).',
-        'Applicants under 18 years or over 50 years of age.'
-      ],
+  "Applicant, her husband, or her father (if unmarried) is a regular, permanent, contractual or honorarium employee, or a pensioner/family pensioner, of central or state government, a PSU, statutory body, local or urban body, or a government-aided institution.",
+  "A family member is a current or former MP or MLA.",
+  "The family is an income-tax payer.",
+  "The applicant holds an EPF account.",
+  "The applicant already receives another social security pension from the department.",
+  "Age below 18 years or 50 years and above."
+],
       notEligibleIf_hi: [
-        'आवेदक या उसके परिवार का कोई सदस्य आयकर (Income Tax) भरता हो।',
-        'आवेदक या पति केंद्र/राज्य सरकार अथवा सरकारी उपक्रम में नियमित कर्मचारी या पेंशनधारक हों।',
-        'महिला पहले से किसी अन्य समकक्ष अथवा अधिक राशि वाली सरकारी सामाजिक पेंशन का लाभ ले रही हो।',
-        '18 वर्ष से कम या 50 वर्ष से अधिक उम्र की महिलाएं।'
-      ]
+  "आवेदिका, उसका पति, या अविवाहित होने पर पिता केंद्र/राज्य सरकार, PSU, सांविधिक निकाय, स्थानीय या नगर निकाय, या सरकारी सहायता प्राप्त संस्थान में नियमित, स्थायी, संविदा या मानदेय कर्मचारी, या पेंशनर/पारिवारिक पेंशनर हो।",
+  "परिवार का कोई सदस्य वर्तमान या पूर्व सांसद/विधायक हो।",
+  "परिवार आयकरदाता हो।",
+  "आवेदिका EPF धारक हो।",
+  "आवेदिका विभाग से पहले से दूसरी सामाजिक सुरक्षा पेंशन ले रही हो।",
+  "उम्र 18 वर्ष से कम या 50 वर्ष या अधिक हो।"
+]
     },
     
     requiredDocuments_en: [
-      'Aadhaar Card of the applicant woman (clear photocopy & original for verification)',
-      'Jharkhand Residential Certificate (Niwas Praman Patra) or Voter ID',
-      'Jharkhand Ration Card (Yellow/Pink/White) with applicant woman’s name listed',
-      'Personal Bank Passbook (Bank account must be Aadhaar-NPCI seeded for DBT)',
-      'Passport-size photographs and Mobile number linked with Aadhaar',
-      'Self-declaration form of income and non-taxpayer status (Satyapan Form)'
-    ],
+  "Aadhaar card of the applicant woman.",
+  "Eligible ration card (Antyodaya yellow, priority pink, K-Oil white or green) with the woman’s name.",
+  "Passbook of her own single bank account linked with Aadhaar (DBT enabled).",
+  "Active mobile number.",
+  "Acknowledgement receipt with the application number (collect at the camp)."
+],
     requiredDocuments_hi: [
-      'आवेदक महिला का आधार कार्ड (स्पष्ट फोटोकॉपी व मूल प्रति)',
-      'झारखंड का स्थानीय निवास प्रमाण पत्र अथवा मतदाता पहचान पत्र',
-      'झारखंड राशन कार्ड (जिसमें महिला का नाम दर्ज हो)',
-      'महिला का स्वयं का बैंक पासबुक (खाता आधार व NPCI DBT से लिंक होना अनिवार्य)',
-      'पासपोर्ट साइज फोटो और आधार से लिंक सक्रिय मोबाइल नंबर',
-      'स्व-घोषणा व सत्यापन पत्र (सत्यापन फॉर्म PDF)'
-    ],
+  "आवेदिका महिला का आधार कार्ड।",
+  "पात्र राशन कार्ड (अंत्योदय पीला, प्राथमिकता गुलाबी, के-ऑयल सफेद या हरा) जिसमें महिला का नाम हो।",
+  "अपने नाम के आधार-लिंक्ड एकल बैंक खाते की पासबुक (DBT सक्षम)।",
+  "सक्रिय मोबाइल नंबर।",
+  "आवेदन नंबर वाली पावती रसीद (शिविर में लें)।"
+],
     
     howToApply_en: [
-      'Obtain the official JMMSY Application / Satyapan Form free of cost from your local Gram Panchayat Bhawan, Ward Office, CSC Pragya Kendra, or download the official form PDF.',
-      'Carefully fill in your personal details, Aadhaar number, Ration Card number, and individual Bank account number with IFSC code.',
-      'Attach self-attested photocopies of your Aadhaar card, Ration card, and Bank passbook.',
-      'Submit the application form at your local Panchayat Camp or nearest CSC Pragya Kendra for digital entry into the state portal.',
-      'Receive your official stamped Acknowledgement Slip with Application Tracking Number to monitor your verification and payment status.'
-    ],
+  "Step 1: When a camp is announced by your district/block administration, go to the camp or the Block/Circle office with Aadhaar, the eligible ration card and your Aadhaar-linked bank passbook.",
+  "Step 2: Check that you are 18 or above and below 50, the ration card is in your family’s name, and your single bank account is Aadhaar-linked and DBT-enabled.",
+  "Step 3: The camp operator enters your form online free of cost. No fee is charged for the form or for entering it.",
+  "Step 4: Give your Aadhaar and ration card for verification. If your name or details differ, correct them at the block supply office or camp first.",
+  "Step 5: Collect the acknowledgement receipt with the application number. Keep it safe; you need it to ask about status at the block/CDPO office. There is no fixed last date for applying."
+],
     howToApply_hi: [
-      'अपनी ग्राम पंचायत भवन, वार्ड कार्यालय, सीएससी प्रज्ञा केंद्र अथवा आधिकारिक पोर्टल से मंईयां सम्मान योजना का सत्यापन फॉर्म PDF निःशुल्क प्राप्त करें।',
-      'फॉर्म में अपना नाम, पिता/पति का नाम, आधार संख्या, राशन कार्ड नंबर और बैंक खाता विवरण सावधानीपूर्वक भरें।',
-      'आधार कार्ड, राशन कार्ड और बैंक पासबुक की स्व-हस्ताक्षरित फोटोकॉपी फॉर्म के साथ संलग्न करें।',
-      'अपने पंचायत शिविर (आपकी योजना आपकी सरकार आपके द्वार) या प्रज्ञा केंद्र में फॉर्म जमा कर डिजिटल पोर्टल पर एंट्री करवाएं।',
-      'आवेदन जमा करने के बाद पावती रसीद (Acknowledgement Slip) अनिवार्य रूप से प्राप्त करें, जिस पर आपका आवेदन क्रमांक (Tracking ID) लिखा होता है।'
-    ],
+  "चरण 1: आपके जिला/प्रखंड प्रशासन द्वारा शिविर की घोषणा होने पर आधार, पात्र राशन कार्ड और आधार-लिंक्ड बैंक पासबुक लेकर शिविर या प्रखंड/अंचल कार्यालय जाएं।",
+  "चरण 2: जांचें कि आपकी उम्र 18 वर्ष पूरी और 50 वर्ष से कम है, राशन कार्ड परिवार के नाम पर है, और आपका एकल बैंक खाता आधार से लिंक व DBT-सक्षम है।",
+  "चरण 3: शिविर ऑपरेटर आपका फॉर्म ऑनलाइन निःशुल्क भरता है। फॉर्म या उसकी प्रविष्टि के लिए कोई शुल्क नहीं लगता।",
+  "चरण 4: सत्यापन के लिए आधार और राशन कार्ड दें। नाम या विवरण में अंतर हो तो पहले प्रखंड आपूर्ति कार्यालय या शिविर में सुधार कराएं।",
+  "चरण 5: आवेदन नंबर वाली पावती रसीद जरूर लें। इसे संभालकर रखें; प्रखंड/CDPO कार्यालय में स्टेटस पूछने के लिए इसकी जरूरत होती है। आवेदन की कोई स्थायी अंतिम तिथि नहीं है।"
+],
     
-    statusCheckGuide_en: 'How to check your Jharkhand Mukhyamantri Maiya Samman Yojana (JMMSY) payment and DBT status in 4 easy steps:\n\n1. Digital Entry Verification (via Acknowledgement Slip): Use the Application Tracking ID on your stamped acknowledgement receipt to confirm your record’s digital upload at your local CSC Pragya Kendra or Gram Panchayat camp.\n\n2. Bank Aadhaar-NPCI Seeding Verification: Government benefits flow exclusively through Aadhaar Payment Bridge. Ensure your personal bank account has active NPCI Aadhaar seeding. Inactive seeding is responsible for over 90% of pending payments.\n\n3. Block (BDO) & CDPO Approved Beneficiary List: The verified Panchayat beneficiary approval roster is published at your local Block Development Office (BDO) and Child Development Project Office (CDPO), where sanctions can be confirmed by Aadhaar number.\n\n4. Bank Passbook & SMS Credit Alerts: When monthly installments are processed, automated DBT credit notifications are dispatched to registered mobile numbers. Beneficiaries can also update their bank passbook to confirm JMMSY credits.',
-    statusCheckGuide_hi: 'मंईयां सम्मान योजना (JMMSY) का पेमेंट और डीबीटी स्टेटस 4 आसान चरणों में चेक करें:\n\n1. डिजिटल एंट्री स्थिति (पावती रसीद से): आवेदन जमा करते समय मिली पावती रसीद (Acknowledgement Slip) के आवेदन क्रमांक (Tracking ID) से अपने नजदीकी प्रज्ञा केंद्र (CSC) अथवा पंचायत शिविर में डिजिटल एंट्री की पुष्टि करवाएं।\n\n2. आधार-NPCI बैंक सीडिंग स्टेटस: सरकारी सहायता सीधे आधार से जुड़े खाते में भेजी जाती है। सुनिश्चित करें कि आपका व्यक्तिगत बैंक खाता NPCI मैपर पर सक्रिय (Active) है। यदि डीबीटी सक्रिय नहीं है, तो पैसा खाते में नहीं आएगा।\n\n3. प्रखंड (BDO) व आंगनबाड़ी (CDPO) अनुमोदित सूची: आपके पंचायत की अंतिम सत्यापित लाभार्थी सूची प्रखंड कार्यालय तथा आंगनबाड़ी केंद्रों पर उपलब्ध कराई जाती है, जहाँ आप अपने आधार नंबर अथवा नाम से स्वीकृति जांच सकते हैं।\n\n4. बैंक पासबुक व एसएमएस अलर्ट: किस्त जारी होते ही पंजीकृत मोबाइल पर राज्य सरकार का डीबीटी क्रेडिट एसएमएस आता है। आप अपनी बैंक पासबुक प्रिंट करवाकर अथवा मिनी स्टेटमेंट निकालकर JMMSY क्रेडिट चेक कर सकते हैं।',
-    officialStatusUrl: 'https://jharkhand.gov.in',
+    statusCheckGuide_en: "How to check your Jharkhand Mukhyamantri Maiya Samman Yojana (JMMSY) payment and DBT status:\n\n1. No public online status check: The official portal mmmsy.jharkhand.gov.in has only Operator Login and Official Login. There is no public payment-status page for beneficiaries.\n\n2. Acknowledgement receipt at the Block/Circle office: Take the acknowledgement receipt with the application number and your Aadhaar to the Block Development Office (BDO) or Circle Office that accepted your form, or to the CDPO office. Officials can check the beneficiary record there.\n\n3. Bank passbook and SMS: Payments are made by Aadhaar DBT into your single bank account. Check your passbook, mini statement or bank SMS for the ₹2,500 credit.\n\n4. Bank Aadhaar-NPCI seeding: Most pending or returned payments are because the account is not Aadhaar-seeded in NPCI, is a joint account, or the name differs. Visit your bank branch with Aadhaar and submit the seeding / DBT consent form.\n\n5. Helpline: Toll-free 1800-890-0215.",
+    statusCheckGuide_hi: "मंईयां सम्मान योजना (JMMSY) का पेमेंट और DBT स्टेटस कैसे जांचें:\n\n1. सार्वजनिक ऑनलाइन स्टेटस नहीं: आधिकारिक पोर्टल mmmsy.jharkhand.gov.in पर केवल Operator Login और Official Login हैं। लाभार्थियों के लिए सार्वजनिक पेमेंट स्टेटस पेज नहीं है।\n\n2. प्रखंड/अंचल कार्यालय में पावती रसीद: आवेदन नंबर वाली पावती रसीद और आधार लेकर उस प्रखंड विकास कार्यालय (BDO) या अंचल कार्यालय जाएं जहां फॉर्म जमा हुआ था, अथवा CDPO कार्यालय जाएं। अधिकारी वहां लाभार्थी रिकॉर्ड देख सकते हैं।\n\n3. बैंक पासबुक और SMS: राशि आधार DBT से आपके एकल बैंक खाते में आती है। पासबुक, मिनी स्टेटमेंट या बैंक SMS में ₹2,500 का क्रेडिट देखें।\n\n4. बैंक आधार-NPCI सीडिंग: ज्यादातर पेंडिंग या वापस हुए भुगतानों का कारण खाता NPCI में आधार-सीडेड न होना, संयुक्त खाता होना, या नाम में अंतर है। आधार लेकर बैंक शाखा जाएं और सीडिंग / DBT सहमति फॉर्म जमा करें।\n\n5. हेल्पलाइन: टोल-फ्री 1800-890-0215।",
+    officialStatusUrl: "https://mmmsy.jharkhand.gov.in",
     
     commonProblems_en: [
-      {
-        problem: 'Form submitted but monthly DBT payment not credited to bank account',
-        solution: '90% of payment failures occur due to inactive NPCI Aadhaar Seeding. Visit your bank branch and submit the "Aadhaar NPCI Mandate Form", or open an instant DBT-enabled account at India Post Payments Bank (IPPB).'
-      },
-      {
-        problem: 'Name in Ration Card differs from Aadhaar Card spelling',
-        solution: 'Submit an identity affidavit along with a name rectification request at your local Block Supply Office (BSO) or Panchayat Camp to synchronize your data.'
-      },
-      {
-        problem: 'Application rejected during Panchayat verification',
-        solution: 'Visit your Block CDPO / Social Welfare desk to identify the exact rejection ground (age limit, document mismatch, or tax status), submit corrected documents, and request re-verification.'
-      }
-    ],
+  {
+    "problem": "Form submitted but monthly DBT payment not credited to bank account",
+    "solution": "Most payment failures happen because the bank account is not Aadhaar-seeded in NPCI, is a joint account, or the name differs from Aadhaar. Visit your bank branch with Aadhaar and submit the seeding / DBT mandate form, or open a single DBT-enabled account at a bank or India Post Payments Bank (IPPB)."
+  },
+  {
+    "problem": "Name in Ration Card differs from Aadhaar Card spelling",
+    "solution": "Get the name corrected at your Block Supply Office (BSO) or camp with a supporting document or affidavit, so that Aadhaar, ration card and bank records match."
+  },
+  {
+    "problem": "Application rejected during verification",
+    "solution": "Visit your Block CDPO office and ask for the exact reason (age, bank seeding, document mismatch, or an exclusion rule such as government job or income tax). Fix it and request re-verification at the next camp or at the block office. Call 1800-890-0215 for help."
+  }
+],
     commonProblems_hi: [
-      {
-        problem: 'फॉर्म जमा हो चुका है पर खाते में ₹1000/₹2500 का पैसा नहीं आया',
-        solution: '90% मामलों में बैंक खाते में NPCI आधार मैपिंग न होने से डीबीटी फेल होता है। अपनी बैंक शाखा में जाकर "NPCI Aadhaar Seeding Form" जमा करें अथवा पोस्ट ऑफिस बैंक (IPPB) में नया डीबीटी खाता खुलवाएं।'
-      },
-      {
-        problem: 'राशन कार्ड और आधार कार्ड में नाम की स्पेलिंग में अंतर है',
-        solution: 'प्रखंड आपूर्ति कार्यालय (BSO) या पंचायत कैंप में जाकर राशन कार्ड में नाम सुधार का आवेदन दें अथवा नोटरी शपथ पत्र प्रस्तुत करें।'
-      },
-      {
-        problem: 'आवेदन सत्यापन के दौरान रिजेक्ट (अस्वीकृत) हो गया है',
-        solution: 'अपने प्रखंड के CDPO या समाज कल्याण कार्यालय में जाकर रिजेक्शन का कारण पता करें (दस्तावेज की कमी, उम्र सीमा या पात्रता), सही कागजात लगाकर पुनः सत्यापन करवाएं।'
-      }
-    ],
+  {
+    "problem": "फॉर्म जमा हो चुका है पर खाते में ₹2,500 नहीं आए",
+    "solution": "ज्यादातर मामलों में बैंक खाता NPCI में आधार-सीडेड न होना, संयुक्त खाता होना, या नाम में अंतर होना कारण है। आधार लेकर बैंक शाखा जाएं और सीडिंग / DBT मैंडेट फॉर्म जमा करें, या किसी बैंक या डाकघर (IPPB) में एकल DBT खाता खुलवाएं।"
+  },
+  {
+    "problem": "राशन कार्ड और आधार कार्ड में नाम की स्पेलिंग में अंतर है",
+    "solution": "प्रखंड आपूर्ति कार्यालय (BSO) या शिविर में सहायक दस्तावेज या शपथ पत्र देकर नाम सुधार कराएं, ताकि आधार, राशन कार्ड और बैंक रिकॉर्ड मेल खाएं।"
+  },
+  {
+    "problem": "आवेदन सत्यापन के दौरान रिजेक्ट हो गया है",
+    "solution": "अपने प्रखंड CDPO कार्यालय जाकर अस्वीकृति का सही कारण पूछें (उम्र, बैंक सीडिंग, दस्तावेज में अंतर, या सरकारी नौकरी/आयकर जैसा अपात्रता नियम)। उसे ठीक कराकर अगले शिविर या प्रखंड कार्यालय में दोबारा सत्यापन कराएं। सहायता के लिए 1800-890-0215 पर कॉल करें।"
+  }
+],
     
     faqs_en: [
-      {
-        q: 'When will the next installment of Maiya Samman Yojana be credited?',
-        a: 'Monthly installments under Maiya Samman Yojana are typically disbursed between the 7th and 15th of each month directly to approved beneficiaries via Aadhaar DBT. If an installment is delayed, verify your bank’s active Aadhaar-NPCI seeding status immediately.'
-      },
-      {
-        q: 'How to check Maiya Samman Yojana payment and DBT status using Aadhaar number?',
-        a: 'To check your status using your 12-digit Aadhaar number or Acknowledgement ID, visit your local CSC Pragya Kendra, Gram Panchayat camp, or Block Development Office (BDO) / CDPO desk. Officials can check the centralized portal for your approval status and payment release details. You can also monitor your DBT credits through your bank passbook or PFMS.'
-      },
-      {
-        q: 'When will the ₹2,500 monthly benefit under Maiya Samman Yojana start?',
-        a: 'The Jharkhand Cabinet approved enhancing the monthly financial assistance from ₹1,000 to ₹2,500 per month (totaling ₹30,000 annually). The enhanced disbursement commences following required budgetary allocation and administrative orders for subsequent monthly cycles.'
-      },
-      {
-        q: 'What should you do if your Acknowledgement Slip is lost?',
-        a: 'If you have misplaced your acknowledgement receipt, carry your original Aadhaar card and Ration card to your local Block Development Office (BDO) or CDPO desk. Social welfare officials can retrieve your enrollment status directly from the beneficiary database using your Aadhaar number.'
-      },
-      {
-        q: 'How to download the Maiya Samman Yojana Satyapan Form PDF and apply?',
-        a: 'The official physical application and verification form (सत्यापन फॉर्म) can be collected 100% free of charge from any Gram Panchayat Bhawan, Ward Office, or Pragya Kendra camp across Jharkhand. Completed forms with Aadhaar, Ration card, and bank passbook copies are submitted at Panchayat camps for digital entry.'
-      },
-      {
-        q: 'Who is eligible to receive benefits under Maiya Samman Yojana?',
-        a: 'Women permanent residents of Jharkhand aged between 18 and 50 years, whose families hold an active state ration card and have no member employed in permanent government service or paying income tax.'
-      },
-      {
-        q: 'Why was my Maiya Samman application rejected or payment stopped?',
-        a: 'Common reasons include inactive Aadhaar-NPCI bank mapping, name spelling discrepancies between Aadhaar and Ration card, or exceeding the age limit (50 years). These can be resolved by updating bank seeding, submitting an affidavit, or appealing at the Block CDPO desk.'
-      },
-      {
-        q: 'What is the official helpline number for Maiya Samman Yojana in Jharkhand?',
-        a: 'Beneficiaries can contact the state social welfare helpline or visit their local Block Development Office (BDO) and Child Development Project Office (CDPO) for immediate help with rejected forms or pending DBT payments.'
-      }
-    ],
+  {
+    "q": "When will the next installment of Maiya Samman Yojana be credited?",
+    "a": "The 27th installment (November 2026) was credited in phases from around 17 November 2026. The 28th installment (December 2026) had no official date as of 17 December 2026. Reports about payment before Christmas are not an official announcement. Check your bank passbook/SMS or call the helpline 1800-890-0215."
+  },
+  {
+    "q": "How to check Maiya Samman Yojana payment and DBT status?",
+    "a": "There is no public online status portal. mmmsy.jharkhand.gov.in has only Operator Login and Official Login. Check your bank passbook or SMS, or take your acknowledgement receipt and Aadhaar to the Block Development Office / Circle Office that accepted your form, or to the CDPO office. Helpline: 1800-890-0215."
+  },
+  {
+    "q": "How much does Maiya Samman Yojana pay now?",
+    "a": "Eligible women get ₹2,500 per month (₹30,000 a year) by DBT. The scheme started at ₹1,000 and was later raised to ₹2,500; the enhanced amount is now being paid in the monthly installments."
+  },
+  {
+    "q": "What should you do if your Acknowledgement Slip is lost?",
+    "a": "Carry your original Aadhaar card and ration card to your Block Development Office (BDO) or CDPO office. Officials can find your record in the beneficiary list using your Aadhaar number or name."
+  },
+  {
+    "q": "How do I get the form and apply for Maiya Samman Yojana?",
+    "a": "Applications are taken free of cost through camps held by the district/block administration and at block and circle offices. Carry Aadhaar, the eligible ration card and your Aadhaar-linked bank passbook. The camp operator enters the form online and you should collect the acknowledgement receipt with the application number. There is no fixed last date."
+  },
+  {
+    "q": "Who is eligible to receive benefits under Maiya Samman Yojana?",
+    "a": "A woman resident of Jharkhand who has completed 18 years and is below 50, has an Aadhaar card and her own single Aadhaar-linked bank account, and whose family holds an Antyodaya (yellow), priority household (pink), K-Oil (white) or green ration card. Families with a government employee or pensioner (self, husband, or father if unmarried), an MP/MLA, an income-tax payer, an EPF holder, or a woman already drawing another social security pension from the department are not eligible."
+  },
+  {
+    "q": "Why was my Maiya Samman application rejected or payment stopped?",
+    "a": "Common reasons are an unseeded or joint bank account, name mismatch between Aadhaar and the ration card, age below 18 or 50 and above, or an exclusion rule such as a government job or pension in the family, income tax, MP/MLA in the family, EPF, or another social security pension. Fix the bank seeding, get the name corrected at the block supply office or camp, and ask at the CDPO desk."
+  },
+  {
+    "q": "What is the official helpline number for Maiya Samman Yojana?",
+    "a": "Toll-free helpline: 1800-890-0215. You can also visit your Block Development Office (BDO) or CDPO office for a pending payment or rejected form."
+  }
+],
     faqs_hi: [
-      {
-        q: 'मंईयां सम्मान योजना की अगली किस्त कब आएगी और पैसा कब मिलेगा?',
-        a: 'मंईयां सम्मान योजना के तहत स्वीकृत पात्र महिलाओं के बैंक खाते में मासिक किस्त सामान्यतः प्रत्येक माह की 7 से 15 तारीख के बीच सीधे डीबीटी (DBT) के माध्यम से ट्रांसफर की जाती है। यदि निर्धारित तारीख के बाद भी पैसा न आए, तो अपने बैंक खाते में आधार-एनपीसीआई लिंक की स्थिति जांचें।'
-      },
-      {
-        q: 'मंईयां सम्मान योजना स्टेटस चेक आधार नंबर से कैसे करें?',
-        a: 'मंईयां सम्मान योजना का स्टेटस जांचने के लिए अपने नजदीकी सीएससी प्रज्ञा केंद्र (CSC Pragya Kendra) अथवा प्रखंड (BDO/CDPO) कार्यालय में अपना 12 अंकों का आधार नंबर या पावती रसीद (Acknowledgement ID) दिखाएं। अधिकारी आपके आवेदन की स्वीकृति (Approved) या सत्यापन स्थिति की जांच करके बता देंगे। साथ ही बैंक पासबुक प्रिंट कराकर भी खाते में डीबीटी क्रेडिट की पुष्टि की जा सकती है।'
-      },
-      {
-        q: 'मंईयां सम्मान योजना में ₹2500 कब से मिलना शुरू होगा?',
-        a: 'झारखंड मंत्रिमंडल (Cabinet) द्वारा मंईयां सम्मान योजना की मासिक सहायता राशि को ₹1,000 से बढ़ाकर ₹2,500 प्रतिमाह (सालाना ₹30,000) करने का ऐतिहासिक फैसला लिया गया है। इस बढ़ी हुई राशि का भुगतान नई प्रशासनिक प्रक्रिया और बजटीय आवंटन पूरा होते ही आगामी किस्तों में सीधे डीबीटी द्वारा शुरू किया जा रहा है।'
-      },
-      {
-        q: 'पावती रसीद (Acknowledgement Slip) खो जाने पर स्टेटस कैसे पता करें?',
-        a: 'यदि आपकी पावती रसीद खो गई है, तो घबराने की आवश्यकता नहीं है। आप अपने मूल आधार कार्ड और राशन कार्ड के साथ अपने संबंधित प्रखंड विकास पदाधिकारी (BDO) या बाल विकास परियोजना कार्यालय (CDPO) के समाज कल्याण पटल पर जाकर अपने नाम और आधार नंबर से सूची में अपनी स्थिति देख सकते हैं।'
-      },
-      {
-        q: 'मंईयां सम्मान योजना का सत्यापन फॉर्म PDF कैसे डाउनलोड करें और आवेदन कैसे करें?',
-        a: 'मंईयां सम्मान योजना का आवेदन व सत्यापन फॉर्म (Satyapan Form) अपनी ग्राम पंचायत, वार्ड कार्यालय अथवा प्रज्ञा केंद्र से पूरी तरह निःशुल्क प्राप्त किया जा सकता है। फॉर्म भरकर आधार, राशन कार्ड और बैंक पासबुक की प्रति के साथ पंचायत शिविर में जमा करना होता है।'
-      },
-      {
-        q: 'मंईयां सम्मान योजना किसको मिलेगी और क्या पात्रता है?',
-        a: 'झारखंड की 18 से 50 वर्ष की वह महिलाएं जिनके पास राज्य का राशन कार्ड (पीला/गुलाबी/सफेद) है और जिनके परिवार का कोई सदस्य आयकरदाता या सरकारी सेवा में नहीं है, वे सभी इस योजना के पात्र हैं।'
-      },
-      {
-        q: 'आवेदन स्वीकृत होने के बाद भी खाते में पैसा न आने पर क्या करें?',
-        a: '90% मामलों में बैंक खाते में NPCI आधार मैपिंग (DBT) सक्रिय न होने से पैसा रुकता है। अपनी बैंक शाखा में जाकर "Aadhaar NPCI Seeding Form" जमा करें अथवा पोस्ट ऑफिस बैंक (IPPB) में नया डीबीटी खाता खुलवाएं, जिसके बाद अगली किस्त से पैसा स्वतः आने लगेगा।'
-      },
-      {
-        q: 'मंईयां सम्मान योजना का आधिकारिक हेल्पलाइन या शिकायत केंद्र कहाँ है?',
-        a: 'योजना से जुड़ी किसी भी समस्या, पेंडिंग पेमेंट या रिजेक्टेड फॉर्म की शिकायत के लिए लाभार्थी अपने प्रखंड के BDO अथवा CDPO कार्यालय के समाज कल्याण पटल पर संपर्क कर सकते हैं।'
-      }
-    ],
+  {
+    "q": "मंईयां सम्मान योजना की अगली किस्त कब आएगी?",
+    "a": "27वीं किस्त (नवंबर 2026) 17 नवंबर 2026 के आसपास से चरणबद्ध रूप से जमा हुई। 28वीं किस्त (दिसंबर 2026) की 17 दिसंबर 2026 तक कोई आधिकारिक तारीख घोषित नहीं थी। क्रिसमस से पहले भुगतान की रिपोर्टें आधिकारिक घोषणा नहीं हैं। अपनी बैंक पासबुक/SMS देखें या हेल्पलाइन 1800-890-0215 पर कॉल करें।"
+  },
+  {
+    "q": "मंईयां सम्मान योजना का पेमेंट और DBT स्टेटस कैसे चेक करें?",
+    "a": "सार्वजनिक ऑनलाइन स्टेटस पोर्टल नहीं है। mmmsy.jharkhand.gov.in पर केवल Operator Login और Official Login हैं। बैंक पासबुक या SMS देखें, या पावती रसीद व आधार लेकर उस प्रखंड/अंचल कार्यालय जाएं जहां फॉर्म जमा हुआ था, अथवा CDPO कार्यालय जाएं। हेल्पलाइन: 1800-890-0215।"
+  },
+  {
+    "q": "मंईयां सम्मान योजना में अब कितने पैसे मिलते हैं?",
+    "a": "पात्र महिलाओं को DBT से हर महीने ₹2,500 (सालाना ₹30,000) मिलते हैं। योजना ₹1,000 से शुरू हुई थी और बाद में राशि ₹2,500 की गई; बढ़ी हुई राशि अब मासिक किस्तों में दी जा रही है।"
+  },
+  {
+    "q": "पावती रसीद (Acknowledgement Slip) खो जाने पर क्या करें?",
+    "a": "मूल आधार कार्ड और राशन कार्ड लेकर अपने प्रखंड विकास कार्यालय (BDO) या CDPO कार्यालय जाएं। अधिकारी आपके आधार नंबर या नाम से लाभार्थी सूची में आपका रिकॉर्ड देख सकते हैं।"
+  },
+  {
+    "q": "मंईयां सम्मान योजना का फॉर्म कैसे मिलेगा और आवेदन कैसे करें?",
+    "a": "आवेदन जिला/प्रखंड प्रशासन द्वारा लगाए जाने वाले शिविरों और प्रखंड व अंचल कार्यालयों में निःशुल्क लिए जाते हैं। आधार, पात्र राशन कार्ड और आधार-लिंक्ड बैंक पासबुक लेकर जाएं। शिविर ऑपरेटर फॉर्म ऑनलाइन भरता है और आवेदन नंबर वाली पावती रसीद जरूर लें। कोई स्थायी अंतिम तिथि नहीं है।"
+  },
+  {
+    "q": "मंईयां सम्मान योजना के लिए कौन पात्र है?",
+    "a": "झारखंड की निवासी महिला जिसकी उम्र 18 वर्ष पूरी और 50 वर्ष से कम हो, आधार कार्ड और अपने नाम का आधार-लिंक्ड एकल बैंक खाता हो, और परिवार के पास अंत्योदय (पीली), प्राथमिकता (गुलाबी), के-ऑयल (सफेद) या हरी राशन कार्ड हो। जिस परिवार में सरकारी कर्मचारी या पेंशनर (स्वयं, पति, या अविवाहित होने पर पिता), सांसद/विधायक, आयकरदाता, EPF धारक, या विभाग से पहले से दूसरी सामाजिक सुरक्षा पेंशन लेने वाली महिला हो, वह पात्र नहीं है।"
+  },
+  {
+    "q": "आवेदन रिजेक्ट होने या पेमेंट रुकने का क्या कारण हो सकता है?",
+    "a": "आम कारण हैं: बैंक खाता आधार/NPCI से सीडेड न होना या संयुक्त खाता होना, आधार और राशन कार्ड में नाम का अंतर, उम्र 18 से कम या 50 या अधिक, या अपात्रता का नियम (परिवार में सरकारी नौकरी/पेंशन, आयकर, सांसद/विधायक, EPF, या दूसरी पेंशन)। बैंक सीडिंग सुधरवाएं, प्रखंड आपूर्ति कार्यालय या शिविर में नाम सुधरवाएं, और CDPO कार्यालय में पूछें।"
+  },
+  {
+    "q": "मंईयां सम्मान योजना का आधिकारिक हेल्पलाइन नंबर क्या है?",
+    "a": "टोल-फ्री हेल्पलाइन: 1800-890-0215। पेंडिंग पेमेंट या रिजेक्टेड फॉर्म के लिए अपने प्रखंड विकास कार्यालय (BDO) या CDPO कार्यालय भी जा सकते हैं।"
+  }
+],
     
     officialSources: [
-      {
-        name: 'Government of Jharkhand Official Portal',
-        authority: 'Department of Women, Child Development and Social Security, Govt. of Jharkhand',
-        url: 'https://jharkhand.gov.in',
-        verificationDate: 'November 06, 2026'
-      }
-    ],
+  {
+    "name": "Jharkhand Mukhyamantri Maiya Samman Yojana — official portal",
+    "authority": "Women, Child Development and Social Security Department, Government of Jharkhand",
+    "url": "https://mmmsy.jharkhand.gov.in",
+    "verificationDate": "December 17, 2026"
+  }
+],
     keywords: [
       'maiya samman yojana',
       'jharkhand maiya samman yojana',
@@ -765,8 +771,8 @@ export const SCHEMES: Scheme[] = [
       'is maiya samman yojana closed',
       'क्या मंईयां सम्मान योजना बंद हो गई है'
     ],
-    metaDescription_en: 'Jharkhand Maiya Samman Yojana 2026: Check payment and DBT status with Aadhaar, next installment release date, ₹2,500 benefit update, and satyapan form PDF.',
-    metaDescription_hi: 'किस्त नहीं आई? ज़्यादातर मामलों में गड़बड़ योजना में नहीं, बैंक खाते में होती है। मंईयां सम्मान की अगली किस्त, आवेदन स्टेटस और पैसा अटकने की असली वजह यहाँ देखें।'
+    metaDescription_en: "Jharkhand Maiya Samman Yojana 2026: ₹2,500 monthly payment, 28th installment status, eligibility, documents, camps, bank seeding and helpline 1800-890-0215.",
+    metaDescription_hi: "झारखंड मंईयां सम्मान योजना 2026: ₹2,500 मासिक भुगतान, 28वीं किस्त का स्टेटस, पात्रता, दस्तावेज, शिविर, बैंक सीडिंग और हेल्पलाइन 1800-890-0215।"
   },
   {
     id: 'pm-awas-yojana',
@@ -3177,84 +3183,84 @@ export const SCHEMES: Scheme[] = [
 {
   "id": "ladli-behna-yojana",
   "slug": "ladli-behna-yojana-madhya-pradesh",
-  "title_en": "MP Mukhyamantri Ladli Behna Yojana – ₹1,250 Installment Date, Status Check Online, Samagra e-KYC & 3rd Round Apply",
-    "seoTitle_en": "MP Ladli Behna Yojana: ₹1,250 Status, e-KYC & Apply",
-  "title_hi": "मुख्यमंत्री लाड़ली बहना योजना मध्य प्रदेश – ₹1250 किस्त कब आएगी, स्टेटस चेक, समग्र e-KYC, तीसरा चरण व अंतिम सूची",
-    "seoTitle_hi": "लाड़ली बहना योजना MP: ₹1250 किस्त, स्टेटस व e-KYC",
-  "shortTitle_en": "Ladli Behna Yojana (MP ₹1,250)",
-  "shortTitle_hi": "लाड़ली बहना योजना (MP ₹1,250)",
+  "title_en": "MP Mukhyamantri Ladli Behna Yojana 2026 – ₹1,500 Installment, Status Check & Samagra e-KYC",
+    "seoTitle_en": "MP Ladli Behna Yojana: ₹1,500 Installment, Status & e-KYC",
+  "title_hi": "मुख्यमंत्री लाड़ली बहना योजना मध्य प्रदेश 2026 – ₹1,500 किस्त, स्टेटस चेक व समग्र e-KYC",
+    "seoTitle_hi": "लाड़ली बहना योजना MP: ₹1,500 किस्त, स्टेटस व e-KYC",
+  "shortTitle_en": "Ladli Behna Yojana (MP ₹1,500)",
+  "shortTitle_hi": "लाड़ली बहना योजना (MP ₹1,500)",
   "category": "women",
   "state": "madhya-pradesh",
   "stateLabel_en": "Madhya Pradesh State Scheme",
   "stateLabel_hi": "मध्य प्रदेश राज्य योजना",
   "status": "Active",
-  "lastVerified": "November 2026",
-  "benefitSummary_en": "Direct monthly grant of ₹1,250 (total ₹15,000 annually) transferred via Aadhaar DBT directly on the 10th of every month into bank accounts of married, widowed, divorced, and deserted women aged 21 to 60 in Madhya Pradesh via cmladlibahna.mp.gov.in.",
-  "benefitSummary_hi": "मध्य प्रदेश की 21 से 60 वर्ष की पात्र बहनों को हर महीने की 10 तारीख को ₹1,250 की निश्चित आर्थिक सहायता (सालाना ₹15,000)। cmladlibahna.mp.gov.in पोर्टल पर समग्र आईडी व आधार डीबीटी द्वारा सीधा भुगतान।",
-  "benefitAmount_en": "₹1,250 per month (₹15,000 annually, planned up to ₹3,000)",
-  "benefitAmount_hi": "₹1,250 प्रति माह (सालाना ₹15,000, भविष्य में ₹3,000 तक)",
-  "whoCanApply_en": "Permanent resident women of Madhya Pradesh aged 21 to 60 years whose family combined annual income is less than ₹2.5 Lakh.",
-  "whoCanApply_hi": "मध्य प्रदेश की 21 से 60 वर्ष की स्थायी निवासी महिलाएं (विवाहित, विधवा, तलाकशुदा व परित्यक्ता) जिनके परिवार की वार्षिक आय ₹2.5 लाख से कम हो।",
-  "applicationMode": "Gram Panchayat & Ward Camps via cmladlibahna.mp.gov.in",
-  "applicationMode_hi": "ग्राम पंचायत और वार्ड शिविर के माध्यम से (cmladlibahna.mp.gov.in)",
+  "lastVerified": "December 17, 2026",
+  "benefitSummary_en": "Direct monthly grant of ₹1,500 (₹18,000 a year) transferred by Aadhaar DBT into the bank accounts of eligible women in Madhya Pradesh under Mukhyamantri Ladli Behna Yojana. The amount was raised from ₹1,250 to ₹1,500 from November 2025. The 43rd installment was released on 13 December 2026.",
+  "benefitSummary_hi": "मध्य प्रदेश की पात्र महिलाओं को आधार DBT से हर महीने ₹1,500 (सालाना ₹18,000) की आर्थिक सहायता। नवंबर 2025 से राशि ₹1,250 से बढ़ाकर ₹1,500 की गई है। 43वीं किस्त 13 दिसंबर 2026 को जारी हुई।",
+  "benefitAmount_en": "₹1,500 per month (₹18,000 a year)",
+  "benefitAmount_hi": "₹1,500 प्रति माह (सालाना ₹18,000)",
+  "whoCanApply_en": "Permanent resident women of Madhya Pradesh who are married, widowed, divorced or abandoned, whose family combined annual income is up to ₹2.5 lakh, subject to the age and exclusion rules in the official guidelines.",
+  "whoCanApply_hi": "मध्य प्रदेश की स्थायी निवासी विवाहित, विधवा, तलाकशुदा या परित्यक्ता महिलाएं, जिनके परिवार की वार्षिक आय ₹2.5 लाख तक हो और जो दिशानिर्देश की आयु व अपात्रता शर्तें पूरी करती हों।",
+  "applicationMode": "Camps at Gram Panchayat / Ward level; no fresh online round open as of December 2026",
+  "applicationMode_hi": "ग्राम पंचायत / वार्ड स्तर के शिविर; दिसंबर 2026 तक नया ऑनलाइन राउंड खुला नहीं",
   "bannerImage": "/images/schemes/ladli-behna-yojana.webp",
-  "whatIsThis_en": "Mukhyamantri Ladli Behna Yojana is Madhya Pradesh Government's flagship direct benefit transfer (DBT) scheme launched by the Women and Child Development Department. Administered to provide financial independence, improve maternal healthcare, and strengthen domestic decision-making, the scheme credits ₹1,250 every single month directly into the Aadhaar-linked bank account of over 1.29 crore women across MP. The state government has also laid out a phased roadmap to increase this assistance progressively to ₹1,500, ₹1,750, and eventually up to ₹3,000 per month.",
-  "whatIsThis_hi": "मुख्यमंत्री लाड़ली बहना योजना मध्य प्रदेश सरकार के महिला एवं बाल विकास विभाग द्वारा संचालित प्रदेश की सबसे बड़ी और ऐतिहासिक डीबीटी (DBT) कल्याणकारी योजना है। इसका मुख्य उद्देश्य प्रदेश की 1.29 करोड़ से अधिक बहनों को आर्थिक रूप से आत्मनिर्भर बनाना, उनके स्वास्थ्य व पोषण स्तर में सुधार करना और परिवार के निर्णयों में उनकी भागीदारी को मजबूत करना है। इस योजना के तहत प्रत्येक माह की 10 तारीख को बहनों के बैंक खाते में ₹1,250 की राशि डीबीटी द्वारा ट्रांसफर की जाती है। राज्य सरकार ने इसे चरणबद्ध तरीके से बढ़ाकर ₹1,500, ₹1,750 और भविष्य में ₹3,000 प्रति माह तक ले जाने का आधिकारिक संकल्प लिया है।",
+  "whatIsThis_en": "Mukhyamantri Ladli Behna Yojana is the flagship direct benefit transfer (DBT) scheme of the Madhya Pradesh Government, run by the Women and Child Development Department. Eligible women get ₹1,500 per month (₹18,000 a year) directly in their Aadhaar-linked bank account. The amount was increased from ₹1,250 to ₹1,500 with effect from November 2025. The 43rd installment was released on 13 December 2026 from Singrauli: ₹1,831.86 crore to 1,24,78,937 women. Fresh online registration is not open as of December 2026; in September 2026 the Chief Minister said eligible women left out will be included next year.",
+  "whatIsThis_hi": "मुख्यमंत्री लाड़ली बहना योजना मध्य प्रदेश सरकार के महिला एवं बाल विकास विभाग की प्रमुख डीबीटी (DBT) योजना है। पात्र महिलाओं को उनके आधार-लिंक्ड बैंक खाते में सीधे ₹1,500 प्रति माह (सालाना ₹18,000) मिलते हैं। नवंबर 2025 से राशि ₹1,250 से बढ़ाकर ₹1,500 की गई है। 43वीं किस्त 13 दिसंबर 2026 को सिंगरौली से जारी हुई: 1,24,78,937 महिलाओं को ₹1,831.86 करोड़। दिसंबर 2026 तक नया ऑनलाइन पंजीकरण खुला नहीं है; सितंबर 2026 में मुख्यमंत्री ने कहा था कि छूटी पात्र महिलाएं अगले साल शामिल की जाएंगी।",
   "benefitsList_en": [
-    "₹1,250 Guaranteed Monthly Transfer: Credited reliably on the 10th of every calendar month (or pre-advanced during major festivals like Raksha Bandhan/Diwali).",
-    "Progressive Hike Roadmap: Policy framework to enhance monthly assistance incrementally from ₹1,250 to ₹1,500, ₹1,750, and up to ₹3,000 per month.",
-    "₹15,000 Annual Financial Support: Direct financial cushion enabling women to meet personal health, medical, child education, and self-employment needs.",
-    "Paperless Digital Disbursement: 100% money transferred via NPCI Aadhaar DBT directly to the beneficiary's individual account, eliminating all middle-men.",
-    "Subsidized Domestic LPG Cylinders: Eligible Ladli Behna beneficiaries additionally qualify for ₹450 subsidized LPG domestic gas refills.",
-    "Tractor Ownership Exemption: Families owning an agricultural tractor are explicitly permitted to benefit from the scheme."
-  ],
+  "₹1,500 per month (₹18,000 a year) transferred by Aadhaar DBT. The amount was raised from ₹1,250 to ₹1,500 with effect from November 2025.",
+  "43rd installment released on 13 December 2026 from Singrauli: ₹1,831.86 crore to 1,24,78,937 women, ₹1,500 each.",
+  "42nd installment released on 13 November 2026: over ₹1,831.77 crore to 1,24,81,550 women.",
+  "With the December 2026 installment, total transfers since June 2023 crossed ₹70,000 crore, the state government said.",
+  "Money goes only by Aadhaar DBT into the woman’s own single, Aadhaar-linked bank account; a joint account is not accepted.",
+  "Samagra Aadhaar e-KYC is free on samagra.gov.in or at a CSC / Lok Seva Kendra / MP Online kiosk."
+],
   "benefitsList_hi": [
-    "हर महीने की 10 तारीख को ₹1,250 का निश्चित भुगतान: प्रत्येक माह की 10 तारीख को (या रक्षाबंधन/त्योहारों पर समय से पूर्व) सीधे बैंक खाते में गारंटीड क्रेडिट।",
-    "₹3,000 तक बढ़ोतरी का रोडमैप: योजना की राशि को चरणबद्ध तरीके से ₹1,250 से बढ़ाकर ₹1,500 और अंततः ₹3,000 प्रति माह करने का नीतिगत संकल्प।",
-    "सालाना ₹15,000 की वित्तीय संबलता: बहनों को अपने व्यक्तिगत स्वास्थ्य, पोषण, बच्चों की पढ़ाई और स्वरोजगार के लिए आत्मनिर्भरता।",
-    "100% डीबीटी (DBT) भुगतान: बिना किसी बिचौलिए या कमीशन के सीधे आधार-सीडेड बैंक खाते में सुरक्षित राशि ट्रांसफर।",
-    "₹450 में गैस सिलेंडर का अतिरिक्त लाभ: लाड़ली बहना योजना की पात्र बहनों को प्रधानमंत्री उज्ज्वला योजना या गैर-उज्ज्वला के तहत ₹450 में गैस सिलेंडर रीफिल।",
-    "ट्रैक्टर मालिक परिवारों को विशेष छूट: कृषि उपयोग के लिए 1 ट्रैक्टर रखने वाले परिवारों की बहनों को भी योजना में शामिल किया गया है।"
-  ],
+  "आधार DBT से हर महीने ₹1,500 (सालाना ₹18,000)। नवंबर 2025 से राशि ₹1,250 से बढ़ाकर ₹1,500 की गई है।",
+  "43वीं किस्त 13 दिसंबर 2026 को सिंगरौली से जारी: 1,24,78,937 महिलाओं को ₹1,831.86 करोड़, हर महिला को ₹1,500।",
+  "42वीं किस्त 13 नवंबर 2026 को जारी: 1,24,81,550 महिलाओं को ₹1,831.77 करोड़ से अधिक।",
+  "दिसंबर 2026 की किस्त के साथ जून 2023 से कुल भुगतान ₹70,000 करोड़ के पार (राज्य सरकार)।",
+  "राशि केवल आधार DBT से महिला के अपने आधार-लिंक्ड एकल बैंक खाते में आती है; संयुक्त खाता स्वीकार नहीं है।",
+  "समग्र आधार e-KYC samagra.gov.in पर या CSC / लोक सेवा केंद्र / MP ऑनलाइन कियोस्क पर मुफ्त होती है।"
+],
   "eligibility": {
     "eligibleIf_en": [
-      "Permanent resident of Madhya Pradesh holding valid local domicile.",
-      "Age between 21 and 60 years on the cutoff date of the application round.",
-      "Marital status: Married, widowed, divorced, deserted, or legally separated women.",
-      "Family's combined gross annual income from all sources must not exceed ₹2,50,000 (Two Lakh Fifty Thousand).",
-      "Family combined agricultural land holding must be less than 5 acres.",
-      "Family may own one agricultural tractor (explicitly exempted from four-wheeler disqualification).",
-      "Beneficiary must possess an active individual bank account with Aadhaar NPCI DBT mapping enabled.",
-      "Samagra Family ID and Member ID must be 100% e-KYC compliant with Aadhaar."
-    ],
+  "Permanent resident woman of Madhya Pradesh.",
+  "Married, widowed, divorced or abandoned (unmarried women are not eligible).",
+  "Age and birth year as per the current official guidelines (the official FAQ fixed 1 January 1961 to 1 January 2000 for the 2023 round).",
+  "Family combined annual income must not exceed ₹2.5 lakh.",
+  "Family must not have an income-tax payer, a government employee or pensioner, an MP/MLA, or a chairman/director/member of a state board or corporation.",
+  "Family agricultural land should be under 5 acres; a four-wheeler (car, jeep) makes the family ineligible, but an agricultural tractor is exempt.",
+  "Woman must have her own single bank account linked to Aadhaar with NPCI DBT active.",
+  "Samagra Family ID and member ID must be Aadhaar e-KYC compliant."
+],
     "eligibleIf_hi": [
-      "महिला अनिवार्य रूप से मध्य प्रदेश की स्थानीय निवासी होनी चाहिए।",
-      "आवेदन वर्ष के कटऑफ दिनांक को आयु 21 से 60 वर्ष के मध्य होनी चाहिए।",
-      "वैवाहिक स्थिति: विवाहित, विधवा, तलाकशुदा, परित्यक्ता एवं कानूनी रूप से अलग रह रही महिलाएं।",
-      "परिवार की सभी स्रोतों से कुल वार्षिक आय ₹2,50,000 (ढाई लाख रुपये) से कम होनी चाहिए।",
-      "परिवार के पास कुल कृषि भूमि 5 एकड़ (लगभग 2 हेक्टेयर) से कम होनी चाहिए।",
-      "परिवार के पास कृषि कार्य हेतु 1 ट्रैक्टर होने पर भी महिला पूर्ण रूप से पात्र है।",
-      "महिला का अपना व्यक्तिगत (सिंगल) बैंक खाता होना चाहिए, जिसमें NPCI आधार डीबीटी सक्रिय हो।",
-      "महिला की समग्र परिवार आईडी एवं 9 अंकों की समग्र सदस्य आईडी का आधार से ई-केवाईसी (e-KYC) पूर्ण होना अनिवार्य है।"
-    ],
+  "महिला मध्य प्रदेश की स्थायी निवासी हो।",
+  "विवाहित, विधवा, तलाकशुदा या परित्यक्ता हो (अविवाहित महिलाएं पात्र नहीं हैं)।",
+  "आयु व जन्म वर्ष वर्तमान आधिकारिक दिशानिर्देश के अनुसार हो (आधिकारिक FAQ में 2023 राउंड के लिए 1 जनवरी 1961 से 1 जनवरी 2000 तक जन्म तय किया गया था)।",
+  "परिवार की कुल वार्षिक आय ₹2.5 लाख से अधिक न हो।",
+  "परिवार में कोई आयकरदाता, सरकारी कर्मचारी या पेंशनर, सांसद/विधायक, या राज्य बोर्ड/निगम का अध्यक्ष/संचालक/सदस्य न हो।",
+  "परिवार के पास कृषि भूमि 5 एकड़ से कम हो; चार पहिया वाहन (कार, जीप) होने पर परिवार अपात्र है, लेकिन कृषि ट्रैक्टर को छूट है।",
+  "महिला का अपने नाम का एकल बैंक खाता आधार से लिंक और NPCI DBT सक्रिय हो।",
+  "समग्र परिवार आईडी और सदस्य आईडी का आधार e-KYC पूरा हो।"
+],
     "notEligibleIf_en": [
-      "Unmarried girls under 21 years of age or women aged 60 years and above (covered under Old Age Pension).",
-      "Any member of the family is an active Income Tax payer.",
-      "Any family member is a regular/contractual/permanent government employee or pensioner in Central/State Government, local bodies, or public sector undertakings.",
-      "Family owns more than 5 acres of agricultural land.",
-      "Family owns a four-wheeler light motor vehicle (car, jeep, SUV, commercial vehicle), excluding agricultural tractors.",
-      "Women already receiving ₹1,250 or more per month under other government welfare pensions.",
-      "Bank accounts with disabled NPCI DBT mapping or joint accounts with husband/relatives."
-    ],
+  "Unmarried women, and women outside the age/birth-year window in the current guidelines.",
+  "Any family member is an income-tax payer.",
+  "Any family member is a regular/permanent/contractual government employee or pensioner in Central/State Government, a local body, board/corporation or PSU. Anganwadi workers, ASHA workers, mansevi workers and outsourcing staff are not ineligible on that ground alone.",
+  "Family owns more than 5 acres of agricultural land.",
+  "Family owns a four-wheeler (car, jeep, SUV, taxi), excluding an agricultural tractor.",
+  "A family member is a current or former MP/MLA, or a chairman/director/member of a state board/corporation, or an elected local body representative (panch and upsarpanch are exempt).",
+  "Bank account has inactive DBT or is a joint account."
+],
     "notEligibleIf_hi": [
-      "21 वर्ष से कम उम्र की अविवाहित बेटियां अथवा 60 वर्ष से अधिक आयु की महिलाएं (जो वृद्धावस्था पेंशन के दायरे में आती हैं)।",
-      "परिवार का कोई भी सदस्य आयकरदाता (Income Tax Payer) हो।",
-      "परिवार का कोई सदस्य केंद्र, राज्य सरकार, निगम, मंडल या स्थानीय निकाय में नियमित, संविदा या स्थायी कर्मचारी अथवा पेंशनभोगी हो।",
-      "परिवार के पास संयुक्त रूप से 5 एकड़ से अधिक कृषि भूमि हो।",
-      "परिवार में ट्रैक्टर को छोड़कर अन्य कोई चार पहिया वाहन (कार, जीप, एसयूव्ही, टैक्सी) पंजीकृत हो।",
-      "महिला किसी अन्य शासकीय पेंशन योजना से पहले से ही ₹1,250 या उससे अधिक मासिक पेंशन प्राप्त कर रही हो।",
-      "बैंक खाते में NPCI आधार डीबीटी निष्क्रिय होना या पति के साथ संयुक्त (Joint) खाता होना।"
-    ]
+  "अविवाहित महिलाएं, और वर्तमान दिशानिर्देश की आयु/जन्म-वर्ष सीमा से बाहर की महिलाएं।",
+  "परिवार का कोई सदस्य आयकरदाता हो।",
+  "परिवार का कोई सदस्य केंद्र/राज्य सरकार, स्थानीय निकाय, बोर्ड/निगम या PSU में नियमित/स्थायी/संविदा कर्मचारी या पेंशनर हो। आंगनवाड़ी कार्यकर्ता/सहायिका, आशा कार्यकर्ता, मानसेवी कर्मी और आउटसोर्सिंग कर्मचारी केवल इस कारण अपात्र नहीं होते।",
+  "परिवार के पास 5 एकड़ से अधिक कृषि भूमि हो।",
+  "परिवार के पास चार पहिया वाहन (कार, जीप, एसयूवी, टैक्सी) हो, कृषि ट्रैक्टर छोड़कर।",
+  "परिवार का कोई सदस्य वर्तमान/पूर्व सांसद/विधायक, या राज्य बोर्ड/निगम का अध्यक्ष/संचालक/सदस्य, या स्थानीय निकाय का निर्वाचित जनप्रतिनिधि हो (पंच व उपसरपंच छोड़कर)।",
+  "बैंक खाते में DBT निष्क्रिय हो या खाता संयुक्त हो।"
+]
   },
   "requiredDocuments_en": [
     "Samagra Family ID and 9-digit Member ID (समग्र परिवार व सदस्य आईडी - fully e-KYC linked with Aadhaar)",
@@ -3271,140 +3277,140 @@ export const SCHEMES: Scheme[] = [
     "5. पासपोर्ट साइज फोटो (ग्राम पंचायत/वार्ड शिविर में लाइव फोटो ली जाती है)"
   ],
   "howToApply_en": [
-    "Step 1: Complete Samagra e-KYC: Visit samagra.gov.in or nearest CSC/Kiosk. Enter 9-digit Samagra Member ID and Aadhaar Number, verify via OTP/Biometric, and ensure your name, DOB, and gender strictly match.",
-    "Step 2: Activate Bank Aadhaar DBT: Visit your home bank branch. Submit the 'Aadhaar DBT Mandate Form' and confirm that your account is mapped on the NPCI clearing house (single account only).",
-    "Step 3: Attend Local Camp: When new application rounds (Round 3) are officially notified, visit your Gram Panchayat office or Urban Ward Camp.",
-    "Step 4: Form Submission & Live Photo: Present your Samagra Member ID and Aadhaar to the camp official. The official logs into the departmental portal, enters details, takes your live webcam photo, and submits.",
-    "Step 5: Collect Acknowledgment Slip: The portal generates an official acknowledgment slip containing your Application Number. Retain this slip safely for status tracking."
-  ],
+  "Step 1: Complete Samagra e-KYC on samagra.gov.in or at the nearest CSC / MP Online kiosk. Enter the 9-digit Samagra member ID and Aadhaar number, verify by OTP or biometric, and ensure your name, date of birth and gender match.",
+  "Step 2: Activate bank Aadhaar DBT at your bank branch: submit the Aadhaar DBT mandate form and confirm the account is mapped in NPCI (single account only).",
+  "Step 3: New rounds: The state government opens fresh registration only in notified rounds through Gram Panchayat and Ward camps. No fresh online round was open as of December 2026; the Chief Minister said eligible women left out will be included next year. Do not pay agents.",
+  "Step 4: When a round is open, present your Samagra member ID and Aadhaar at the camp. The camp official enters the details and takes your live photo.",
+  "Step 5: Collect the acknowledgment slip with the application number and keep it safe for status tracking."
+],
   "howToApply_hi": [
-    "चरण 1: समग्र ई-केवाईसी (e-KYC) पूर्ण करें: सबसे पहले samagra.gov.in पोर्टल पर जाएं या नजदीकी एमपी ऑनलाइन / सीएससी कियोस्क पर जाकर अपनी 9 अंकों की समग्र सदस्य आईडी का आधार ई-केवाईसी कराएं।",
-    "चरण 2: बैंक खाते में आधार डीबीटी सक्रिय कराएं: अपनी बैंक शाखा में जाएं और 'Aadhaar NPCI DBT Mandate Form' भरकर जमा करें। सुनिश्चित करें कि खाता सिंगल हो और आधार से डीबीटी इनेबल हो।",
-    "चरण 3: ग्राम पंचायत या वार्ड शिविर में जाएं: जब सरकार द्वारा नए चरण (तीसरा चरण) के आवेदन की घोषणा हो, तब अपनी ग्राम पंचायत या नगर पालिका/वार्ड शिविर में उपस्थित हों।",
-    "चरण 4: फॉर्म प्रविष्टि व लाइव फोटो: शिविर में तैनात नोडल कर्मचारी को समग्र आईडी और आधार कार्ड दें। कर्मचारी पोर्टल पर विवरण दर्ज कर आपकी लाइव वेबकैम फोटो खींचेगा।",
-    "चरण 5: पावती रसीद (Acknowledgment Slip) प्राप्त करें: फॉर्म सबमिट होते ही सिस्टम द्वारा एक ऑनलाइन पावती रसीद जारी की जाएगी, जिसमें आपका लाड़ली बहना आवेदन क्रमांक अंकित होगा।"
-  ],
-  "statusCheckGuide_en": "Visit cmladlibahna.mp.gov.in -> Click on 'आवेदन एवं भुगतान की स्थिति' (Application & Payment Status) -> Enter your 9-digit Samagra Member ID or Application Number -> Enter Captcha and click 'ओटीपी भेजें' (Send OTP) -> Enter OTP received on your registered mobile number and click Search. View complete stage status: 1) 'Approved / पात्र': You are an active beneficiary receiving monthly ₹1,250. 2) 'DBT Active: Yes / No': Indicates whether your bank account is clearing DBT payments. 3) 'भुगतान स्थिति': View month-wise installment credits, transaction UTR numbers, and credit dates.",
-  "statusCheckGuide_hi": "आधिकारिक पोर्टल cmladlibahna.mp.gov.in पर जाएं -> मुख्य मेन्यू में 'आवेदन एवं भुगतान की स्थिति' पर क्लिक करें -> अपना 9 अंकों का समग्र सदस्य आईडी अथवा लाड़ली बहना आवेदन क्रमांक दर्ज करें -> कैप्चा कोड भरकर 'ओटीपी भेजें' पर क्लिक करें -> रजिस्टर्ड मोबाइल पर प्राप्त OTP दर्ज कर 'खोजें' दबाएं। आपके सामने पूरा विवरण आ जाएगा: 1) पात्रता स्थिति: 'पात्र (Eligible)' होने पर हर महीने ₹1,250 मिलते रहेंगे। 2) बैंक डीबीटी स्थिति: 'डीबीटी सक्रिय: हाँ' होना अनिवार्य है। 3) भुगतान पावती: प्रत्येक महीने की किस्त का विवरण, भुगतान दिनांक और यूटीआर (UTR) नंबर देख सकते हैं।",
+  "चरण 1: samagra.gov.in पर या नजदीकी CSC / MP ऑनलाइन कियोस्क पर 9 अंकों की समग्र सदस्य आईडी व आधार नंबर से e-KYC पूरी करें; OTP या बायोमेट्रिक से सत्यापन करें और नाम, जन्मतिथि व लिंग का मेल जांचें।",
+  "चरण 2: बैंक शाखा में Aadhaar DBT मैंडेट फॉर्म जमा कर खाते में आधार DBT सक्रिय कराएं और NPCI मैपिंग की पुष्टि करें (केवल एकल खाता)।",
+  "चरण 3: नए राउंड: राज्य सरकार नए पंजीकरण केवल अधिसूचित राउंड में ग्राम पंचायत व वार्ड शिविरों से खोलती है। दिसंबर 2026 तक नया ऑनलाइन राउंड खुला नहीं था; मुख्यमंत्री ने कहा था कि छूटी पात्र महिलाएं अगले साल शामिल की जाएंगी। एजेंट को पैसे न दें।",
+  "चरण 4: राउंड खुलने पर शिविर में समग्र सदस्य आईडी और आधार कार्ड दें; कर्मचारी विवरण दर्ज कर आपकी लाइव फोटो लेगा।",
+  "चरण 5: आवेदन नंबर वाली पावती रसीद लें और स्टेटस जांचने के लिए संभालकर रखें।"
+],
+  "statusCheckGuide_en": "Visit cmladlibahna.mp.gov.in -> Click on “आवेदन एवं भुगतान की स्थिति” (Application & Payment Status) -> Enter your 9-digit Samagra Member ID or Ladli Behna Application Number -> Enter the captcha and click “ओटीपी भेजें” (Send OTP) -> Enter the OTP received on your Samagra-registered mobile and click Search. View the status: 1) Eligibility / “पात्र”: an active beneficiary gets ₹1,500 per month. 2) “DBT Active: Yes / No”: shows whether your bank account is clearing DBT payments. 3) Payment status: month-wise installments, credit dates and UTR numbers. If e-KYC is pending, complete it free on samagra.gov.in or at a CSC / Lok Seva Kendra. For help call 0755-2700800.",
+  "statusCheckGuide_hi": "आधिकारिक पोर्टल cmladlibahna.mp.gov.in पर जाएं -> “आवेदन एवं भुगतान की स्थिति” पर क्लिक करें -> अपना 9 अंकों का समग्र सदस्य आईडी या लाड़ली बहना आवेदन क्रमांक दर्ज करें -> कैप्चा भरकर “ओटीपी भेजें” पर क्लिक करें -> समग्र में पंजीकृत मोबाइल पर आए OTP को दर्ज कर खोजें। स्क्रीन पर दिखेगा: 1) पात्रता स्थिति: पात्र होने पर हर महीने ₹1,500 मिलते हैं। 2) बैंक DBT स्थिति: “DBT सक्रिय: हाँ” होना अनिवार्य है। 3) भुगतान विवरण: महीनेवार किस्त, भुगतान तिथि और UTR नंबर। e-KYC लंबित हो तो samagra.gov.in या CSC / लोक सेवा केंद्र पर मुफ्त पूरी करें। सहायता के लिए 0755-2700800 पर कॉल करें।",
   "officialStatusUrl": "https://cmladlibahna.mp.gov.in",
   "commonProblems_en": [
-    {
-      "problem": "Installment not credited / 'किस्त का पैसा नहीं आया' despite Eligible status",
-      "solution": "98% of payment failures occur because the bank account has inactive NPCI Aadhaar DBT mapping. Government funds are disbursed via Aadhaar DBT, not standard account numbers. Visit your bank branch in MP, submit an Aadhaar DBT Mandate Form, and verify your Aadhaar-banking mapping status on UIDAI or the Samagra portal."
-    },
-    {
-      "problem": "Third Round (तीसरा चरण) Online Application: When will it start and who can apply?",
-      "solution": "Applications for Ladli Behna Yojana are opened in designated administrative rounds by the MP Government. Women who turned 21 after previous cutoffs, newly married brides coming into MP, or those who missed Rounds 1 and 2 can apply during the upcoming Third Phase. Registration is carried out free of cost at Gram Panchayat and Ward camps."
-    },
-    {
-      "problem": "Samagra ID and Aadhaar Name / DOB Mismatch error",
-      "solution": "If your name spelling or birth date in Samagra does not match your Aadhaar card exactly, the camp system blocks submission. First, visit samagra.gov.in, initiate Aadhaar e-KYC to pull correct details from UIDAI into Samagra, and wait for Secretary/Ward Officer digital approval."
-    },
-    {
-      "problem": "Name missing from Final List ('अंतिम सूची में नाम नहीं है')",
-      "solution": "On cmladlibahna.mp.gov.in, navigate to 'अंतिम सूची' (Antim Suchi). Select your District, Local Body, Gram Panchayat/Ward, and Village. If your name is absent, verify your rejection reason under 'आपत्ति / निरस्त आवेदन सूची' and file an appeal at your Janpad Panchayat or Tehsil office."
-    }
-  ],
+  {
+    "problem": "Installment not credited despite “Eligible” status",
+    "solution": "Most payment failures happen because the bank account has inactive NPCI Aadhaar DBT mapping or is a joint account. Government funds are paid by Aadhaar DBT, not by account number. Visit your bank branch, submit the Aadhaar DBT mandate form, and confirm that your own single account is Aadhaar-seeded in NPCI."
+  },
+  {
+    "problem": "New registration round: when will it open and who can apply?",
+    "solution": "The MP Government opens fresh registration only in notified rounds through Gram Panchayat and Urban Ward camps, free of cost. No fresh online round was open as of December 2026; in September 2026 the Chief Minister said eligible women left out will be included next year. Applications are entered by camp officials with a live photo. Do not pay agents or use unofficial apps."
+  },
+  {
+    "problem": "Samagra ID and Aadhaar name / date of birth mismatch",
+    "solution": "If the name or date of birth in Samagra does not match Aadhaar, the camp system blocks submission. On samagra.gov.in, complete Aadhaar e-KYC or request correction so that Aadhaar details are copied into Samagra, and wait for approval by the local body."
+  },
+  {
+    "problem": "Name missing from the final list (Antim Suchi)",
+    "solution": "On cmladlibahna.mp.gov.in open “अंतिम सूची” (Antim Suchi), select your district, local body, Gram Panchayat/Ward and village. If your name is absent, check the status under “आवेदन एवं भुगतान की स्थिति” for the rejection reason and file an objection at your Janpad Panchayat or ward office. Call 0755-2700800 for help."
+  }
+],
   "commonProblems_hi": [
-    {
-      "problem": "पात्र (Eligible) होने के बाद भी ₹1,250 किस्त न आना (पैसा न आने का कारण)",
-      "solution": "इसका 98% कारण बैंक खाते में आधार NPCI डीबीटी (Aadhaar Seeding) निष्क्रिय होना होता है। सरकारी पैसा बैंक खाता नंबर से नहीं, बल्कि आधार नंबर से DBT द्वारा भेजा जाता है। तुरंत अपनी बैंक शाखा जाएं, 'Aadhaar DBT Mandate Form' जमा करें और बैंक से NPCI मैपिंग एक्टिव करवाएं।"
-    },
-    {
-      "problem": "लाड़ली बहना योजना तीसरा चरण (3rd Round): कब शुरू होगा और कौन पात्र होगा?",
-      "solution": "मध्य प्रदेश सरकार द्वारा तीसरे चरण के आवेदन शिविरों के माध्यम से खोले जाएंगे। 21 वर्ष की आयु पूरी कर चुकी नई बहनें, नवविवाहित बहुएं और पहले दो चरणों में छूटी हुई बहनें तीसरे चरण में आवेदन कर सकेंगी। आवेदन पूरी तरह निःशुल्क ग्राम पंचायत व वार्ड शिविरों में होता है।"
-    },
-    {
-      "problem": "समग्र आईडी और आधार में नाम या जन्मतिथि का अंतर (Mismatch Error)",
-      "solution": "यदि समग्र में दर्ज नाम या उम्र आधार कार्ड से मेल नहीं खाती, तो सिस्टम फॉर्म स्वीकार नहीं करता। samagra.gov.in पर जाकर 'ई-केवाईसी करें' विकल्प चुनें। आधार ओटीपी के जरिए समग्र डेटा को आधार के अनुसार अपडेट करें; पंचायत सचिव के अनुमोदन के बाद डेटा सही हो जाता है।"
-    },
-    {
-      "problem": "पोर्टल की अंतिम सूची (Antim Suchi) में नाम न दिखना",
-      "solution": "cmladlibahna.mp.gov.in पर जाकर 'अंतिम सूची' पर क्लिक करें। अपना जिला, स्थानीय निकाय, ग्राम पंचायत/वार्ड और गांव चुनें। यदि नाम नहीं है, तो 'आवेदन की स्थिति' में जाकर रिजेक्शन का कारण देखें और जनपद पंचायत कार्यालय में आपत्ति दर्ज कराएं।"
-    }
-  ],
+  {
+    "problem": "पात्र (Eligible) होने के बाद भी ₹1,500 की किस्त न आना",
+    "solution": "ज्यादातर मामलों में बैंक खाते में आधार NPCI DBT सीडिंग निष्क्रिय होना या संयुक्त खाता होना कारण है। सरकारी राशि खाता नंबर से नहीं, आधार DBT से भेजी जाती है। बैंक शाखा जाएं, Aadhaar DBT मैंडेट फॉर्म जमा करें और अपने एकल खाते की NPCI में आधार सीडिंग की पुष्टि करें।"
+  },
+  {
+    "problem": "नया पंजीकरण राउंड: कब खुलेगा और कौन आवेदन कर सकता है?",
+    "solution": "मध्य प्रदेश सरकार नए पंजीकरण केवल अधिसूचित राउंड में ग्राम पंचायत व नगरीय वार्ड शिविरों से खोलती है, जो पूरी तरह मुफ्त हैं। दिसंबर 2026 तक नया ऑनलाइन राउंड खुला नहीं था; सितंबर 2026 में मुख्यमंत्री ने कहा था कि छूटी पात्र महिलाएं अगले साल शामिल की जाएंगी। फॉर्म शिविर कर्मचारी लाइव फोटो के साथ दर्ज करता है। एजेंट या अनधिकृत ऐप को पैसे न दें।"
+  },
+  {
+    "problem": "समग्र आईडी और आधार में नाम या जन्मतिथि का अंतर",
+    "solution": "समग्र में नाम या जन्मतिथि आधार से मेल न खाने पर शिविर में फॉर्म स्वीकार नहीं होता। samagra.gov.in पर आधार e-KYC पूरी करें या सुधार का अनुरोध करें, जिससे आधार का विवरण समग्र में आ जाए, और स्थानीय निकाय के अनुमोदन की प्रतीक्षा करें।"
+  },
+  {
+    "problem": "अंतिम सूची (Antim Suchi) में नाम न दिखना",
+    "solution": "cmladlibahna.mp.gov.in पर “अंतिम सूची” खोलें और अपना जिला, स्थानीय निकाय, ग्राम पंचायत/वार्ड और गांव चुनें। नाम न मिले तो “आवेदन एवं भुगतान की स्थिति” में अस्वीकृति का कारण देखें और जनपद पंचायत या वार्ड कार्यालय में आपत्ति दर्ज कराएं। सहायता के लिए 0755-2700800 पर कॉल करें।"
+  }
+],
   "faqs_en": [
-    {
-      "q": "On which date of the month is the Ladli Behna ₹1,250 installment credited?",
-      "a": "The monthly installment of ₹1,250 is transferred directly into Aadhaar DBT bank accounts on the 10th of every calendar month. Prior to major festivals such as Raksha Bandhan, payments may be pre-advanced."
-    },
-    {
-      "q": "Will the monthly installment increase from ₹1,250 to ₹1,500 and ₹3,000?",
-      "a": "Yes! The Madhya Pradesh Government has committed to an official phased roadmap to escalate the monthly grant incrementally from ₹1,250 to ₹1,500 and eventually up to ₹3,000 per month."
-    },
-    {
-      "q": "Can women apply online from home using a mobile phone?",
-      "a": "No. To eliminate fraudulent entries and ensure biometric authenticity, application forms are accepted exclusively through designated Gram Panchayat and Urban Ward camps with live photo capture."
-    },
-    {
-      "q": "What should a woman do if her bank account is joint with her husband?",
-      "a": "Joint accounts are rejected by the DBT clearing house. The woman must hold an individual (single) savings bank account in her own name with active Aadhaar NPCI seeding."
-    },
-    {
-      "q": "Is Samagra e-KYC mandatory to receive the scheme benefits?",
-      "a": "Yes, 100% mandatory. The applicant's Samagra Family ID and 9-digit Member ID must be e-KYC compliant with Aadhaar on the samagra.gov.in portal."
-    },
-    {
-      "q": "Can families owning a tractor receive the Ladli Behna amount?",
-      "a": "Yes! While families owning commercial four-wheelers or passenger cars are disqualified, agricultural tractors are explicitly exempted."
-    },
-    {
-      "q": "Who is eligible to apply in the upcoming Third Round (तीसरा चरण)?",
-      "a": "Women aged 21 to 60 who missed the 1st and 2nd rounds, newly married brides entering MP families, and newly eligible 21-year-olds can apply during the 3rd phase."
-    },
-    {
-      "q": "How can I check my Ladli Behna payment history and UTR status online?",
-      "a": "Visit cmladlibahna.mp.gov.in, navigate to 'आवेदन एवं भुगतान की स्थिति', enter your Samagra ID, and verify with mobile OTP to view complete transaction UTRs and credit dates."
-    }
-  ],
+  {
+    "q": "How much does Ladli Behna Yojana pay now, and when is it credited?",
+    "a": "Eligible women get ₹1,500 per month (₹18,000 a year). The amount was raised from ₹1,250 to ₹1,500 with effect from November 2025. The state government announces each installment date; the 43rd installment was released on 13 December 2026 and the 42nd on 13 November 2026. It is not fixed to the 10th of the month."
+  },
+  {
+    "q": "Was the 43rd installment of Ladli Behna released?",
+    "a": "Yes. The 43rd installment was released on 13 December 2026 from Singrauli: ₹1,831.86 crore was transferred to 1,24,78,937 women, ₹1,500 each. With this, total transfers since June 2023 crossed ₹70,000 crore, the state government said."
+  },
+  {
+    "q": "When will the next (44th) installment come?",
+    "a": "The scheme pays every month, but the state government has not announced the next installment date yet. Check cmladlibahna.mp.gov.in or wait for the official announcement."
+  },
+  {
+    "q": "Can women apply online from home using a mobile phone?",
+    "a": "No. Applications are accepted only through notified Gram Panchayat and Urban Ward camps with live photo capture. No fresh online round was open as of December 2026; in September 2026 the Chief Minister said eligible women left out will be included next year. Do not pay agents."
+  },
+  {
+    "q": "What should a woman do if her bank account is joint with her husband?",
+    "a": "Joint accounts are rejected by the DBT clearing system. The woman must hold an individual (single) savings bank account in her own name with active Aadhaar NPCI seeding."
+  },
+  {
+    "q": "Is Samagra e-KYC mandatory to receive the scheme benefits?",
+    "a": "Yes. The applicant’s Samagra Family ID and 9-digit member ID must be Aadhaar e-KYC compliant on samagra.gov.in. e-KYC is free and can be done on samagra.gov.in or at a CSC / Lok Seva Kendra / MP Online kiosk."
+  },
+  {
+    "q": "Can families owning a tractor receive the Ladli Behna amount?",
+    "a": "Yes. Families owning cars, jeeps, SUVs or commercial four-wheelers are disqualified, but an agricultural tractor is exempted."
+  },
+  {
+    "q": "How can I check my Ladli Behna payment history and UTR status online?",
+    "a": "Visit cmladlibahna.mp.gov.in, open “आवेदन एवं भुगतान की स्थिति”, enter your application number or 9-digit Samagra member ID, verify the OTP sent to your Samagra-registered mobile, and view the installment-wise credits, dates and UTR numbers."
+  }
+],
   "faqs_hi": [
-    {
-      "q": "लाड़ली बहना योजना की ₹1,250 की किस्त महीने की किस तारीख को आती है?",
-      "a": "योजना की ₹1,250 की मासिक किस्त हर महीने की 10 तारीख को सीधे आधार-लिंक बैंक खाते में डीबीटी द्वारा ट्रांसफर की जाती है। रक्षाबंधन या विशेष त्योहारों पर इसे पहले भी जारी किया जाता है।"
-    },
-    {
-      "q": "क्या लाड़ली बहना की राशि ₹1,250 से बढ़कर ₹1,500 और ₹3,000 होगी?",
-      "a": "हाँ! मध्य प्रदेश शासन द्वारा इस सहायता राशि को चरणबद्ध तरीके से बढ़ाकर ₹1,500 और अंततः ₹3,000 प्रति माह करने का आधिकारिक संकल्प घोषित किया गया है।"
-    },
-    {
-      "q": "क्या महिलाएं घर बैठे मोबाइल से ऑनलाइन फॉर्म भर सकती हैं?",
-      "a": "नहीं। फर्जीवाड़े को रोकने और बायोमेट्रिक लाइव फोटो सत्यापन के लिए आवेदन केवल ग्राम पंचायत व नगरीय वार्ड स्तर पर आयोजित अधिकृत शिविरों में ही भरे जाते हैं।"
-    },
-    {
-      "q": "यदि बैंक खाता पति के साथ संयुक्त (Joint) हो, तो क्या किस्त का पैसा आएगा?",
-      "a": "नहीं। संयुक्त खाते में डीबीटी ट्रांसफर रिजेक्ट हो जाता है। महिला का स्वयं के नाम पर व्यक्तिगत (सिंगल) बचत बैंक खाता होना और उसमें आधार NPCI लिंक होना अनिवार्य है।"
-    },
-    {
-      "q": "क्या समग्र ई-केवाईसी (Samagra e-KYC) कराना अनिवार्य है?",
-      "a": "हाँ, 100% अनिवार्य है। समग्र पोर्टल (samagra.gov.in) पर 9 अंकों की समग्र सदस्य आईडी का आधार ई-केवाईसी पूरा होना चाहिए, जिसमें नाम व जन्मतिथि आधार के अनुरूप हो।"
-    },
-    {
-      "q": "क्या जिस परिवार में ट्रैक्टर है, उस परिवार की महिलाएं पात्र हैं?",
-      "a": "हाँ, बिल्कुल! चार पहिया वाहन के नियम में कृषि उपयोग के ट्रैक्टर को विशेष छूट दी गई है। जिन किसान परिवारों के पास ट्रैक्टर है, उनकी बहनें भी पूरी पात्र हैं।"
-    },
-    {
-      "q": "तीसरे चरण (3rd Round) में कौन-कौन सी बहनें आवेदन कर सकेंगी?",
-      "a": "जो बहनें पहले व दूसरे चरण में किसी कारणवश छूट गई थीं, जिनकी आयु हाल ही में 21 वर्ष पूरी हुई है, या जो नवविवाहित बहुएं हैं, वे तीसरे चरण के शिविरों में आवेदन कर सकेंगी।"
-    },
-    {
-      "q": "लाड़ली बहना पेमेंट स्टेटस और यूटीआर (UTR) नंबर ऑनलाइन कैसे चेक करें?",
-      "a": "पोर्टल cmladlibahna.mp.gov.in पर जाएं -> 'आवेदन एवं भुगतान की स्थिति' चुनें -> अपनी 9 अंकों की समग्र सदस्य आईडी दर्ज करें और मोबाइल OTP डालकर पूरा भुगतान विवरण देखें।"
-    }
-  ],
+  {
+    "q": "लाड़ली बहना योजना में अब कितने पैसे मिलते हैं और किस्त कब आती है?",
+    "a": "पात्र महिलाओं को हर महीने ₹1,500 (सालाना ₹18,000) मिलते हैं। नवंबर 2025 से राशि ₹1,250 से बढ़ाकर ₹1,500 की गई है। किस्त की तारीख राज्य सरकार घोषित करती है; 43वीं किस्त 13 दिसंबर 2026 को और 42वीं 13 नवंबर 2026 को जारी हुई थी। यह हर महीने की 10 तारीख को तय नहीं है।"
+  },
+  {
+    "q": "क्या लाड़ली बहना की 43वीं किस्त जारी हो गई?",
+    "a": "हां। 43वीं किस्त 13 दिसंबर 2026 को सिंगरौली से जारी हुई: 1,24,78,937 महिलाओं को ₹1,831.86 करोड़ (हर महिला को ₹1,500) भेजे गए। इसके साथ जून 2023 से कुल भुगतान ₹70,000 करोड़ के पार हो गया (राज्य सरकार)।"
+  },
+  {
+    "q": "अगली (44वीं) किस्त कब आएगी?",
+    "a": "योजना हर महीने भुगतान करती है, लेकिन अगली किस्त की तारीख राज्य सरकार ने अभी घोषित नहीं की है। cmladlibahna.mp.gov.in देखें या आधिकारिक घोषणा का इंतजार करें।"
+  },
+  {
+    "q": "क्या महिलाएं घर बैठे मोबाइल से ऑनलाइन फॉर्म भर सकती हैं?",
+    "a": "नहीं। आवेदन केवल अधिसूचित ग्राम पंचायत व नगरीय वार्ड शिविरों में लाइव फोटो के साथ लिए जाते हैं। 17 दिसंबर 2026 तक नया ऑनलाइन राउंड खुला नहीं है; सितंबर 2026 में मुख्यमंत्री ने कहा था कि छूटी पात्र महिलाएं अगले साल शामिल की जाएंगी। एजेंट को पैसे न दें।"
+  },
+  {
+    "q": "यदि बैंक खाता पति के साथ संयुक्त (Joint) हो, तो क्या किस्त का पैसा आएगा?",
+    "a": "नहीं। संयुक्त खाते में DBT ट्रांसफर रिजेक्ट हो जाता है। महिला का स्वयं के नाम पर व्यक्तिगत (एकल) बचत बैंक खाता होना और उसमें आधार NPCI सीडिंग सक्रिय होना अनिवार्य है।"
+  },
+  {
+    "q": "क्या समग्र ई-केवाईसी (Samagra e-KYC) कराना अनिवार्य है?",
+    "a": "हां। समग्र परिवार आईडी और 9 अंकों की सदस्य आईडी का आधार e-KYC samagra.gov.in पर पूरा होना चाहिए। e-KYC मुफ्त है और samagra.gov.in या CSC / लोक सेवा केंद्र / MP ऑनलाइन कियोस्क पर होती है।"
+  },
+  {
+    "q": "क्या जिस परिवार में ट्रैक्टर है, उस परिवार की महिलाएं पात्र हैं?",
+    "a": "हां। कार, जीप, एसयूवी या व्यावसायिक चार पहिया वाहन रखने वाले परिवार अपात्र हैं, लेकिन कृषि ट्रैक्टर को छूट दी गई है।"
+  },
+  {
+    "q": "लाड़ली बहना पेमेंट स्टेटस और यूटीआर (UTR) नंबर ऑनलाइन कैसे चेक करें?",
+    "a": "cmladlibahna.mp.gov.in पर “आवेदन एवं भुगतान की स्थिति” खोलें, आवेदन नंबर या 9 अंकों की समग्र सदस्य आईडी भरें, समग्र में पंजीकृत मोबाइल पर आए OTP को सत्यापित करें और किस्तवार राशि, तारीख व UTR देखें।"
+  }
+],
   "officialSources": [
-    {
-      "name": "Women & Child Development Department",
-      "authority": "Government of Madhya Pradesh",
-      "url": "https://cmladlibahna.mp.gov.in",
-      "verificationDate": "November 2026"
-    },
-    {
-      "name": "Samagra Social Security Mission",
-      "authority": "Government of Madhya Pradesh",
-      "url": "https://samagra.gov.in",
-      "verificationDate": "November 2026"
-    }
-  ],
+  {
+    "name": "Mukhyamantri Ladli Behna Yojana — official portal and FAQ",
+    "authority": "Women and Child Development Department, Government of Madhya Pradesh",
+    "url": "https://cmladlibahna.mp.gov.in",
+    "verificationDate": "December 17, 2026"
+  },
+  {
+    "name": "Samagra Social Security Mission",
+    "authority": "Government of Madhya Pradesh",
+    "url": "https://samagra.gov.in",
+    "verificationDate": "December 17, 2026"
+  }
+],
   "keywords": [
     "ladli behna yojana",
     "mukhyamantri ladli behna yojana",
@@ -3440,8 +3446,8 @@ export const SCHEMES: Scheme[] = [
     "लाड़ली बहना योजना समग्र ईकेवाईसी",
     "लाड़ली बहना योजना का पैसा नहीं आया तो क्या करें"
   ],
-  "metaDescription_en": "MP Mukhyamantri Ladli Behna Yojana 2026: Check ₹1,250 installment date, online payment status by Samagra ID, 3rd round application camps, and e-KYC guidelines on cmladlibahna.mp.gov.in.",
-  "metaDescription_hi": "मुख्यमंत्री लाड़ली बहना योजना मध्य प्रदेश 2026: ₹1250 किस्त कब आएगी, समग्र आईडी से स्टेटस चेक, तीसरा चरण आवेदन, ₹3000 बढ़ोतरी रोडमैप व समग्र e-KYC समाधान।"
+  "metaDescription_en": "MP Mukhyamantri Ladli Behna Yojana 2026: ₹1,500 monthly installment (43rd released 13 December 2026), payment status by Samagra ID, e-KYC and eligibility on cmladlibahna.mp.gov.in.",
+  "metaDescription_hi": "मुख्यमंत्री लाड़ली बहना योजना मध्य प्रदेश 2026: ₹1,500 मासिक किस्त (43वीं 13 दिसंबर 2026 को जारी), समग्र आईडी से स्टेटस चेक, e-KYC, पात्रता व नया पंजीकरण।"
 },
 
 {

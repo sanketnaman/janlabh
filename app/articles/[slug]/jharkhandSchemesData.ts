@@ -106,8 +106,8 @@ export const JHARKHAND_PAGE_COPY = {
       anchor: 'maiya-samman',
       title_en: 'Maiya Samman Yojana',
       title_hi: 'मंईयां सम्मान योजना',
-      intro_en: "Monthly cash support for women, paid straight into the woman's own bank account.",
-      intro_hi: 'महिलाओं को हर महीने आर्थिक सहायता, जो सीधे महिला के अपने बैंक खाते में जाती है।',
+      intro_en: "Monthly cash support of ₹2,500 for women, paid straight into the woman's own bank account.",
+      intro_hi: 'महिलाओं को हर महीने ₹2,500 की आर्थिक सहायता, जो सीधे महिला के अपने बैंक खाते में जाती है।',
       paras_en: [
         {
           label: 'Who can apply.',
@@ -115,7 +115,7 @@ export const JHARKHAND_PAGE_COPY = {
         },
         {
           label: 'Where to apply.',
-          text: 'mmmsy.jharkhand.gov.in, or at the camps held in your panchayat or ward.',
+          text: 'Camps held in your panchayat or ward and at block/circle offices. The official portal is mmmsy.jharkhand.gov.in, which has no public online application.',
         },
         {
           label: 'What trips people up.',
@@ -129,7 +129,7 @@ export const JHARKHAND_PAGE_COPY = {
         },
         {
           label: 'कहाँ आवेदन करें।',
-          text: 'mmmsy.jharkhand.gov.in, या अपने पंचायत/वार्ड में लगने वाले शिविर में।',
+          text: 'अपने पंचायत/वार्ड में लगने वाले शिविर और प्रखंड/अंचल कार्यालय में। आधिकारिक पोर्टल mmmsy.jharkhand.gov.in है, जिस पर सार्वजनिक ऑनलाइन आवेदन नहीं है।',
         },
         {
           label: 'कहाँ लोग अटकते हैं।',

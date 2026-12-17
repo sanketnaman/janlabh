@@ -21,7 +21,7 @@ export const WOMEN_CONTENT: CategoryContent = {
     'जो समान है वह है व्यवस्था: आधार, महिला के अपने नाम का एक सक्रिय बैंक खाता, ई-केवाईसी और वार्ड या पंचायत का सत्यापन। इन योजनाओं में रुकी हुई लगभग हर किस्त इन्हीं चार चीजों में से एक होती है, नीति बदलने से नहीं।',
   ],
   stats: [
-    { value_en: '₹1,000 – ₹2,500', value_hi: '₹1,000 – ₹2,500', label_en: 'Monthly DBT range across state women’s income schemes', label_hi: 'राज्य महिला आय योजनाओं में मासिक डीबीटी की रेंज' },
+    { value_en: '₹1,500 – ₹2,500', value_hi: '₹1,500 – ₹2,500', label_en: 'Monthly DBT in the flagship state women’s schemes (MP, Jharkhand, Maharashtra)', label_hi: 'प्रमुख राज्य महिला योजनाओं में मासिक डीबीटी (MP, झारखंड, महाराष्ट्र)' },
     { value_en: '8.2%', value_hi: '8.2%', label_en: 'Sukanya Samriddhi interest, compounded annually', label_hi: 'सुकन्या समृद्धि ब्याज, सालाना चक्रवृद्धि' },
     { value_en: '₹1.5 lakh', value_hi: '₹1.5 लाख', label_en: 'Maximum yearly deposit allowed in a Sukanya account', label_hi: 'सुकन्या खाते में अधिकतम सालाना जमा' },
     { value_en: '0%', value_hi: '0%', label_en: 'Interest on Gujarat Mahila Utkarsh group loans', label_hi: 'गुजरात महिला उत्कर्ष समूह ऋण पर ब्याज' },
@@ -47,14 +47,14 @@ export const WOMEN_CONTENT: CategoryContent = {
       heading_en: 'State monthly income schemes compared',
       heading_hi: 'राज्य की मासिक आय योजनाओं की तुलना',
       paragraphs_en: [
-        'Jharkhand Maiya Samman, Madhya Pradesh Ladli Behna and Maharashtra Ladki Bahin all follow the same design: a fixed monthly amount transferred by DBT to a woman’s own account, restricted by age, domicile and family income. Ladli Behna pays ₹1,250 a month, Ladki Bahin ₹1,500, while Maiya Samman has moved in steps from ₹1,000 upward — always confirm the current rate on the state portal before budgeting around it.',
+        'Jharkhand Maiya Samman, Madhya Pradesh Ladli Behna and Maharashtra Ladki Bahin all follow the same design: a fixed monthly amount transferred by DBT to a woman’s own account, restricted by age, domicile and family income. Ladli Behna pays ₹1,500 a month, Maiya Samman ₹2,500 and Ladki Bahin ₹1,500 — always confirm the current rate on the state portal before budgeting around it.',
         'Uttar Pradesh Kanya Sumangala and Bihar Kanya Utthan work differently. They are milestone schemes for a girl child — a payment at birth, at immunisation, at class 5, class 9, class 12 and graduation — so the money is released only when the next stage is proved. Missing one stage document stops the later instalments until it is uploaded.',
-        'Most states allow only one woman per family to receive the monthly scheme, require the applicant to be a domicile resident, exclude income-tax payers and government employees, and re-verify eligibility each year. Applying from two districts with the same Aadhaar is the quickest way to get both records frozen.',
+        'Some states allow only one woman per family to receive the monthly scheme; these schemes require the applicant to be a domicile resident, exclude income-tax payers and government employees, and verify eligibility at the local level. Applying from two districts with the same Aadhaar is the quickest way to get both records frozen.',
       ],
       paragraphs_hi: [
-        'झारखंड मईयां सम्मान, मध्य प्रदेश लाडली बहना और महाराष्ट्र लाडकी बहीण एक ही ढांचे पर हैं: आयु, मूल निवास और पारिवारिक आय की शर्तों के साथ महिला के अपने खाते में डीबीटी से तय मासिक राशि। लाडली बहना ₹1,250 मासिक देती है, लाडकी बहीण ₹1,500, जबकि मईयां सम्मान ₹1,000 से ऊपर की ओर चरणों में बढ़ी है — बजट बनाने से पहले राज्य पोर्टल पर मौजूदा दर जरूर देखें।',
+        'झारखंड मईयां सम्मान, मध्य प्रदेश लाडली बहना और महाराष्ट्र लाडकी बहीण एक ही ढांचे पर हैं: आयु, मूल निवास और पारिवारिक आय की शर्तों के साथ महिला के अपने खाते में डीबीटी से तय मासिक राशि। लाडली बहना ₹1,500 मासिक देती है, मईयां सम्मान ₹2,500 और लाडकी बहीण ₹1,500 — बजट बनाने से पहले राज्य पोर्टल पर मौजूदा दर जरूर देखें।',
         'उत्तर प्रदेश कन्या सुमंगला और बिहार कन्या उत्थान अलग तरह से काम करती हैं। ये बालिका के लिए पड़ाव योजनाएं हैं — जन्म, टीकाकरण, कक्षा 5, कक्षा 9, कक्षा 12 और स्नातक पर भुगतान — इसलिए राशि तभी मिलती है जब अगला पड़ाव साबित हो। एक पड़ाव का दस्तावेज छूटा तो बाद की किस्तें upload होने तक रुक जाती हैं।',
-        'अधिकांश राज्य एक परिवार में केवल एक महिला को मासिक योजना देते हैं, आवेदक का मूल निवासी होना जरूरी है, आयकरदाता और सरकारी कर्मचारी बाहर हैं, और हर साल पात्रता दोबारा जांची जाती है। एक ही आधार से दो जिलों से आवेदन करना दोनों रिकॉर्ड फंसाने का सबसे तेज तरीका है।',
+        'कुछ राज्यों में एक परिवार की केवल एक महिला को मासिक योजना मिलती है; इन योजनाओं में आवेदक का मूल निवासी होना जरूरी है, आयकरदाता और सरकारी कर्मचारी बाहर हैं, और पात्रता स्थानीय स्तर पर जांची जाती है। एक ही आधार से दो जिलों से आवेदन करना दोनों रिकॉर्ड फंसाने का सबसे तेज तरीका है।',
       ],
       bullets_en: [
         'Keep the Aadhaar mobile number active — most state portals verify by OTP at every login.',
@@ -119,8 +119,8 @@ export const WOMEN_CONTENT: CategoryContent = {
     {
       scheme_en: 'Jharkhand Maiya Samman Yojana',
       scheme_hi: 'झारखंड मईयां सम्मान योजना',
-      who_en: 'Domicile women aged 18–50 from eligible families, one per household',
-      who_hi: 'पात्र परिवारों की 18–50 वर्ष की मूल निवासी महिलाएं, एक परिवार में एक',
+      who_en: 'Domicile women who have completed 18 and are below 50, from eligible ration-card families',
+      who_hi: 'पात्र राशन कार्ड वाले परिवारों की 18 वर्ष पूरी और 50 वर्ष से कम उम्र की मूल निवासी महिलाएं',
       proof_en: 'Aadhaar, Jharkhand domicile, ration card, bank passbook',
       proof_hi: 'आधार, झारखंड मूल निवास, राशन कार्ड, बैंक पासबुक',
       slug: 'jharkhand-mukhyamantri-maiya-samman-yojana',
@@ -243,10 +243,10 @@ export const WOMEN_CONTENT: CategoryContent = {
     {
       q_en: 'Why is my Ladli Behna or Maiya Samman instalment on hold?',
       a_en:
-        'Check four things: whether eKYC is complete at the bank, whether the account is a single-holder Aadhaar-seeded account, whether the annual local verification is pending, and whether an eligibility flag such as income tax or government employment has been raised. The state portal shows a reason code for most holds.',
+        'Check four things: whether eKYC is complete at the bank, whether the account is a single-holder Aadhaar-seeded account, whether local verification is pending, and whether an eligibility flag such as income tax or government employment has been raised. Ladli Behna shows payment details on cmladlibahna.mp.gov.in; for Maiya Samman there is no public online status portal, so ask at the block/CDPO office with your acknowledgement receipt or call 1800-890-0215.',
       q_hi: 'मेरी लाडली बहना या मईयां सम्मान की किस्त क्यों रुकी है?',
       a_hi:
-        'चार चीजें जांचें: बैंक में ई-केवाईसी पूरी है या नहीं, खाता एकल और आधार से जुड़ा है या नहीं, सालाना स्थानीय सत्यापन लंबित है या नहीं, और आयकर या सरकारी नौकरी जैसा कोई पात्रता फ्लैग लगा है या नहीं। अधिकांश रोक के लिए राज्य पोर्टल कारण कोड दिखाता है।',
+        'चार चीजें जांचें: बैंक में ई-केवाईसी पूरी है या नहीं, खाता एकल और आधार से जुड़ा है या नहीं, स्थानीय सत्यापन लंबित है या नहीं, और आयकर या सरकारी नौकरी जैसा कोई पात्रता फ्लैग लगा है या नहीं। लाड़ली बहना का भुगतान विवरण cmladlibahna.mp.gov.in पर दिखता है; मंईयां सम्मान का सार्वजनिक ऑनलाइन स्टेटस पोर्टल नहीं है, इसलिए पावती रसीद लेकर प्रखंड/CDPO कार्यालय पूछें या 1800-890-0215 पर कॉल करें।',
     },
     {
       q_en: 'Can I open a Sukanya Samriddhi account after the girl turns 10?',

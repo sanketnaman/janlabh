@@ -277,10 +277,10 @@ export const SCHEME_ELIGIBILITY_CONFIGS: Record<string, SchemeEligibilityConfig>
       },
       {
         id: 'age',
-        question_en: 'Is your current age between 18 and 50 years (as recorded on your Aadhaar card)?',
-        question_hi: 'क्या आपकी वर्तमान आयु 18 से 50 वर्ष के बीच है (जैसा आधार कार्ड पर दर्ज है)?',
-        helpText_en: 'The scheme covers adult women up to age 50; senior pension kicks in for older brackets.',
-        helpText_hi: 'यह योजना 18 से 50 वर्ष की महिलाओं के लिए है; इससे अधिक उम्र पर वृद्धावस्था पेंशन मिलती है।',
+        question_en: 'Have you completed 18 years and are you below 50 years of age (as recorded on your Aadhaar card)?',
+        question_hi: 'क्या आपकी आयु 18 वर्ष पूरी और 50 वर्ष से कम है (जैसा आधार कार्ड पर दर्ज है)?',
+        helpText_en: 'The scheme covers women who have completed 18 years and are below 50; women aged 50 and above are not covered.',
+        helpText_hi: 'योजना 18 वर्ष पूरी और 50 वर्ष से कम उम्र की महिलाओं के लिए है; 50 वर्ष या अधिक उम्र की महिलाएं शामिल नहीं हैं।',
         options: [
           { label_en: 'Yes (Aged between 18 and 50 years)', label_hi: 'हाँ (18 से 50 वर्ष के बीच)', value: 'yes' },
           { label_en: 'No (Under 18 or above 50 years)', label_hi: 'नहीं (18 से कम अथवा 50 वर्ष से अधिक)', value: 'no' },
@@ -308,12 +308,12 @@ export const SCHEME_ELIGIBILITY_CONFIGS: Record<string, SchemeEligibilityConfig>
           explanation_en: residency === 'no'
             ? 'This welfare initiative is exclusively designated for permanent residents of Jharkhand state.'
             : age === 'no'
-            ? 'The scheme operational rules restrict entitlement to adult women aged between 18 and 50 years.'
+            ? 'The scheme rules cover women who have completed 18 years and are below 50 years of age.'
             : 'Households with income tax payers or permanent government employees are officially excluded from financial assistance under Maiya Samman guidelines.',
           explanation_hi: residency === 'no'
             ? 'यह योजना केवल झारखंड राज्य की स्थायी निवासी महिलाओं के लिए आरक्षित है।'
             : age === 'no'
-            ? 'योजना के दिशा-निर्देशों के अनुसार आयु सीमा 18 से 50 वर्ष निर्धारित है।'
+            ? 'योजना के नियमों के अनुसार 18 वर्ष पूरी और 50 वर्ष से कम उम्र की महिलाएं शामिल हैं।'
             : 'आयकरदाता परिवार अथवा नियमित सरकारी सेवा वाले परिवार इस योजना के दायरे से बाहर हैं।',
           whatThisMeans_en: 'One or more mandatory eligibility requirements under the gazette resolution were not met.',
           whatThisMeans_hi: 'राजपत्र संकल्प के अंतर्गत निर्धारित अनिवार्य शर्तों में से एक या अधिक शर्त पूरी नहीं होती प्रतीत होती है।',
