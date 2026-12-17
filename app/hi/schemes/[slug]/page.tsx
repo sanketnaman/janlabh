@@ -177,7 +177,13 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
               ? toIstIsoDatetime('2026-12-11')
               : toIstIsoDatetime(scheme.slug === 'bihar-mukhyamantri-udyami-yojana' ? '2026-12-15' : '2026-01-01'),
         'dateModified': guide
-          ? toIstIsoDatetime(scheme.slug === 'bihar-mukhyamantri-udyami-yojana' ? '2026-12-15' : '2026-12-07')
+          ? toIstIsoDatetime(
+              scheme.slug === 'bihar-mukhyamantri-udyami-yojana'
+                ? '2026-12-15'
+                : scheme.slug === 'pm-swanidhi-street-vendor-loan'
+                  ? '2026-12-17'
+                  : '2026-12-07'
+            )
           : toIstIsoDatetime(scheme.lastVerified, '2026-11-01'),
         'mainEntityOfPage': `https://janlabh.in/hi/schemes/${scheme.slug}`,
         'author': {

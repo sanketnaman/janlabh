@@ -3448,9 +3448,9 @@ export const SCHEMES: Scheme[] = [
   "id": "pm-swanidhi-yojana",
   "slug": "pm-swanidhi-street-vendor-loan",
   "title_en": "PM SVANidhi – Micro Credit Scheme for Urban & Rural Street Vendors",
-    "seoTitle_en": "PM SVANidhi – Micro Credit Scheme for Street Vendors",
+  "seoTitle_en": "PM SVANidhi – Micro Credit Scheme for Street Vendors",
   "title_hi": "पीएम स्वनिधि योजना – रेहड़ी-पटरी व स्ट्रीट वेंडर्स हेतु रियायती ऋण",
-    "seoTitle_hi": "पीएम स्वनिधि योजना: रेहड़ी-पटरी वेंडर्स हेतु रियायती ऋण",
+  "seoTitle_hi": "पीएम स्वनिधि योजना: रेहड़ी-पटरी वेंडर्स हेतु रियायती ऋण",
   "shortTitle_en": "PM SVANidhi Scheme",
   "shortTitle_hi": "पीएम स्वनिधि योजना",
   "category": "employment",
@@ -3458,117 +3458,180 @@ export const SCHEMES: Scheme[] = [
   "stateLabel_en": "Central Scheme (All India)",
   "stateLabel_hi": "केंद्रीय योजना (अखिल भारतीय)",
   "status": "Active",
-  "lastVerified": "October 25, 2026",
-  "benefitSummary_en": "Collateral-free working capital microloans of ₹10,000, ₹20,000, and ₹50,000 with 7% interest subsidy and cashback rewards for digital transactions.",
-  "benefitSummary_hi": "रेहड़ी-पटरी विक्रेताओं को बिना गारंटी ₹10,000, ₹20,000 तथा ₹50,000 का कार्यशील पूंजी ऋण, 7% ब्याज सब्सिडी और डिजिटल कैशबैक लाभ।",
-  "benefitAmount_en": "Collateral-free loans up to ₹50,000 + 7% interest subsidy",
-  "benefitAmount_hi": "₹10,000 से ₹50,000 तक बिना गारंटी ऋण + 7% ब्याज सब्सिडी",
-  "whoCanApply_en": "Street vendors, hawkers, thelawalas, and small artisans operating in urban and peri-urban locations.",
-  "whoCanApply_hi": "शहरी व कस्बाई क्षेत्रों में ठेला लगाने वाले, फेरीवाले, रेहड़ी-पटरी दुकानदार व फुटपाथ विक्रेता।",
-  "applicationMode": "Online via pmsvanidhi.mohua.gov.in or Urban Local Bodies",
-  "applicationMode_hi": "ऑनलाइन pmsvanidhi.mohua.gov.in से या शहरी स्थानीय निकाय के माध्यम से",
-    "bannerImage": "/images/schemes/pm-swanidhi-yojana.webp",
-  "whatIsThis_en": "PM SVANidhi provides formal credit access to street vendors to resume and expand their livelihoods with interest subvention and escalating loan limits upon timely repayment.",
-  "whatIsThis_hi": "पीएम स्वनिधि रेहड़ी-पटरी व्यवसायियों को साहूकारों के चंगुल से निकालकर औपचारिक बैंकिंग ऋण व डिजिटल लेनदेन से जोड़ने वाली केंद्रीय योजना है।",
+  "lastVerified": "December 17, 2026",
+  "benefitSummary_en": "Collateral-free working capital loans of up to ₹15,000, ₹25,000 and ₹50,000 in three tranches with 7% interest subsidy, UPI-linked RuPay credit card up to ₹30,000 and digital cashback for street vendors.",
+  "benefitSummary_hi": "स्ट्रीट वेंडरों को तीन किस्तों में ₹15,000, ₹25,000 तथा ₹50,000 तक बिना गारंटी कार्यशील पूंजी लोन, 7% ब्याज सब्सिडी, ₹30,000 तक UPI-लिंक्ड RuPay क्रेडिट कार्ड और डिजिटल कैशबैक।",
+  "benefitAmount_en": "Collateral-free loans up to ₹50,000 in 3 tranches + 7% interest subsidy + RuPay credit card up to ₹30,000",
+  "benefitAmount_hi": "3 किस्तों में ₹50,000 तक बिना गारंटी लोन + 7% ब्याज सब्सिडी + ₹30,000 तक RuPay कार्ड",
+  "whoCanApply_en": "Street vendors, hawkers, thelawalas and small vendors aged 18+ vending in urban local bodies, census towns and peri-urban areas, with a vending certificate, ID card or portal LoR.",
+  "whoCanApply_hi": "शहरी निकायों, सेंसस टाउन व पेरी-अर्बन क्षेत्रों में वेंडिंग करने वाले 18+ आयु के ठेला-रेहड़ी, फेरीवाले व फुटपाथ विक्रेता, जिनके पास वेंडिंग प्रमाण पत्र, पहचान पत्र या पोर्टल LoR है।",
+  "applicationMode": "Online at pmsvanidhi.mohua.gov.in, PM SVANidhi mobile app, ULB/Block office or authorised CSC (application free)",
+  "applicationMode_hi": "pmsvanidhi.mohua.gov.in, PM SVANidhi मोबाइल ऐप, ULB/ब्लॉक कार्यालय या अधिकृत CSC से (आवेदन मुफ्त)",
+  "bannerImage": "/images/schemes/pm-swanidhi-yojana.webp",
+  "whatIsThis_en": "PM SVANidhi is a central scheme that gives street vendors collateral-free working capital loans in three tranches (up to ₹15,000, ₹25,000 and ₹50,000), with 7% interest subsidy, digital cashback and a UPI-linked RuPay credit card up to ₹30,000 after repayment of the first two tranches.",
+  "whatIsThis_hi": "पीएम स्वनिधि स्ट्रीट वेंडरों को तीन किस्तों (₹15,000, ₹25,000 व ₹50,000 तक) में बिना गारंटी कार्यशील पूंजी लोन देती है, साथ में 7% ब्याज सब्सिडी, डिजिटल कैशबैक और पहली दो किस्तें चुकाने पर ₹30,000 तक UPI-लिंक्ड RuPay क्रेडिट कार्ड।",
   "benefitsList_en": [
-    "Initial working capital loan of ₹10,000 for 1-year tenure.",
-    "Second tranche of ₹20,000 upon timely repayment of first loan.",
-    "Third tranche of ₹50,000 for seasoned vendors.",
-    "7% annual interest subsidy credited quarterly to bank accounts.",
-    "Monthly cashback up to ₹100 on digital payment transactions."
+    "First tranche working capital loan up to ₹15,000 (minimum ₹5,000) for 12 months.",
+    "Second tranche up to ₹25,000 (minimum ₹15,000) for 18 months after full repayment of the first.",
+    "Third tranche up to ₹50,000 (minimum ₹30,000) for 36 months; no prepayment penalty.",
+    "7% annual interest subsidy on Standard (non-NPA) accounts, credited through PAiSA.",
+    "₹1 cashback per UPI transaction, up to ₹100 per month for up to 12 months of each tranche.",
+    "UPI-linked RuPay credit card up to ₹30,000 (usable limit starts at ₹10,000) for vendors who repay the first two tranches."
   ],
   "benefitsList_hi": [
-    "प्रथम किस्त में 1 वर्ष हेतु ₹10,000 का बिना गारंटी कार्यशील ऋण।",
-    "समय पर अदायगी करने पर द्वितीय किस्त में ₹20,000 का ऋण।",
-    "तृतीय किस्त में ₹50,000 तक का बड़ा कार्यशील ऋण।",
-    "सालाना 7% ब्याज सब्सिडी का सीधा बैंक खाते में तिमाही भुगतान।",
-    "डिजिटल क्यूआर कोड से भुगतान स्वीकार करने पर ₹100 तक मासिक कैशबैक।"
+    "पहली किस्त में 12 महीने के लिए ₹15,000 तक (कम से कम ₹5,000) का कार्यशील पूंजी लोन।",
+    "पहली किस्त पूरी चुकाने पर 18 महीने के लिए ₹25,000 तक (कम से कम ₹15,000) का दूसरा लोन।",
+    "36 महीने के लिए ₹50,000 तक (कम से कम ₹30,000) का तीसरा लोन; समय से पहले चुकाने पर जुर्माना नहीं।",
+    "स्टैंडर्ड (नॉन-एनपीए) खातों पर 7% सालाना ब्याज सब्सिडी, PAiSA के जरिए खाते में।",
+    "हर UPI लेनदेन पर ₹1 कैशबैक, अधिकतम ₹100 प्रति माह, हर किस्त के 12 महीने तक।",
+    "पहली दो किस्तें चुकाने वाले वेंडरों को ₹30,000 तक (इस्तेमाल सीमा ₹10,000 से) का UPI-लिंक्ड RuPay क्रेडिट कार्ड।"
   ],
   "eligibility": {
     "eligibleIf_en": [
-      "Possession of Certificate of Vending (CoV) / Identity Card issued by Urban Local Body (ULB).",
-      "Vendors identified in the survey or possessing Letter of Recommendation (LoR)."
+      "Street vendor aged 18 years or above; no upper age limit for the loan.",
+      "Vending in a ULB, census town or peri-urban area covered by the scheme.",
+      "Certificate of Vending, identity card or LoR issued by ULB/TVC, or BDO-approved LoR in census towns and peri-urban areas.",
+      "LoR applied for and issued through the PM SVANidhi portal; Aadhaar card (Voter ID for Assam and Meghalaya vendors without Aadhaar), savings bank account and UPI ID linked to it."
     ],
     "eligibleIf_hi": [
-      "नगर निगम/नगर पालिका द्वारा जारी वेंडिंग प्रमाण पत्र अथवा पहचान पत्र धारक।",
-      "शहरी सर्वेक्षण में चिन्हित अथवा नगर निकाय से सिफारिश पत्र (LoR) प्राप्त विक्रेता।"
+      "18 वर्ष या अधिक आयु का स्ट्रीट वेंडर; लोन में कोई अधिकतम आयु सीमा नहीं।",
+      "योजना में शामिल ULB, सेंसस टाउन या पेरी-अर्बन क्षेत्र में वेंडिंग।",
+      "ULB/TVC से जारी वेंडिंग प्रमाण पत्र, पहचान पत्र या LoR, या सेंसस टाउन व पेरी-अर्बन क्षेत्रों में BDO से मंजूर LoR।",
+      "LoR पीएम स्वनिधि पोर्टल से आवेदन कर जारी कराया गया हो; आधार कार्ड (असम व मेघालय में बिना आधार वालों के लिए वोटर आईडी), बचत बैंक खाता और उससे जुड़ी UPI आईडी।"
     ],
     "notEligibleIf_en": [
-      "Non-vendors or vendors engaged in non-vending activities."
+      "Non-vendors or persons below 18 years.",
+      "Vendor whose existing loan is NPA or has been written off by any lender."
     ],
     "notEligibleIf_hi": [
-      "जो रेहड़ी-पटरी या फेरी का कार्य न करते हों।"
+      "जो स्ट्रीट वेंडिंग नहीं करते या 18 वर्ष से कम हैं।",
+      "जिसका मौजूदा लोन एनपीए में हो या किसी ऋणदाता ने राइट-ऑफ कर दिया हो।"
     ]
   },
   "requiredDocuments_en": [
-    "Vending Certificate / Identity Card / Letter of Recommendation (LoR)",
-    "Aadhaar card linked with mobile number",
-    "Bank passbook copy",
-    "Active UPI ID / QR code (for cashback enrollment)"
+    "Certificate of Vending (CoV), ID card or LoR issued by ULB/TVC (or BDO-approved LoR in census towns and peri-urban areas)",
+    "Aadhaar card (Voter ID for Assam and Meghalaya vendors without Aadhaar)",
+    "Savings bank passbook or bank statement with account details",
+    "Valid and unique UPI ID linked to the vendor's bank account",
+    "Mobile number linked to Aadhaar for OTP and e-KYC"
   ],
   "requiredDocuments_hi": [
-    "वेंडिंग प्रमाण पत्र / आई-कार्ड / नगर पालिका अनुशंसा पत्र (LoR)",
-    "आधार कार्ड (मोबाइल लिंक)",
-    "बैंक खाता पासबुक",
-    "यूपीआई आईडी/क्यूआर कोड"
+    "ULB/TVC से जारी वेंडिंग प्रमाण पत्र (CoV), पहचान पत्र या LoR (या सेंसस टाउन व पेरी-अर्बन क्षेत्रों में BDO से मंजूर LoR)",
+    "आधार कार्ड (असम व मेघालय में बिना आधार वाले वेंडरों के लिए वोटर आईडी)",
+    "बचत बैंक पासबुक या खाता विवरण वाला बैंक स्टेटमेंट",
+    "वेंडर के अपने बैंक खाते से जुड़ी वैध, अनोखी UPI आईडी",
+    "OTP व e-KYC के लिए आधार से लिंक मोबाइल नंबर"
   ],
   "howToApply_en": [
-    "Visit pmsvanidhi.mohua.gov.in or nearest Common Service Centre.",
-    "Apply online with mobile number and select loan amount (₹10,000 / ₹20,000 / ₹50,000).",
-    "Upload Vending ID or LoR and Aadhaar card.",
-    "Select preferred lending institution (SBI, PNB, Bank of Baroda, etc.)."
+    "Open pmsvanidhi.mohua.gov.in or the PM SVANidhi mobile app; the application is free.",
+    "Complete Aadhaar OTP e-KYC and enter vending, bank and UPI details.",
+    "If you have no CoV or ID card, choose the LoR cum loan application; the ULB/BDO verifies it on the portal.",
+    "Select your lender (bank, RRB, small finance bank, cooperative bank, NBFC or MFI).",
+    "The loan is credited to your savings bank account; average sanction time is about 23 days."
   ],
   "howToApply_hi": [
-    "पोर्टल pmsvanidhi.mohua.gov.in पर जाएं या सीएससी केंद्र पर जाएं।",
-    "मोबाइल नंबर से लॉगिन कर ऋण राशि (₹10,000 / ₹20,000 / ₹50,000) चुनें।",
-    "वेंडिंग कार्ड या LoR अपलोड करें और बैंक शाखा का चयन करें।",
-    "बैंक सत्यापन के बाद लोन राशि सीधे खाते में अंतरित की जाती है।"
+    "pmsvanidhi.mohua.gov.in या PM SVANidhi मोबाइल ऐप खोलें; आवेदन मुफ्त है।",
+    "आधार OTP से e-KYC पूरा करें और वेंडिंग, बैंक व UPI विवरण भरें।",
+    "CoV या पहचान पत्र नहीं है तो LoR cum loan application चुनें; ULB/BDO पोर्टल पर जांच करता है।",
+    "अपना ऋणदाता चुनें (बैंक, RRB, स्मॉल फाइनेंस बैंक, सहकारी बैंक, NBFC या MFI)।",
+    "लोन आपके बचत बैंक खाते में आता है; स्वीकृति में औसतन लगभग 23 दिन लगते हैं।"
   ],
-  "statusCheckGuide_en": "Log in on pmsvanidhi.mohua.gov.in with your mobile number to check loan processing, sanction, and disbursement status.",
-  "statusCheckGuide_hi": "pmsvanidhi.mohua.gov.in पर मोबाइल नंबर से लॉगिन कर लोन स्वीकृति व वितरण की स्थिति जांचें।",
-  "officialStatusUrl": "https://pmsvanidhi.mohua.gov.in",
+  "statusCheckGuide_en": "Enter your application number and registered mobile number on pmsvanidhi.mohua.gov.in/Home/Search, request OTP and click Search. For sanction and disbursement, use Applicant Login on the portal or app. Contact your ULB's PM SVANidhi nodal officer or State Nodal Officer (portal Contact page) or email pmsvanidhi.support@sidbi.in.",
+  "statusCheckGuide_hi": "pmsvanidhi.mohua.gov.in/Home/Search पर अपना आवेदन नंबर और पंजीकृत मोबाइल नंबर भरें, OTP मांगें और Search दबाएं। स्वीकृति व वितरण के लिए पोर्टल या ऐप पर Applicant Login करें। अपने ULB के पीएम स्वनिधि नोडल अधिकारी या राज्य नोडल अधिकारी (पोर्टल Contact पेज) से संपर्क करें या pmsvanidhi.support@sidbi.in पर ईमेल करें।",
+  "officialStatusUrl": "https://pmsvanidhi.mohua.gov.in/Home/Search",
   "commonProblems_en": [
     {
-      "problem": "Vendor does not possess a Certificate of Vending",
-      "solution": "Apply for a Letter of Recommendation (LoR) directly on the PM SVANidhi portal or municipal office."
+      "problem": "Vendor does not have a Certificate of Vending or ID card",
+      "solution": "Submit the LoR cum loan application on pmsvanidhi.mohua.gov.in, at the ULB/Block office or an authorised CSC. The ULB, or BDO in census towns and peri-urban areas, verifies and issues the LoR digitally on the portal. A manually issued LoR is not valid."
+    },
+    {
+      "problem": "Bank returned the loan application",
+      "solution": "Ask the bank for the reason in writing and give your application number to the ULB office. The ULB can correct and resubmit the same application; banks are advised not to return applications on minor grounds."
     }
   ],
   "commonProblems_hi": [
     {
-      "problem": "वेंडिंग पहचान पत्र न होना",
-      "solution": "पीएम स्वनिधि पोर्टल पर नगर निकाय से \"Letter of Recommendation (LoR)\" हेतु सीधे ऑनलाइन आवेदन करें।"
+      "problem": "वेंडिंग प्रमाण पत्र या पहचान पत्र न होना",
+      "solution": "pmsvanidhi.mohua.gov.in, ULB/ब्लॉक कार्यालय या अधिकृत CSC पर LoR cum loan application जमा करें। ULB, या सेंसस टाउन व पेरी-अर्बन क्षेत्रों में BDO, पोर्टल पर डिजिटल LoR जारी करता है। हाथ से जारी LoR मान्य नहीं है।"
+    },
+    {
+      "problem": "बैंक ने लोन आवेदन वापस कर दिया",
+      "solution": "बैंक से लिखित कारण मांगें और आवेदन नंबर ULB कार्यालय को दें। ULB उसी आवेदन को सुधारकर दोबारा भेज सकता है; बैंकों को छोटे कारणों पर आवेदन वापस न करने की सलाह दी गई है।"
     }
   ],
   "faqs_en": [
     {
-      "q": "Is any guarantee or collateral required for PM SVANidhi?",
-      "a": "No collateral or guarantor is required. The loan is 100% unsecured and backed by central credit guarantee."
+      "q": "Is any collateral or CIBIL score required for PM SVANidhi?",
+      "a": "No collateral or guarantor is required. CIBIL score is not a criterion; a loan can be refused only if an existing loan is NPA or has been written off."
+    },
+    {
+      "q": "How much loan is available under PM SVANidhi?",
+      "a": "Up to ₹15,000 (12 months), ₹25,000 (18 months) and ₹50,000 (36 months) in three tranches. Each next tranche comes after full repayment of the previous one."
+    },
+    {
+      "q": "How do I check PM SVANidhi loan status?",
+      "a": "Use Know Your Application Status on pmsvanidhi.mohua.gov.in/Home/Search with your application number, registered mobile number and OTP, or log in at Applicant Login."
+    },
+    {
+      "q": "Is there any last date to apply under PM SVANidhi?",
+      "a": "No monthly last date. The scheme is demand-driven and the lending period is extended till 31 March 2030."
+    },
+    {
+      "q": "Who can get the PM SVANidhi RuPay credit card?",
+      "a": "Vendors who have repaid the first two tranches and are eligible for the third, or have taken the third tranche. Age 21–65, no NPA or written-off account; limit up to ₹30,000 (usable limit starts at ₹10,000)."
     }
   ],
   "faqs_hi": [
     {
-      "q": "क्या पीएम स्वनिधि के लिए कोई गारंटी देनी होती है?",
-      "a": "नहीं। यह पूर्णतः बिना गारंटी (Collateral-Free) ऋण है जिसकी गारंटी केंद्र सरकार द्वारा दी जाती है।"
+      "q": "क्या पीएम स्वनिधि के लिए गारंटी या सिबिल स्कोर चाहिए?",
+      "a": "गारंटी या जमानतदार नहीं चाहिए। सिबिल स्कोर मानदंड नहीं है; लोन केवल तब मना हो सकता है जब मौजूदा लोन एनपीए में हो या राइट-ऑफ हो गया हो।"
+    },
+    {
+      "q": "पीएम स्वनिधि में कितना लोन मिलता है?",
+      "a": "तीन किस्तों में ₹15,000 (12 महीने), ₹25,000 (18 महीने) और ₹50,000 (36 महीने) तक। हर अगली किस्त पिछली पूरी चुकाने पर मिलती है।"
+    },
+    {
+      "q": "पीएम स्वनिधि लोन स्टेटस कैसे चेक करें?",
+      "a": "pmsvanidhi.mohua.gov.in/Home/Search पर Know Your Application Status में आवेदन नंबर, पंजीकृत मोबाइल नंबर और OTP डालें, या Applicant Login करें।"
+    },
+    {
+      "q": "क्या पीएम स्वनिधि में आवेदन की कोई अंतिम तारीख है?",
+      "a": "हर महीने कोई अंतिम तारीख नहीं है। योजना मांग पर आधारित है और ऋण देने की अवधि 31 मार्च 2030 तक बढ़ाई गई है।"
+    },
+    {
+      "q": "पीएम स्वनिधि RuPay क्रेडिट कार्ड किसे मिलता है?",
+      "a": "जिन वेंडरों ने पहली दो किस्तें चुका दी हैं और तीसरी के पात्र हैं, या तीसरी किस्त ले ली है। आयु 21–65 वर्ष, कोई एनपीए या राइट-ऑफ खाता नहीं; सीमा ₹30,000 तक (इस्तेमाल सीमा ₹10,000 से)।"
     }
   ],
   "officialSources": [
     {
-      "name": "Ministry of Housing and Urban Affairs (MoHUA)",
-      "authority": "Government of India",
-      "url": "https://pmsvanidhi.mohua.gov.in",
-      "verificationDate": "October 25, 2026"
+      "name": "PM SVANidhi — Frequently Asked Questions (July 2026)",
+      "authority": "Ministry of Housing and Urban Affairs",
+      "url": "https://www.mohua.gov.in/static/uploads/2026/07/12faf90fb59f6a4252ee02dd5f600bb9.pdf",
+      "verificationDate": "December 17, 2026"
+    },
+    {
+      "name": "PM SVANidhi — official portal",
+      "authority": "Ministry of Housing and Urban Affairs",
+      "url": "https://pmsvanidhi.mohua.gov.in/",
+      "verificationDate": "December 17, 2026"
     }
   ],
   "keywords": [
     "pm svanidhi",
-    "street vendor loan 10000",
-    "svanidhi interest subsidy",
-    "thela loan scheme",
-    "पीएम स्वनिधि",
+    "pm svanidhi yojana",
+    "pm svanidhi loan apply online",
+    "pm svanidhi loan status check",
+    "pm svanidhi 50000 loan",
+    "pm svanidhi credit card",
+    "pm svanidhi eligibility",
+    "street vendor loan",
+    "पीएम स्वनिधि योजना",
+    "पीएम स्वनिधि लोन",
     "स्ट्रीट वेंडर लोन"
   ],
-  "metaDescription_en": "PM SVANidhi Scheme: Get ₹10,000, ₹20,000, and ₹50,000 collateral-free working capital loan for street vendors with 7% interest subsidy and cashback.",
-  "metaDescription_hi": "पीएम स्वनिधि योजना: रेहड़ी-पटरी वालों के लिए ₹10,000 से ₹50,000 तक बिना गारंटी लोन, 7% ब्याज छूट और आवेदन प्रक्रिया।"
+  "metaDescription_en": "PM SVANidhi 2026: Collateral-free loans up to ₹15,000, ₹25,000 and ₹50,000 for street vendors, 7% interest subsidy, RuPay credit card up to ₹30,000, apply online and status check.",
+  "metaDescription_hi": "पीएम स्वनिधि योजना 2026: स्ट्रीट वेंडरों के लिए ₹15,000, ₹25,000 व ₹50,000 तक बिना गारंटी लोन, 7% ब्याज सब्सिडी, ₹30,000 तक RuPay कार्ड, ऑनलाइन आवेदन व स्टेटस।"
 },
 
 {
