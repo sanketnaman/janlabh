@@ -106,6 +106,7 @@ export default function JharkhandSchemesArticleView({
 
   const tocItems = [
     { href: '#which-scheme-is-for-you', label: isHi ? c.whichHeading_hi : c.whichHeading_en },
+    { href: '#all-schemes-at-a-glance', label: isHi ? c.compareHeading_hi : c.compareHeading_en },
     ...c.schemes.map((s) => ({
       href: `#${s.anchor}`,
       label: isHi ? s.title_hi : s.title_en,
@@ -266,6 +267,52 @@ export default function JharkhandSchemesArticleView({
                           <span>{isHi ? row.lookAt_hi : row.lookAt_en}</span>
                           <ChevronRight className="h-3.5 w-3.5 shrink-0" />
                         </a>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          {/* 2b. All schemes at a glance (comparison table) */}
+          <section id="all-schemes-at-a-glance" className="space-y-3 scroll-mt-20">
+            <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
+              {isHi ? c.compareHeading_hi : c.compareHeading_en}
+            </h2>
+            <div className="w-full max-w-full overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-700">
+              <table className="w-full min-w-[640px] text-left border-collapse text-xs sm:text-sm">
+                <thead>
+                  <tr className="bg-emerald-50/90 dark:bg-emerald-950/40 border-b border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100 font-bold">
+                    {(isHi ? c.compareHeaders_hi : c.compareHeaders_en).map((h) => (
+                      <th key={h} className="py-2.5 px-3 sm:px-4 align-top">
+                        {h}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100 dark:divide-slate-800 bg-white dark:bg-slate-900">
+                  {c.compare.map((row) => (
+                    <tr
+                      key={row.anchor}
+                      className="hover:bg-slate-50/80 dark:hover:bg-slate-800/40 transition-colors align-top"
+                    >
+                      <td className="py-2.5 px-3 sm:px-4 font-semibold">
+                        <a
+                          href={`#${row.anchor}`}
+                          className="text-emerald-700 dark:text-emerald-400 hover:underline"
+                        >
+                          {isHi ? row.scheme_hi : row.scheme_en}
+                        </a>
+                      </td>
+                      <td className="py-2.5 px-3 sm:px-4 text-slate-700 dark:text-slate-300">
+                        {isHi ? row.who_hi : row.who_en}
+                      </td>
+                      <td className="py-2.5 px-3 sm:px-4 text-slate-700 dark:text-slate-300">
+                        {isHi ? row.amount_hi : row.amount_en}
+                      </td>
+                      <td className="py-2.5 px-3 sm:px-4 text-slate-700 dark:text-slate-300">
+                        {renderRichText(isHi ? row.where_hi : row.where_en)}
                       </td>
                     </tr>
                   ))}

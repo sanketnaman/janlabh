@@ -439,25 +439,25 @@ IPPB का सीधा डिजिटल कनेक्शन NPCI सर्
   {
     id: 'jharkhand-government-schemes-list-pdf-download',
     slug: 'jharkhand-government-schemes-list-pdf-download',
-    title_en: 'Jharkhand Government Schemes: Who Gets What, and How to Apply',
-    title_hi: 'झारखंड सरकारी योजना लिस्ट: किसे क्या मिलता है और आवेदन कैसे करें',
-    seoTitle_en: 'Jharkhand Government Schemes: Who Gets What, and How to Apply',
-    seoTitle_hi: 'झारखंड सरकारी योजना लिस्ट: किसे क्या मिलता है और आवेदन कैसे करें',
-    lastChecked_en: 'Last checked: December 2026',
-    lastChecked_hi: 'आखिरी बार जाँचा गया: दिसंबर 2026',
+    title_en: 'Jharkhand Government Schemes List 2026: Amount, Eligibility & How to Apply',
+    title_hi: 'झारखंड सरकारी योजना लिस्ट 2026: कितना पैसा, कौन पात्र, आवेदन कैसे करें',
+    seoTitle_en: 'Jharkhand Government Schemes List 2026: Amount, Eligibility & How to Apply',
+    seoTitle_hi: 'झारखंड सरकारी योजना लिस्ट 2026: कितना पैसा, कौन पात्र, आवेदन कैसे करें',
+    lastChecked_en: 'Last checked: December 18, 2026',
+    lastChecked_hi: 'आखिरी बार जाँचा गया: 18 दिसंबर 2026',
     category: 'how-to',
     categoryLabel_en: 'Schemes',
     categoryLabel_hi: 'योजनाएं',
     publishedDate: 'November 13, 2026',
-    updatedDate: 'December 2, 2026',
-    lastVerified: 'December 2, 2026',
-    readTime_en: '6 min read',
-    readTime_hi: '6 मिनट पढ़ें',
+    updatedDate: 'December 18, 2026',
+    lastVerified: 'December 18, 2026',
+    readTime_en: '9 min read',
+    readTime_hi: '9 मिनट पढ़ें',
     bannerImage: '/images/articles/jharkhand-government-schemes-list.jpg',
-    summary_en: 'This page lists the main welfare schemes run by the Government of Jharkhand, with the same three things for each one: how much you get, who can apply, and where to apply. Every scheme here links to its own official portal, so you can check your own case instead of trusting a forwarded message.',
-    summary_hi: 'इस पेज पर झारखंड सरकार की मुख्य कल्याणकारी योजनाएँ हैं, और हर योजना के साथ तीन ही बातें: कितना पैसा मिलता है, कौन आवेदन कर सकता है, और कहाँ आवेदन करना है। हर योजना के साथ उसका आधिकारिक पोर्टल दिया है, ताकि आप किसी फॉरवर्ड मैसेज पर भरोसा करने के बजाय अपना मामला खुद देख सकें।',
-    metaDescription_en: "Jharkhand's main welfare schemes in one place: how much money each one gives, who can apply, and the official portal for each. No middlemen, no fees.",
-    metaDescription_hi: 'झारखंड की मुख्य कल्याणकारी योजनाएँ एक जगह: किस योजना में कितना पैसा मिलता है, कौन आवेदन कर सकता है, और हर योजना का आधिकारिक पोर्टल।',
+    summary_en: 'Jharkhand government schemes in one place, with the amount, who can apply, the documents to carry and the official portal for each: Maiya Samman ₹2,500 a month, Abua Awas ₹2 lakh, Sarvjan Pension ₹1,000 a month, Guruji Student Credit Card up to ₹15 lakh, Krishi Rin Mafi up to ₹2 lakh, and more. Every fact is checked against the official portal.',
+    summary_hi: 'झारखंड सरकार की योजनाएँ एक जगह, हर एक की राशि, पात्रता, दस्तावेज़ और आधिकारिक पोर्टल के साथ: मंईयां सम्मान ₹2,500 प्रति माह, अबुआ आवास ₹2 लाख, सर्वजन पेंशन ₹1,000 प्रति माह, गुरुजी स्टूडेंट क्रेडिट कार्ड ₹15 लाख तक, कृषि ऋण माफी ₹2 लाख तक, और भी। हर जानकारी आधिकारिक पोर्टल से जाँची गई है।',
+    metaDescription_en: 'Jharkhand government schemes list 2026: Maiya Samman ₹2,500/month, Abua Awas ₹2 lakh, Sarvjan Pension ₹1,000, Guruji loan up to ₹15 lakh. Eligibility, documents and official portals.',
+    metaDescription_hi: 'झारखंड सरकारी योजना लिस्ट 2026: मंईयां सम्मान ₹2,500/माह, अबुआ आवास ₹2 लाख, सर्वजन पेंशन ₹1,000, गुरुजी लोन ₹15 लाख तक। पात्रता, दस्तावेज़ और आधिकारिक पोर्टल।',
     keywords: [
       'jharkhand government schemes',
       'maiya samman yojana jharkhand',
@@ -502,6 +502,22 @@ IPPB का सीधा डिजिटल कनेक्शन NPCI सर्
       {
         q: 'The scheme says payment is done but my account is empty. What do I do?',
         a: 'Check which bank account your Aadhaar is seeded with for DBT. If it points to an old or closed account, the payment will not reach you even when the scheme shows it as paid.'
+      },
+      {
+        q: 'How much pension does Sarvjan Pension Yojana pay and who is eligible?',
+        a: '₹1,000 a month, paid into the bank account by DBT. It covers residents aged 60 or above, destitute women aged 18 or above, single women aged 45 or above, persons with 40% or more disability, and people living with HIV/AIDS. The applicant or spouse must not be a government employee or pensioner, and the family must not pay income tax.'
+      },
+      {
+        q: 'How much does Mukhyamantri Kanyadan Yojana give?',
+        a: '₹30,000, paid once into the bride\'s bank account. The bride must be 18 or older and the groom 21 or older on the marriage date. Apply at the CDPO or Block office within one year of the marriage.'
+      },
+      {
+        q: 'How much does Savitribai Phule Kishori Samriddhi Yojana pay in total?',
+        a: 'Up to ₹40,000 from Class 8 to Class 12: ₹2,500 each in Class 8 and 9, ₹5,000 each in Class 10, 11 and 12, and a one-time ₹20,000 when the girl is 18 to 19.'
+      },
+      {
+        q: 'How much does Abua Awas Yojana give?',
+        a: '₹2,00,000 to build a three-room pucca house with a kitchen of about 31 square metres, plus up to 95 days of unskilled wages under MGNREGA. The money comes in instalments as the house is built.'
       }
     ],
     faqs_hi: [
@@ -528,6 +544,22 @@ IPPB का सीधा डिजिटल कनेक्शन NPCI सर्
       {
         q: 'योजना में भुगतान दिख रहा है पर खाते में पैसा नहीं आया, क्या करें?',
         a: 'देखें कि DBT के लिए आपका आधार किस बैंक खाते से सीड है। अगर वह पुराने या बंद खाते की ओर है, तो योजना में "भुगतान हो गया" दिखने पर भी पैसा आप तक नहीं पहुँचेगा।'
+      },
+      {
+        q: 'सर्वजन पेंशन योजना में कितनी पेंशन मिलती है और कौन पात्र है?',
+        a: '₹1,000 प्रति माह, जो DBT से बैंक खाते में आती है। इसमें 60 वर्ष या अधिक उम्र के निवासी, 18 वर्ष या अधिक की निराश्रित महिलाएँ, 45 वर्ष या अधिक की एकल महिलाएँ, 40 प्रतिशत या अधिक दिव्यांगता वाले व्यक्ति और HIV/AIDS पीड़ित लोग शामिल हैं। आवेदक या जीवनसाथी सरकारी कर्मचारी या पेंशनभोगी न हो, और परिवार आयकर न देता हो।'
+      },
+      {
+        q: 'मुख्यमंत्री कन्यादान योजना में कितना पैसा मिलता है?',
+        a: '₹30,000, जो एक बार वधू के बैंक खाते में दिया जाता है। शादी की तारीख को वधू की उम्र 18 वर्ष या अधिक और वर की 21 वर्ष या अधिक होनी चाहिए। शादी के एक साल के भीतर CDPO या प्रखंड कार्यालय में आवेदन करें।'
+      },
+      {
+        q: 'सावित्रीबाई फुले किशोरी समृद्धि योजना में कुल कितना पैसा मिलता है?',
+        a: 'कक्षा 8 से 12 तक कुल ₹40,000 तक: कक्षा 8 और 9 में ₹2,500-₹2,500, कक्षा 10, 11 और 12 में ₹5,000-₹5,000-₹5,000, और 18 से 19 साल की उम्र में एक बार ₹20,000।'
+      },
+      {
+        q: 'अबुआ आवास योजना में कितना पैसा मिलता है?',
+        a: 'तीन कमरे और रसोई वाला लगभग 31 वर्ग मीटर का पक्का घर बनाने के लिए ₹2,00,000, और MGNREGA के तहत 95 दिन तक की अकुशल मज़दूरी। पैसा घर बनने के साथ किस्तों में दिया जाता है।'
       }
     ],
     relatedStateId: 'jharkhand',
