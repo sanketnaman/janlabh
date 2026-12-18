@@ -19,7 +19,8 @@ export type SchemeState =
   | 'rajasthan'
   | 'madhya-pradesh'
   | 'maharashtra'
-  | 'gujarat';
+  | 'gujarat'
+  | 'chhattisgarh';
 
 export interface OfficialSource {
   name: string;

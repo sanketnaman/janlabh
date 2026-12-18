@@ -366,6 +366,128 @@ export const SCHEME_ELIGIBILITY_CONFIGS: Record<string, SchemeEligibilityConfig>
     }
   },
 
+  // 3B. CHHATTISGARH MAHTARI VANDAN
+  'chhattisgarh-mahtari-vandan': {
+    schemeId: 'chhattisgarh-mahtari-vandan',
+    schemeSlug: 'mahtari-vandan-yojana-chhattisgarh',
+    schemeTitle_en: 'Chhattisgarh Mahtari Vandan Yojana',
+    schemeTitle_hi: 'छत्तीसगढ़ महतारी वंदन योजना',
+    questions: [
+      {
+        id: 'residency',
+        question_en: 'Are you a woman local resident of Chhattisgarh state?',
+        question_hi: 'क्या आप छत्तीसगढ़ राज्य की स्थानीय निवासी महिला हैं?',
+        options: [
+          { label_en: 'Yes (Local resident woman of Chhattisgarh)', label_hi: 'हाँ (छत्तीसगढ़ की स्थानीय निवासी महिला)', value: 'yes' },
+          { label_en: 'No (Resident of another state or not female)', label_hi: 'नहीं (अन्य राज्य की निवासी अथवा महिला नहीं)', value: 'no' },
+          { label_en: 'Not sure / residence proof pending', label_hi: 'निश्चित नहीं / निवास प्रमाण प्रक्रियाधीन है', value: 'not-sure' }
+        ]
+      },
+      {
+        id: 'marital_age',
+        question_en: 'Are you married, widowed, divorced or deserted (parityakta), and at least 21 years old on 1 January of the application year?',
+        question_hi: 'क्या आप विवाहित, विधवा, तलाकशुदा या परित्यक्ता हैं, और आवेदन वर्ष की 1 जनवरी को आपकी आयु 21 वर्ष या अधिक है?',
+        helpText_en: 'Unmarried women are not covered. Widowed, divorced and deserted women are eligible.',
+        helpText_hi: 'अविवाहित महिलाएं शामिल नहीं हैं। विधवा, तलाकशुदा और परित्यक्ता महिलाएं पात्र हैं।',
+        options: [
+          { label_en: 'Yes (Married/widowed/divorced/deserted and 21+ on 1 January)', label_hi: 'हाँ (विवाहित/विधवा/तलाकशुदा/परित्यक्ता और 1 जनवरी को 21+)', value: 'yes' },
+          { label_en: 'No (Unmarried or under 21 on 1 January)', label_hi: 'नहीं (अविवाहित या 1 जनवरी को 21 वर्ष से कम)', value: 'no' },
+          { label_en: 'Not sure of age or marital status proof', label_hi: 'निश्चित नहीं (आयु या वैवाहिक स्थिति के प्रमाण में संशय)', value: 'not-sure' }
+        ]
+      },
+      {
+        id: 'exclusion_tax',
+        question_en: 'Does any family member pay income tax, work as a Class 1, 2 or 3 government officer/employee (permanent, temporary or contractual), or is a current or former MP or MLA?',
+        question_hi: 'क्या परिवार का कोई सदस्य आयकरदाता है, प्रथम/द्वितीय/तृतीय श्रेणी का सरकारी अधिकारी/कर्मचारी (स्थायी, अस्थायी या संविदा) है, या वर्तमान/पूर्व सांसद/विधायक है?',
+        isExclusionCheck: true,
+        options: [
+          { label_en: 'No (None of these apply to my family)', label_hi: 'नहीं (इनमें से कोई भी परिवार पर लागू नहीं होता)', value: 'no' },
+          { label_en: 'Yes (Family has a taxpayer, government employee or MP/MLA)', label_hi: 'हाँ (परिवार में आयकरदाता, सरकारी कर्मचारी या सांसद/विधायक है)', value: 'yes' },
+          { label_en: 'Not sure about family exclusion status', label_hi: 'निश्चित नहीं (परिवार की अपात्रता स्थिति स्पष्ट नहीं)', value: 'not-sure' }
+        ]
+      },
+      {
+        id: 'ekyc_bank',
+        question_en: 'Do you have your own single Aadhaar-linked DBT bank account and is your Aadhaar e-KYC complete?',
+        question_hi: 'क्या आपके पास अपने नाम का एकल आधार-लिंक्ड DBT बैंक खाता है और आपकी आधार e-KYC पूरी है?',
+        helpText_en: 'A joint account is not accepted. Installments are paid only to women whose e-KYC is complete.',
+        helpText_hi: 'संयुक्त खाता स्वीकार नहीं है। किस्त केवल उन्हीं महिलाओं को मिलती है जिनकी e-KYC पूरी है।',
+        options: [
+          { label_en: 'Yes (Single Aadhaar-linked DBT account and e-KYC complete)', label_hi: 'हाँ (एकल आधार-लिंक्ड DBT खाता और e-KYC पूरी)', value: 'yes' },
+          { label_en: 'No (Joint account, not seeded or e-KYC pending)', label_hi: 'नहीं (संयुक्त खाता, सीडिंग नहीं या e-KYC बाकी)', value: 'no' },
+          { label_en: 'Not sure of bank DBT or e-KYC status', label_hi: 'निश्चित नहीं (बैंक DBT या e-KYC स्थिति की जानकारी नहीं)', value: 'not-sure' }
+        ]
+      }
+    ],
+    evaluate: (answers) => {
+      const { residency, marital_age, exclusion_tax, ekyc_bank } = answers;
+
+      if (residency === 'no' || marital_age === 'no' || exclusion_tax === 'yes') {
+        return {
+          resultState: 'potentially_not_eligible',
+          explanation_en: residency === 'no'
+            ? 'Mahtari Vandan Yojana is only for women who are local residents of Chhattisgarh.'
+            : marital_age === 'no'
+            ? 'The scheme covers married, widowed, divorced and deserted women who are at least 21 on 1 January of the application year. Unmarried women and women under 21 are not eligible.'
+            : 'Families with an income-tax payer, a Class 1, 2 or 3 government officer/employee, or a current or former MP or MLA are excluded under the official guidelines.',
+          explanation_hi: residency === 'no'
+            ? 'महतारी वंदन योजना केवल छत्तीसगढ़ की स्थानीय निवासी महिलाओं के लिए है।'
+            : marital_age === 'no'
+            ? 'योजना विवाहित, विधवा, तलाकशुदा और परित्यक्ता महिलाओं के लिए है जिनकी आयु आवेदन वर्ष की 1 जनवरी को 21 वर्ष या अधिक हो। अविवाहित महिलाएं और 21 वर्ष से कम उम्र की महिलाएं पात्र नहीं हैं।'
+            : 'आयकरदाता, प्रथम/द्वितीय/तृतीय श्रेणी के सरकारी अधिकारी/कर्मचारी, या वर्तमान/पूर्व सांसद/विधायक वाले परिवार आधिकारिक नियमों के तहत अपात्र हैं।',
+          whatThisMeans_en: 'One or more mandatory eligibility conditions under the scheme guidelines do not appear to be met.',
+          whatThisMeans_hi: 'योजना के दिशानिर्देशों की एक या अधिक अनिवार्य शर्तें पूरी नहीं होती प्रतीत होती हैं।',
+          nextSteps_en: [
+            'If you live in another state, check the women monthly scheme of your home state.',
+            'If a family member is a government employee or taxpayer, the scheme guidelines exclude the family; verify the exact rule at your Anganwadi centre.'
+          ],
+          nextSteps_hi: [
+            'यदि आप किसी अन्य राज्य में रहती हैं, तो अपने राज्य की महिला मासिक योजना देखें।',
+            'यदि परिवार में कोई सरकारी कर्मचारी या आयकरदाता है, तो दिशानिर्देश परिवार को बाहर रखते हैं; सही नियम अपने आंगनबाड़ी केंद्र पर जांचें।'
+          ]
+        };
+      }
+
+      if (residency === 'not-sure' || marital_age === 'not-sure' || exclusion_tax === 'not-sure' || ekyc_bank === 'not-sure' || ekyc_bank === 'no') {
+        return {
+          resultState: 'needs_verification',
+          explanation_en: 'Some answers need official verification. Residence proof, age/marital status, bank Aadhaar seeding and e-KYC must be confirmed before payment can start.',
+          explanation_hi: 'कुछ उत्तरों की आधिकारिक पुष्टि आवश्यक है। भुगतान शुरू होने से पहले निवास प्रमाण, आयु/वैवाहिक स्थिति, बैंक आधार सीडिंग और e-KYC की पुष्टि जरूरी है।',
+          whatThisMeans_en: 'You may qualify, but the bank account (single, Aadhaar-seeded, NPCI active) and e-KYC must be complete.',
+          whatThisMeans_hi: 'आप पात्र हो सकती हैं, पर बैंक खाता (एकल, आधार-सीडेड, NPCI सक्रिय) और e-KYC पूरी होनी चाहिए।',
+          nextSteps_en: [
+            'Complete e-KYC free at an Anganwadi centre, Gram Panchayat / ward office or CSC / Choice centre with your Aadhaar card.',
+            'Visit your bank branch with Aadhaar and passbook to check Aadhaar seeding and NPCI/DBT mapping; a joint account is not accepted.',
+            'Check the application and payment status on mahtarivandan.cgstate.gov.in.'
+          ],
+          nextSteps_hi: [
+            'आधार कार्ड लेकर आंगनबाड़ी केंद्र, ग्राम पंचायत/वार्ड कार्यालय या CSC / चॉइस केंद्र पर मुफ्त e-KYC पूरी करें।',
+            'आधार व पासबुक लेकर बैंक शाखा में आधार सीडिंग और NPCI/DBT मैपिंग जांचें; संयुक्त खाता स्वीकार नहीं है।',
+            'mahtarivandan.cgstate.gov.in पर आवेदन और भुगतान स्थिति देखें।'
+          ]
+        };
+      }
+
+      return {
+        resultState: 'potentially_eligible',
+        explanation_en: 'You appear to meet the main criteria: a woman resident of Chhattisgarh, married/widowed/divorced/deserted, 21+ on 1 January, with no listed family exclusion and with e-KYC complete.',
+        explanation_hi: 'आप मुख्य शर्तें पूरी करती प्रतीत होती हैं: छत्तीसगढ़ की निवासी महिला, विवाहित/विधवा/तलाकशुदा/परित्यक्ता, 1 जनवरी को 21+, परिवार में कोई सूचीबद्ध अपात्रता नहीं, और e-KYC पूरी।',
+        whatThisMeans_en: 'Entitlement to ₹1,000 per month (₹12,000 a year) by Aadhaar DBT into your own single bank account, once your application is accepted.',
+        whatThisMeans_hi: 'आवेदन स्वीकृत होने पर अपने एकल बैंक खाते में आधार DBT से ₹1,000 प्रति माह (सालाना ₹12,000) की पात्रता।',
+        nextSteps_en: [
+          'New registration is closed as of 18 December 2026. Watch mahtarivandan.cgstate.gov.in and your Anganwadi centre for the reopening notice; do not pay agents.',
+          'Keep ready Aadhaar, own single bank passbook, income certificate, residence proof and the self-declaration affidavit (shapath patra) from the portal.',
+          'Check payment status on mahtarivandan.cgstate.gov.in with your beneficiary number, Aadhaar number or registered mobile number.'
+        ],
+        nextSteps_hi: [
+          '18 दिसंबर 2026 तक नया पंजीकरण बंद है। पुनः शुरू होने की सूचना के लिए mahtarivandan.cgstate.gov.in और अपने आंगनबाड़ी केंद्र पर नजर रखें; एजेंट को पैसे न दें।',
+          'आधार, अपने नाम का एकल बैंक पासबुक, आय प्रमाण पत्र, निवास प्रमाण और पोर्टल से स्व-घोषणा शपथ पत्र तैयार रखें।',
+          'mahtarivandan.cgstate.gov.in पर लाभार्थी क्रमांक, आधार नंबर या पंजीकृत मोबाइल से पेमेंट स्टेटस देखें।'
+        ]
+      };
+    }
+  },
+
   // 4. PM AWAS YOJANA (PMAY-G)
   'pm-awas-yojana': {
     schemeId: 'pm-awas-yojana',

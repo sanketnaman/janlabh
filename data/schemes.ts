@@ -1,5 +1,6 @@
 import { Scheme } from '@/types';
 import { BIHAR_UDYAMI_SCHEME } from './biharUdyamiYojana';
+import { CHHATTISGARH_MAHTARI_VANDAN_SCHEME } from './chhattisgarhMahtariVandan';
 
 export const SCHEMES: Scheme[] = [
   {
@@ -7357,8 +7358,8 @@ export const SCHEMES: Scheme[] = [
     slug: 'jharkhand-ration-card',
     title_en: 'Jharkhand Ration Card (Aahar & JSFSS): Status Check, Pending at BSO Fix, 4 Card Types & Download',
     title_hi: 'झारखंड राशन कार्ड (आहार झारखंड): स्टेटस चेक, Pending at BSO समाधान, 4 कार्ड के फायदे व डाउनलोड',
-    seoTitle_en: 'Jharkhand Ration Card: Download, Check Status, List & Form',
-    seoTitle_hi: 'झारखंड राशन कार्ड: डाउनलोड, स्टेटस चेक, लिस्ट व फॉर्म',
+    seoTitle_en: 'Jharkhand Ration Card 2026: Status Check, List & Download',
+    seoTitle_hi: 'झारखंड राशन कार्ड 2026: स्टेटस चेक, लिस्ट व डाउनलोड',
     shortTitle_en: 'Jharkhand Ration Card (Aahar & JSFSS)',
     shortTitle_hi: 'झारखंड राशन कार्ड (आहार व ग्रीन कार्ड)',
     category: 'food',
@@ -7745,9 +7746,10 @@ export const SCHEMES: Scheme[] = [
       'झारखंड राशन कार्ड मुफ्त चावल',
       'झारखंड ग्रीन कार्ड 5 किलो चावल'
     ],
-    metaDescription_en: 'Download Jharkhand ration card, check status with Ration Card or Acknowledgement No, see list, fill online form and fix Pending at BSO.',
-    metaDescription_hi: 'झारखंड राशन कार्ड डाउनलोड करें, राशन कार्ड या Acknowledgement No से स्टेटस चेक करें, लिस्ट व ऑनलाइन फॉर्म देखें और Pending at BSO ठीक करें।'
+    metaDescription_en: 'Check Jharkhand ration card status with Ration Card or Acknowledgement No, download list, apply online and fix Pending at BSO with e-KYC steps (2026).',
+    metaDescription_hi: 'झारखंड राशन कार्ड स्टेटस Ration Card या Acknowledgement No से चेक करें, लिस्ट डाउनलोड करें, फॉर्म भरें और Pending at BSO ठीक करें।'
   }
 ];
 
 SCHEMES.push(BIHAR_UDYAMI_SCHEME);
+SCHEMES.push(CHHATTISGARH_MAHTARI_VANDAN_SCHEME);

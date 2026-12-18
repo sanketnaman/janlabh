@@ -712,6 +712,100 @@ export const STATE_HUB_PROFILES: Record<SchemeState, StateHubProfile> = {
       },
     ],
   },
+  'chhattisgarh': {
+    stateId: 'chhattisgarh',
+    welfareOverview_en:
+      'Chhattisgarh runs a women-first welfare model led by Mukhyamantri Mahtari Vandan Yojana, which pays ₹1,000 per month (₹12,000 a year) to over 67 lakh women by Aadhaar DBT. The 34th installment was released on 5 December 2026: ₹632.87 crore went to 67,42,240 women whose e-KYC is complete. Citizen certificates such as domicile, income and caste are delivered online through the Sewa Setu (e-District) portal, and the state portal publishes scheme guidelines and department orders.',
+    welfareOverview_hi:
+      'छत्तीसगढ़ का जनकल्याण तंत्र महिलाओं पर केंद्रित है, जिसकी प्रमुख योजना मुख्यमंत्री महतारी वंदन योजना है। इसके तहत 67 लाख से अधिक महिलाओं को आधार DBT से हर महीने ₹1,000 (सालाना ₹12,000) मिलते हैं। 34वीं किस्त 5 दिसंबर 2026 को जारी हुई: e-KYC पूरी कर चुकी 67,42,240 महिलाओं को ₹632.87 करोड़ भेजे गए। निवास, आय और जाति प्रमाण पत्र सेवा सेतु (ई-डिस्ट्रिक्ट) पोर्टल से ऑनलाइन मिलते हैं, और राज्य पोर्टल पर योजना के नियम व विभागीय आदेश प्रकाशित होते हैं।',
+    domicileRules_en:
+      'Chhattisgarh issues the domicile (Niwas / Mool Niwas Praman Patra) through the Sewa Setu portal after local verification. Accepted grounds include birth in Chhattisgarh, 15 years of continuous stay, parents in state government service, property or business, or school education in the state, supported by an affidavit, patwari report and other documents listed on the portal. Income and caste certificates are also issued on Sewa Setu.',
+    domicileRules_hi:
+      'छत्तीसगढ़ में निवास / मूल निवासी प्रमाण पत्र सेवा सेतु पोर्टल पर आवेदन के बाद स्थानीय सत्यापन से जारी होता है। छत्तीसगढ़ में जन्म, 15 वर्ष का निरंतर निवास, माता-पिता का राज्य सरकार में सेवा, संपत्ति या व्यवसाय, अथवा राज्य में स्कूली शिक्षा इनमें से कोई आधार मान्य है, जिसके साथ शपथ पत्र, पटवारी रिपोर्ट और पोर्टल पर बताए दस्तावेज लगते हैं। आय व जाति प्रमाण पत्र भी सेवा सेतु से बनते हैं।',
+    issuingAuthority_en: 'Tehsildar / Sub-Divisional Magistrate via Sewa Setu (sewasetu.cgstate.gov.in) or a Sewa Setu Kendra / CHOiCE centre.',
+    issuingAuthority_hi: 'तहसीलदार / अनुविभागीय अधिकारी (SDM) — सेवा सेतु (sewasetu.cgstate.gov.in) अथवा सेवा सेतु केंद्र / चॉइस केंद्र के माध्यम से।',
+    portals: [
+      {
+        name_en: 'Mahtari Vandan Yojana Portal',
+        name_hi: 'महतारी वंदन योजना पोर्टल',
+        url: 'https://mahtarivandan.cgstate.gov.in',
+        purpose_en: 'Application and monthly payment status check, complaints, benefit surrender, death reporting, e-KYC help and official order PDFs.',
+        purpose_hi: 'आवेदन व मासिक भुगतान स्थिति, शिकायत, लाभ त्याग, मृत्यु दर्ज, e-KYC सहायता और शासन आदेश की PDF।',
+        category: 'welfare',
+      },
+      {
+        name_en: 'Sewa Setu (Chhattisgarh e-District)',
+        name_hi: 'सेवा सेतु (छत्तीसगढ़ ई-डिस्ट्रिक्ट)',
+        url: 'https://sewasetu.cgstate.gov.in',
+        purpose_en: 'Online domicile, income and caste certificates, and other citizen services under the Lok Seva Guarantee Act.',
+        purpose_hi: 'निवास, आय और जाति प्रमाण पत्र तथा लोक सेवा गारंटी अधिनियम के तहत अन्य नागरिक सेवाएं।',
+        category: 'services',
+      },
+      {
+        name_en: 'Chhattisgarh State Portal',
+        name_hi: 'छत्तीसगढ़ राज्य पोर्टल',
+        url: 'https://cgstate.gov.in',
+        purpose_en: 'State scheme guidelines, department orders, citizen services and government contact details.',
+        purpose_hi: 'राज्य की योजनाओं के नियम, विभागीय आदेश, नागरिक सेवाएं और सरकारी संपर्क विवरण।',
+        category: 'services',
+      },
+    ],
+    helplines: [
+      {
+        title_en: 'Mahtari Vandan Helpdesk',
+        title_hi: 'महतारी वंदन हेल्पडेस्क',
+        number: '0771-2220006',
+        timing_en: 'Office hours (working days)',
+        timing_hi: 'कार्यालय समय (कार्यदिवस)',
+        department_en: 'Women and Child Development Department, Nava Raipur',
+        department_hi: 'महिला एवं बाल विकास विभाग, नवा रायपुर',
+      },
+      {
+        title_en: 'Mahtari Vandan Helpdesk (second line)',
+        title_hi: 'महतारी वंदन हेल्पडेस्क (दूसरा नंबर)',
+        number: '0771-6637711',
+        timing_en: 'Office hours (working days)',
+        timing_hi: 'कार्यालय समय (कार्यदिवस)',
+        department_en: 'Women and Child Development Department, Nava Raipur',
+        department_hi: 'महिला एवं बाल विकास विभाग, नवा रायपुर',
+      },
+      {
+        title_en: 'Chhattisgarh State Portal / CHiPS Helpdesk',
+        title_hi: 'छत्तीसगढ़ राज्य पोर्टल / चिप्स हेल्पडेस्क',
+        number: '0771-4066133',
+        timing_en: '10:00 AM to 6:00 PM (working days)',
+        timing_hi: 'सुबह 10 से शाम 6 बजे (कार्यदिवस)',
+        department_en: 'CHiPS, State Data Centre, Civil Lines, Raipur',
+        department_hi: 'चिप्स, राज्य डेटा सेंटर, सिविल लाइंस, रायपुर',
+      },
+    ],
+    faqs: [
+      {
+        q_en: 'How can I check my Mahtari Vandan Yojana payment status online?',
+        q_hi: 'महतारी वंदन योजना का पेमेंट स्टेटस ऑनलाइन कैसे देखें?',
+        a_en: 'Open mahtarivandan.cgstate.gov.in and click “आवेदन एवं भुगतान की स्थिति” (Application & Payment Status). Enter your beneficiary number, 12-digit Aadhaar number or registered 10-digit mobile number, tick the Aadhaar consent box, enter the captcha and submit. The page shows your application and monthly DBT payment status; no OTP is needed on this page.',
+        a_hi: 'mahtarivandan.cgstate.gov.in खोलें और “आवेदन एवं भुगतान की स्थिति” पर क्लिक करें। लाभार्थी क्रमांक, 12 अंकों का आधार नंबर या पंजीकृत 10 अंकों का मोबाइल नंबर भरें, आधार सहमति बॉक्स टिक करें, कैप्चा भरें और सबमिट करें। स्क्रीन पर आवेदन और मासिक DBT भुगतान स्थिति दिखेगी; इस पेज पर OTP नहीं मांगा जाता।',
+      },
+      {
+        q_en: 'Who is eligible for Mahtari Vandan Yojana in Chhattisgarh?',
+        q_hi: 'छत्तीसगढ़ की महतारी वंदन योजना के लिए कौन पात्र है?',
+        a_en: 'A married, widowed, divorced or deserted woman who is a resident of Chhattisgarh and was at least 21 on 1 January of the application year, with a valid Aadhaar card and her own single Aadhaar-linked DBT bank account. The family must not have an income-tax payer, a Class 1, 2 or 3 government officer or employee (permanent, temporary or contractual), or a current or former MP or MLA.',
+        a_hi: 'छत्तीसगढ़ की स्थानीय निवासी विवाहित, विधवा, तलाकशुदा या परित्यक्ता महिला, जिसकी आयु आवेदन वर्ष की 1 जनवरी को 21 वर्ष या अधिक हो, और जिसके पास वैध आधार कार्ड व अपने नाम का एकल आधार-लिंक्ड DBT बैंक खाता हो। परिवार में कोई आयकरदाता, प्रथम/द्वितीय/तृतीय श्रेणी का सरकारी अधिकारी/कर्मचारी (स्थायी, अस्थायी या संविदा) या वर्तमान/पूर्व सांसद/विधायक नहीं होना चाहिए।',
+      },
+      {
+        q_en: 'Is e-KYC mandatory for Mahtari Vandan Yojana?',
+        q_hi: 'क्या महतारी वंदन योजना में e-KYC अनिवार्य है?',
+        a_en: 'Yes. From 2026 the monthly installments are paid only to women whose Aadhaar e-KYC is complete; the 34th installment went to 67,42,240 e-KYC-complete women. e-KYC is free and is done with fingerprint or iris verification at an Anganwadi centre, Gram Panchayat / ward office or CSC / Choice centre. The name in the scheme record must match the Aadhaar card.',
+        a_hi: 'हां। 2026 से मासिक किस्त केवल उन्हीं महिलाओं को मिलती है जिनकी आधार e-KYC पूरी है; 34वीं किस्त e-KYC पूरी कर चुकी 67,42,240 महिलाओं को गई। e-KYC मुफ्त है और आंगनबाड़ी केंद्र, ग्राम पंचायत/वार्ड कार्यालय या CSC / चॉइस केंद्र पर फिंगरप्रिंट या आइरिस सत्यापन से होती है। योजना रिकॉर्ड का नाम आधार कार्ड से मेल खाना चाहिए।',
+      },
+      {
+        q_en: 'Is new registration open for Mahtari Vandan Yojana?',
+        q_hi: 'क्या महतारी वंदन योजना में नया पंजीकरण खुला है?',
+        a_en: 'No. As of 18 December 2026 new registration is closed. The first statewide window ran from 5 February 2024 to 20 February 2024. In August 2026 the Minister said reopening was approved starting with Bastar division, but no date was announced. Watch mahtarivandan.cgstate.gov.in and your Anganwadi centre, and do not pay agents.',
+        a_hi: 'नहीं। 18 दिसंबर 2026 तक नया पंजीकरण बंद है। पहली राज्यव्यापी विंडो 5 से 20 फरवरी 2024 तक चली थी। अगस्त 2026 में मंत्री ने बस्तर संभाग से पहले पुनः शुरू करने की मंजूरी बताई थी, पर तारीख घोषित नहीं है। mahtarivandan.cgstate.gov.in और अपने आंगनबाड़ी केंद्र पर नजर रखें, और एजेंट को पैसे न दें।',
+      },
+    ],
+  },
   'all-india': {
     stateId: 'all-india',
     welfareOverview_en:

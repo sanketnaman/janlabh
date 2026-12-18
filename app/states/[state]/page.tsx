@@ -27,14 +27,18 @@ export async function generateMetadata({ params }: StatePageProps): Promise<Meta
   }
 
   const isAllIndia = stateInfo.id === 'all-india';
-  const pageTitle = stateInfo.id === 'jharkhand'
-    ? 'Jharkhand Citizen Welfare Hub: Official Portals & Schemes'
+  const pageTitle = (stateInfo.id === 'jharkhand' || stateInfo.id === 'chhattisgarh')
+    ? (stateInfo.id === 'chhattisgarh'
+        ? 'Chhattisgarh Citizen Welfare Hub: Mahtari Vandan, Portals & Schemes'
+        : 'Jharkhand Citizen Welfare Hub: Official Portals & Schemes')
     : isAllIndia
     ? 'Central Government Schemes (All India): List & Eligibility'
     : `${stateInfo.name_en} Government Schemes: State & Central List | JanLabh`;
 
-  const pageDescription = stateInfo.id === 'jharkhand'
-    ? 'Official citizen welfare and e-services directory for Jharkhand. Access Jharsewa, Maiya Samman, Abua Awas, CM Helpline 181, residency guidelines, and verified schemes.'
+  const pageDescription = (stateInfo.id === 'jharkhand' || stateInfo.id === 'chhattisgarh')
+    ? (stateInfo.id === 'chhattisgarh'
+        ? 'Official citizen welfare and e-services directory for Chhattisgarh. Access Mahtari Vandan ₹1,000 payment status, e-KYC, Sewa Setu domicile certificates, helplines and verified schemes.'
+        : 'Official citizen welfare and e-services directory for Jharkhand. Access Jharsewa, Maiya Samman, Abua Awas, CM Helpline 181, residency guidelines, and verified schemes.')
     : isAllIndia
     ? 'Discover all Central Government welfare schemes in India (PM Kisan, Ayushman Bharat, PM Awas, Vishwakarma). Check eligibility, subsidy amounts, and apply online.'
     : `Explore all government schemes in ${stateInfo.name_en} (${stateInfo.capital_en}). Check state welfare programs, direct cash benefits, eligibility rules, and official portal links.`;

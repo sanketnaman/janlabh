@@ -8,7 +8,7 @@ export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
   title: 'State Government Schemes: State-Wise Yojana Directory, Portals',
-  description: 'Complete directory of state government welfare schemes in India (Gujarat, Jharkhand, Uttar Pradesh, Madhya Pradesh, Maharashtra, Bihar, Rajasthan & Central). Compare DBT cash benefits, resident domicile rules, and official e-District portals.',
+  description: 'Complete directory of state government welfare schemes in India (Gujarat, Jharkhand, Chhattisgarh, Uttar Pradesh, Madhya Pradesh, Maharashtra, Bihar, Rajasthan & Central). Compare DBT cash benefits, resident domicile rules, and official e-District portals.',
   keywords: [
     'state government schemes India 2026',
     'state wise yojana list 2026',
@@ -22,6 +22,8 @@ export const metadata: Metadata = {
     'maharashtra ladki bahin yojana',
     'bihar sarkar yojana list',
     'rajasthan jan aadhaar schemes',
+    'chhattisgarh government schemes',
+    'chhattisgarh mahtari vandan yojana',
     'राज्य सरकार योजनाएं 2026'
   ],
   alternates: {

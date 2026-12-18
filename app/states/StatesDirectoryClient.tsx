@@ -74,7 +74,7 @@ export default function StatesDirectoryClient({
         !['uttar-pradesh', 'madhya-pradesh', 'rajasthan'].includes(st.id)
       )
         return false;
-      if (activeZone === 'east' && !['jharkhand', 'bihar'].includes(st.id))
+      if (activeZone === 'east' && !['jharkhand', 'bihar', 'chhattisgarh'].includes(st.id))
         return false;
       if (activeZone === 'west' && !['maharashtra', 'gujarat'].includes(st.id))
         return false;
@@ -155,7 +155,7 @@ export default function StatesDirectoryClient({
             </span>
             <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-100 dark:bg-emerald-950/70 text-emerald-900 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">
               <ShieldCheck className="h-3 w-3 text-emerald-600 dark:text-emerald-400" />
-              <span>{isHi ? '8 राज्य हब + अखिल भारतीय' : '8 State Hubs + All India'}</span>
+              <span>{isHi ? '9 राज्य हब + अखिल भारतीय' : '9 State Hubs + All India'}</span>
             </span>
           </div>
 

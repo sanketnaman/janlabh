@@ -3,12 +3,12 @@ import { CategoryContent } from '@/types';
 export const WOMEN_CONTENT: CategoryContent = {
   h1_en: 'Women Empowerment Government Schemes',
   h1_hi: 'महिला सशक्तिकरण व सहायता योजनाएं',
-  seoTitle_en: 'Women Schemes 2026: Ladli Behna & Maiya Samman',
-  seoTitle_hi: 'महिला योजना 2026: लाडली बहना व मईयां सम्मान',
+  seoTitle_en: 'Women Schemes 2026: Ladli Behna, Maiya Samman & Mahtari Vandan',
+  seoTitle_hi: 'महिला योजना 2026: लाडली बहना, मईयां सम्मान व महतारी वंदन',
   metaDescription_en:
-    'Monthly income schemes for women in Jharkhand, Madhya Pradesh, Maharashtra, Uttar Pradesh and Bihar, plus Sukanya Samriddhi, Ujjwala and SHG livelihood loans — eligibility, documents and status checks.',
+    'Monthly income schemes for women in Chhattisgarh, Jharkhand, Madhya Pradesh, Maharashtra, Uttar Pradesh and Bihar, plus Sukanya Samriddhi, Ujjwala and SHG livelihood loans — eligibility, documents and status checks.',
   metaDescription_hi:
-    'झारखंड, मध्य प्रदेश, महाराष्ट्र, उत्तर प्रदेश और बिहार की मासिक महिला योजनाएं, सुकन्या समृद्धि, उज्ज्वला व स्वयं सहायता समूह ऋण — पात्रता, दस्तावेज व स्थिति जांच।',
+    'छत्तीसगढ़, झारखंड, मध्य प्रदेश, महाराष्ट्र, उत्तर प्रदेश और बिहार की मासिक महिला योजनाएं, सुकन्या समृद्धि, उज्ज्वला व स्वयं सहायता समूह ऋण — पात्रता, दस्तावेज व स्थिति जांच।',
   lastUpdated: 'December 2026',
   intro_en: [
     'Women’s welfare schemes in India split into two very different products. The first is a monthly cash transfer paid by a state government to a woman’s own bank account — Jharkhand’s Maiya Samman, Madhya Pradesh’s Ladli Behna, Maharashtra’s Ladki Bahin and similar schemes. The second is an asset or a service: a Sukanya Samriddhi account for a girl child, a free LPG connection under Ujjwala, or a subsidised loan for a self-help group.',
@@ -21,7 +21,7 @@ export const WOMEN_CONTENT: CategoryContent = {
     'जो समान है वह है व्यवस्था: आधार, महिला के अपने नाम का एक सक्रिय बैंक खाता, ई-केवाईसी और वार्ड या पंचायत का सत्यापन। इन योजनाओं में रुकी हुई लगभग हर किस्त इन्हीं चार चीजों में से एक होती है, नीति बदलने से नहीं।',
   ],
   stats: [
-    { value_en: '₹1,500 – ₹2,500', value_hi: '₹1,500 – ₹2,500', label_en: 'Monthly DBT in the flagship state women’s schemes (MP, Jharkhand, Maharashtra)', label_hi: 'प्रमुख राज्य महिला योजनाओं में मासिक डीबीटी (MP, झारखंड, महाराष्ट्र)' },
+    { value_en: '₹1,000 – ₹2,500', value_hi: '₹1,000 – ₹2,500', label_en: 'Monthly DBT in the flagship state women’s schemes (Chhattisgarh, MP, Jharkhand, Maharashtra)', label_hi: 'प्रमुख राज्य महिला योजनाओं में मासिक डीबीटी (छत्तीसगढ़, MP, झारखंड, महाराष्ट्र)' },
     { value_en: '8.2%', value_hi: '8.2%', label_en: 'Sukanya Samriddhi interest, compounded annually', label_hi: 'सुकन्या समृद्धि ब्याज, सालाना चक्रवृद्धि' },
     { value_en: '₹1.5 lakh', value_hi: '₹1.5 लाख', label_en: 'Maximum yearly deposit allowed in a Sukanya account', label_hi: 'सुकन्या खाते में अधिकतम सालाना जमा' },
     { value_en: '0%', value_hi: '0%', label_en: 'Interest on Gujarat Mahila Utkarsh group loans', label_hi: 'गुजरात महिला उत्कर्ष समूह ऋण पर ब्याज' },
@@ -47,12 +47,12 @@ export const WOMEN_CONTENT: CategoryContent = {
       heading_en: 'State monthly income schemes compared',
       heading_hi: 'राज्य की मासिक आय योजनाओं की तुलना',
       paragraphs_en: [
-        'Jharkhand Maiya Samman, Madhya Pradesh Ladli Behna and Maharashtra Ladki Bahin all follow the same design: a fixed monthly amount transferred by DBT to a woman’s own account, restricted by age, domicile and family income. Ladli Behna pays ₹1,500 a month, Maiya Samman ₹2,500 and Ladki Bahin ₹1,500 — always confirm the current rate on the state portal before budgeting around it.',
+        'Jharkhand Maiya Samman, Madhya Pradesh Ladli Behna, Chhattisgarh Mahtari Vandan and Maharashtra Ladki Bahin all follow the same design: a fixed monthly amount transferred by DBT to a woman’s own account, restricted by age, domicile and family income. Ladli Behna pays ₹1,500 a month, Maiya Samman ₹2,500, Mahtari Vandan ₹1,000 and Ladki Bahin ₹1,500 — always confirm the current rate on the state portal before budgeting around it.',
         'Uttar Pradesh Kanya Sumangala and Bihar Kanya Utthan work differently. They are milestone schemes for a girl child — a payment at birth, at immunisation, at class 5, class 9, class 12 and graduation — so the money is released only when the next stage is proved. Missing one stage document stops the later instalments until it is uploaded.',
         'Some states allow only one woman per family to receive the monthly scheme; these schemes require the applicant to be a domicile resident, exclude income-tax payers and government employees, and verify eligibility at the local level. Applying from two districts with the same Aadhaar is the quickest way to get both records frozen.',
       ],
       paragraphs_hi: [
-        'झारखंड मईयां सम्मान, मध्य प्रदेश लाडली बहना और महाराष्ट्र लाडकी बहीण एक ही ढांचे पर हैं: आयु, मूल निवास और पारिवारिक आय की शर्तों के साथ महिला के अपने खाते में डीबीटी से तय मासिक राशि। लाडली बहना ₹1,500 मासिक देती है, मईयां सम्मान ₹2,500 और लाडकी बहीण ₹1,500 — बजट बनाने से पहले राज्य पोर्टल पर मौजूदा दर जरूर देखें।',
+        'झारखंड मईयां सम्मान, मध्य प्रदेश लाडली बहना, छत्तीसगढ़ महतारी वंदन और महाराष्ट्र लाडकी बहीण एक ही ढांचे पर हैं: आयु, मूल निवास और पारिवारिक आय की शर्तों के साथ महिला के अपने खाते में डीबीटी से तय मासिक राशि। लाडली बहना ₹1,500 मासिक देती है, मईयां सम्मान ₹2,500, महतारी वंदन ₹1,000 और लाडकी बहीण ₹1,500 — बजट बनाने से पहले राज्य पोर्टल पर मौजूदा दर जरूर देखें।',
         'उत्तर प्रदेश कन्या सुमंगला और बिहार कन्या उत्थान अलग तरह से काम करती हैं। ये बालिका के लिए पड़ाव योजनाएं हैं — जन्म, टीकाकरण, कक्षा 5, कक्षा 9, कक्षा 12 और स्नातक पर भुगतान — इसलिए राशि तभी मिलती है जब अगला पड़ाव साबित हो। एक पड़ाव का दस्तावेज छूटा तो बाद की किस्तें upload होने तक रुक जाती हैं।',
         'कुछ राज्यों में एक परिवार की केवल एक महिला को मासिक योजना मिलती है; इन योजनाओं में आवेदक का मूल निवासी होना जरूरी है, आयकरदाता और सरकारी कर्मचारी बाहर हैं, और पात्रता स्थानीय स्तर पर जांची जाती है। एक ही आधार से दो जिलों से आवेदन करना दोनों रिकॉर्ड फंसाने का सबसे तेज तरीका है।',
       ],
@@ -124,6 +124,15 @@ export const WOMEN_CONTENT: CategoryContent = {
       proof_en: 'Aadhaar, Jharkhand domicile, ration card, bank passbook',
       proof_hi: 'आधार, झारखंड मूल निवास, राशन कार्ड, बैंक पासबुक',
       slug: 'jharkhand-mukhyamantri-maiya-samman-yojana',
+    },
+    {
+      scheme_en: 'Mahtari Vandan Yojana (Chhattisgarh)',
+      scheme_hi: 'महतारी वंदन योजना (छत्तीसगढ़)',
+      who_en: 'Married, widowed, divorced or deserted women resident of Chhattisgarh, aged 21+ on 1 January of the application year',
+      who_hi: 'छत्तीसगढ़ की स्थानीय निवासी विवाहित, विधवा, तलाकशुदा या परित्यक्ता महिलाएं, आवेदन वर्ष की 1 जनवरी को 21+ आयु',
+      proof_en: 'Aadhaar, income certificate, own single Aadhaar-linked bank passbook, e-KYC, self-declaration affidavit',
+      proof_hi: 'आधार, आय प्रमाण पत्र, अपने नाम का एकल आधार-लिंक्ड बैंक पासबुक, e-KYC, स्व-घोषणा शपथ पत्र',
+      slug: 'mahtari-vandan-yojana-chhattisgarh',
     },
     {
       scheme_en: 'Ladli Behna Yojana (MP)',
@@ -277,6 +286,8 @@ export const WOMEN_CONTENT: CategoryContent = {
     'women schemes 2026',
     'ladli behna yojana status',
     'maiya samman yojana installment',
+    'mahtari vandan yojana status',
+    'chhattisgarh mahtari vandan yojana',
     'ladki bahin yojana eligibility',
     'sukanya samriddhi interest rate',
     'kanya sumangala yojana',
@@ -286,6 +297,8 @@ export const WOMEN_CONTENT: CategoryContent = {
     'लाडली बहना स्थिति',
     'सुकन्या समृद्धि',
     'मईयां सम्मान किस्त',
+    'महतारी वंदन योजना स्टेटस',
+    'महतारी वंदन योजना किस्त',
   ],
   sources: [
     {
@@ -311,6 +324,12 @@ export const WOMEN_CONTENT: CategoryContent = {
       authority: 'Ministry of Rural Development',
       url: 'https://aajeevika.gov.in',
       verificationDate: '2026-12-07',
+    },
+    {
+      name: 'Mahtari Vandan Yojana — official portal',
+      authority: 'Women and Child Development Department, Government of Chhattisgarh',
+      url: 'https://mahtarivandan.cgstate.gov.in',
+      verificationDate: '2026-12-18',
     },
   ],
 };

@@ -49,10 +49,10 @@ const QUICK_ANSWERS = [
   {
     q_en: 'Where do these updates come from?',
     a_en:
-      'From official government sources: PIB press releases, pmkisan.gov.in, scholarships.gov.in, cmladlibahna.mp.gov.in and mmmsy.jharkhand.gov.in. Every post links to its official source and shows the verifying authority, so you can check it yourself.',
+      'From official government sources: PIB press releases, pmkisan.gov.in, scholarships.gov.in, cmladlibahna.mp.gov.in, mmmsy.jharkhand.gov.in and mahtarivandan.cgstate.gov.in. Every post links to its official source and shows the verifying authority, so you can check it yourself.',
     q_hi: 'ये अपडेट कहां से आते हैं?',
     a_hi:
-      'आधिकारिक सरकारी स्रोतों से: PIB प्रेस रिलीज, pmkisan.gov.in, scholarships.gov.in, cmladlibahna.mp.gov.in और mmmsy.jharkhand.gov.in। हर पोस्ट में आधिकारिक स्रोत का लिंक और जांचने वाला विभाग दिया होता है, ताकि आप खुद पुष्टि कर सकें।',
+      'आधिकारिक सरकारी स्रोतों से: PIB प्रेस रिलीज, pmkisan.gov.in, scholarships.gov.in, cmladlibahna.mp.gov.in, mmmsy.jharkhand.gov.in और mahtarivandan.cgstate.gov.in। हर पोस्ट में आधिकारिक स्रोत का लिंक और जांचने वाला विभाग दिया होता है, ताकि आप खुद पुष्टि कर सकें।',
   },
   {
     q_en: 'My installment has not reached my bank account. What should I check first?',
@@ -90,6 +90,11 @@ const QUICK_ANSWERS = [
 
 const POPULAR_GUIDES = [
   {
+    href: '/schemes/mahtari-vandan-yojana-chhattisgarh',
+    title_en: 'Chhattisgarh Mahtari Vandan: ₹1,000 eligibility, e-KYC & status',
+    title_hi: 'छत्तीसगढ़ महतारी वंदन: ₹1,000 पात्रता, e-KYC व स्टेटस',
+  },
+  {
     href: '/schemes/ladli-behna-yojana-madhya-pradesh',
     title_en: 'MP Ladli Behna Yojana: ₹1,500 eligibility, e-KYC & status',
     title_hi: 'MP लाड़ली बहना योजना: ₹1,500 पात्रता, e-KYC व स्टेटस',
@@ -122,6 +127,21 @@ const POPULAR_GUIDES = [
 ];
 
 const GLANCE_ROWS = [
+  {
+    slug: 'chhattisgarh-mahtari-vandan-yojana-installment-status',
+    name_en: 'Chhattisgarh Mahtari Vandan Yojana',
+    name_hi: 'छत्तीसगढ़ महतारी वंदन योजना',
+    amount_en: '₹1,000 per month (₹12,000 a year)',
+    amount_hi: 'हर महीने ₹1,000 (सालाना ₹12,000)',
+    status_en:
+      '34th installment released on 5 December 2026: ₹632.87 crore to 67,42,240 women with e-KYC complete. New registration is closed as of 18 December 2026.',
+    status_hi:
+      '34वीं किस्त 5 दिसंबर 2026 को जारी: e-KYC पूरी कर चुकी 67,42,240 महिलाओं को ₹632.87 करोड़। 18 दिसंबर 2026 तक नया पंजीकरण बंद है।',
+    next_en: 'Check payment status on the official portal with your beneficiary number, Aadhaar number or registered mobile.',
+    next_hi: 'आधिकारिक पोर्टल पर लाभार्थी क्रमांक, आधार नंबर या पंजीकृत मोबाइल से पेमेंट स्टेटस देखें।',
+    portal: 'mahtarivandan.cgstate.gov.in',
+    url: 'https://mahtarivandan.cgstate.gov.in',
+  },
   {
     slug: 'mp-ladli-behna-yojana-monthly-installment-status',
     name_en: 'MP Ladli Behna Yojana',
@@ -186,8 +206,8 @@ const GLANCE_ROWS = [
 
 const PAYMENT_STEPS = [
   {
-    en: 'First check your status: Ladli Behna on cmladlibahna.mp.gov.in, PM Kisan under “Know Your Status”, NSP in your OTR login under application status, and Maiya Samman in your bank passbook or by calling 1800-890-0215.',
-    hi: 'पहले अपना स्टेटस देखें: लाड़ली बहना cmladlibahna.mp.gov.in पर, पीएम किसान “Know Your Status” में, NSP अपने OTR लॉगिन में आवेदन स्टेटस के तहत, और मईया सम्मान बैंक पासबुक में या 1800-890-0215 पर कॉल करके।',
+    en: 'First check your status: Ladli Behna on cmladlibahna.mp.gov.in, Mahtari Vandan on mahtarivandan.cgstate.gov.in, PM Kisan under “Know Your Status”, NSP in your OTR login under application status, and Maiya Samman in your bank passbook or by calling 1800-890-0215.',
+    hi: 'पहले अपना स्टेटस देखें: लाड़ली बहना cmladlibahna.mp.gov.in पर, महतारी वंदन mahtarivandan.cgstate.gov.in पर, पीएम किसान “Know Your Status” में, NSP अपने OTR लॉगिन में आवेदन स्टेटस के तहत, और मईया सम्मान बैंक पासबुक में या 1800-890-0215 पर कॉल करके।',
   },
   {
     en: 'Complete Aadhaar e-KYC and finish face authentication where the scheme asks for it. It is free on the official portal or app. A CSC may charge only the prescribed fee (₹30 for the full NSP OTR and application work).',
@@ -257,6 +277,7 @@ const OFFICIAL_SOURCES = [
   { name: 'National Scholarship Portal', url: 'https://scholarships.gov.in' },
   { name: 'MP Ladli Behna Yojana', url: 'https://cmladlibahna.mp.gov.in' },
   { name: 'Jharkhand Maiya Samman Yojana', url: 'https://mmmsy.jharkhand.gov.in' },
+  { name: 'Chhattisgarh Mahtari Vandan Yojana', url: 'https://mahtarivandan.cgstate.gov.in' },
   { name: 'MP Samagra', url: 'https://samagra.gov.in' },
   { name: 'Press Information Bureau (PIB)', url: 'https://pib.gov.in' },
 ];
@@ -461,7 +482,7 @@ export default function UpdatesDirectoryClient({
             </div>
             <div>
               <h2 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">
-                {isHi ? 'सभी अपडेट एक नजर में (17 दिसंबर 2026 तक)' : 'All updates at a glance (as checked on 17 December 2026)'}
+                {isHi ? 'सभी अपडेट एक नजर में (18 दिसंबर 2026 तक)' : 'All updates at a glance (as checked on 18 December 2026)'}
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">
                 {isHi
@@ -515,8 +536,8 @@ export default function UpdatesDirectoryClient({
           </div>
           <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-3">
             {isHi
-              ? 'आंकड़े 17 दिसंबर 2026 को आधिकारिक पोर्टल व सरकारी घोषणाओं से जांचे गए। पूरी जानकारी, समय-सीमा और स्रोत के लिए ऊपर अपडेट खोलें।'
-              : 'Figures were checked on 17 December 2026 against official portals and government announcements. Open an update above for full details, dates and sources.'}
+              ? 'आंकड़े 18 दिसंबर 2026 को आधिकारिक पोर्टल व सरकारी घोषणाओं से जांचे गए। पूरी जानकारी, समय-सीमा और स्रोत के लिए ऊपर अपडेट खोलें।'
+              : 'Figures were checked on 18 December 2026 against official portals and government announcements. Open an update above for full details, dates and sources.'}
           </p>
         </section>
 
@@ -689,9 +710,7 @@ export default function UpdatesDirectoryClient({
                 {isHi ? 'हमारी संपादन नीति, सुधार और स्रोत' : 'Our editorial rules, corrections and sources'}
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">
-                {isHi
-                  ? 'पेज की अंतिम समीक्षा: 17 दिसंबर 2026'
-                  : 'This page was last reviewed on 17 December 2026'}
+                {isHi ? 'पेज की अंतिम समीक्षा: 18 दिसंबर 2026' : 'This page was last reviewed on 18 December 2026'}
               </p>
             </div>
           </div>

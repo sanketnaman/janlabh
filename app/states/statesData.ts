@@ -133,6 +133,17 @@ export const STATE_PORTALS: StatePortalInfo[] = [
     primaryService_hi: '80 से अधिक ऑनलाइन प्रमाण पत्र, मुख्यमंत्री महिला उत्कर्ष योजना और डिजिटल राजस्व रिकॉर्ड।',
     category: 'Citizen Services',
   },
+  {
+    stateId: 'chhattisgarh',
+    stateName_en: 'Chhattisgarh',
+    stateName_hi: 'छत्तीसगढ़',
+    portalName_en: 'Mahtari Vandan & Sewa Setu',
+    portalName_hi: 'महतारी वंदन एवं सेवा सेतु',
+    url: 'https://mahtarivandan.cgstate.gov.in',
+    primaryService_en: 'Mahtari Vandan monthly ₹1,000 DBT, payment status and e-KYC, plus Sewa Setu (e-District) domicile and income certificates.',
+    primaryService_hi: 'महतारी वंदन की ₹1,000 मासिक सहायता, पेमेंट स्टेटस व e-KYC, और सेवा सेतु (ई-डिस्ट्रिक्ट) से निवास व आय प्रमाण पत्र।',
+    category: 'Citizen Services & Welfare',
+  },
 ];
 
 export const STATE_DBT_MATRIX: StateDbtComparison[] = [
@@ -227,6 +238,19 @@ export const STATE_DBT_MATRIX: StateDbtComparison[] = [
     portalName: 'PM-Kisan & NHA',
     portalUrl: 'https://pmkisan.gov.in',
   },
+  {
+    stateId: 'chhattisgarh',
+    stateName_en: 'Chhattisgarh',
+    stateName_hi: 'छत्तीसगढ़',
+    schemeName_en: 'Mukhyamantri Mahtari Vandan Yojana',
+    schemeName_hi: 'मुख्यमंत्री महतारी वंदन योजना',
+    benefit_en: '₹1,000 / month (₹12,000 / year) direct bank cash transfer (34th installment: 5 December 2026)',
+    benefit_hi: '₹1,000 प्रति माह (सालाना ₹12,000) सीधा बैंक खाता ट्रांसफर (34वीं किस्त: 5 दिसंबर 2026)',
+    eligibility_en: 'Married, widowed, divorced or deserted women resident of Chhattisgarh, aged 21+ on 1 January of the application year, own single Aadhaar-linked DBT account, e-KYC complete.',
+    eligibility_hi: 'छत्तीसगढ़ की स्थानीय निवासी विवाहित/विधवा/तलाकशुदा/परित्यक्ता महिलाएं, आवेदन वर्ष की 1 जनवरी को 21+ आयु, अपने नाम का एकल आधार-लिंक्ड DBT खाता, e-KYC पूरी।',
+    portalName: 'Mahtari Vandan Portal',
+    portalUrl: 'https://mahtarivandan.cgstate.gov.in',
+  },
 ];
 
 export const STATE_IDENTITY_SYSTEMS: StateIdentitySystem[] = [
@@ -306,6 +330,17 @@ export const STATE_IDENTITY_SYSTEMS: StateIdentitySystem[] = [
     purpose_hi: 'आधार से प्रमाणित सिंगल लॉगिन प्रोफाइल जिससे निवास प्रमाण पत्र, आय प्रमाण पत्र और महिला समूह ऋण प्राप्त होते हैं।',
     howToGet_en: 'Register online at digitalgujarat.gov.in or visit eGram centers across all village panchayats in Gujarat.',
     howToGet_hi: 'digitalgujarat.gov.in पर ऑनलाइन या गुजरात की सभी ग्राम पंचायतों में स्थित ई-ग्राम केंद्रों पर पंजीकरण करें।',
+  },
+  {
+    stateId: 'chhattisgarh',
+    stateName_en: 'Chhattisgarh',
+    stateName_hi: 'छत्तीसगढ़',
+    idName_en: 'Sewa Setu Domicile Certificate & Aadhaar e-KYC',
+    idName_hi: 'सेवा सेतु निवास प्रमाण पत्र एवं आधार e-KYC',
+    purpose_en: 'Domicile, income and caste certificates on Sewa Setu, plus Aadhaar-based e-KYC for Mahtari Vandan monthly DBT.',
+    purpose_hi: 'सेवा सेतु से निवास, आय व जाति प्रमाण पत्र, और महतारी वंदन की मासिक DBT के लिए आधार आधारित e-KYC।',
+    howToGet_en: 'Apply on sewasetu.cgstate.gov.in or at a Sewa Setu Kendra / CHOiCE centre. Complete Mahtari Vandan e-KYC free at an Anganwadi centre, Gram Panchayat / ward office or CSC with Aadhaar.',
+    howToGet_hi: 'sewasetu.cgstate.gov.in पर या सेवा सेतु केंद्र / चॉइस केंद्र में आवेदन करें। महतारी वंदन की e-KYC आंगनबाड़ी केंद्र, ग्राम पंचायत/वार्ड कार्यालय या CSC पर आधार से मुफ्त कराएं।',
   },
 ];
 

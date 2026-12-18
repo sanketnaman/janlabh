@@ -8,11 +8,13 @@ export const dynamic = 'force-static';
 export const metadata: Metadata = {
   title: 'Government Scheme Updates: Installments, e-KYC & Scholarships | JanLabh',
   description:
-    'Verified updates on Indian welfare schemes: MP Ladli Behna ₹1,500 43rd installment, PM Kisan 25th installment status, NSP 2026-27 OTR face authentication, and Jharkhand Maiya Samman ₹2,500 payments.',
+    'Verified updates on Indian welfare schemes: MP Ladli Behna ₹1,500 43rd installment, Chhattisgarh Mahtari Vandan ₹1,000 34th installment, PM Kisan 25th installment status, NSP 2026-27 OTR face authentication, and Jharkhand Maiya Samman ₹2,500 payments.',
   keywords: [
     'government scheme updates 2026',
     'Ladli Behna 43rd installment',
     'Ladli Behna 1500',
+    'Mahtari Vandan 34th installment',
+    'Mahtari Vandan payment status',
     'PM Kisan 25th installment date',
     'PM Kisan installment status',
     'NSP OTR face authentication 2026-27',
@@ -45,7 +47,7 @@ const DIRECTORY_FAQS = [
   },
   {
     q: 'Where do these updates come from?',
-    a: 'From official government sources: PIB press releases, pmkisan.gov.in, scholarships.gov.in, cmladlibahna.mp.gov.in and mmmsy.jharkhand.gov.in. Every post links to its official source and shows the verifying authority, so you can check it yourself.',
+    a: 'From official government sources: PIB press releases, pmkisan.gov.in, scholarships.gov.in, cmladlibahna.mp.gov.in, mmmsy.jharkhand.gov.in and mahtarivandan.cgstate.gov.in. Every post links to its official source and shows the verifying authority, so you can check it yourself.',
   },
   {
     q: 'My installment has not reached my bank account. What should I check first?',
@@ -92,7 +94,7 @@ export default function UpdatesDirectoryPage() {
         'url': 'https://janlabh.in/updates',
         'description':
           'Latest verified updates on Indian government schemes, installment dates, eligibility changes and e-KYC rules.',
-        'dateModified': '2026-12-17',
+        'dateModified': '2026-12-18',
         'inLanguage': 'en',
         'isPartOf': {
           '@type': 'WebSite',

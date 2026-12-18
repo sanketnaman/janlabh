@@ -189,5 +189,17 @@ export const STATES: StateInfo[] = [
     description_hi: 'मुख्यमंत्री महिला उत्कर्ष योजना के तहत 0% ब्याज-मुक्त समूह ऋण, किसान कल्याण और व्यापक स्वास्थ्य सुरक्षा कार्यक्रम।',
     flagshipPrograms_en: ['Mukhyamantri Mahila Utkarsh Yojana', 'PM-Kisan', 'PM Awas Yojana', 'Ayushman Bharat'],
     flagshipPrograms_hi: ['मुख्यमंत्री महिला उत्कर्ष योजना', 'पीएम किसान', 'पीएम आवास योजना', 'आयुष्मान भारत']
+  },
+  {
+    id: 'chhattisgarh',
+    name_en: 'Chhattisgarh',
+    name_hi: 'छत्तीसगढ़',
+    capital_en: 'Raipur (Nava Raipur Atal Nagar)',
+    capital_hi: 'रायपुर (नवा रायपुर अटल नगर)',
+    activeSchemesCount: 20,
+    description_en: 'Mahtari Vandan Yojana monthly ₹1,000 DBT for women, Sewa Setu citizen certificates and state welfare programs.',
+    description_hi: 'महतारी वंदन योजना ₹1,000 मासिक सहायता, सेवा सेतु नागरिक प्रमाण पत्र और राज्य की प्रमुख कल्याणकारी योजनाएं।',
+    flagshipPrograms_en: ['Mahtari Vandan Yojana', 'PM-Kisan', 'PM Awas Yojana', 'Ayushman Bharat'],
+    flagshipPrograms_hi: ['महतारी वंदन योजना', 'पीएम किसान', 'पीएम आवास योजना', 'आयुष्मान भारत']
   }
 ];

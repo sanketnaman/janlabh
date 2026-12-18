@@ -149,8 +149,8 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
         },
         'serviceType': scheme.category,
         'areaServed':
-          scheme.state === 'jharkhand' || scheme.state === 'bihar'
-            ? { '@type': 'AdministrativeArea', 'name': scheme.state === 'bihar' ? 'Bihar' : 'Jharkhand' }
+          scheme.state === 'jharkhand' || scheme.state === 'bihar' || scheme.state === 'chhattisgarh'
+            ? { '@type': 'AdministrativeArea', 'name': scheme.state === 'bihar' ? 'Bihar' : scheme.state === 'chhattisgarh' ? 'Chhattisgarh' : 'Jharkhand' }
             : { '@type': 'Country', 'name': 'India' },
         'url': scheme.officialSources[0]?.url,
       },
@@ -175,7 +175,7 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
             ? toIstIsoDatetime('2026-12-07')
             : scheme.slug === 'jharkhand-ration-card'
               ? toIstIsoDatetime('2026-12-11')
-              : toIstIsoDatetime(scheme.slug === 'bihar-mukhyamantri-udyami-yojana' ? '2026-12-15' : '2026-01-01'),
+              : toIstIsoDatetime(scheme.slug === 'bihar-mukhyamantri-udyami-yojana' ? '2026-12-15' : scheme.slug === 'mahtari-vandan-yojana-chhattisgarh' ? '2026-12-18' : '2026-01-01'),
         'dateModified': guide
           ? toIstIsoDatetime(
               scheme.slug === 'bihar-mukhyamantri-udyami-yojana'

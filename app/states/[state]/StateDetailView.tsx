@@ -49,6 +49,7 @@ const STATE_OFFICIAL_PORTALS: Record<string, { name: string; url: string }> = {
   'rajasthan': { name: 'Government of Rajasthan Portal', url: 'https://rajasthan.gov.in' },
   'maharashtra': { name: 'Government of Maharashtra Portal', url: 'https://maharashtra.gov.in' },
   'gujarat': { name: 'Government of Gujarat Official Portal', url: 'https://gujaratindia.gov.in' },
+  'chhattisgarh': { name: 'Government of Chhattisgarh Official Portal', url: 'https://cgstate.gov.in' },
 };
 
 export default function StateDetailView({
