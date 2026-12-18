@@ -8,7 +8,8 @@
     "build": "node --max-old-space-size=2048 ./node_modules/next/dist/bin/next build",
     "build:worker": "node --max-old-space-size=4096 ./scripts/build-worker.mjs build",
     "preview": "node ./scripts/build-worker.mjs preview",
-    "deploy": "npm run build && node ./scripts/deploy.mjs",
+    "deploy": "npm run build && node ./scripts/deploy.mjs && node ./scripts/indexnow.mjs",
+    "indexnow": "node ./scripts/indexnow.mjs",
     "start": "node --max-old-space-size=2048 ./node_modules/next/dist/bin/next start",
     "lint": "eslint .",
     "clean": "next clean"
