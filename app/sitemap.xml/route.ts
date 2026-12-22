@@ -25,7 +25,7 @@ export async function GET() {
   // Update these manually whenever you make a significant edit to that section.
   const DATES = {
     // State hubs: last significantly updated 2026-11-17 (e-governance revamp)
-    stateHub: '2026-12-18',
+    stateHub: '2026-12-22',
     // Category hubs: rewritten with long-form guides on 2026-12-07
     categoryHub: '2026-12-07',
     // Legal/trust pages: rarely edited

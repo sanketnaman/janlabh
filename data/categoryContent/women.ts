@@ -126,6 +126,15 @@ export const WOMEN_CONTENT: CategoryContent = {
       slug: 'jharkhand-mukhyamantri-maiya-samman-yojana',
     },
     {
+      scheme_en: 'CM KAMAL Yojana (Uttar Pradesh)',
+      scheme_hi: 'सीएम कमल योजना (उत्तर प्रदेश)',
+      who_en: 'Permanent resident women aged 18–60 as on 1 January 2027, on the UP voter list, one woman per family, no income-tax payer in the family',
+      who_hi: '1 जनवरी 2027 को 18–60 वर्ष की उत्तर प्रदेश की स्थायी निवासी महिलाएं, यूपी मतदाता सूची में नाम, परिवार की एक महिला, परिवार में कोई आयकरदाता नहीं',
+      proof_en: 'Aadhaar, Voter ID or Form 6 number, own Aadhaar-seeded bank passbook, active mobile; self-declarations instead of income or caste certificates',
+      proof_hi: 'आधार, वोटर आईडी या फॉर्म 6 संख्या, अपने नाम का आधार-सीडेड बैंक पासबुक, सक्रिय मोबाइल; आय या जाति प्रमाण पत्र की जगह स्व-घोषणा',
+      slug: 'cm-kamal-yojana-uttar-pradesh',
+    },
+    {
       scheme_en: 'Mahtari Vandan Yojana (Chhattisgarh)',
       scheme_hi: 'महतारी वंदन योजना (छत्तीसगढ़)',
       who_en: 'Married, widowed, divorced or deserted women resident of Chhattisgarh, aged 21+ on 1 January of the application year',

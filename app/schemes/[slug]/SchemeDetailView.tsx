@@ -2378,7 +2378,9 @@ export default function SchemeDetailView({
             <h2 className="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
               <Clock className="h-5 w-5 text-blue-600 dark:text-blue-400" />
               <span>
-                {scheme.slug === 'atal-pension-yojana-apy-retirement'
+                {scheme.slug === 'cm-kamal-yojana-uttar-pradesh'
+                  ? (isHi ? 'सीएम कमल योजना किस्त स्टेटस, दूसरी किस्त कब व cmkamal.up.gov.in चेक' : 'CM KAMAL Yojana Kist Status, Doosri Kist Date & cmkamal.up.gov.in Check')
+                  : scheme.slug === 'atal-pension-yojana-apy-retirement'
                   ? (isHi ? 'अटल पेंशन योजना स्टेटस चेक, बैलेंस व e-PRAN' : 'Atal Pension Yojana Status Check, Balance and e-PRAN')
                   : (isHi ? 'आवेदन की स्थिति कैसे जांचें (Status Check)' : 'Application Status Tracking Guide')}
               </span>

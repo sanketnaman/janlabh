@@ -251,6 +251,19 @@ export const STATE_DBT_MATRIX: StateDbtComparison[] = [
     portalName: 'Mahtari Vandan Portal',
     portalUrl: 'https://mahtarivandan.cgstate.gov.in',
   },
+  {
+    stateId: 'uttar-pradesh',
+    stateName_en: 'Uttar Pradesh',
+    stateName_hi: 'उत्तर प्रदेश',
+    schemeName_en: 'CM KAMAL Yojana (Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana)',
+    schemeName_hi: 'सीएम कमल योजना (मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना)',
+    benefit_en: '₹20,000 grant in two instalments of ₹10,000 (first instalment released 22 December 2026) + interest-free loan up to ₹5 lakh, then up to ₹10 lakh',
+    benefit_hi: '₹10,000 की दो किस्तों में ₹20,000 अनुदान (पहली किस्त 22 दिसंबर 2026 को जारी) + ₹5 लाख तक ब्याज-मुक्त ऋण, फिर ₹10 लाख तक',
+    eligibility_en: 'Women permanent residents of UP aged 18–60 as on 1 January 2027, on the UP electoral roll (or Form 6 reference), one woman per family, own Aadhaar-seeded bank account, no income-tax payer in the family.',
+    eligibility_hi: '1 जनवरी 2027 को 18–60 वर्ष की यूपी की स्थायी निवासी महिलाएं, यूपी मतदाता सूची में नाम (या फॉर्म 6 संदर्भ), परिवार की एक महिला, अपने नाम का आधार-सीडेड बैंक खाता, परिवार में कोई आयकरदाता नहीं।',
+    portalName: 'CM-KAMAL Portal',
+    portalUrl: 'https://cmkamal.up.gov.in',
+  },
 ];
 
 export const STATE_IDENTITY_SYSTEMS: StateIdentitySystem[] = [

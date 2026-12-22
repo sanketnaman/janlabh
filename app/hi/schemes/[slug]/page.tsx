@@ -62,11 +62,11 @@ export async function generateMetadata({ params }: HindiSchemePageProps): Promis
       siteName: 'JanLabh India',
       locale: 'hi_IN',
       type: 'article',
-      images: [
-        {
-          url: fullImgUrl,
-          width: 1200,
-          height: 630,
+                images: [
+            {
+              url: fullImgUrl,
+              width: scheme.slug === 'cm-kamal-yojana-uttar-pradesh' ? 1600 : 1200,
+              height: scheme.slug === 'cm-kamal-yojana-uttar-pradesh' ? 600 : 630,
           alt:
             scheme.slug === 'guruji-student-credit-card-jharkhand'
               ? 'झारखंड में बैंक से गुरुजी स्टूडेंट क्रेडिट कार्ड दस्तावेज़ प्राप्त करते छात्र'
@@ -149,8 +149,8 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
         },
         'serviceType': scheme.category,
         'areaServed':
-          scheme.state === 'jharkhand' || scheme.state === 'bihar' || scheme.state === 'chhattisgarh'
-            ? { '@type': 'AdministrativeArea', 'name': scheme.state === 'bihar' ? 'Bihar' : scheme.state === 'chhattisgarh' ? 'Chhattisgarh' : 'Jharkhand' }
+          scheme.state === 'jharkhand' || scheme.state === 'bihar' || scheme.state === 'chhattisgarh' || scheme.state === 'uttar-pradesh'
+            ? { '@type': 'AdministrativeArea', 'name': scheme.state === 'bihar' ? 'Bihar' : scheme.state === 'chhattisgarh' ? 'Chhattisgarh' : scheme.state === 'uttar-pradesh' ? 'उत्तर प्रदेश' : 'झारखंड' }
             : { '@type': 'Country', 'name': 'India' },
         'url': scheme.officialSources[0]?.url,
       },
@@ -175,7 +175,7 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
             ? toIstIsoDatetime('2026-12-07')
             : scheme.slug === 'jharkhand-ration-card'
               ? toIstIsoDatetime('2026-12-11')
-              : toIstIsoDatetime(scheme.slug === 'bihar-mukhyamantri-udyami-yojana' ? '2026-12-15' : scheme.slug === 'mahtari-vandan-yojana-chhattisgarh' ? '2026-12-18' : '2026-01-01'),
+              : toIstIsoDatetime(scheme.slug === 'bihar-mukhyamantri-udyami-yojana' ? '2026-12-15' : scheme.slug === 'mahtari-vandan-yojana-chhattisgarh' ? '2026-12-18' : scheme.slug === 'cm-kamal-yojana-uttar-pradesh' ? '2026-12-22' : '2026-01-01'),
         'dateModified': guide
           ? toIstIsoDatetime(
               scheme.slug === 'bihar-mukhyamantri-udyami-yojana'

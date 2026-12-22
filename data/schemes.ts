@@ -1,6 +1,7 @@
 import { Scheme } from '@/types';
 import { BIHAR_UDYAMI_SCHEME } from './biharUdyamiYojana';
 import { CHHATTISGARH_MAHTARI_VANDAN_SCHEME } from './chhattisgarhMahtariVandan';
+import { UP_CM_KAMAL_SCHEME } from './upCmKamalYojana';
 
 export const SCHEMES: Scheme[] = [
   {
@@ -7753,3 +7754,4 @@ export const SCHEMES: Scheme[] = [
 
 SCHEMES.push(BIHAR_UDYAMI_SCHEME);
 SCHEMES.push(CHHATTISGARH_MAHTARI_VANDAN_SCHEME);
+SCHEMES.push(UP_CM_KAMAL_SCHEME);

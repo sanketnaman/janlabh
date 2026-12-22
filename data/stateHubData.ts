@@ -235,9 +235,9 @@ export const STATE_HUB_PROFILES: Record<SchemeState, StateHubProfile> = {
   'uttar-pradesh': {
     stateId: 'uttar-pradesh',
     welfareOverview_en:
-      'Uttar Pradesh runs one of the largest social welfare infrastructures in India. Key state programs include the Mukhyamantri Kanya Sumangala Yojana (providing ₹25,000 phased support for girl children from birth to higher education), the Integrated Pension Portal (SSPY) covering millions under Old Age, Widow, and Divyang pensions, UP Shadi Anudan for poor families, and Mukhyamantri Abhyudaya Yojana offering free residential and digital coaching for competitive exams.',
+      'Uttar Pradesh runs one of the largest social welfare infrastructures in India. Key state programs include the Mukhyamantri Kanya Sumangala Yojana (providing ₹25,000 phased support for girl children from birth to higher education), the Integrated Pension Portal (SSPY) covering millions under Old Age, Widow, and Divyang pensions, UP Shadi Anudan for poor families, and Mukhyamantri Abhyudaya Yojana offering free residential and digital coaching for competitive exams. The newest scheme is CM KAMAL Yojana (Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana), which gives women aged 18–60 a ₹20,000 grant in two instalments of ₹10,000 and interest-free loans of up to ₹10 lakh; its first instalment was released on 22 December 2026 for 1 crore women.',
     welfareOverview_hi:
-      'उत्तर प्रदेश देश का सबसे बड़ा सामाजिक सुरक्षा तंत्र संचालित करता है। प्रमुख राज्य कार्यक्रमों में मुख्यमंत्री कन्या सुमंगला योजना (बालिकाओं को जन्म से स्नातक तक कुल ₹25,000 की 6 चरणों में वित्तीय सहायता), एकीकृत पेंशन पोर्टल (SSPY) के माध्यम से वृद्धावस्था, निराश्रित महिला व दिव्यांग पेंशन, शादी अनुदान, और मुख्यमंत्री अभ्युदय योजना (प्रतियोगी परीक्षाओं की निःशुल्क कोचिंग) शामिल हैं।',
+      'उत्तर प्रदेश देश का सबसे बड़ा सामाजिक सुरक्षा तंत्र संचालित करता है। प्रमुख राज्य कार्यक्रमों में मुख्यमंत्री कन्या सुमंगला योजना (बालिकाओं को जन्म से स्नातक तक कुल ₹25,000 की 6 चरणों में वित्तीय सहायता), एकीकृत पेंशन पोर्टल (SSPY) के माध्यम से वृद्धावस्था, निराश्रित महिला व दिव्यांग पेंशन, शादी अनुदान, और मुख्यमंत्री अभ्युदय योजना (प्रतियोगी परीक्षाओं की निःशुल्क कोचिंग) शामिल हैं। नई योजना सीएम कमल योजना (मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना) है, जिसमें 18–60 वर्ष की महिलाओं को ₹10,000 की दो किस्तों में ₹20,000 अनुदान और ₹10 लाख तक ब्याज-मुक्त ऋण मिलता है; पहली किस्त 22 दिसंबर 2026 को 1 करोड़ महिलाओं के लिए जारी हुई।',
     domicileRules_en:
       'Domicile (Niwas Praman Patra) in Uttar Pradesh requires minimum 10 years continuous residence, ancestral land holdings, or verified family employment in UP. Applications are processed through eDistrict UP with Lekhpal inquiry.',
     domicileRules_hi:
@@ -276,6 +276,14 @@ export const STATE_HUB_PROFILES: Record<SchemeState, StateHubProfile> = {
         purpose_en: 'Free quality coaching, study material, and tablets for UPSC, UPPSC, JEE, and NEET aspirants.',
         purpose_hi: 'यूपीएससी, यूपीपीएससी, जेईई, नीट व अन्य प्रतियोगी परीक्षाओं की तैयारी हेतु निःशुल्क कोचिंग व टैबलेट।',
         category: 'scholarship',
+      },
+      {
+        name_en: 'CM-KAMAL Yojana Portal',
+        name_hi: 'सीएम-कमल योजना पोर्टल',
+        url: 'https://cmkamal.up.gov.in',
+        purpose_en: 'Registration, application status and DBT details for the ₹20,000 grant and interest-free loan scheme for women (CM KAMAL Yojana).',
+        purpose_hi: 'महिलाओं के लिए ₹20,000 अनुदान व ब्याज-मुक्त ऋण योजना (सीएम कमल योजना) का पंजीकरण, आवेदन स्टेटस व DBT विवरण।',
+        category: 'welfare',
       },
     ],
     helplines: [
@@ -325,6 +333,18 @@ export const STATE_HUB_PROFILES: Record<SchemeState, StateHubProfile> = {
         q_hi: 'यूपी सीएम हेल्पलाइन 1076 पर शिकायत कैसे दर्ज कराएं?',
         a_en: 'Dial 1076 directly from any phone or register via jansunwai.up.nic.in. You receive a tracking SMS, and senior departmental officers must resolve the grievance within a time-bound window.',
         a_hi: 'किसी भी फोन से सीधे 1076 डायल करें या jansunwai.up.nic.in पर शिकायत दर्ज करें। आपको एसएमएस से ट्रैकिंग नंबर मिलता है और अधिकारी समयबद्ध रूप से समाधान करते हैं।',
+      },
+      {
+        q_en: 'What is CM KAMAL Yojana and how much do UP women get?',
+        q_hi: 'सीएम कमल योजना क्या है और यूपी की महिलाओं को कितना मिलता है?',
+        a_en: 'CM KAMAL Yojana (Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana) gives eligible UP women aged 18–60 a ₹20,000 grant in two instalments of ₹10,000, plus collateral-free interest-free loans of up to ₹5 lakh at the first stage and up to ₹10 lakh after repayment. Registration is free at cmkamal.up.gov.in. The first instalment was released on 22 December 2026 for 1 crore women.',
+        a_hi: 'सीएम कमल योजना (मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना) में 18–60 वर्ष की पात्र यूपी महिलाओं को ₹10,000 की दो किस्तों में ₹20,000 अनुदान, और शुरुआती चरण में ₹5 लाख तक तथा पहला ऋण चुकाने पर ₹10 लाख तक बिना गारंटी, ब्याज-मुक्त ऋण मिलता है। पंजीकरण cmkamal.up.gov.in पर मुफ्त है। पहली किस्त 22 दिसंबर 2026 को 1 करोड़ महिलाओं के लिए जारी हुई।',
+      },
+      {
+        q_en: 'How to check CM KAMAL Yojana kist status and when is the second instalment?',
+        q_hi: 'सीएम कमल योजना का किस्त स्टेटस कैसे देखें और दूसरी किस्त कब आएगी?',
+        a_en: 'Open cmkamal.up.gov.in and click Application Status (आवेदन की स्थिति), or open cmkamal.up.gov.in/Status.aspx, and enter your application number with the captcha. The second instalment of ₹10,000 has no announced date as of 22 December 2026; it is paid after the woman selects an income-generating activity and completes the prescribed training or gets her loan sanctioned.',
+        a_hi: 'cmkamal.up.gov.in खोलें और आवेदन की स्थिति पर क्लिक करें, या cmkamal.up.gov.in/Status.aspx खोलें, और आवेदन नंबर व कैप्चा भरें। 22 दिसंबर 2026 तक दूसरी किस्त ₹10,000 की तारीख घोषित नहीं है; यह आय अर्जित करने वाली गतिविधि चुनने और तय प्रशिक्षण पूरा करने या ऋण स्वीकृत होने के बाद मिलती है।',
       },
     ],
   },
