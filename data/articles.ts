@@ -1,6 +1,7 @@
 import { Article } from '@/types';
+import { NSP_LAST_DATE_ARTICLE } from './nspLastDateArticle';
 
-export const ARTICLES: Article[] = [
+const BASE_ARTICLES: Article[] = [
   {
     id: 'aadhaar-bank-seeding-status',
     slug: 'aadhaar-bank-seeding-status',
@@ -1209,6 +1210,8 @@ JanLabh एक स्वतंत्र सूचना वेबसाइट �
     ]
   }
 ];
+
+export const ARTICLES: Article[] = [...BASE_ARTICLES, NSP_LAST_DATE_ARTICLE];
 
 export function getArticleBySlug(slug: string): Article | undefined {
   return ARTICLES.find((a) => a.slug === slug);

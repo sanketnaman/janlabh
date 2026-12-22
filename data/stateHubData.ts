@@ -235,9 +235,9 @@ export const STATE_HUB_PROFILES: Record<SchemeState, StateHubProfile> = {
   'uttar-pradesh': {
     stateId: 'uttar-pradesh',
     welfareOverview_en:
-      'Uttar Pradesh runs one of the largest social welfare infrastructures in India. Key state programs include the Mukhyamantri Kanya Sumangala Yojana (providing ₹25,000 phased support for girl children from birth to higher education), the Integrated Pension Portal (SSPY) covering millions under Old Age, Widow, and Divyang pensions, UP Shadi Anudan for poor families, and Mukhyamantri Abhyudaya Yojana offering free residential and digital coaching for competitive exams. The newest scheme is CM KAMAL Yojana (Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana), which gives women aged 18–60 a ₹20,000 grant in two instalments of ₹10,000 and interest-free loans of up to ₹10 lakh; its first instalment was released on 22 December 2026 for 1 crore women.',
+      'Uttar Pradesh runs one of the largest social welfare infrastructures in India. Key state programs include the Mukhyamantri Kanya Sumangala Yojana (providing ₹25,000 phased support for girl children from birth to higher education), the Integrated Pension Portal (SSPY) covering millions under Old Age, Widow, and Divyang pensions, UP Shadi Anudan for poor families, and Mukhyamantri Abhyudaya Yojana offering free residential and digital coaching for competitive exams. The newest scheme is CM KAMAL Yojana (Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana), which gives women aged 18–60 a ₹20,000 grant in two instalments of ₹10,000 and interest-free loans of up to ₹10 lakh; its first instalment was released on 22 December 2026 for 1 crore women. For meritorious girl graduates, the Higher Education Department runs the Rani Laxmibai Scooty Yojana: 25,561 girl students of the 2025-26 session were selected in the first phase for a free petrol scooter with registration, insurance and accessories, and on 22 December 2026 Prime Minister Narendra Modi handed over scooties to around 2,500 students of Varanasi division.',
     welfareOverview_hi:
-      'उत्तर प्रदेश देश का सबसे बड़ा सामाजिक सुरक्षा तंत्र संचालित करता है। प्रमुख राज्य कार्यक्रमों में मुख्यमंत्री कन्या सुमंगला योजना (बालिकाओं को जन्म से स्नातक तक कुल ₹25,000 की 6 चरणों में वित्तीय सहायता), एकीकृत पेंशन पोर्टल (SSPY) के माध्यम से वृद्धावस्था, निराश्रित महिला व दिव्यांग पेंशन, शादी अनुदान, और मुख्यमंत्री अभ्युदय योजना (प्रतियोगी परीक्षाओं की निःशुल्क कोचिंग) शामिल हैं। नई योजना सीएम कमल योजना (मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना) है, जिसमें 18–60 वर्ष की महिलाओं को ₹10,000 की दो किस्तों में ₹20,000 अनुदान और ₹10 लाख तक ब्याज-मुक्त ऋण मिलता है; पहली किस्त 22 दिसंबर 2026 को 1 करोड़ महिलाओं के लिए जारी हुई।',
+      'उत्तर प्रदेश देश का सबसे बड़ा सामाजिक सुरक्षा तंत्र संचालित करता है। प्रमुख राज्य कार्यक्रमों में मुख्यमंत्री कन्या सुमंगला योजना (बालिकाओं को जन्म से स्नातक तक कुल ₹25,000 की 6 चरणों में वित्तीय सहायता), एकीकृत पेंशन पोर्टल (SSPY) के माध्यम से वृद्धावस्था, निराश्रित महिला व दिव्यांग पेंशन, शादी अनुदान, और मुख्यमंत्री अभ्युदय योजना (प्रतियोगी परीक्षाओं की निःशुल्क कोचिंग) शामिल हैं। नई योजना सीएम कमल योजना (मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना) है, जिसमें 18–60 वर्ष की महिलाओं को ₹10,000 की दो किस्तों में ₹20,000 अनुदान और ₹10 लाख तक ब्याज-मुक्त ऋण मिलता है; पहली किस्त 22 दिसंबर 2026 को 1 करोड़ महिलाओं के लिए जारी हुई। मेधावी स्नातक छात्राओं के लिए उच्च शिक्षा विभाग रानी लक्ष्मीबाई स्कूटी योजना चलाता है: 2025-26 सत्र की 25,561 छात्राएं पहले चरण में चुनी गई हैं, जिन्हें रजिस्ट्रेशन, बीमा व सामान के साथ मुफ्त पेट्रोल स्कूटी मिलती है; 22 दिसंबर 2026 को प्रधानमंत्री नरेन्द्र मोदी ने वाराणसी मंडल की करीब 2,500 छात्राओं को स्कूटी दीं।',
     domicileRules_en:
       'Domicile (Niwas Praman Patra) in Uttar Pradesh requires minimum 10 years continuous residence, ancestral land holdings, or verified family employment in UP. Applications are processed through eDistrict UP with Lekhpal inquiry.',
     domicileRules_hi:
@@ -284,6 +284,14 @@ export const STATE_HUB_PROFILES: Record<SchemeState, StateHubProfile> = {
         purpose_en: 'Registration, application status and DBT details for the ₹20,000 grant and interest-free loan scheme for women (CM KAMAL Yojana).',
         purpose_hi: 'महिलाओं के लिए ₹20,000 अनुदान व ब्याज-मुक्त ऋण योजना (सीएम कमल योजना) का पंजीकरण, आवेदन स्टेटस व DBT विवरण।',
         category: 'welfare',
+      },
+      {
+        name_en: 'Rani Laxmibai Scooty Yojana Portal',
+        name_hi: 'रानी लक्ष्मीबाई स्कूटी योजना पोर्टल',
+        url: 'https://uprlbscootyyojana.upsdc.gov.in',
+        purpose_en: 'Higher Education Department portal for universities, district magistrates and vendors to register and verify selected girl graduates and track scooty distribution. Students do not apply individually on this portal.',
+        purpose_hi: 'उच्च शिक्षा विभाग का पोर्टल, जहां विश्वविद्यालय, जिला मजिस्ट्रेट और वेंडर चुनी छात्राओं का पंजीकरण व सत्यापन कर स्कूटी वितरण ट्रैक करते हैं। छात्राएं इस पोर्टल पर अलग आवेदन नहीं करतीं।',
+        category: 'scholarship',
       },
     ],
     helplines: [
@@ -345,6 +353,18 @@ export const STATE_HUB_PROFILES: Record<SchemeState, StateHubProfile> = {
         q_hi: 'सीएम कमल योजना का किस्त स्टेटस कैसे देखें और दूसरी किस्त कब आएगी?',
         a_en: 'Open cmkamal.up.gov.in and click Application Status (आवेदन की स्थिति), or open cmkamal.up.gov.in/Status.aspx, and enter your application number with the captcha. The second instalment of ₹10,000 has no announced date as of 22 December 2026; it is paid after the woman selects an income-generating activity and completes the prescribed training or gets her loan sanctioned.',
         a_hi: 'cmkamal.up.gov.in खोलें और आवेदन की स्थिति पर क्लिक करें, या cmkamal.up.gov.in/Status.aspx खोलें, और आवेदन नंबर व कैप्चा भरें। 22 दिसंबर 2026 तक दूसरी किस्त ₹10,000 की तारीख घोषित नहीं है; यह आय अर्जित करने वाली गतिविधि चुनने और तय प्रशिक्षण पूरा करने या ऋण स्वीकृत होने के बाद मिलती है।',
+      },
+      {
+        q_en: 'What is Rani Laxmibai Scooty Yojana and who gets a free scooty in UP?',
+        q_hi: 'रानी लक्ष्मीबाई स्कूटी योजना क्या है और यूपी में मुफ्त स्कूटी किसे मिलती है?',
+        a_en: 'Rani Laxmibai Scooty Yojana is a Uttar Pradesh Higher Education Department scheme for girl graduates of the 2025-26 session. The student must be a UP domicile, rank in the top 5% of the merit list and have annual family income up to ₹12 lakh. The first phase covers 25,561 students, with a ₹400 crore budget. On 22 December 2026, Prime Minister Narendra Modi handed over scooties to around 2,500 girl students of Varanasi division at the Nari Samman Karyakram. The scooter comes with RTO registration, insurance, an ISI helmet, 4 litres of petrol and accessories.',
+        a_hi: 'रानी लक्ष्मीबाई स्कूटी योजना उत्तर प्रदेश के उच्च शिक्षा विभाग की योजना है, जिसमें 2025-26 सत्र की स्नातक छात्राओं को मुफ्त स्कूटी मिलती है। छात्रा यूपी की स्थायी निवासी हो, मेरिट लिस्ट में टॉप 5% में हो और परिवार की वार्षिक आय ₹12 लाख तक हो। पहले चरण में 25,561 छात्राएं और ₹400 करोड़ का बजट है। 22 दिसंबर 2026 को प्रधानमंत्री नरेन्द्र मोदी ने नारी सम्मान कार्यक्रम में वाराणसी मंडल की करीब 2,500 छात्राओं को स्कूटी दीं। स्कूटी के साथ RTO रजिस्ट्रेशन, बीमा, ISI हेलमेट, 4 लीटर पेट्रोल और सामान मिलता है।',
+      },
+      {
+        q_en: 'How to register for Rani Laxmibai Scooty Yojana and check your name in the list?',
+        q_hi: 'रानी लक्ष्मीबाई स्कूटी योजना में रजिस्ट्रेशन कैसे करें और लिस्ट में नाम कैसे देखें?',
+        a_en: 'As of 22 December 2026 there is no public student registration link or individual online form. The college or university prepares the top 5% merit list and registers eligible candidates on uprlbscootyyojana.upsdc.gov.in; the District Magistrate verifies domicile, income and special-category certificates, and the approved list goes to the vendor for the scooter. Check your name on the college notice board, the university website and with your college nodal officer. Beware of fake links or agents asking for money.',
+        a_hi: '22 दिसंबर 2026 तक छात्राओं के लिए कोई सार्वजनिक रजिस्ट्रेशन लिंक या अलग ऑनलाइन फॉर्म नहीं है। कॉलेज या विश्वविद्यालय टॉप 5% मेरिट लिस्ट बनाकर पात्र छात्राओं का पंजीकरण uprlbscootyyojana.upsdc.gov.in पर करता है; जिला मजिस्ट्रेट मूल निवास, आय और विशेष श्रेणी के प्रमाण पत्र सत्यापित करते हैं और मंजूर लिस्ट स्कूटी के लिए वेंडर को जाती है। अपना नाम कॉलेज नोटिस बोर्ड, विश्वविद्यालय की वेबसाइट और कॉलेज नोडल अधिकारी से देखें। पैसे मांगने वाले फर्जी लिंक या एजेंटों से सावधान रहें।',
       },
     ],
   },

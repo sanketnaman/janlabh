@@ -264,6 +264,19 @@ export const STATE_DBT_MATRIX: StateDbtComparison[] = [
     portalName: 'CM-KAMAL Portal',
     portalUrl: 'https://cmkamal.up.gov.in',
   },
+  {
+    stateId: 'uttar-pradesh',
+    stateName_en: 'Uttar Pradesh',
+    stateName_hi: 'उत्तर प्रदेश',
+    schemeName_en: 'Rani Laxmibai Scooty Yojana',
+    schemeName_hi: 'रानी लक्ष्मीबाई स्कूटी योजना',
+    benefit_en: 'Free petrol scooter (Hero Pleasure) with RTO registration, comprehensive insurance (reported 5 years), ISI-marked helmet, 4 litres petrol and accessories; first phase 25,561 girl graduates',
+    benefit_hi: 'मुफ्त पेट्रोल स्कूटी (Hero Pleasure) के साथ RTO रजिस्ट्रेशन, व्यापक बीमा (रिपोर्ट अनुसार 5 साल), ISI हेलमेट, 4 लीटर पेट्रोल व सामान; पहले चरण में 25,561 छात्राएं',
+    eligibility_en: 'UP domicile female graduates of the 2025-26 session in the top 5% merit of their university or college, annual family income up to ₹12 lakh; 10% merit relaxation for martyrs’ dependants, divyang and destitute students.',
+    eligibility_hi: '2025-26 सत्र की यूपी की स्थायी निवासी स्नातक छात्राएं, विश्वविद्यालय/कॉलेज की मेरिट में टॉप 5%, वार्षिक पारिवारिक आय ₹12 लाख तक; शहीद आश्रित, दिव्यांग व निराश्रित छात्राओं को 10% मेरिट छूट।',
+    portalName: 'RLB Scooty Yojana Portal',
+    portalUrl: 'https://uprlbscootyyojana.upsdc.gov.in',
+  },
 ];
 
 export const STATE_IDENTITY_SYSTEMS: StateIdentitySystem[] = [

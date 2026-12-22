@@ -190,8 +190,8 @@ const TIMELINE_EN = [
   ['Defective application', 'The institute sends a form back for correction', '15 January 2027'],
   ['Institute verification (L1)', 'The Institute Nodal Officer verifies the file', '15 January 2027'],
   ['District or state verification (L2)', 'DNO, SNO or ministry officer verifies', '31 January 2027'],
-  ['NMMSS', 'Student applications already closed', '15 November 2026'],
-  ['PM YASASVI, school component', 'Student applications already closed', '30 November 2026'],
+  ['Top Class Education, SC and PM YASASVI College', 'Student applications closed', '11 December 2026'],
+  ['NMMS', 'Institute verification closed; student card shows 31 December 2026', '30 November 2026'],
 ];
 
 const TIMELINE_HI = [
@@ -200,8 +200,8 @@ const TIMELINE_HI = [
   ['डिफेक्टिव आवेदन', 'संस्थान सुधार के लिए फॉर्म लौटाता है', '15 जनवरी 2027'],
   ['संस्थान सत्यापन (L1)', 'संस्थान नोडल अधिकारी फाइल सत्यापित करता है', '15 जनवरी 2027'],
   ['जिला या राज्य सत्यापन (L2)', 'DNO, SNO या मंत्रालय अधिकारी सत्यापित करता है', '31 जनवरी 2027'],
-  ['NMMSS', 'छात्र आवेदन बंद हो चुके', '15 नवंबर 2026'],
-  ['PM YASASVI, स्कूल घटक', 'छात्र आवेदन बंद हो चुके', '30 नवंबर 2026'],
+  ['Top Class Education, SC और PM YASASVI College', 'छात्र आवेदन बंद', '11 दिसंबर 2026'],
+  ['NMMS', 'संस्थान सत्यापन बंद; छात्र कार्ड पर 31 दिसंबर 2026', '30 नवंबर 2026'],
 ];
 
 const SCHEME_ROWS_EN = [
@@ -632,8 +632,8 @@ export default function NspView({ scheme, initialLang }: NspViewProps) {
               <AlertTriangle className="h-4 w-4 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
               <p className="text-xs sm:text-sm text-amber-950 dark:text-amber-200 leading-relaxed">
                 {isHi
-                  ? 'तिथियाँ हर योजना में अलग हैं। NMMSS 15 नवंबर 2026 को बंद हो चुका है और PM YASASVI का स्कूल घटक 30 नवंबर 2026 को, इसलिए कुछ भी तय करने से पहले पोर्टल पर अपनी योजना का कार्ड खोलें।'
-                  : 'Dates differ by scheme. NMMSS closed on 15 November 2026 and the PM YASASVI school component on 30 November 2026, so open your scheme’s card on the portal before you plan anything.'}
+                  ? 'तिथियाँ हर योजना में अलग हैं। कुछ योजनाएं 11 दिसंबर 2026 को छात्रों के लिए बंद हुईं, और NMMS में छात्र आवेदन 31 दिसंबर 2026 तक लिखा है लेकिन संस्थान सत्यापन 30 नवंबर 2026 को बंद हो गया है। कुछ भी तय करने से पहले पोर्टल पर अपनी योजना का कार्ड खोलें।'
+                  : 'Dates differ by scheme. Some schemes closed for students on 11 December 2026, and NMMS shows 31 December 2026 for students but its institute verification closed on 30 November 2026. Open your scheme’s card on the portal before you plan anything.'}
               </p>
             </div>
           </section>

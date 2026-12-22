@@ -283,6 +283,33 @@ export default function UpdateDetailView({
             </div>
           )}
 
+          {/* NSP Deadline, OTR & Defective Form Guide Backlink Callout */}
+          {update.slug === 'nsp-scholarship-otr-biometric-face-auth-guidelines' && (
+            <div className="p-4 rounded-xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/80 text-xs sm:text-sm text-slate-800 dark:text-slate-200">
+              {isHi ? (
+                <>
+                  स्कॉलरशिप फॉर्म अटका है या डिफेक्टिव मार्क हुआ है?{' '}
+                  <Link
+                    href="/hi/articles/nsp-last-date-2026-27-otr-defective-application"
+                    className="font-bold text-amber-800 dark:text-amber-300 underline underline-offset-2 hover:text-amber-900 dark:hover:text-amber-200"
+                  >
+                    योजना-वार डेडलाइन टेबल, OTR स्टेप और डिफेक्टिव फॉर्म का पूरा उपाय देखें
+                  </Link>
+                </>
+              ) : (
+                <>
+                  Form stuck or marked defective?{' '}
+                  <Link
+                    href="/articles/nsp-last-date-2026-27-otr-defective-application"
+                    className="font-bold text-amber-800 dark:text-amber-300 underline underline-offset-2 hover:text-amber-900 dark:hover:text-amber-200"
+                  >
+                    Read the scheme-wise deadline table, OTR steps and defective form guide
+                  </Link>
+                </>
+              )}
+            </div>
+          )}
+
           {/* Aadhaar Bank Seeding Guide Backlink Callout */}
           {update.slug === 'pm-kisan-installment-status' && (
             <div className="p-4 rounded-xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/80 text-xs sm:text-sm text-slate-800 dark:text-slate-200">

@@ -65,8 +65,8 @@ export async function generateMetadata({ params }: HindiSchemePageProps): Promis
                 images: [
             {
               url: fullImgUrl,
-              width: scheme.slug === 'cm-kamal-yojana-uttar-pradesh' ? 1600 : 1200,
-              height: scheme.slug === 'cm-kamal-yojana-uttar-pradesh' ? 600 : 630,
+              width: scheme.slug === 'cm-kamal-yojana-uttar-pradesh' || scheme.slug === 'rani-laxmi-bai-scooty-yojana-uttar-pradesh' ? 1600 : 1200,
+              height: scheme.slug === 'cm-kamal-yojana-uttar-pradesh' || scheme.slug === 'rani-laxmi-bai-scooty-yojana-uttar-pradesh' ? 600 : 630,
           alt:
             scheme.slug === 'guruji-student-credit-card-jharkhand'
               ? 'झारखंड में बैंक से गुरुजी स्टूडेंट क्रेडिट कार्ड दस्तावेज़ प्राप्त करते छात्र'
@@ -175,7 +175,7 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
             ? toIstIsoDatetime('2026-12-07')
             : scheme.slug === 'jharkhand-ration-card'
               ? toIstIsoDatetime('2026-12-11')
-              : toIstIsoDatetime(scheme.slug === 'bihar-mukhyamantri-udyami-yojana' ? '2026-12-15' : scheme.slug === 'mahtari-vandan-yojana-chhattisgarh' ? '2026-12-18' : scheme.slug === 'cm-kamal-yojana-uttar-pradesh' ? '2026-12-22' : '2026-01-01'),
+              : toIstIsoDatetime(scheme.slug === 'bihar-mukhyamantri-udyami-yojana' ? '2026-12-15' : scheme.slug === 'mahtari-vandan-yojana-chhattisgarh' ? '2026-12-18' : scheme.slug === 'cm-kamal-yojana-uttar-pradesh' || scheme.slug === 'rani-laxmi-bai-scooty-yojana-uttar-pradesh' ? '2026-12-22' : '2026-01-01'),
         'dateModified': guide
           ? toIstIsoDatetime(
               scheme.slug === 'bihar-mukhyamantri-udyami-yojana'

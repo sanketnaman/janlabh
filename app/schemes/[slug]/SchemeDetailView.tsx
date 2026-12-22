@@ -2380,6 +2380,8 @@ export default function SchemeDetailView({
               <span>
                 {scheme.slug === 'cm-kamal-yojana-uttar-pradesh'
                   ? (isHi ? 'सीएम कमल योजना किस्त स्टेटस, दूसरी किस्त कब व cmkamal.up.gov.in चेक' : 'CM KAMAL Yojana Kist Status, Doosri Kist Date & cmkamal.up.gov.in Check')
+                  : scheme.slug === 'rani-laxmi-bai-scooty-yojana-uttar-pradesh'
+                  ? (isHi ? 'रानी लक्ष्मीबाई स्कूटी योजना लिस्ट व स्टेटस चेक (कॉलेज, यूनिवर्सिटी व पोर्टल)' : 'Rani Laxmi Bai Scooty Yojana List & Status Check (College, University & Portal)')
                   : scheme.slug === 'atal-pension-yojana-apy-retirement'
                   ? (isHi ? 'अटल पेंशन योजना स्टेटस चेक, बैलेंस व e-PRAN' : 'Atal Pension Yojana Status Check, Balance and e-PRAN')
                   : (isHi ? 'आवेदन की स्थिति कैसे जांचें (Status Check)' : 'Application Status Tracking Guide')}

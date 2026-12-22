@@ -143,6 +143,15 @@ export const STUDENTS_CONTENT: CategoryContent = {
       proof_hi: 'आधार, शैक्षणिक प्रमाण पत्र, बैंक खाता, मोबाइल नंबर',
       slug: 'pm-internship-scheme-youth-employment',
     },
+    {
+      scheme_en: 'Rani Laxmibai Scooty Yojana (Uttar Pradesh)',
+      scheme_hi: 'रानी लक्ष्मीबाई स्कूटी योजना (उत्तर प्रदेश)',
+      who_en: 'UP domicile girl students who completed graduation in the 2025-26 session, top 5% of the merit list, annual family income up to ₹12 lakh (10% merit relaxation for martyrs’ dependants, divyang and destitute students)',
+      who_hi: '2025-26 सत्र में स्नातक पूरा करने वाली यूपी की स्थायी निवासी छात्राएं, मेरिट लिस्ट में टॉप 5%, वार्षिक पारिवारिक आय ₹12 लाख तक (शहीद आश्रित, दिव्यांग व निराश्रित छात्राओं को 10% मेरिट छूट)',
+      proof_en: 'Aadhaar, APAAR ID, UP domicile and income certificates from e-District, graduation marksheets, Class 10/12 certificates, mobile number, photo',
+      proof_hi: 'आधार, APAAR ID, e-District से मूल निवास व आय प्रमाण पत्र, स्नातक मार्कशीट, कक्षा 10/12 प्रमाण पत्र, मोबाइल नंबर, फोटो',
+      slug: 'rani-laxmi-bai-scooty-yojana-uttar-pradesh',
+    },
   ],
   documents_en: [
     'Class 10 and class 12 marksheets, or the ITI/diploma certificate',

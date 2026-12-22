@@ -2,6 +2,7 @@ import { Scheme } from '@/types';
 import { BIHAR_UDYAMI_SCHEME } from './biharUdyamiYojana';
 import { CHHATTISGARH_MAHTARI_VANDAN_SCHEME } from './chhattisgarhMahtariVandan';
 import { UP_CM_KAMAL_SCHEME } from './upCmKamalYojana';
+import { UP_RLB_SCOOTY_SCHEME } from './upRaniLaxmiBaiScootyYojana';
 
 export const SCHEMES: Scheme[] = [
   {
@@ -1720,7 +1721,7 @@ export const SCHEMES: Scheme[] = [
       },
       {
         q: 'What is the last date for NSP this year?',
-        a: 'Most schemes accept student applications until 31 December 2026, with defective applications and institute verification up to 15 January 2027 and district, state or ministry verification up to 31 January 2027. Not every scheme follows this: NMMSS closed on 15 November 2026 and the PM YASASVI school component on 30 November 2026, so check your scheme’s card on the portal.'
+        a: 'Most schemes accept student applications until 31 December 2026, with defective applications and institute verification up to 15 January 2027 and district, state or ministry verification up to 31 January 2027. Some schemes closed earlier: Top Class Education for SC students and PM YASASVI Top Class Education in College closed on 11 December 2026. NMMS lists 31 December 2026 for students but its institute verification closed on 30 November 2026. Check your scheme’s card on the portal.'
       },
       {
         q: 'My face authentication keeps failing. What should I do?',
@@ -1778,7 +1779,7 @@ export const SCHEMES: Scheme[] = [
       },
       {
         q: 'इस वर्ष NSP की अंतिम तिथि क्या है?',
-        a: 'अधिकांश योजनाओं में छात्र आवेदन 31 दिसंबर 2026 तक हैं, डिफेक्टिव आवेदन व संस्थान सत्यापन 15 जनवरी 2027 तक और जिला, राज्य या मंत्रालय सत्यापन 31 जनवरी 2027 तक। हर योजना ऐसी नहीं है: NMMSS 15 नवंबर 2026 को और PM YASASVI का स्कूल घटक 30 नवंबर 2026 को बंद हो चुका है, इसलिए पोर्टल पर अपनी योजना का कार्ड देखें।'
+        a: 'अधिकांश योजनाओं में छात्र आवेदन 31 दिसंबर 2026 तक हैं, डिफेक्टिव आवेदन व संस्थान सत्यापन 15 जनवरी 2027 तक और जिला, राज्य या मंत्रालय सत्यापन 31 जनवरी 2027 तक। कुछ योजनाएं पहले बंद हुईं: Top Class Education for SC students और PM YASASVI Top Class Education in College 11 दिसंबर 2026 को बंद हुए। NMMS में छात्र आवेदन 31 दिसंबर 2026 तक लिखा है, लेकिन संस्थान सत्यापन 30 नवंबर 2026 को बंद हो गया है। पोर्टल पर अपनी योजना का कार्ड देखें।'
       },
       {
         q: 'मेरा फेस ऑथेंटिकेशन बार-बार विफल हो रहा है, क्या करें?',
@@ -7755,3 +7756,4 @@ export const SCHEMES: Scheme[] = [
 SCHEMES.push(BIHAR_UDYAMI_SCHEME);
 SCHEMES.push(CHHATTISGARH_MAHTARI_VANDAN_SCHEME);
 SCHEMES.push(UP_CM_KAMAL_SCHEME);
+SCHEMES.push(UP_RLB_SCOOTY_SCHEME);
