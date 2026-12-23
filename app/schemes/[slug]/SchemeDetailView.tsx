@@ -683,6 +683,15 @@ export default function SchemeDetailView({
                   ({isHi ? 'संस्थापक एवं संपादक' : 'Founder & Editor'})
                 </span>
               </span>
+              {scheme.slug === 'rani-laxmi-bai-scooty-yojana-uttar-pradesh' && (
+                <span className="flex items-center gap-1.5 font-medium">
+                  <Calendar className="h-3.5 w-3.5 text-amber-600 dark:text-amber-400" />
+                  <span>{isHi ? 'अंतिम अपडेट:' : 'Last updated:'}</span>
+                  <time dateTime="2026-12-22" className="font-bold text-slate-900 dark:text-slate-200">
+                    {isHi ? '22 दिसंबर 2026' : '22 December 2026'}
+                  </time>
+                </span>
+              )}
             </div>
 
             {/* Dedicated Senior Citizen Callout on General PM-JAY Page */}
