@@ -315,8 +315,8 @@ const SOURCES_HI = [
 
 const RELATED_SLUGS = [
   'national-scholarship-portal-nsp-guide',
+  'rani-laxmi-bai-scooty-yojana-uttar-pradesh',
   'jharkhand-mukhyamantri-maiya-samman-yojana',
-  'jharkhand-abua-awas-yojana-housing',
 ];
 
 export default function GurujiStudentCreditCardView({

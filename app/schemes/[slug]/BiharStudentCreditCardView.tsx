@@ -240,12 +240,17 @@ export default function BiharStudentCreditCardView({
     else if (navId === 'trust' || navId === 'editorial') router.push(`${prefix}/about`);
   };
 
-  const relatedSchemes = SCHEMES.filter(
+  const relatedCandidates = SCHEMES.filter(
     (s) =>
       s.id !== scheme.id &&
       s.slug !== 'guruji-student-credit-card-jharkhand' &&
       (s.category === scheme.category || s.state === scheme.state)
-  ).slice(0, 3);
+  );
+  const relatedTop = relatedCandidates.slice(0, 3);
+  const rlbScheme = relatedCandidates.find((s) => s.slug === 'rani-laxmi-bai-scooty-yojana-uttar-pradesh');
+  const relatedSchemes = rlbScheme && !relatedTop.some((s) => s.slug === rlbScheme.slug)
+    ? [rlbScheme, ...relatedTop.slice(0, 2)]
+    : relatedTop;
 
   const tocItems = isHi
     ? [

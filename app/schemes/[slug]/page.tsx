@@ -93,9 +93,14 @@ export default async function SchemePage({ params }: SchemePageProps) {
 
   const bannerImgPath = scheme.bannerImage_en || scheme.bannerImage;
   const guide = getSchemeGuide(scheme.slug);
-  const relatedSchemes = SCHEMES.filter(
+  const relatedCandidates = SCHEMES.filter(
     (s) => s.id !== scheme.id && (s.category === scheme.category || s.state === scheme.state)
-  ).slice(0, 3);
+  );
+  const relatedTop = relatedCandidates.slice(0, 3);
+  const rlbScheme = relatedCandidates.find((s) => s.slug === 'rani-laxmi-bai-scooty-yojana-uttar-pradesh');
+  const relatedSchemes = rlbScheme && !relatedTop.some((s) => s.slug === rlbScheme.slug)
+    ? [rlbScheme, ...relatedTop.slice(0, 2)]
+    : relatedTop;
   const faqEntries = guide
     ? guide.faqs.map((f) => ({ q: f.q_en, a: f.a_en }))
     : scheme.faqs_en;
