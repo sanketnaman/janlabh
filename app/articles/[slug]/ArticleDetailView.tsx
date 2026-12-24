@@ -399,7 +399,7 @@ function StandardArticleDetailView({
 
           {/* Hero Banner Image */}
           {article.slug !== 'aadhaar-bank-seeding-status' && article.bannerImage && (
-            <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden shadow-sm border border-slate-200/90 dark:border-slate-800 bg-slate-100 dark:bg-slate-800">
+            <div className={`relative ${article.slug === 'atal-krishak-samman-nidhi-vs-samriddhi-yojana-name-portal' ? 'aspect-[8/3]' : 'aspect-[16/9]'} w-full rounded-2xl overflow-hidden shadow-sm border border-slate-200/90 dark:border-slate-800 bg-slate-100 dark:bg-slate-800`}>
               <img
                 src={article.bannerImage}
                 alt={isHi ? article.title_hi : article.title_en}

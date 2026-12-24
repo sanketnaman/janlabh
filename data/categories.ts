@@ -201,5 +201,17 @@ export const STATES: StateInfo[] = [
     description_hi: 'महतारी वंदन योजना ₹1,000 मासिक सहायता, सेवा सेतु नागरिक प्रमाण पत्र और राज्य की प्रमुख कल्याणकारी योजनाएं।',
     flagshipPrograms_en: ['Mahtari Vandan Yojana', 'PM-Kisan', 'PM Awas Yojana', 'Ayushman Bharat'],
     flagshipPrograms_hi: ['महतारी वंदन योजना', 'पीएम किसान', 'पीएम आवास योजना', 'आयुष्मान भारत']
+  },
+  {
+    id: 'west-bengal',
+    name_en: 'West Bengal',
+    name_hi: 'पश्चिम बंगाल',
+    capital_en: 'Kolkata',
+    capital_hi: 'कोलकाता',
+    activeSchemesCount: 21,
+    description_en: 'Atal Krishak Samman Nidhi (earlier Krishak Bandhu) farmer income support, PM-Kisan top-up, and central schemes active in the state.',
+    description_hi: 'अटल कृषक सम्मान निधि (पहले कृषक बंधु) किसान आय सहायता, पीएम-किसान टॉप-अप और राज्य में लागू केंद्रीय योजनाएं।',
+    flagshipPrograms_en: ['Atal Krishak Samman Nidhi', 'PM-Kisan', 'PM Awas Yojana', 'Ayushman Bharat'],
+    flagshipPrograms_hi: ['अटल कृषक सम्मान निधि', 'पीएम किसान', 'पीएम आवास योजना', 'आयुष्मान भारत']
   }
 ];

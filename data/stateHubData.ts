@@ -846,6 +846,76 @@ export const STATE_HUB_PROFILES: Record<SchemeState, StateHubProfile> = {
       },
     ],
   },
+  'west-bengal': {
+    stateId: 'west-bengal',
+    welfareOverview_en:
+      'West Bengal runs Atal Krishak Samman Nidhi (earlier Krishak Bandhu) for farmer families. Chief Minister Suvendu Adhikari launched it on 25 December 2026 at Katwa. Families not on PM-Kisan get ₹6,000 a year with 40 decimals or more of cultivable land and ₹4,000 with less. PM-Kisan families get ₹3,000 a year from the state in three instalments of ₹1,000. The 25 December round covers more than 33 lakh farmer families, for which the state set aside ₹1,610 crore. The scheme portal is krishakbandhu.wb.gov.in and central schemes such as PM-Kisan, PM Awas Yojana and Ayushman Bharat run in the state as well.',
+    welfareOverview_hi:
+      'पश्चिम बंगाल किसान परिवारों के लिए अटल कृषक सम्मान निधि (पहले कृषक बंधु) चलाता है। मुख्यमंत्री शुभेंदु अधिकारी ने 25 दिसंबर 2026 को कटवा से इसकी शुरुआत की। पीएम-किसान रहित परिवारों को 40 डेसिमल या अधिक कृषि योग्य भूमि पर सालाना ₹6,000 और कम भूमि पर ₹4,000 मिलते हैं। पीएम-किसान परिवारों को राज्य से सालाना ₹3,000, ₹1,000 की तीन किस्तों में मिलते हैं। 25 दिसंबर के दौर में 33 लाख से अधिक किसान परिवार शामिल हैं, जिसके लिए राज्य ने ₹1,610 करोड़ रखे हैं। योजना का पोर्टल krishakbandhu.wb.gov.in है, और पीएम-किसान, पीएम आवास योजना व आयुष्मान भारत जैसी केंद्रीय योजनाएं भी राज्य में लागू हैं।',
+    domicileRules_en:
+      'West Bengal issues domicile and other citizen certificates through the e-District portal (edistrict.wb.gov.in) and at BDO, SDO and municipality offices. Proof of continuous residence, land documents, school records and an affidavit are checked by the local authority before a certificate is issued.',
+    domicileRules_hi:
+      'पश्चिम बंगाल में निवास व अन्य नागरिक प्रमाण पत्र ई-डिस्ट्रिक्ट पोर्टल (edistrict.wb.gov.in) तथा BDO, SDO और नगरपालिका कार्यालयों से मिलते हैं। प्रमाण पत्र जारी होने से पहले स्थानीय प्राधिकारी निरंतर निवास का प्रमाण, भूमि दस्तावेज, स्कूल रिकॉर्ड और शपथ पत्र जांचता है।',
+    issuingAuthority_en: 'BDO / SDO / Municipality through e-District (edistrict.wb.gov.in), Duare Sarkar camps and Bangla Sahayata Kendras.',
+    issuingAuthority_hi: 'BDO / SDO / नगरपालिका — ई-डिस्ट्रिक्ट (edistrict.wb.gov.in), दुआरे सरकार शिविर और बांग्ला सहायता केंद्र के माध्यम से।',
+    portals: [
+      {
+        name_en: 'Krishak Bandhu / Atal Krishak Samman Nidhi Portal',
+        name_hi: 'कृषक बंधु / अटल कृषक सम्मान निधि पोर्टल',
+        url: 'https://krishakbandhu.wb.gov.in',
+        purpose_en: 'Enrolled farmer details, status check, department notifications and farmer helpline for the state farmer income scheme.',
+        purpose_hi: 'नामांकित किसान विवरण, स्टेटस चेक, विभागीय अधिसूचनाएं और राज्य की किसान आय योजना के लिए हेल्पलाइन।',
+        category: 'welfare',
+      },
+      {
+        name_en: 'West Bengal e-District Portal',
+        name_hi: 'पश्चिम बंगाल ई-डिस्ट्रिक्ट पोर्टल',
+        url: 'https://edistrict.wb.gov.in',
+        purpose_en: 'Online domicile, income and caste certificates and other citizen services.',
+        purpose_hi: 'ऑनलाइन निवास, आय और जाति प्रमाण पत्र तथा अन्य नागरिक सेवाएं।',
+        category: 'services',
+      },
+      {
+        name_en: 'Bangla Sahayata Kendra',
+        name_hi: 'बांग्ला सहायता केंद्र',
+        url: 'https://bsk.wb.gov.in',
+        purpose_en: 'Village and ward level help desks for government scheme applications and certificates.',
+        purpose_hi: 'सरकारी योजनाओं के आवेदन और प्रमाण पत्रों के लिए गांव व वार्ड स्तर के सहायता केंद्र।',
+        category: 'services',
+      },
+    ],
+    helplines: [
+      {
+        title_en: 'Krishak Bandhu / Atal Krishak Samman Nidhi Helpline',
+        title_hi: 'कृषक बंधु / अटल कृषक सम्मान निधि हेल्पलाइन',
+        number: '033-23570021',
+        timing_en: '10:00 AM to 5:00 PM',
+        timing_hi: 'सुबह 10 से शाम 5 बजे',
+        department_en: 'Department of Agriculture, Government of West Bengal (email: kbhelpdeskwebel@gmail.com)',
+        department_hi: 'कृषि विभाग, पश्चिम बंगाल सरकार (ईमेल: kbhelpdeskwebel@gmail.com)',
+      },
+    ],
+    faqs: [
+      {
+        q_en: 'How can I check my name in the West Bengal farmer scheme list?',
+        q_hi: 'पश्चिम बंगाल की किसान योजना सूची में अपना नाम कैसे देखें?',
+        a_en: 'Open krishakbandhu.wb.gov.in/farmer_search and search by voter card, Aadhaar number, bank account, KB ID, mobile number or acknowledgement number. Enter the captcha and submit to see the beneficiary record.',
+        a_hi: 'krishakbandhu.wb.gov.in/farmer_search खोलें और वोटर कार्ड, आधार नंबर, बैंक खाता, KB ID, मोबाइल नंबर या एक्नॉलेजमेंट नंबर से खोजें। कैप्चा भरकर सबमिट करें और लाभार्थी रिकॉर्ड देखें।',
+      },
+      {
+        q_en: 'What is the name of the West Bengal farmer scheme: Atal Krishak Samman Nidhi or Atal Krishak Samriddhi Yojana?',
+        q_hi: 'पश्चिम बंगाल की किसान योजना का नाम क्या है: अटल कृषक सम्मान निधि या अटल कृषक समृद्धि योजना?',
+        a_en: 'The scheme was notified as Mukhyamantri Krishak Samman Nidhi on 29 October 2026 and renamed Atal Krishak Samriddhi Yojana on 8 December 2026. News reports about the 25 December 2026 launch wrote it as Atal Krishak Samman Nidhi. All names are for the same scheme on krishakbandhu.wb.gov.in.',
+        a_hi: 'योजना 29 अक्टूबर 2026 को मुख्यमंत्री कृषक सम्मान निधि के रूप में अधिसूचित हुई और 8 दिसंबर 2026 को इसका नाम अटल कृषक समृद्धि योजना हुआ। 25 दिसंबर 2026 के लॉन्च की खबरों में इसे अटल कृषक सम्मान निधि लिखा गया। सभी नाम krishakbandhu.wb.gov.in की एक ही योजना के हैं।',
+      },
+      {
+        q_en: 'Do I need to apply again for the West Bengal farmer scheme?',
+        q_hi: 'क्या पश्चिम बंगाल की किसान योजना में फिर से आवेदन करना होगा?',
+        a_en: 'Existing Krishak Bandhu (Natun) beneficiaries are considered for automatic enrolment after validation of eligibility and bank account. New farmers apply offline at the Assistant Director of Agriculture office of their block with RoR, voter card, Aadhaar and an Aadhaar-linked bank passbook.',
+        a_hi: 'मौजूदा कृषक बंधु (नতুন) लाभार्थियों को पात्रता और बैंक खाता जांच के बाद स्वतः नामांकन के लिए माना जाता है। नए किसान अपने ब्लॉक के सहायक कृषि निदेशक कार्यालय में RoR, वोटर कार्ड, आधार और आधार से जुड़ी बैंक पासबुक के साथ ऑफलाइन आवेदन करें।',
+      },
+    ],
+  },
   'all-india': {
     stateId: 'all-india',
     welfareOverview_en:

@@ -3,6 +3,7 @@ import { BIHAR_UDYAMI_SCHEME } from './biharUdyamiYojana';
 import { CHHATTISGARH_MAHTARI_VANDAN_SCHEME } from './chhattisgarhMahtariVandan';
 import { UP_CM_KAMAL_SCHEME } from './upCmKamalYojana';
 import { UP_RLB_SCOOTY_SCHEME } from './upRaniLaxmiBaiScootyYojana';
+import { ATAL_KRISHAK_SAMMAN_NIDHI_SCHEME } from './atalKrishakSammanNidhi';
 
 export const SCHEMES: Scheme[] = [
   {
@@ -7757,3 +7758,4 @@ SCHEMES.push(BIHAR_UDYAMI_SCHEME);
 SCHEMES.push(CHHATTISGARH_MAHTARI_VANDAN_SCHEME);
 SCHEMES.push(UP_CM_KAMAL_SCHEME);
 SCHEMES.push(UP_RLB_SCOOTY_SCHEME);
+SCHEMES.push(ATAL_KRISHAK_SAMMAN_NIDHI_SCHEME);
