@@ -43,6 +43,7 @@ const CATEGORY_CUSTOM_ICONS: Record<string, string> = {
   scholarships: '/icons/more_icons/scholarships.svg',
   health: '/icons/more_icons/health.svg',
   housing: '/icons/more_icons/housing.svg',
+  food: '/icons/more_icons/FoodSecurity.svg',
   pension: '/icons/more_icons/social_security.svg',
   employment: '/icons/more_icons/skills_employment.svg',
 };
