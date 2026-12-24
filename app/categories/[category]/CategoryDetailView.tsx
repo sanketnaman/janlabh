@@ -259,6 +259,7 @@ export default function CategoryDetailView({
                   key={scheme.id}
                   scheme={scheme}
                   lang={initialLang}
+                  showBanner={true}
                   onSelect={(s) => router.push(`${prefix}/schemes/${s.slug}`)}
                   onCheckEligibility={(s) => router.push(`${prefix}/checker?scheme=${s.id}`)}
                 />
