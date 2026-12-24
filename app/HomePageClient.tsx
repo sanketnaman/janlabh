@@ -18,6 +18,7 @@ import SchemeCard from '@/components/SchemeCard';
 import SearchModal from '@/components/LazySearchModal';
 import dynamic from 'next/dynamic';
 import AdBannerSlot from '@/components/AdBannerSlot';
+import AutoScrollStrip from '@/components/AutoScrollStrip';
 import {
   Tractor,
   HeartHandshake,
@@ -268,12 +269,13 @@ export default function HomePageClient({ initialLang = 'en' }: HomePageClientPro
               </Link>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {ARTICLES.map((art) => (
+            <AutoScrollStrip
+              ariaLabel={isHi ? 'लेख और पीडीएफ' : 'Articles & PDFs'}
+              items={ARTICLES.map((art) => (
                 <Link
                   key={art.id}
                   href={isHi ? `/hi/articles/${art.slug}` : `/articles/${art.slug}`}
-                  className="group bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 hover:border-emerald-500/50 hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col justify-between"
+                  className="group w-[280px] sm:w-[320px] md:w-[360px] shrink-0 bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 hover:border-emerald-500/50 hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col justify-between"
                 >
                   <div>
                     {art.bannerImage && (
@@ -325,7 +327,7 @@ export default function HomePageClient({ initialLang = 'en' }: HomePageClientPro
                   </div>
                 </Link>
               ))}
-            </div>
+            />
           </section>
 
           {/* Section 3: Browse by Category (Direct Crawlable Links) */}
@@ -465,12 +467,14 @@ export default function HomePageClient({ initialLang = 'en' }: HomePageClientPro
               </Link>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-              {UPDATES.map((up) => (
+            <AutoScrollStrip
+              ariaLabel={isHi ? 'नवीनतम सरकारी अपडेट्स' : 'Latest Government Updates'}
+              speed={28}
+              items={UPDATES.map((up) => (
                 <Link
                   key={up.id}
                   href={isHi ? `/hi/updates/${up.slug}` : `/updates/${up.slug}`}
-                  className="group p-5 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-sky-500/50 dark:hover:border-sky-500/50 hover:shadow-xs transition-all flex flex-col justify-between"
+                  className="group w-[280px] sm:w-[320px] md:w-[360px] shrink-0 p-5 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-sky-500/50 dark:hover:border-sky-500/50 hover:shadow-xs transition-all flex flex-col justify-between"
                 >
                   <div>
                     <div className="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-2">
@@ -497,7 +501,7 @@ export default function HomePageClient({ initialLang = 'en' }: HomePageClientPro
                   </div>
                 </Link>
               ))}
-            </div>
+            />
           </section>
         </div>
       </main>
