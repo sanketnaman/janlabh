@@ -6,7 +6,7 @@ export const NSP_LAST_DATE_ARTICLE: Article = {
   title_en: 'NSP Last Date 2026-27: 31 December Deadline, OTR Kaise Banaye and Defective Form Fix',
   title_hi: 'NSP अंतिम तिथि 2026-27: 31 दिसंबर डेडलाइन, OTR कैसे बनाएं और डिफेक्टिव फॉर्म कैसे ठीक करें',
   seoTitle_en: 'NSP Last Date 2026-27: OTR Kaise Banaye & Defective Form Fix',
-  seoTitle_hi: 'NSP अंतिम तिथि 2026-27: OTR कैसे बनाएं व डिफेक्टिव फॉर्म उपाय',
+  seoTitle_hi: 'NSP लास्ट डेट 2026-27: 31 दिसंबर के बाद क्या होगा? OTR व डिफेक्टिव फॉर्म उपाय',
   lastChecked_en: 'Last checked: December 22, 2026',
   lastChecked_hi: 'आखिरी बार जाँचा गया: 22 दिसंबर 2026',
   category: 'how-to',
@@ -24,7 +24,7 @@ This guide has the scheme-wise deadline table (checked 22 December 2026), a step
 
 इस गाइड में योजना-वार डेडलाइन टेबल (22 दिसंबर 2026 को जांची गई), फेस ऑथेंटिकेशन के साथ OTR बनाने के स्टेप और डिफेक्टिव फॉर्म ठीक करने का पूरा तरीका है।`,
   metaDescription_en: 'NSP last date 2026-27 is 31 December 2026 for most central schemes. See scheme-wise deadline table, OTR kaise banaye steps and how to fix a defective form.',
-  metaDescription_hi: 'NSP अंतिम तिथि 2026-27: ज्यादातर केंद्रीय योजनाओं में 31 दिसंबर 2026। योजना-वार डेडलाइन टेबल, OTR कैसे बनाएं और डिफेक्टिव फॉर्म कैसे ठीक करें।',
+  metaDescription_hi: '31 दिसंबर के बाद NSP फॉर्म नहीं भर पाएंगे? योजना-वार अंतिम तिथि, OTR बनाने का तरीका और डिफेक्टिव फॉर्म ठीक करने के स्टेप — देर होने से पहले जांचें।',
   bannerImage: '/images/articles/nsp-last-date-2026-27.webp',
   keywords: [
     'nsp last date 2026-27',

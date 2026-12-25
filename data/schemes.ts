@@ -12,7 +12,7 @@ export const SCHEMES: Scheme[] = [
     slug: 'pm-kisan-samman-nidhi',
     title_en: 'PM Kisan: ₹2,000 Next Installment Status Check, Beneficiary List & eKYC',
     title_hi: 'पीएम किसान सम्मान निधि: ₹2,000 अगली किस्त स्टेटस, नई लाभार्थी लिस्ट व e-KYC',
-    seoTitle_en: 'PM Kisan: ₹2,000 Installment Status, Beneficiary List & eKYC',
+    seoTitle_en: 'PM Kisan 2026: ₹2,000 Installment Date, Status Check, Beneficiary List & eKYC',
     seoTitle_hi: 'पीएम किसान सम्मान निधि: ₹2,000 किस्त स्टेटस, लिस्ट व e-KYC',
     shortTitle_en: 'PM-Kisan Samman Nidhi',
     shortTitle_hi: 'प्रधानमंत्री किसान सम्मान निधि',
@@ -249,7 +249,7 @@ export const SCHEMES: Scheme[] = [
       }
     ],
     keywords: [],
-    metaDescription_en: 'PM Kisan Samman Nidhi 2026: Check ₹2,000 installment payment status, new farmer beneficiary list, Aadhaar e-KYC, and registration on pmkisan.gov.in.',
+    metaDescription_en: '₹2,000 not in your account yet? Check PM Kisan installment status, beneficiary list, eKYC and the common mistakes that hold the payment — updated for 2026.',
     metaDescription_hi: 'पीएम किसान सम्मान निधि 2026: ₹2,000 अगली किस्त की स्थिति, नई लाभार्थी सूची, आधार e-KYC और pmkisan.gov.in पर ऑनलाइन आवेदन की पूरी जानकारी।'
   },
   {
@@ -502,7 +502,7 @@ export const SCHEMES: Scheme[] = [
     title_en: "Jharkhand Maiya Samman Yojana 2026: ₹2,500 Payment, Status & Eligibility",
     seoTitle_en: "Maiya Samman Yojana: ₹2,500 Payment Status & Eligibility",
     title_hi: "मंईयां सम्मान योजना 2026: ₹2,500 भुगतान स्टेटस, पात्रता व बैंक सीडिंग",
-    seoTitle_hi: "मंईयां सम्मान योजना: ₹2,500 स्टेटस व पात्रता",
+    seoTitle_hi: "मंईयां सम्मान योजना 2026: ₹2,500 किस्त स्टेटस, लिस्ट व बैंक सीडिंग",
     shortTitle_en: 'Jharkhand Maiya Samman Yojana',
     shortTitle_hi: 'मुख्यमंत्री मंईयां सम्मान योजना (झारखंड)',
     category: 'women',
@@ -777,7 +777,7 @@ export const SCHEMES: Scheme[] = [
       'क्या मंईयां सम्मान योजना बंद हो गई है'
     ],
     metaDescription_en: "Jharkhand Maiya Samman Yojana 2026: ₹2,500 monthly payment, 28th installment status, eligibility, documents, camps, bank seeding and helpline 1800-890-0215.",
-    metaDescription_hi: "झारखंड मंईयां सम्मान योजना 2026: ₹2,500 मासिक भुगतान, 28वीं किस्त का स्टेटस, पात्रता, दस्तावेज, शिविर, बैंक सीडिंग और हेल्पलाइन 1800-890-0215।"
+    metaDescription_hi: "₹2,500 की किस्त खाते में नहीं आई? कारण बैंक सीडिंग या लिस्ट में नाम हो सकता है। किस्त स्टेटस, पात्रता व हेल्पलाइन 1800-890-0215 की जानकारी।"
   },
   {
     id: 'pm-awas-yojana',
@@ -1541,9 +1541,9 @@ export const SCHEMES: Scheme[] = [
       'abua awas yojana 2026',
       'abua awas yojana - ग्रामीण list'
     ],
-    seoTitle_hi: 'अबुआ आवास योजना लिस्ट: आपका नाम है या नहीं? मोबाइल से ऐसे देखें',
+    seoTitle_hi: 'अबुआ आवास योजना लिस्ट 2026: नाम कैसे देखें, किस्त कब आएगी व स्टेटस',
     metaDescription_en: 'Check your name in Jharkhand Abua Awas Yojana 2026 new list online, 4 installment payment release dates (paisa kab aayega), Aadhaar status check, and PDF form download.',
-    metaDescription_hi: 'अबुआ आवास की लिस्ट में अपना नाम, आवेदन स्टेटस और किस्त कहाँ अटकी है, ये सब मोबाइल से खुद देखें। किसे घर मिलेगा, किसे नहीं, और नाम न हो तो आगे क्या करें।'
+    metaDescription_hi: 'अबुआ आवास की नई लिस्ट में आपका नाम है या नहीं? मोबाइल से नाम देखने का तरीका, किस्त कहां अटकी है और नाम न हो तो आगे क्या करें — सब खुद जांचें।'
   },
 {
     id: 'national-scholarship-portal',
@@ -4272,7 +4272,7 @@ export const SCHEMES: Scheme[] = [
   "title_en": "UP Kanya Sumangala Yojana: ₹25,000 in 6 Instalments, Status and Dates",
   "seoTitle_en": "UP Kanya Sumangala Yojana: ₹25,000 in 6 Instalments & Status",
   "title_hi": "कन्या सुमंगला योजना: पैसा कब आएगा, किस्त और स्टेटस कैसे देखें",
-  "seoTitle_hi": "कन्या सुमंगला योजना: पैसा कब आएगा? किस्त और स्टेटस ऐसे देखें",
+  "seoTitle_hi": "कन्या सुमंगला योजना 2026: ₹25,000 की 6 किस्तें, पैसा कब आएगा व स्टेटस चेक",
   "shortTitle_en": "UP Kanya Sumangala Yojana (₹25k MKSY)",
   "shortTitle_hi": "कन्या सुमंगला योजना (UP ₹25,000)",
   "category": "women",
@@ -4547,7 +4547,7 @@ export const SCHEMES: Scheme[] = [
     "कन्या सुमंगला योजना 6 किस्त विवरण"
   ],
   "metaDescription_en": "From birth to graduation, your daughter can get ₹25,000 in 6 instalments. See when each one is paid, how to check a stuck payment, and the mistakes that delay it.",
-  "metaDescription_hi": "बेटी के जन्म से ग्रेजुएशन तक ₹25,000, 6 किस्तों में। कौन सी किस्त कब मिलती है, पैसा अटका हो तो स्टेटस कैसे देखें, और आवेदन में होने वाली आम गलतियाँ।"
+  "metaDescription_hi": "बेटी के जन्म से ग्रेजुएशन तक ₹25,000 — 6 किस्तें किस स्टेज पर मिलती हैं? पैसा कब आएगा, स्टेटस कैसे देखें और वो आम गलतियां जो किस्त रोक देती हैं।"
 },
 
 {
@@ -7363,7 +7363,7 @@ export const SCHEMES: Scheme[] = [
     title_en: 'Jharkhand Ration Card (Aahar & JSFSS): Status Check, Pending at BSO Fix, 4 Card Types & Download',
     title_hi: 'झारखंड राशन कार्ड (आहार झारखंड): स्टेटस चेक, Pending at BSO समाधान, 4 कार्ड के फायदे व डाउनलोड',
     seoTitle_en: 'Jharkhand Ration Card 2026: Status Check, List & Download',
-    seoTitle_hi: 'झारखंड राशन कार्ड 2026: स्टेटस चेक, लिस्ट व डाउनलोड',
+    seoTitle_hi: 'झारखंड राशन कार्ड स्टेटस चेक 2026: ERCMS लिस्ट, Pending at BSO उपाय व डाउनलोड',
     shortTitle_en: 'Jharkhand Ration Card (Aahar & JSFSS)',
     shortTitle_hi: 'झारखंड राशन कार्ड (आहार व ग्रीन कार्ड)',
     category: 'food',
@@ -7751,7 +7751,7 @@ export const SCHEMES: Scheme[] = [
       'झारखंड ग्रीन कार्ड 5 किलो चावल'
     ],
     metaDescription_en: 'Check Jharkhand ration card status with Ration Card or Acknowledgement No, download list, apply online and fix Pending at BSO with e-KYC steps (2026).',
-    metaDescription_hi: 'झारखंड राशन कार्ड स्टेटस Ration Card या Acknowledgement No से चेक करें, लिस्ट डाउनलोड करें, फॉर्म भरें और Pending at BSO ठीक करें।'
+    metaDescription_hi: 'राशन कार्ड स्टेटस में “Pending at BSO” दिख रहा है? इसका मतलब क्या है और इसे कैसे ठीक करें, ERCMS लिस्ट व डाउनलोड का पूरा तरीका।'
   }
 ];
 

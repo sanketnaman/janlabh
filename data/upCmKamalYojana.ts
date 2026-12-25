@@ -6,7 +6,7 @@ export const UP_CM_KAMAL_SCHEME: Scheme = {
   title_en: 'CM KAMAL Yojana 2026: ₹10,000 Kist Status, Doosri Kist Date, Eligibility & Apply at cmkamal.up.gov.in',
   seoTitle_en: 'CM KAMAL Yojana: Kist Status, Doosri Kist Date & Apply Online',
   title_hi: 'सीएम कमल योजना 2026: ₹10,000 किस्त स्टेटस, दूसरी किस्त कब, पात्रता व cmkamal.up.gov.in आवेदन',
-  seoTitle_hi: 'सीएम कमल योजना: किस्त स्टेटस, दूसरी किस्त कब व ऑनलाइन आवेदन',
+  seoTitle_hi: 'सीएम कमल योजना: ₹10,000 किस्त कैसे चेक करें, दूसरी किस्त कब आएगी? अभी चेक करें',
   shortTitle_en: 'CM KAMAL Yojana (UP)',
   shortTitle_hi: 'सीएम कमल योजना (उत्तर प्रदेश)',
   category: 'women',
@@ -350,5 +350,5 @@ export const UP_CM_KAMAL_SCHEME: Scheme = {
   metaDescription_en:
     'CM KAMAL Yojana (kamal yojana) kist status: ₹10,000 first instalment released on 22 December 2026, doosri kist date, eligibility and free registration at cmkamal.up.gov.in.',
   metaDescription_hi:
-    'सीएम कमल योजना किस्त स्टेटस: 22 दिसंबर 2026 को ₹10,000 पहली किस्त जारी, दूसरी किस्त कब, पात्रता और cmkamal.up.gov.in पर निःशुल्क पंजीकरण।',
+    '₹10,000 की पहली किस्त 22 दिसंबर को जारी हुई — खाते में आई या नहीं? दूसरी किस्त की तारीख, स्टेटस चेक का तरीका और वो 3 गलतियां जो भुगतान रोक देती हैं।',
 };

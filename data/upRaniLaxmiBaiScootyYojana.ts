@@ -6,7 +6,7 @@ export const UP_RLB_SCOOTY_SCHEME: Scheme = {
   title_en: 'Rani Laxmi Bai Scooty Yojana 2026: UP Registration, Eligibility, Last Date & Scooty List',
   seoTitle_en: 'Rani Laxmi Bai Scooty Yojana UP 2026: Eligibility & Registration',
   title_hi: 'रानी लक्ष्मीबाई स्कूटी योजना 2026: यूपी रजिस्ट्रेशन, पात्रता, अंतिम तिथि व स्कूटी लिस्ट',
-  seoTitle_hi: 'रानी लक्ष्मीबाई स्कूटी योजना 2026: पात्रता, रजिस्ट्रेशन व लिस्ट',
+  seoTitle_hi: 'रानी लक्ष्मीबाई स्कूटी योजना 2026: लिस्ट में नाम कैसे देखें, अंतिम तिथि व आवेदन',
   shortTitle_en: 'Rani Laxmibai Scooty Yojana (UP)',
   shortTitle_hi: 'रानी लक्ष्मीबाई स्कूटी योजना (यूपी)',
   category: 'students',
@@ -378,5 +378,5 @@ export const UP_RLB_SCOOTY_SCHEME: Scheme = {
     'यूपी स्कूटी योजना रजिस्ट्रेशन',
   ],
   metaDescription_en: 'Rani Laxmi Bai Scooty Yojana UP 2026: eligibility, top 5% merit, ₹12 lakh income limit, registration process, documents and scooty list check. No online form.',
-  metaDescription_hi: 'रानी लक्ष्मीबाई स्कूटी योजना यूपी 2026: पात्रता, टॉप 5% मेरिट, ₹12 लाख आय सीमा, रजिस्ट्रेशन प्रक्रिया, दस्तावेज व स्कूटी लिस्ट। छात्राओं के लिए ऑनलाइन फॉर्म नहीं।'
+  metaDescription_hi: 'स्कूटी लिस्ट में नाम कैसे देखें, टॉप 5% मेरिट में कौन आता है और ₹12 लाख आय सीमा क्या है? अंतिम तिथि, दस्तावेज और यह भी कि ऑनलाइन फॉर्म क्यों नहीं भरा जाता।'
 };

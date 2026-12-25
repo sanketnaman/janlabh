@@ -6,7 +6,7 @@ export const ATAL_KRISHAK_ARTICLE: Article = {
   title_en: 'Atal Krishak Samriddhi vs Samman Nidhi: Real Name, Portal and ₹6,000 Rule',
   title_hi: 'अटल कृषक समृद्धि बनाम सम्मान निधि: असली नाम, पोर्टल और ₹6,000 का नियम',
   seoTitle_en: 'Atal Krishak Samriddhi vs Samman Nidhi: Real Name, Portal and ₹6,000 Rule',
-  seoTitle_hi: 'अटल कृषक समृद्धि बनाम सम्मान निधि: असली नाम, पोर्टल और ₹6,000 का नियम',
+  seoTitle_hi: 'अटल कृषक सम्मान निधि स्टेटस 2026: MKSN फुल फॉर्म, ₹6,000 या ₹4,000? असली पोर्टल',
   lastChecked_en: 'Last checked: December 25, 2026',
   lastChecked_hi: 'आखिरी बार जाँचा गया: 25 दिसंबर 2026',
   category: 'problem-solution',
@@ -20,7 +20,7 @@ export const ATAL_KRISHAK_ARTICLE: Article = {
   summary_en: `On 25 December 2026 the West Bengal government launched a farmer scheme from Katwa. Bengali news called it Atal Krishak Samman Nidhi. In the Assembly on 8 December the Chief Minister had called the renamed scheme Atal Krishak Samriddhi Yojana. The notification of 29 October 2026 calls it Mukhyamantri Krishak Samman Nidhi. Three names, one scheme.\n\nThis article tells you which name came from where, which website is real, and what you actually get. It also explains why some people see ₹6,000 or ₹4,000 and PM-Kisan families see ₹3,000.`,
   summary_hi: `25 दिसंबर 2026 को पश्चिम बंगाल सरकार ने कटवा से एक किसान योजना शुरू की। बांग्ला खबरों ने इसे अटल कृषक सम्मान निधि कहा। 8 दिसंबर को विधानसभा में मुख्यमंत्री ने इस नए नाम वाली योजना को अटल कृषक समृद्धि योजना कहा था। 29 अक्टूबर 2026 की अधिसूचना इसे मुख्यमंत्री कृषक सम्मान निधि कहती है। तीन नाम, योजना एक।\n\nयह लेख बताता है कि कौन सा नाम कहां से आया, असली वेबसाइट कौन सी है, और आपको असल में कितना मिलता है। यह भी समझाता है कि कुछ लोगों को ₹6,000 या ₹4,000 और पीएम-किसान परिवारों को ₹3,000 क्यों दिखता है।`,
   metaDescription_en: 'One scheme, three names: Atal Krishak Samman Nidhi, Atal Krishak Samriddhi Yojana and MKSN. The real name, the real portal and the ₹6,000 / ₹4,000 rule.',
-  metaDescription_hi: 'एक ही योजना के तीन नाम: अटल कृषक सम्मान निधि, अटल कृषक समृद्धि योजना और MKSN। असली नाम, असली पोर्टल और ₹6,000 / ₹4,000 का नियम।',
+  metaDescription_hi: 'अटल कृषक सम्मान निधि, समृद्धि योजना या MKSN — असली नाम कौन सा है और पैसा किस पोर्टल से आता है? साथ में ₹6,000 या ₹4,000 का नियम।',
   bannerImage: '/images/schemes/atal-krishak-samman-nidhi-vs-samriddhi-yojana-article.webp',
   keywords: [
     'atal krishak samman nidhi asli naam',

@@ -717,7 +717,7 @@ IPPB का सीधा डिजिटल कनेक्शन NPCI सर्
     title_en: 'Ayushman Card e-KYC Pending or Not Matching? Reasons and How to Fix It',
     title_hi: 'आयुष्मान कार्ड e-KYC Pending या Details Match नहीं हो रही? कारण और समाधान',
     seoTitle_en: 'Ayushman Card e-KYC Pending or Not Matching? Fix It',
-    seoTitle_hi: 'आयुष्मान कार्ड e-KYC पेंडिंग या डिटेल्स मैच नहीं? समाधान',
+    seoTitle_hi: 'आयुष्मान कार्ड e-KYC पेंडिंग 2026: कार्ड क्यों नहीं बना? 5 कारण व समाधान',
     category: 'problem-solution',
     categoryLabel_en: 'Fix Errors & Solutions',
     categoryLabel_hi: 'समस्या व समाधान',
@@ -733,7 +733,7 @@ This guide uses National Health Authority documents to explain what each status 
 
 यह गाइड राष्ट्रीय स्वास्थ्य प्राधिकरण (NHA) के दस्तावेज़ों के आधार पर हर स्टेटस का मतलब, मिसमैच की असली वजह और सुधार का क्रम बताती है। जहाँ NHA ने कुछ प्रकाशित नहीं किया, वहाँ यह साफ़ लिखा गया है।`,
     metaDescription_en: 'Ayushman Card e-KYC pending or details not matching? Verified reasons, the four e-KYC methods, correction steps and official helpline 14555. No agent needed.',
-    metaDescription_hi: 'आयुष्मान कार्ड e-KYC पेंडिंग या नाम-जन्म वर्ष मैच नहीं हो रहा? सत्यापित कारण, चार e-KYC तरीके, सुधार के स्टेप और आधिकारिक हेल्पलाइन 14555 की जानकारी।',
+    metaDescription_hi: 'आयुष्मान कार्ड फिर भी पेंडिंग है? नाम या जन्म वर्ष मैच न होने के 5 सत्यापित कारण, 4 e-KYC तरीके और सुधार के स्टेप — कार्ड क्यों नहीं बना, यहां समझें।',
     keywords: [
       'ayushman card e-kyc pending',
       'ayushman card e-kyc not matching',
