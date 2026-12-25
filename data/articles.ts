@@ -2,6 +2,7 @@ import { Article } from '@/types';
 import { NSP_LAST_DATE_ARTICLE } from './nspLastDateArticle';
 import { SAMAGRA_ID_ARTICLE } from './samagraIdArticle';
 import { ATAL_KRISHAK_ARTICLE } from './atalKrishakArticle';
+import { UP_BIJLI_OTS_ARTICLE } from './upBijliOtsArticle';
 
 const BASE_ARTICLES: Article[] = [
   {
@@ -1213,7 +1214,7 @@ JanLabh एक स्वतंत्र सूचना वेबसाइट �
   }
 ];
 
-export const ARTICLES: Article[] = [...BASE_ARTICLES, NSP_LAST_DATE_ARTICLE, SAMAGRA_ID_ARTICLE, ATAL_KRISHAK_ARTICLE];
+export const ARTICLES: Article[] = [...BASE_ARTICLES, NSP_LAST_DATE_ARTICLE, SAMAGRA_ID_ARTICLE, ATAL_KRISHAK_ARTICLE, UP_BIJLI_OTS_ARTICLE];
 
 export function getArticleBySlug(slug: string): Article | undefined {
   return ARTICLES.find((a) => a.slug === slug);
