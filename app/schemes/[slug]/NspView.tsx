@@ -1022,6 +1022,29 @@ export default function NspView({ scheme, initialLang }: NspViewProps) {
                 </>
               )}
             </div>
+            <div className="p-4 rounded-xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/80 text-xs sm:text-sm text-slate-800 dark:text-slate-200">
+              {isHi ? (
+                <>
+                  NSP की अंतिम तिथि, OTR कैसे बनाएं और डिफेक्टिव फॉर्म कैसे ठीक करें?{' '}
+                  <Link
+                    href="/hi/articles/nsp-last-date-2026-27-otr-defective-application"
+                    className="font-bold text-amber-800 dark:text-amber-300 underline underline-offset-2 hover:text-amber-900 dark:hover:text-amber-200"
+                  >
+                    पूरी गाइड पढ़ें
+                  </Link>
+                </>
+              ) : (
+                <>
+                  NSP last date, how to make your OTR and how to fix a defective form?{' '}
+                  <Link
+                    href="/articles/nsp-last-date-2026-27-otr-defective-application"
+                    className="font-bold text-amber-800 dark:text-amber-300 underline underline-offset-2 hover:text-amber-900 dark:hover:text-amber-200"
+                  >
+                    Read the full guide
+                  </Link>
+                </>
+              )}
+            </div>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
               <RichInline
                 text={
