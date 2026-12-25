@@ -65,8 +65,8 @@ export async function generateMetadata({ params }: SchemePageProps): Promise<Met
                 images: [
             {
               url: fullImgUrl,
-              width: scheme.slug === 'cm-kamal-yojana-uttar-pradesh' || scheme.slug === 'rani-laxmi-bai-scooty-yojana-uttar-pradesh' ? 1600 : 1200,
-              height: scheme.slug === 'cm-kamal-yojana-uttar-pradesh' || scheme.slug === 'rani-laxmi-bai-scooty-yojana-uttar-pradesh' ? 600 : 630,
+              width: scheme.slug === 'cm-kamal-yojana-uttar-pradesh' || scheme.slug === 'rani-laxmi-bai-scooty-yojana-uttar-pradesh' || scheme.slug === 'joy-bangla-pension-status-check' ? 1600 : 1200,
+              height: scheme.slug === 'cm-kamal-yojana-uttar-pradesh' || scheme.slug === 'rani-laxmi-bai-scooty-yojana-uttar-pradesh' ? 600 : scheme.slug === 'joy-bangla-pension-status-check' ? 900 : 630,
           alt:
             scheme.slug === 'guruji-student-credit-card-jharkhand'
               ? 'Students receiving Guruji Student Credit Card documents at a Jharkhand bank'

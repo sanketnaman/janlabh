@@ -849,9 +849,9 @@ export const STATE_HUB_PROFILES: Record<SchemeState, StateHubProfile> = {
   'west-bengal': {
     stateId: 'west-bengal',
     welfareOverview_en:
-      'West Bengal runs Atal Krishak Samman Nidhi (earlier Krishak Bandhu) for farmer families. Chief Minister Suvendu Adhikari launched it on 25 December 2026 at Katwa. Families not on PM-Kisan get ₹6,000 a year with 40 decimals or more of cultivable land and ₹4,000 with less. PM-Kisan families get ₹3,000 a year from the state in three instalments of ₹1,000. The 25 December round covers more than 33 lakh farmer families, for which the state set aside ₹1,610 crore. The scheme portal is krishakbandhu.wb.gov.in and central schemes such as PM-Kisan, PM Awas Yojana and Ayushman Bharat run in the state as well.',
+      'West Bengal runs Atal Krishak Samman Nidhi (earlier Krishak Bandhu) for farmer families. Chief Minister Suvendu Adhikari launched it on 25 December 2026 at Katwa. Families not on PM-Kisan get ₹6,000 a year with 40 decimals or more of cultivable land and ₹4,000 with less. PM-Kisan families get ₹3,000 a year from the state in three instalments of ₹1,000. The 25 December round covers more than 33 lakh farmer families, for which the state set aside ₹1,610 crore. The scheme portal is krishakbandhu.wb.gov.in and central schemes such as PM-Kisan, PM Awas Yojana and Ayushman Bharat run in the state as well. For social pensions, Jai Bangla (also searched as Joy Bangla) pays ₹1,500 a month to old age, widow and Manabik pensioners from 1 August 2026; the old Jai Bangla portal is closed and pensions are handled on the Samarth portal (samarth.wb.gov.in).',
     welfareOverview_hi:
-      'पश्चिम बंगाल किसान परिवारों के लिए अटल कृषक सम्मान निधि (पहले कृषक बंधु) चलाता है। मुख्यमंत्री शुभेंदु अधिकारी ने 25 दिसंबर 2026 को कटवा से इसकी शुरुआत की। पीएम-किसान रहित परिवारों को 40 डेसिमल या अधिक कृषि योग्य भूमि पर सालाना ₹6,000 और कम भूमि पर ₹4,000 मिलते हैं। पीएम-किसान परिवारों को राज्य से सालाना ₹3,000, ₹1,000 की तीन किस्तों में मिलते हैं। 25 दिसंबर के दौर में 33 लाख से अधिक किसान परिवार शामिल हैं, जिसके लिए राज्य ने ₹1,610 करोड़ रखे हैं। योजना का पोर्टल krishakbandhu.wb.gov.in है, और पीएम-किसान, पीएम आवास योजना व आयुष्मान भारत जैसी केंद्रीय योजनाएं भी राज्य में लागू हैं।',
+      'पश्चिम बंगाल किसान परिवारों के लिए अटल कृषक सम्मान निधि (पहले कृषक बंधु) चलाता है। मुख्यमंत्री शुभेंदु अधिकारी ने 25 दिसंबर 2026 को कटवा से इसकी शुरुआत की। पीएम-किसान रहित परिवारों को 40 डेसिमल या अधिक कृषि योग्य भूमि पर सालाना ₹6,000 और कम भूमि पर ₹4,000 मिलते हैं। पीएम-किसान परिवारों को राज्य से सालाना ₹3,000, ₹1,000 की तीन किस्तों में मिलते हैं। 25 दिसंबर के दौर में 33 लाख से अधिक किसान परिवार शामिल हैं, जिसके लिए राज्य ने ₹1,610 करोड़ रखे हैं। योजना का पोर्टल krishakbandhu.wb.gov.in है, और पीएम-किसान, पीएम आवास योजना व आयुष्मान भारत जैसी केंद्रीय योजनाएं भी राज्य में लागू हैं। सामाजिक पेंशन के लिए जय बांग्ला (जॉय बांग्ला) 1 अगस्त 2026 से वृद्धावस्था, विधवा और मानबिक पेंशनभोगियों को ₹1,500 प्रति माह देती है। पुराना जय बांग्ला पोर्टल बंद है और पेंशन समर्थ पोर्टल (samarth.wb.gov.in) पर हैं।',
     domicileRules_en:
       'West Bengal issues domicile and other citizen certificates through the e-District portal (edistrict.wb.gov.in) and at BDO, SDO and municipality offices. Proof of continuous residence, land documents, school records and an affidavit are checked by the local authority before a certificate is issued.',
     domicileRules_hi:
@@ -865,6 +865,14 @@ export const STATE_HUB_PROFILES: Record<SchemeState, StateHubProfile> = {
         url: 'https://krishakbandhu.wb.gov.in',
         purpose_en: 'Enrolled farmer details, status check, department notifications and farmer helpline for the state farmer income scheme.',
         purpose_hi: 'नामांकित किसान विवरण, स्टेटस चेक, विभागीय अधिसूचनाएं और राज्य की किसान आय योजना के लिए हेल्पलाइन।',
+        category: 'welfare',
+      },
+      {
+        name_en: 'SAMARTH – West Bengal Social Pension Portal',
+        name_hi: 'समर्थ – पश्चिम बंगाल सामाजिक पेंशन पोर्टल',
+        url: 'https://samarth.wb.gov.in',
+        purpose_en: 'All West Bengal social pensions (Jai Bangla / Joy Bangla). Login for registered users and Track Applicant Status for application and payment status.',
+        purpose_hi: 'पश्चिम बंगाल की सभी सामाजिक पेंशन (जय बांग्ला / जॉय बांग्ला)। पंजीकृत उपयोगकर्ताओं के लिए लॉगिन और आवेदन व भुगतान स्थिति के लिए Track Applicant Status।',
         category: 'welfare',
       },
       {
