@@ -932,6 +932,62 @@ export const STATE_HUB_PROFILES: Record<SchemeState, StateHubProfile> = {
       },
     ],
   },
+  'goa': {
+    stateId: 'goa',
+    welfareOverview_en:
+      'Goa runs the Goa Seva Gaurav Yojana, 2026 through the Goa Labour Welfare Board. Chief Minister Pramod Sawant launched it on 24 December 2026. It gives one-time financial assistance of ₹15,000 to an employee who has completed 20 years or more of service in an establishment in Goa covered under the Goa Labour Welfare Fund Act, 1986 and is still employed in a covered establishment. Phase I covers 20 years or more in the same establishment. Phase II covers 20 years or more added across two or more establishments in Goa. Applications start on 28 December 2026 at Labour Welfare Department offices in all talukas. Central schemes such as PM-Kisan, PM Awas Yojana and Ayushman Bharat also run in the state. Citizen services and certificates are delivered through Goa Online (goaonline.gov.in).',
+    welfareOverview_hi:
+      'गोवा में गोवा श्रम कल्याण बोर्ड गोवा सेवा गौरव योजना, 2026 चलाता है। मुख्यमंत्री प्रमोद सावंत ने 24 दिसंबर 2026 को इसकी शुरुआत की। यह उस कर्मचारी को एक बार ₹15,000 की आर्थिक सहायता देती है, जिसने गोवा श्रम कल्याण कोष अधिनियम, 1986 के तहत गोवा के कवर प्रतिष्ठान में 20 साल या अधिक सेवा पूरी की है और अब भी कवर प्रतिष्ठान में कार्यरत है। फेज I एक ही प्रतिष्ठान में 20 साल या अधिक सेवा के लिए है। फेज II गोवा के दो या अधिक प्रतिष्ठानों में जोड़कर 20 साल या अधिक सेवा के लिए है। आवेदन 28 दिसंबर 2026 से सभी तालुकाओं के श्रम कल्याण विभाग कार्यालयों में शुरू होंगे। पीएम किसान, पीएम आवास योजना और आयुष्मान भारत जैसी केंद्रीय योजनाएं भी राज्य में लागू हैं। नागरिक सेवाएं और प्रमाण पत्र गोवा ऑनलाइन (goaonline.gov.in) से मिलते हैं।',
+    domicileRules_en:
+      'Residence and other citizen certificates in Goa are handled by the Collectorate and Mamlatdar offices. Many citizen services, including residence certificates, can be applied for through Goa Online (goaonline.gov.in).',
+    domicileRules_hi:
+      'गोवा में निवास व अन्य नागरिक प्रमाण पत्र कलेक्टर और मामलतदार कार्यालय जारी करते हैं। निवास प्रमाण पत्र सहित कई नागरिक सेवाओं के लिए गोवा ऑनलाइन (goaonline.gov.in) पर आवेदन हो सकता है।',
+    issuingAuthority_en: 'Collectorate / Mamlatdar offices, Government of Goa; online through Goa Online (goaonline.gov.in).',
+    issuingAuthority_hi: 'कलेक्टर / मामलतदार कार्यालय, गोवा सरकार; गोवा ऑनलाइन (goaonline.gov.in) से ऑनलाइन।',
+    portals: [
+      {
+        name_en: 'Goa Online',
+        name_hi: 'गोवा ऑनलाइन',
+        url: 'https://goaonline.gov.in',
+        purpose_en: 'State e-governance portal for citizen services, certificates and grievance redressal.',
+        purpose_hi: 'नागरिक सेवाओं, प्रमाण पत्रों और शिकायत निवारण के लिए राज्य का ई-गवर्नेंस पोर्टल।',
+        category: 'services',
+      },
+      {
+        name_en: 'Office of the Commissioner, Labour & Employment, Government of Goa',
+        name_hi: 'श्रम आयुक्त कार्यालय, श्रम एवं रोजगार विभाग, गोवा सरकार',
+        url: 'https://labour.goa.gov.in',
+        purpose_en: 'Department portal for labour welfare schemes including Goa Seva Gaurav Yojana, office contacts and notifications.',
+        purpose_hi: 'गोवा सेवा गौरव योजना सहित श्रम कल्याण योजनाओं, कार्यालय संपर्क और अधिसूचनाओं के लिए विभाग का पोर्टल।',
+        category: 'employment',
+      },
+    ],
+    helplines: [
+      {
+        title_en: 'Commissioner, Labour & Employment, Goa',
+        title_hi: 'श्रम आयुक्त, श्रम एवं रोजगार विभाग, गोवा',
+        number: '0832-2437081',
+        timing_en: 'Office hours (Shrama Shakti Bhavan, Patto Plaza, Panaji). Also 0832-2437082 and 0832-2437083.',
+        timing_hi: 'कार्यालय समय (श्रम शक्ति भवन, पट्टो प्लाजा, पणजी)। साथ ही 0832-2437082 और 0832-2437083।',
+        department_en: 'Office of the Commissioner, Labour & Employment, Government of Goa',
+        department_hi: 'श्रम आयुक्त कार्यालय, श्रम एवं रोजगार विभाग, गोवा सरकार',
+      },
+    ],
+    faqs: [
+      {
+        q_en: 'Where do I submit the Goa Seva Gaurav Yojana application?',
+        q_hi: 'गोवा सेवा गौरव योजना का आवेदन कहां जमा करें?',
+        a_en: 'Submit Form A in person or by registered post at the office of the concerned Labour Inspector for your area. Forms are available at Labour Welfare Department offices in all talukas from 28 December 2026. Only the original form is accepted.',
+        a_hi: 'फॉर्म A अपने क्षेत्र के संबंधित श्रम निरीक्षक कार्यालय में खुद जमा करें या रजिस्टर्ड पोस्ट से भेजें। 28 दिसंबर 2026 से सभी तालुकाओं के श्रम कल्याण विभाग कार्यालयों में फॉर्म मिलेंगे। केवल मूल फॉर्म स्वीकार होगा।',
+      },
+      {
+        q_en: 'Is there an online portal to apply for Goa Seva Gaurav Yojana?',
+        q_hi: 'क्या गोवा सेवा गौरव योजना के लिए ऑनलाइन पोर्टल है?',
+        a_en: 'No. As of 26 December 2026, no online application or status tracking portal has been announced. The gazette notification provides for physical submission or registered post at the Labour Inspector office.',
+        a_hi: 'नहीं। 26 दिसंबर 2026 तक ऑनलाइन आवेदन या स्टेटस पोर्टल की घोषणा नहीं हुई है। राजपत्र अधिसूचना में श्रम निरीक्षक कार्यालय में भौतिक रूप से या रजिस्टर्ड पोस्ट से आवेदन जमा करने का प्रावधान है।',
+      },
+    ],
+  },
   'all-india': {
     stateId: 'all-india',
     welfareOverview_en:

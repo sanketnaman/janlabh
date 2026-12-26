@@ -154,8 +154,8 @@ export default async function SchemePage({ params }: SchemePageProps) {
         },
         'serviceType': scheme.category,
         'areaServed':
-          scheme.state === 'jharkhand' || scheme.state === 'bihar' || scheme.state === 'chhattisgarh' || scheme.state === 'uttar-pradesh'
-            ? { '@type': 'AdministrativeArea', 'name': scheme.state === 'bihar' ? 'Bihar' : scheme.state === 'chhattisgarh' ? 'Chhattisgarh' : scheme.state === 'uttar-pradesh' ? 'Uttar Pradesh' : 'Jharkhand' }
+          scheme.state === 'jharkhand' || scheme.state === 'bihar' || scheme.state === 'chhattisgarh' || scheme.state === 'uttar-pradesh' || scheme.state === 'goa'
+            ? { '@type': 'AdministrativeArea', 'name': scheme.state === 'bihar' ? 'Bihar' : scheme.state === 'chhattisgarh' ? 'Chhattisgarh' : scheme.state === 'uttar-pradesh' ? 'Uttar Pradesh' : scheme.state === 'goa' ? 'Goa' : 'Jharkhand' }
             : { '@type': 'Country', 'name': 'India' },
         'url': scheme.officialSources[0]?.url,
       },
@@ -180,7 +180,7 @@ export default async function SchemePage({ params }: SchemePageProps) {
             ? toIstIsoDatetime('2026-12-07')
             : scheme.slug === 'jharkhand-ration-card'
               ? toIstIsoDatetime('2026-12-11')
-              : toIstIsoDatetime(scheme.slug === 'bihar-mukhyamantri-udyami-yojana' ? '2026-12-15' : scheme.slug === 'mahtari-vandan-yojana-chhattisgarh' ? '2026-12-18' : scheme.slug === 'cm-kamal-yojana-uttar-pradesh' || scheme.slug === 'rani-laxmi-bai-scooty-yojana-uttar-pradesh' ? '2026-12-22' : '2026-01-01'),
+              : toIstIsoDatetime(scheme.slug === 'bihar-mukhyamantri-udyami-yojana' ? '2026-12-15' : scheme.slug === 'mahtari-vandan-yojana-chhattisgarh' ? '2026-12-18' : scheme.slug === 'cm-kamal-yojana-uttar-pradesh' || scheme.slug === 'rani-laxmi-bai-scooty-yojana-uttar-pradesh' ? '2026-12-22' : scheme.slug === 'goa-seva-gaurav-yojana-2026' ? '2026-12-26' : '2026-01-01'),
         'dateModified': guide
           ? toIstIsoDatetime(
               scheme.slug === 'bihar-mukhyamantri-udyami-yojana'

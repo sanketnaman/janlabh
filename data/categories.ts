@@ -213,5 +213,17 @@ export const STATES: StateInfo[] = [
     description_hi: 'अटल कृषक सम्मान निधि (पहले कृषक बंधु) किसान आय सहायता, पीएम-किसान टॉप-अप और राज्य में लागू केंद्रीय योजनाएं।',
     flagshipPrograms_en: ['Atal Krishak Samman Nidhi', 'PM-Kisan', 'PM Awas Yojana', 'Ayushman Bharat'],
     flagshipPrograms_hi: ['अटल कृषक सम्मान निधि', 'पीएम किसान', 'पीएम आवास योजना', 'आयुष्मान भारत']
+  },
+  {
+    id: 'goa',
+    name_en: 'Goa',
+    name_hi: 'गोवा',
+    capital_en: 'Panaji',
+    capital_hi: 'पणजी',
+    activeSchemesCount: 7,
+    description_en: 'Goa Seva Gaurav Yojana one-time ₹15,000 aid for workers with 20 years of service, plus central schemes active in the state.',
+    description_hi: 'गोवा सेवा गौरव योजना में 20 साल सेवा वाले कामगारों को एक बार ₹15,000, और राज्य में लागू केंद्रीय योजनाएं।',
+    flagshipPrograms_en: ['Goa Seva Gaurav Yojana', 'PM-Kisan', 'PM Awas Yojana', 'Ayushman Bharat'],
+    flagshipPrograms_hi: ['गोवा सेवा गौरव योजना', 'पीएम किसान', 'पीएम आवास योजना', 'आयुष्मान भारत']
   }
 ];

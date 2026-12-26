@@ -21,7 +21,8 @@ export type SchemeState =
   | 'maharashtra'
   | 'gujarat'
   | 'chhattisgarh'
-  | 'west-bengal';
+  | 'west-bengal'
+  | 'goa';
 
 export interface OfficialSource {
   name: string;
