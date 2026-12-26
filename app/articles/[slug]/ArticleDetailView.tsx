@@ -33,7 +33,7 @@ import { ARTICLES } from '@/data/articles';
 import { STATES } from '@/data/categories';
 import CommunityCallout from '@/components/CommunityCallout';
 import JharkhandSchemesArticleView from './JharkhandSchemesArticleView';
-import { formatArticleMetaDates } from '@/lib/utils';
+import { formatArticleMetaDates, getArticleBannerAspectClass } from '@/lib/utils';
 
 const isGovernmentSource = (url: string): boolean => {
   try {
@@ -412,7 +412,7 @@ function StandardArticleDetailView({
 
           {/* Hero Banner Image */}
           {article.slug !== 'aadhaar-bank-seeding-status' && article.bannerImage && (
-            <div className={`relative ${article.slug === 'atal-krishak-samman-nidhi-vs-samriddhi-yojana-name-portal' ? 'aspect-[8/3]' : article.slug === 'up-bijli-bill-samadhan-yojana-2026-27-ots-registration' ? 'aspect-[2/1]' : 'aspect-[16/9]'} w-full rounded-2xl overflow-hidden shadow-sm border border-slate-200/90 dark:border-slate-800 bg-slate-100 dark:bg-slate-800`}>
+            <div className={`relative ${getArticleBannerAspectClass(article.slug)} w-full rounded-2xl overflow-hidden shadow-sm border border-slate-200/90 dark:border-slate-800 bg-slate-100 dark:bg-slate-800`}>
               <img
                 src={article.bannerImage}
                 alt={isHi ? article.title_hi : article.title_en}

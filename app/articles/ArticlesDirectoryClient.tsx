@@ -8,7 +8,7 @@ import { useTheme } from '@/hooks/useTheme';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SearchModal from '@/components/LazySearchModal';
-import { formatArticleDate } from '@/lib/utils';
+import { formatArticleDate, getArticleBannerAspectClass } from '@/lib/utils';
 import {
   FileText,
   Search,
@@ -245,7 +245,7 @@ export default function ArticlesDirectoryClient({
                 <div className="space-y-4">
                   {/* Article Thumbnail Banner */}
                   {article.bannerImage && (
-                    <div className="relative aspect-[16/9] w-full rounded-xl overflow-hidden border border-slate-100 dark:border-slate-800 bg-slate-100 dark:bg-slate-800">
+                    <div className={`relative ${getArticleBannerAspectClass(article.slug)} w-full rounded-xl overflow-hidden border border-slate-100 dark:border-slate-800 bg-slate-100 dark:bg-slate-800`}>
                       <img
                         src={article.bannerImage}
                         alt={isHi ? article.title_hi : article.title_en}

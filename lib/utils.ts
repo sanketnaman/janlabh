@@ -7,6 +7,16 @@ export function cn(...inputs: ClassValue[]) {
 }
 
 /**
+ * Aspect ratio class for an article's banner image.
+ * Wide banners (8:3, 2:1) must not sit in a 16:9 box, or they get cropped.
+ */
+export function getArticleBannerAspectClass(slug: string): string {
+  if (slug === 'atal-krishak-samman-nidhi-vs-samriddhi-yojana-name-portal') return 'aspect-[8/3]';
+  if (slug === 'up-bijli-bill-samadhan-yojana-2026-27-ots-registration') return 'aspect-[2/1]';
+  return 'aspect-[16/9]';
+}
+
+/**
  * Compute deduplicated state-specific and central scheme counts for a state hub.
  */
 export function getStateSchemeCounts(schemes: Scheme[], stateId: string): {

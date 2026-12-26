@@ -10,7 +10,7 @@ import { getStateSchemeCounts, formatStateSchemeCountBadge } from '@/lib/utils';
 import { UPDATES } from '@/data/updates';
 import { CATEGORIES, STATES } from '@/data/categories';
 import { ARTICLES } from '@/data/articles';
-import { formatArticleDate } from '@/lib/utils';
+import { formatArticleDate, getArticleBannerAspectClass } from '@/lib/utils';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import HeroSection from '@/components/HeroSection';
@@ -280,7 +280,7 @@ export default function HomePageClient({ initialLang = 'en' }: HomePageClientPro
                 >
                   <div>
                     {art.bannerImage && (
-                      <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-950">
+                      <div className={`relative ${getArticleBannerAspectClass(art.slug)} w-full overflow-hidden bg-slate-950`}>
                         <img
                           src={art.bannerImage}
                           alt={isHi ? art.title_hi : art.title_en}
