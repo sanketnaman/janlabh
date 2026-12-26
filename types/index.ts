@@ -450,6 +450,7 @@ export interface Article {
   relatedSchemeSlug?: string;
   relatedStateId?: string;
   officialLinks?: { title_en: string; title_hi: string; url: string }[];
+  officialSources?: OfficialSource[];
   
   // Downloadable PDFs & Forms
   downloadablePdfs?: ArticleDownloadablePdf[];

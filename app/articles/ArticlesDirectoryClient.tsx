@@ -88,19 +88,29 @@ export default function ArticlesDirectoryClient({
   ], [articles]);
 
   const filteredArticles = useMemo(() => {
-    return articles.filter((article) => {
-      const matchesCategory = selectedCategory === 'all' || article.category === selectedCategory;
-      if (!matchesCategory) return false;
+    const toTime = (value: string) => {
+      const t = Date.parse(value);
+      return Number.isNaN(t) ? 0 : t;
+    };
+    return articles
+      .filter((article) => {
+        const matchesCategory = selectedCategory === 'all' || article.category === selectedCategory;
+        if (!matchesCategory) return false;
 
-      if (!searchQuery.trim()) return true;
+        if (!searchQuery.trim()) return true;
 
-      const q = searchQuery.toLowerCase().trim();
-      const title = (isHi ? article.title_hi : article.title_en).toLowerCase();
-      const summary = (isHi ? article.summary_hi : article.summary_en).toLowerCase();
-      const keywords = article.keywords.join(' ').toLowerCase();
+        const q = searchQuery.toLowerCase().trim();
+        const title = (isHi ? article.title_hi : article.title_en).toLowerCase();
+        const summary = (isHi ? article.summary_hi : article.summary_en).toLowerCase();
+        const keywords = article.keywords.join(' ').toLowerCase();
 
-      return title.includes(q) || summary.includes(q) || keywords.includes(q);
-    });
+        return title.includes(q) || summary.includes(q) || keywords.includes(q);
+      })
+      .sort((a, b) => {
+        const timeA = toTime(a.updatedDate || a.publishedDate);
+        const timeB = toTime(b.updatedDate || b.publishedDate);
+        return timeB - timeA;
+      });
   }, [articles, selectedCategory, searchQuery, isHi]);
 
   return (

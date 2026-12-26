@@ -30,9 +30,19 @@ import {
   MapPin
 } from 'lucide-react';
 import { ARTICLES } from '@/data/articles';
+import { STATES } from '@/data/categories';
 import CommunityCallout from '@/components/CommunityCallout';
 import JharkhandSchemesArticleView from './JharkhandSchemesArticleView';
 import { formatArticleMetaDates } from '@/lib/utils';
+
+const isGovernmentSource = (url: string): boolean => {
+  try {
+    const host = new URL(url).hostname.toLowerCase();
+    return host.endsWith('.gov.in') || host.endsWith('.nic.in') || host.endsWith('.gov') || host === 'gov.in';
+  } catch {
+    return false;
+  }
+};
 
 interface ArticleDetailViewProps {
   article: Article;
@@ -264,6 +274,9 @@ function StandardArticleDetailView({
 }: ArticleDetailViewProps) {
   const router = useRouter();
   const isHi = initialLang === 'hi';
+  const relatedStateInfo = article.relatedStateId
+    ? STATES.find((s) => s.id === article.relatedStateId)
+    : undefined;
   const { isDark, toggleTheme } = useTheme();
   const [searchModalOpen, setSearchModalOpen] = useState(false);
   const [copied, setCopied] = useState(false);
@@ -598,15 +611,15 @@ function StandardArticleDetailView({
                 <MapPin className="h-5 w-5 text-sky-600 shrink-0" />
                 <span className="text-xs sm:text-sm text-slate-800 dark:text-slate-200 font-medium">
                   {isHi
-                    ? 'झारखंड राज्य में लागू सभी सरकारी योजनाओं का संकलन एक नज़र में देखें'
-                    : 'Explore all active government welfare schemes in Jharkhand state'}
+                    ? `${relatedStateInfo?.name_hi || 'राज्य'} राज्य में लागू सभी सरकारी योजनाओं का संकलन एक नज़र में देखें`
+                    : `Explore all active government welfare schemes in ${relatedStateInfo?.name_en || 'your state'}`}
                 </span>
               </div>
               <Link
                 href={isHi ? `/hi/states/${article.relatedStateId}` : `/states/${article.relatedStateId}`}
                 className="inline-flex items-center gap-1 px-3.5 py-2 rounded-xl bg-sky-700 hover:bg-sky-800 text-white text-xs font-bold transition-colors whitespace-nowrap self-start sm:self-auto shrink-0"
               >
-                <span>{isHi ? 'झारखंड राज्य पेज खोलें' : 'View State Page'}</span>
+                <span>{isHi ? `${relatedStateInfo?.name_hi || 'राज्य'} राज्य पेज खोलें` : `View ${relatedStateInfo?.name_en || 'State'} Page`}</span>
                 <ArrowRight className="h-3 w-3" />
               </Link>
             </div>
@@ -702,6 +715,41 @@ function StandardArticleDetailView({
                   </div>
                 ))}
               </div>
+            </div>
+          )}
+
+          {/* Official Sources & Citations */}
+          {article.officialSources && article.officialSources.length > 0 && (
+            <div className="bg-slate-100/70 dark:bg-slate-800/60 rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-700 space-y-3">
+              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-300">
+                <ShieldCheck className="h-4 w-4 text-emerald-600" />
+                <span>{isHi ? 'आधिकारिक स्रोत' : 'Official Sources'}</span>
+              </div>
+              <ol className="space-y-2.5 text-xs sm:text-sm">
+                {article.officialSources.map((source, idx) => (
+                  <li
+                    key={idx}
+                    id={`source-${idx + 1}`}
+                    className="flex flex-col sm:flex-row sm:items-start justify-between gap-1 sm:gap-4 rounded-lg px-2 py-1 -mx-2 transition-colors"
+                  >
+                    <div className="min-w-0 break-words">
+                      <span className="font-semibold text-slate-900 dark:text-white">
+                        [Source {idx + 1}] {source.name}
+                      </span>
+                      <span className="text-slate-500 dark:text-slate-400"> — {source.authority}</span>
+                    </div>
+                    <a
+                      href={source.url}
+                      target="_blank"
+                      rel={isGovernmentSource(source.url) ? 'noopener noreferrer' : 'noopener noreferrer nofollow'}
+                      className="font-mono text-amber-600 dark:text-amber-400 hover:underline inline-flex items-start gap-1 min-w-0 max-w-full break-all"
+                    >
+                      <span className="min-w-0 break-all">{source.url}</span>
+                      <ExternalLink className="h-3 w-3 shrink-0 mt-0.5" />
+                    </a>
+                  </li>
+                ))}
+              </ol>
             </div>
           )}
 
