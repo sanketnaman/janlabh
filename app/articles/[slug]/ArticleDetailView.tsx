@@ -32,6 +32,7 @@ import {
 import { ARTICLES } from '@/data/articles';
 import { STATES } from '@/data/categories';
 import CommunityCallout from '@/components/CommunityCallout';
+import PreferredSourceButton from '@/components/PreferredSourceButton';
 import JharkhandSchemesArticleView from './JharkhandSchemesArticleView';
 import { formatArticleMetaDates, getArticleBannerAspectClass } from '@/lib/utils';
 
@@ -777,6 +778,9 @@ function StandardArticleDetailView({
               </ul>
             </div>
           )}
+
+          {/* Preferred source on Google */}
+          <PreferredSourceButton lang={isHi ? 'hi' : 'en'} />
 
           {/* Community Channel Alert Box */}
           <CommunityCallout lang={isHi ? 'hi' : 'en'} variant="card" />

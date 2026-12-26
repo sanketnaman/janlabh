@@ -18,6 +18,7 @@ import SchemeCard from '@/components/SchemeCard';
 import SearchModal from '@/components/LazySearchModal';
 import dynamic from 'next/dynamic';
 import AdBannerSlot from '@/components/AdBannerSlot';
+import PreferredSourceButton from '@/components/PreferredSourceButton';
 import AutoScrollStrip from '@/components/AutoScrollStrip';
 import {
   Tractor,
@@ -503,6 +504,11 @@ export default function HomePageClient({ initialLang = 'en' }: HomePageClientPro
                 </Link>
               ))}
             />
+          </section>
+
+          {/* Preferred source on Google */}
+          <section aria-label={isHi ? 'Google पर पसंदीदा स्रोत' : 'Preferred source on Google'}>
+            <PreferredSourceButton lang={lang} />
           </section>
         </div>
       </main>
