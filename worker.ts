@@ -9,6 +9,8 @@ const REDIRECTS: Record<string, string> = {
   '/hi/updates/ayushman-vaya-vandana-card-seniors-70-plus-rollout': '/hi/schemes/senior-citizen-ayushman-card-70-plus',
   '/updates/pm-kisan-24th-installment-released-25th-status': '/updates/pm-kisan-installment-status',
   '/hi/updates/pm-kisan-24th-installment-released-25th-status': '/hi/updates/pm-kisan-installment-status',
+  '/schemes/goa-seva-gaurav-yojana-2026': '/schemes/goa-seva-gaurav-yojana',
+  '/hi/schemes/goa-seva-gaurav-yojana-2026': '/hi/schemes/goa-seva-gaurav-yojana',
 };
 
 // Cache headers for static files live in public/_headers. Cloudflare serves

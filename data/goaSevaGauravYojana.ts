@@ -1,8 +1,8 @@
 import { Scheme } from '@/types';
 
 export const GOA_SEVA_GAURAV_SCHEME: Scheme = {
-  id: 'goa-seva-gaurav-yojana-2026',
-  slug: 'goa-seva-gaurav-yojana-2026',
+  id: 'goa-seva-gaurav-yojana',
+  slug: 'goa-seva-gaurav-yojana',
   title_en: 'Goa Seva Gaurav Yojana 2026: ₹15,000 One-Time Aid for Workers with 20 Years of Service',
   seoTitle_en: 'Goa Seva Gaurav Yojana 2026: ₹15,000 for 20 Years Service, Eligibility & Apply',
   title_hi: 'गोवा सेवा गौरव योजना 2026: 20 साल सेवा वाले कामगारों को एक बार ₹15,000',
