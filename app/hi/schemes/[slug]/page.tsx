@@ -95,7 +95,7 @@ export default async function HindiSchemePage({ params }: HindiSchemePageProps) 
   const guide = getSchemeGuide(scheme.slug);
   const relatedCandidates = SCHEMES.filter(
     (s) => s.id !== scheme.id && (s.category === scheme.category || s.state === scheme.state)
-  );
+  ).sort((a, b) => Number(b.state === scheme.state) - Number(a.state === scheme.state));
   const relatedTop = relatedCandidates.slice(0, 3);
   const rlbScheme = relatedCandidates.find((s) => s.slug === 'rani-laxmi-bai-scooty-yojana-uttar-pradesh');
   const relatedSchemes = rlbScheme && !relatedTop.some((s) => s.slug === rlbScheme.slug)

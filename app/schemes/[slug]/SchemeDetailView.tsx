@@ -7,6 +7,15 @@ import { useRouter } from 'next/navigation';
 import { useTheme } from '@/hooks/useTheme';
 import { Scheme, Language } from '@/types';
 import { formatLastCheckedMonthYear } from '@/lib/utils';
+
+const isGovernmentSource = (url: string): boolean => {
+  try {
+    const host = new URL(url).hostname.toLowerCase();
+    return host.endsWith('.gov.in') || host.endsWith('.nic.in') || host.endsWith('.gov') || host === 'gov.in';
+  } catch {
+    return false;
+  }
+};
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SearchModal from '@/components/LazySearchModal';
@@ -247,7 +256,7 @@ export default function SchemeDetailView({
   const relevantArticles = React.useMemo(() => {
     return ARTICLES.filter((a) => {
       if (a.relatedSchemeSlug === scheme.slug) return true;
-      if (a.relatedStateId && a.relatedStateId === scheme.state) return true;
+      if (a.relatedStateId && a.relatedStateId === scheme.state && !a.relatedSchemeSlug) return true;
       const isDbtScheme = ['farmers', 'women', 'pension', 'scholarships', 'employment'].includes(scheme.category);
       if (isDbtScheme && a.id === 'aadhaar-bank-seeding-status') return true;
       return false;
@@ -967,28 +976,28 @@ export default function SchemeDetailView({
 
             {/* Quick Answer Box */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-800 text-xs">
-              <div>
+              <div className="min-w-0">
                 <span className="font-semibold text-slate-500 dark:text-slate-400 block mb-0.5">
                   {isHi ? 'वित्तीय लाभ / सहायता:' : 'Benefit / Financial Cover:'}
                 </span>
-                <span className="text-sm font-bold text-slate-900 dark:text-white">
+                <span className="text-sm font-bold text-slate-900 dark:text-white break-words [overflow-wrap:anywhere]">
                   {isHi ? scheme.benefitAmount_hi : scheme.benefitAmount_en}
                 </span>
               </div>
-              <div>
+              <div className="min-w-0">
                 <span className="font-semibold text-slate-500 dark:text-slate-400 block mb-0.5">
                   {isHi ? 'कौन आवेदन कर सकता है:' : 'Who Can Apply:'}
                 </span>
-                <span className="text-xs text-slate-800 dark:text-slate-200 font-medium">
+                <span className="text-xs text-slate-800 dark:text-slate-200 font-medium break-words [overflow-wrap:anywhere]">
                   {isHi ? scheme.whoCanApply_hi : scheme.whoCanApply_en}
                 </span>
               </div>
               {(isHi ? scheme.applicationMode_hi : scheme.applicationMode) && (
-                <div>
+                <div className="min-w-0">
                   <span className="font-semibold text-slate-500 dark:text-slate-400 block mb-0.5">
                     {isHi ? 'आवेदन का माध्यम:' : 'Application Mode:'}
                   </span>
-                  <span className="text-xs text-slate-800 dark:text-slate-200 font-medium">
+                  <span className="text-xs text-slate-800 dark:text-slate-200 font-medium break-words [overflow-wrap:anywhere]">
                     {isHi ? scheme.applicationMode_hi : scheme.applicationMode}
                   </span>
                 </div>
@@ -1001,7 +1010,7 @@ export default function SchemeDetailView({
                 <a
                   href={scheme.officialSources[0].url}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel={isGovernmentSource(scheme.officialSources[0].url) ? 'noopener noreferrer' : 'noopener noreferrer nofollow'}
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-xs font-bold text-white bg-slate-900 hover:bg-slate-800 dark:bg-amber-600 dark:hover:bg-amber-500 shadow-sm transition-colors cursor-pointer"
                 >
                   <span>{isHi ? 'आधिकारिक पोर्टल पर आवेदन करें' : 'Apply on Official Government Portal'}</span>
@@ -2589,19 +2598,19 @@ export default function SchemeDetailView({
               {isHi ? 'प्राथमिक आधिकारिक स्रोत एवं उद्धरण:' : 'Primary Official Citations & Sources:'}
             </div>
             {scheme.officialSources.map((source, idx) => (
-              <div key={idx} className="flex items-center justify-between gap-4 flex-wrap">
-                <div>
+              <div key={idx} className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 sm:gap-4">
+                <div className="min-w-0 break-words">
                   <span className="font-semibold text-slate-900 dark:text-white">{source.name}</span>
                   <span className="text-slate-500 dark:text-slate-400"> — {source.authority}</span>
                 </div>
                 <a
                   href={source.url}
                   target="_blank"
-                  rel="noopener noreferrer"
-                  className="font-mono text-amber-600 dark:text-amber-400 hover:underline flex items-center gap-1"
+                  rel={isGovernmentSource(source.url) ? 'noopener noreferrer' : 'noopener noreferrer nofollow'}
+                  className="font-mono text-amber-600 dark:text-amber-400 hover:underline inline-flex items-start gap-1 min-w-0 max-w-full break-all"
                 >
-                  <span>{source.url}</span>
-                  <ExternalLink className="h-3 w-3" />
+                  <span className="min-w-0 break-all">{source.url}</span>
+                  <ExternalLink className="h-3 w-3 shrink-0 mt-0.5" />
                 </a>
               </div>
             ))}

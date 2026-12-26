@@ -5,6 +5,7 @@ import { UP_CM_KAMAL_SCHEME } from './upCmKamalYojana';
 import { UP_RLB_SCOOTY_SCHEME } from './upRaniLaxmiBaiScootyYojana';
 import { ATAL_KRISHAK_SAMMAN_NIDHI_SCHEME } from './atalKrishakSammanNidhi';
 import { JOY_BANGLA_PENSION_SCHEME } from './joyBanglaPension';
+import { BHAGINI_NIVEDITA_BRITTI_SCHEME } from './bhaginiNiveditaBritti';
 
 export const SCHEMES: Scheme[] = [
   {
@@ -7761,3 +7762,4 @@ SCHEMES.push(UP_CM_KAMAL_SCHEME);
 SCHEMES.push(UP_RLB_SCOOTY_SCHEME);
 SCHEMES.push(ATAL_KRISHAK_SAMMAN_NIDHI_SCHEME);
 SCHEMES.push(JOY_BANGLA_PENSION_SCHEME);
+SCHEMES.push(BHAGINI_NIVEDITA_BRITTI_SCHEME);
