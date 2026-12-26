@@ -214,7 +214,7 @@ export async function GET() {
       loc: `${baseUrl}/articles/${art.slug}`,
       lastmod: artDate,
       changefreq: 'weekly',
-      priority: '0.85',
+      priority: '0.9',
       images: artImages,
     });
 
@@ -223,7 +223,7 @@ export async function GET() {
       loc: `${baseUrl}/hi/articles/${art.slug}`,
       lastmod: artDate,
       changefreq: 'weekly',
-      priority: '0.85',
+      priority: '0.9',
       images: artImages,
     });
   });

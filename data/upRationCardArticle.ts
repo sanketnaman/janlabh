@@ -320,6 +320,7 @@ Do not share an OTP with anyone, and do not pay an agent for "approval" of these
       a: 'मंजूर योजना सिर्फ जनवरी, फरवरी और मार्च 2027 के लिए है। 26 दिसंबर 2026 तक विस्तार की कोई घोषणा नहीं है, और किसी महीने में सामग्री न लेने पर उसे बाद में लेने का कोई नियम घोषित नहीं है।',
     },
   ],
+  relatedSchemeSlug: 'ayushman-bharat-pmjay-health-card',
   relatedStateId: 'uttar-pradesh',
   officialSources: [
     {

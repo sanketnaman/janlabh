@@ -125,8 +125,9 @@ export default async function HindiArticlePage({ params }: HindiArticlePageProps
       'datePublished': toIstIsoDatetime(article.publishedDate),
       'dateModified': toIstIsoDatetime(article.updatedDate || article.publishedDate),
       'author': {
-        '@type': 'Organization',
-        'name': 'JanLabh Citizen Research Desk',
+        '@type': 'Person',
+        'name': 'Sanket Sinha',
+        'jobTitle': 'Founder & Editor',
         'url': 'https://janlabh.in/hi/about',
       },
       'publisher': {
