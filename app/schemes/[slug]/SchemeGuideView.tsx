@@ -28,6 +28,15 @@ import {
   Info,
 } from 'lucide-react';
 
+const isGovernmentSource = (url: string): boolean => {
+  try {
+    const host = new URL(url).hostname.toLowerCase();
+    return host.endsWith('.gov.in') || host.endsWith('.nic.in') || host.endsWith('.gov') || host === 'gov.in';
+  } catch {
+    return false;
+  }
+};
+
 interface SchemeGuideViewProps {
   scheme: Scheme;
   initialLang: Language;
@@ -513,7 +522,7 @@ export default function SchemeGuideView({ scheme, initialLang, guide }: SchemeGu
                 <a
                   href={src.url}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel={isGovernmentSource(src.url) ? 'noopener noreferrer' : 'noopener noreferrer nofollow'}
                   className="font-semibold text-amber-800 dark:text-amber-300 hover:underline inline-flex items-center gap-1"
                 >
                   {src.name}

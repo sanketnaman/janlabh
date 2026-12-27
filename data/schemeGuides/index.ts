@@ -8,6 +8,7 @@ import { ANUPRITI_GUIDE } from './anupriti';
 import { PM_INTERNSHIP_GUIDE } from './pm-internship';
 import { UDYAMI_GUIDE } from './udyami';
 import { SVANIDHI_GUIDE } from './svanidhi';
+import { JHEEL_GUIDE } from './jheel';
 
 export const SCHEME_GUIDES: Record<string, SchemeGuide> = {
   [MUDRA_GUIDE.slug]: MUDRA_GUIDE,
@@ -19,6 +20,7 @@ export const SCHEME_GUIDES: Record<string, SchemeGuide> = {
   [PM_INTERNSHIP_GUIDE.slug]: PM_INTERNSHIP_GUIDE,
   [UDYAMI_GUIDE.slug]: UDYAMI_GUIDE,
   [SVANIDHI_GUIDE.slug]: SVANIDHI_GUIDE,
+  [JHEEL_GUIDE.slug]: JHEEL_GUIDE,
 };
 
 export function getSchemeGuide(slug: string): SchemeGuide | undefined {

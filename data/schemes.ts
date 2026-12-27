@@ -7,6 +7,7 @@ import { ATAL_KRISHAK_SAMMAN_NIDHI_SCHEME } from './atalKrishakSammanNidhi';
 import { JOY_BANGLA_PENSION_SCHEME } from './joyBanglaPension';
 import { BHAGINI_NIVEDITA_BRITTI_SCHEME } from './bhaginiNiveditaBritti';
 import { GOA_SEVA_GAURAV_SCHEME } from './goaSevaGauravYojana';
+import { JHEEL_YOJANA_SCHEME } from './jheelYojana';
 
 export const SCHEMES: Scheme[] = [
   {
@@ -7765,3 +7766,4 @@ SCHEMES.push(ATAL_KRISHAK_SAMMAN_NIDHI_SCHEME);
 SCHEMES.push(JOY_BANGLA_PENSION_SCHEME);
 SCHEMES.push(BHAGINI_NIVEDITA_BRITTI_SCHEME);
 SCHEMES.push(GOA_SEVA_GAURAV_SCHEME);
+SCHEMES.push(JHEEL_YOJANA_SCHEME);
