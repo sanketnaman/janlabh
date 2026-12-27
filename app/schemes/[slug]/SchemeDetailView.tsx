@@ -21,6 +21,7 @@ import Footer from '@/components/Footer';
 import SearchModal from '@/components/LazySearchModal';
 import AdBannerSlot from '@/components/AdBannerSlot';
 import CommunityCallout from '@/components/CommunityCallout';
+import PreferredSourceButton from '@/components/PreferredSourceButton';
 import DocumentSlipModal from '@/components/LazyDocumentSlipModal';
 import {
   ShieldCheck,
@@ -2502,6 +2503,9 @@ export default function SchemeDetailView({
               </div>
             </section>
           )}
+
+          {/* Preferred source on Google */}
+          <PreferredSourceButton lang={isHi ? 'hi' : 'en'} />
 
           {/* Community Channel Alert Box */}
           <CommunityCallout lang={isHi ? 'hi' : 'en'} variant="card" />

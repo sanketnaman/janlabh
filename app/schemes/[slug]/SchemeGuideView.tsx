@@ -10,6 +10,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SearchModal from '@/components/LazySearchModal';
 import DocumentSlipModal from '@/components/LazyDocumentSlipModal';
+import PreferredSourceButton from '@/components/PreferredSourceButton';
 import {
   ChevronRight,
   Home,
@@ -26,6 +27,7 @@ import {
   MapPin,
   ShieldCheck,
   Info,
+  UserCheck,
 } from 'lucide-react';
 
 const isGovernmentSource = (url: string): boolean => {
@@ -161,6 +163,24 @@ export default function SchemeGuideView({ scheme, initialLang, guide }: SchemeGu
           <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">
             {isHi ? guide.h1_hi : guide.h1_en}
           </h1>
+
+          {/* E-E-A-T Author & Fact-Check Byline */}
+          <div className="mt-3 flex flex-wrap items-center gap-2 sm:gap-4 text-xs text-slate-600 dark:text-slate-400 border-y border-slate-100 dark:border-slate-800/80 py-2.5">
+            <span className="flex items-center gap-1.5 font-medium">
+              <UserCheck className="h-3.5 w-3.5 text-amber-600 dark:text-amber-400" />
+              <span>{isHi ? 'लेखक एवं संपादक:' : 'Author & Editor:'}</span>
+              <Link
+                href={isHi ? '/hi/about' : '/about'}
+                className="font-bold text-slate-900 dark:text-slate-200 hover:text-amber-600 dark:hover:text-amber-400 underline decoration-amber-500/40 underline-offset-2"
+              >
+                Sanket Sinha
+              </Link>
+              <span className="text-[11px] text-slate-400 dark:text-slate-500">
+                ({isHi ? 'संस्थापक एवं संपादक' : 'Founder & Editor'})
+              </span>
+            </span>
+          </div>
+
           <p className="mt-3 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
             {isHi ? guide.metaDescription_hi : guide.metaDescription_en}
           </p>
@@ -538,6 +558,9 @@ export default function SchemeGuideView({ scheme, initialLang, guide }: SchemeGu
               : 'Amounts, dates and rules change through government notifications — confirm on the portal before applying.'}
           </p>
         </section>
+
+        {/* Preferred source on Google */}
+        <PreferredSourceButton lang={isHi ? 'hi' : 'en'} className="mb-6" />
 
         {/* Related */}
         <section className="flex flex-wrap items-center justify-between gap-3">
