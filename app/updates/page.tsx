@@ -21,6 +21,7 @@ export const metadata: Metadata = {
     'Maiya Samman 28th installment',
     'e-KYC and bank seeding',
   ],
+  robots: { index: false, follow: true },
   alternates: {
     canonical: 'https://janlabh.in/updates',
     languages: {

@@ -11,6 +11,8 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SearchModal from '@/components/LazySearchModal';
 import CommunityCallout from '@/components/CommunityCallout';
+import AuthorByline from '@/components/AuthorByline';
+import PreferredSourceButton from '@/components/PreferredSourceButton';
 import DocumentSlipModal from '@/components/LazyDocumentSlipModal';
 import {
   AlertTriangle,
@@ -472,6 +474,8 @@ export default function GurujiStudentCreditCardView({
                 ? 'गुरुजी स्टूडेंट क्रेडिट कार्ड (GSCC): ₹15 लाख लोन सीमा, पात्रता व ऑनलाइन आवेदन'
                 : 'Guruji Student Credit Card (GSCC): ₹15 Lakh Loan Limit, Eligibility & Apply Online'}
             </h1>
+
+            <AuthorByline lang={isHi ? 'hi' : 'en'} />
 
             <div className="space-y-3 text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
               {isHi ? (
@@ -1348,6 +1352,8 @@ export default function GurujiStudentCreditCardView({
           </section>
 
           {/* 24. Community callout & Related schemes */}
+          <PreferredSourceButton lang={isHi ? 'hi' : 'en'} className="mb-6" />
+
           <CommunityCallout lang={isHi ? 'hi' : 'en'} variant="card" />
 
           {relatedSchemes.length > 0 && (

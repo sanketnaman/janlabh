@@ -4,8 +4,8 @@ import { UDYAMI_GUIDE } from './schemeGuides/udyami';
 export const BIHAR_UDYAMI_SCHEME: Scheme = {
   id: 'bihar-mukhyamantri-udyami-yojana',
   slug: 'bihar-mukhyamantri-udyami-yojana',
-  title_en: 'Bihar Mukhyamantri Udyami Yojana 2026: ₹10 Lakh Loan & Subsidy, Apply Online, List',
-  title_hi: 'बिहार मुख्यमंत्री उद्यमी योजना 2026: ₹10 लाख लोन व सब्सिडी, ऑनलाइन आवेदन व लिस्ट',
+  title_en: 'Bihar Mukhyamantri Udyami Yojana: ₹10 Lakh Loan & Subsidy, Apply Online, List',
+  title_hi: 'बिहार मुख्यमंत्री उद्यमी योजना: ₹10 लाख लोन व सब्सिडी, ऑनलाइन आवेदन व लिस्ट',
   seoTitle_en: UDYAMI_GUIDE.seoTitle_en,
   seoTitle_hi: UDYAMI_GUIDE.seoTitle_hi,
   shortTitle_en: 'Bihar Mukhyamantri Udyami Yojana',

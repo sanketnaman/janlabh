@@ -3,9 +3,9 @@ import { Scheme } from '@/types';
 export const CHHATTISGARH_MAHTARI_VANDAN_SCHEME: Scheme = {
   id: 'chhattisgarh-mahtari-vandan',
   slug: 'mahtari-vandan-yojana-chhattisgarh',
-  title_en: 'Chhattisgarh Mahtari Vandan Yojana 2026: ₹1,000 Installment, Status Check & e-KYC',
+  title_en: 'Chhattisgarh Mahtari Vandan Yojana: ₹1,000 Installment, Status Check & e-KYC',
   seoTitle_en: 'Mahtari Vandan Yojana: ₹1,000 Status, e-KYC & Eligibility',
-  title_hi: 'छत्तीसगढ़ महतारी वंदन योजना 2026: ₹1,000 किस्त, स्टेटस चेक व e-KYC',
+  title_hi: 'छत्तीसगढ़ महतारी वंदन योजना: ₹1,000 किस्त, स्टेटस चेक व e-KYC',
   seoTitle_hi: 'महतारी वंदन योजना: ₹1,000 स्टेटस, e-KYC व पात्रता',
   shortTitle_en: 'Chhattisgarh Mahtari Vandan Yojana (₹1,000)',
   shortTitle_hi: 'महतारी वंदन योजना (छत्तीसगढ़ ₹1,000)',

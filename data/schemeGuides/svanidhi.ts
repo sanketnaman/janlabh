@@ -2,8 +2,8 @@ import { SchemeGuide } from '@/types';
 
 export const SVANIDHI_GUIDE: SchemeGuide = {
   slug: 'pm-swanidhi-street-vendor-loan',
-  seoTitle_en: 'PM SVANidhi Yojana 2026: Loan Up to ₹50,000, Apply & Status',
-  seoTitle_hi: 'पीएम स्वनिधि योजना 2026: ₹50,000 तक लोन, आवेदन व स्टेटस',
+  seoTitle_en: 'PM SVANidhi Yojana: Loan Up to ₹50,000, Apply & Status',
+  seoTitle_hi: 'पीएम स्वनिधि योजना: ₹50,000 तक लोन, आवेदन व स्टेटस',
   metaDescription_en:
     'PM SVANidhi Yojana gives street vendors collateral-free loans up to ₹15,000, ₹25,000 and ₹50,000, 7% interest subsidy, RuPay credit card up to ₹30,000 and digital cashback. Check eligibility, documents, online apply and loan status.',
   metaDescription_hi:

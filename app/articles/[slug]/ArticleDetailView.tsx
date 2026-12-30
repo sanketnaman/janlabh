@@ -33,6 +33,7 @@ import { ARTICLES } from '@/data/articles';
 import { STATES } from '@/data/categories';
 import CommunityCallout from '@/components/CommunityCallout';
 import PreferredSourceButton from '@/components/PreferredSourceButton';
+import AuthorByline from '@/components/AuthorByline';
 import JharkhandSchemesArticleView from './JharkhandSchemesArticleView';
 import { formatArticleMetaDates, getArticleBannerAspectClass } from '@/lib/utils';
 
@@ -383,6 +384,7 @@ function StandardArticleDetailView({
             <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 dark:text-white leading-tight">
               {isHi ? article.title_hi : article.title_en}
             </h1>
+            <AuthorByline lang={isHi ? 'hi' : 'en'} className="mt-3" />
             {(isHi ? article.lastChecked_hi : article.lastChecked_en) && (
               <p className="mt-2 text-xs sm:text-sm italic text-slate-500 dark:text-slate-400">
                 {isHi ? article.lastChecked_hi : article.lastChecked_en}

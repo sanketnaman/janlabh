@@ -2,8 +2,8 @@ import { SchemeGuide } from '@/types';
 
 export const MUDRA_GUIDE: SchemeGuide = {
   slug: 'pm-mudra-yojana-business-loan',
-  seoTitle_en: 'MUDRA Loan 2026: Up to ₹20 Lakh, No Collateral',
-  seoTitle_hi: 'मुद्रा लोन 2026: ₹20 लाख तक, बिना गारंटी',
+  seoTitle_en: 'MUDRA Loan: Up to ₹20 Lakh, No Collateral',
+  seoTitle_hi: 'मुद्रा लोन: ₹20 लाख तक, बिना गारंटी',
   metaDescription_en:
     'Pradhan Mantri MUDRA Yojana gives collateral-free loans to non-farm micro enterprises in four slabs — Shishu ₹50,000, Kishore ₹5 lakh, Tarun ₹10 lakh and Tarun Plus ₹20 lakh after a repaid Tarun loan.',
   metaDescription_hi:

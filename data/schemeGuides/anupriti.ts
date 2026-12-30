@@ -2,8 +2,8 @@ import { SchemeGuide } from '@/types';
 
 export const ANUPRITI_GUIDE: SchemeGuide = {
   slug: 'rajasthan-anupriti-coaching-yojana',
-  seoTitle_en: 'Rajasthan Anupriti 2026: ₹75,000 Coaching Help',
-  seoTitle_hi: 'राजस्थान अनुप्रति 2026: ₹75,000 कोचिंग सहायता',
+  seoTitle_en: 'Rajasthan Anupriti: ₹75,000 Coaching Help',
+  seoTitle_hi: 'राजस्थान अनुप्रति: ₹75,000 कोचिंग सहायता',
   metaDescription_en:
     'Rajasthan Anupriti Yojana pays ₹75,000 or ₹50,000 a year for competitive exam coaching, ₹40,000 for accommodation and a free tablet, with 30,000 seats and an ₹8 lakh income limit.',
   metaDescription_hi:

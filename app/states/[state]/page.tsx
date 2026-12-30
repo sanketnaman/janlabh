@@ -5,6 +5,7 @@ import { STATES } from '@/data/categories';
 import { SCHEMES } from '@/data/schemes';
 import { STATE_HUB_PROFILES } from '@/data/stateHubData';
 import StateDetailView from './StateDetailView';
+import { isNoindexPath, NOINDEX_ROBOTS } from '@/lib/indexability';
 
 interface StatePageProps {
   params: Promise<{ state: string }>;
@@ -56,6 +57,7 @@ export async function generateMetadata({ params }: StatePageProps): Promise<Meta
       `${stateInfo.name_en} helpline`,
       'sarkari yojana'
     ],
+    ...(isNoindexPath(`/states/${stateInfo.id}`) ? { robots: NOINDEX_ROBOTS } : {}),
     alternates: {
       canonical: `https://janlabh.in/states/${stateInfo.id}`,
       languages: {

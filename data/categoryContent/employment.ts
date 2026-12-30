@@ -3,8 +3,8 @@ import { CategoryContent } from '@/types';
 export const EMPLOYMENT_CONTENT: CategoryContent = {
   h1_en: 'Skills & Employment Schemes',
   h1_hi: 'कौशल विकास व स्वरोजगार योजनाएं',
-  seoTitle_en: 'Employment Schemes 2026: PMEGP Subsidy & Mudra',
-  seoTitle_hi: 'रोजगार योजना 2026: पीएमईजीपी सब्सिडी व मुद्रा',
+  seoTitle_en: 'Employment Schemes: PMEGP Subsidy & Mudra',
+  seoTitle_hi: 'रोजगार योजना: पीएमईजीपी सब्सिडी व मुद्रा',
   metaDescription_en:
     'PMEGP 15%–35% margin money subsidy, MUDRA loans up to ₹20 lakh, PM SVANidhi ₹50,000 for street vendors, PM Vishwakarma ₹15,000 toolkit and MGNREGA 100 days — who qualifies and what to file.',
   metaDescription_hi:

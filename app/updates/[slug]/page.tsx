@@ -4,6 +4,7 @@ import type { Metadata } from 'next';
 import { UPDATES } from '@/data/updates';
 import { SCHEMES } from '@/data/schemes';
 import UpdateDetailView from './UpdateDetailView';
+import { isNoindexPath, NOINDEX_ROBOTS } from '@/lib/indexability';
 
 interface UpdatePageProps {
   params: Promise<{ slug: string }>;
@@ -33,6 +34,7 @@ export async function generateMetadata({ params }: UpdatePageProps): Promise<Met
   return {
     title: pageTitle,
     description: pageDescription,
+    ...(isNoindexPath(`/updates/${update.slug}`) ? { robots: NOINDEX_ROBOTS } : {}),
     alternates: {
       canonical: `https://janlabh.in/updates/${update.slug}`,
       languages: {
@@ -123,6 +125,8 @@ export default async function UpdatePage({ params }: UpdatePageProps) {
         'author': {
           '@type': 'Person',
           'name': 'Sanket Sinha',
+          'jobTitle': 'Founder & Editor',
+          'url': 'https://janlabh.in/about',
         },
         'publisher': {
           '@type': 'Organization',

@@ -11,6 +11,8 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SearchModal from '@/components/LazySearchModal';
 import CommunityCallout from '@/components/CommunityCallout';
+import AuthorByline from '@/components/AuthorByline';
+import PreferredSourceButton from '@/components/PreferredSourceButton';
 import DocumentSlipModal from '@/components/LazyDocumentSlipModal';
 import {
   AlertTriangle,
@@ -318,6 +320,8 @@ export default function KisanCreditCardView({ scheme, initialLang }: KisanCredit
                 ? 'किसान क्रेडिट कार्ड (KCC): कितना लोन, 4% ब्याज और कैसे बनवाएं'
                 : 'Kisan Credit Card (KCC): Loan Limit, 4% Interest, and How to Apply'}
             </h1>
+
+            <AuthorByline lang={isHi ? 'hi' : 'en'} />
 
             <div className="space-y-3 text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
               {isHi ? (
@@ -857,6 +861,8 @@ export default function KisanCreditCardView({ scheme, initialLang }: KisanCredit
           </section>
 
           {/* 12. Community Callout & Related Schemes */}
+          <PreferredSourceButton lang={isHi ? 'hi' : 'en'} className="mb-6" />
+
           <CommunityCallout lang={isHi ? 'hi' : 'en'} variant="card" />
 
           {relatedSchemes.length > 0 && (

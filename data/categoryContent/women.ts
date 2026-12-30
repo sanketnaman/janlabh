@@ -3,8 +3,8 @@ import { CategoryContent } from '@/types';
 export const WOMEN_CONTENT: CategoryContent = {
   h1_en: 'Women Empowerment Government Schemes',
   h1_hi: 'महिला सशक्तिकरण व सहायता योजनाएं',
-  seoTitle_en: 'Women Schemes 2026: Ladli Behna, Maiya Samman & Mahtari Vandan',
-  seoTitle_hi: 'महिला योजना 2026: लाडली बहना, मईयां सम्मान व महतारी वंदन',
+  seoTitle_en: 'Women Schemes: Ladli Behna, Maiya Samman & Mahtari Vandan',
+  seoTitle_hi: 'महिला योजना: लाडली बहना, मईयां सम्मान व महतारी वंदन',
   metaDescription_en:
     'Monthly income schemes for women in Chhattisgarh, Jharkhand, Madhya Pradesh, Maharashtra, Uttar Pradesh and Bihar, plus Sukanya Samriddhi, Ujjwala and SHG livelihood loans — eligibility, documents and status checks.',
   metaDescription_hi:

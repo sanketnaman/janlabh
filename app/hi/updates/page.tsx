@@ -20,6 +20,7 @@ export const metadata: Metadata = {
     'मंईयां सम्मान 28वीं किस्त',
     'ई-केवाईसी व बैंक सीडिंग',
   ],
+  robots: { index: false, follow: true },
   alternates: {
     canonical: 'https://janlabh.in/hi/updates',
     languages: {

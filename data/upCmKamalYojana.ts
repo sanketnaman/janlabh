@@ -3,9 +3,9 @@ import { Scheme } from '@/types';
 export const UP_CM_KAMAL_SCHEME: Scheme = {
   id: 'uttar-pradesh-cm-kamal-yojana',
   slug: 'cm-kamal-yojana-uttar-pradesh',
-  title_en: 'CM KAMAL Yojana 2026: ₹10,000 Kist Status, Doosri Kist Date, Eligibility & Apply at cmkamal.up.gov.in',
+  title_en: 'CM KAMAL Yojana: ₹10,000 Kist Status, Doosri Kist Date, Eligibility & Apply at cmkamal.up.gov.in',
   seoTitle_en: 'CM KAMAL Yojana: Kist Status, Doosri Kist Date & Apply Online',
-  title_hi: 'सीएम कमल योजना 2026: ₹10,000 किस्त स्टेटस, दूसरी किस्त कब, पात्रता व cmkamal.up.gov.in आवेदन',
+  title_hi: 'सीएम कमल योजना: ₹10,000 किस्त स्टेटस, दूसरी किस्त कब, पात्रता व cmkamal.up.gov.in आवेदन',
   seoTitle_hi: 'सीएम कमल योजना: ₹10,000 किस्त कैसे चेक करें, दूसरी किस्त कब आएगी? अभी चेक करें',
   shortTitle_en: 'CM KAMAL Yojana (UP)',
   shortTitle_hi: 'सीएम कमल योजना (उत्तर प्रदेश)',

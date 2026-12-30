@@ -11,6 +11,8 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SearchModal from '@/components/LazySearchModal';
 import CommunityCallout from '@/components/CommunityCallout';
+import AuthorByline from '@/components/AuthorByline';
+import PreferredSourceButton from '@/components/PreferredSourceButton';
 import DocumentSlipModal from '@/components/LazyDocumentSlipModal';
 import {
   AlertTriangle,
@@ -536,6 +538,8 @@ export default function JeevanJyotiBimaView({ scheme, initialLang }: JeevanJyoti
                 : 'PMJJBY: ₹2 Lakh Life Cover for ₹436 a Year, and How to Claim'}
             </h1>
 
+            <AuthorByline lang={isHi ? 'hi' : 'en'} />
+
             <div className="space-y-3 text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
               {isHi ? (
                 <>
@@ -1022,6 +1026,8 @@ export default function JeevanJyotiBimaView({ scheme, initialLang }: JeevanJyoti
                 : 'Premium and conditions were checked in December 2026. The premium can be revised on annual claims experience, so confirm the current amount with your bank before the debit.'}
             </p>
           </section>
+
+          <PreferredSourceButton lang={isHi ? 'hi' : 'en'} className="mb-6" />
 
           <CommunityCallout lang={isHi ? 'hi' : 'en'} variant="card" />
 

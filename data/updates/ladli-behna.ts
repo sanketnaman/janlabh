@@ -3,8 +3,8 @@ import { UpdateArticle } from '@/types';
 export const LADLI_BEHNA_UPDATE: UpdateArticle = {
   id: 'mp-ladli-behna-yojana-monthly-installment-status',
   slug: 'mp-ladli-behna-yojana-monthly-installment-status',
-  title_en: 'MP Ladli Behna Yojana 2026: ₹1,500 43rd Installment, Status & e-KYC',
-  title_hi: 'MP लाड़ली बहना योजना 2026: ₹1,500 की 43वीं किस्त, स्टेटस व e-KYC',
+  title_en: 'MP Ladli Behna Yojana: ₹1,500 43rd Installment, Status & e-KYC',
+  title_hi: 'MP लाड़ली बहना योजना: ₹1,500 की 43वीं किस्त, स्टेटस व e-KYC',
   seoTitle_en: 'MP Ladli Behna Yojana: ₹1,500 43rd Installment & Status Check',
   seoTitle_hi: 'MP लाड़ली बहना योजना: ₹1,500 43वीं किस्त व स्टेटस चेक',
   metaDescription_en:

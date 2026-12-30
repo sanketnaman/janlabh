@@ -2,8 +2,8 @@ import { SchemeGuide } from '@/types';
 
 export const SUKANYA_GUIDE: SchemeGuide = {
   slug: 'sukanya-samriddhi-yojana-girl-child',
-  seoTitle_en: 'Sukanya Samriddhi 2026: 8.2% Rate & Rules',
-  seoTitle_hi: 'सुकन्या समृद्धि 2026: 8.2% ब्याज व नियम',
+  seoTitle_en: 'Sukanya Samriddhi: 8.2% Rate & Rules',
+  seoTitle_hi: 'सुकन्या समृद्धि: 8.2% ब्याज व नियम',
   metaDescription_en:
     'Sukanya Samriddhi Yojana pays 8.2% for October–December 2026, compounded yearly, on deposits of ₹250 to ₹1.5 lakh a year. The 15-year deposit rule, 21-year maturity and 50% education withdrawal.',
   metaDescription_hi:

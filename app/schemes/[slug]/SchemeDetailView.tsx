@@ -611,7 +611,7 @@ export default function SchemeDetailView({
                 <div className="relative z-10 flex items-center justify-between gap-2 flex-wrap">
                   <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-amber-500/20 text-amber-300 border border-amber-500/40 backdrop-blur-md">
                     <Sparkles className="h-3.5 w-3.5" />
-                    <span>{isHi ? 'आधिकारिक योजना गाइड' : 'Official Scheme Guide'}</span>
+                    <span>{isHi ? 'स्वतंत्र योजना गाइड' : 'Independent Scheme Guide'}</span>
                   </span>
                   <span className="text-[11px] font-medium px-2.5 py-1 rounded-md bg-slate-800/90 text-sky-300 border border-sky-400/30 backdrop-blur-md">
                     {isHi ? 'जनलाभ गाइड' : 'JanLabh Guide'}
@@ -635,7 +635,7 @@ export default function SchemeDetailView({
                 <div className="relative z-10 flex items-center justify-between text-[11px] text-slate-400 border-t border-white/10 pt-2.5">
                   <span className="flex items-center gap-1 text-emerald-400 font-semibold">
                     <CheckCircle2 className="h-3.5 w-3.5" />
-                    <span>{isHi ? 'सत्यापित नागरिक कल्याण गाइड' : 'Verified Civic Guidance'}</span>
+                    <span>{isHi ? 'आधिकारिक स्रोतों से जांचा गया' : 'Checked against official sources'}</span>
                   </span>
                   <span className="font-medium text-slate-300 text-[10px] sm:text-[11px]">
                     {isHi ? 'संपूर्ण पात्रता एवं आवेदन मार्गदर्शिका' : 'Complete Eligibility & Application Guide'}

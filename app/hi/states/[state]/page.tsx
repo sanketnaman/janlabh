@@ -5,6 +5,7 @@ import { STATES } from '@/data/categories';
 import { SCHEMES } from '@/data/schemes';
 import { STATE_HUB_PROFILES } from '@/data/stateHubData';
 import StateDetailView from '@/app/states/[state]/StateDetailView';
+import { isNoindexPath, NOINDEX_ROBOTS } from '@/lib/indexability';
 
 interface HindiStatePageProps {
   params: Promise<{ state: string }>;
@@ -55,6 +56,7 @@ export async function generateMetadata({ params }: HindiStatePageProps): Promise
       `${stateInfo.name_hi} हेल्पलाइन`,
       'सरकारी योजना'
     ],
+    ...(isNoindexPath(`/states/${stateInfo.id}`) ? { robots: NOINDEX_ROBOTS } : {}),
     alternates: {
       canonical: `https://janlabh.in/hi/states/${stateInfo.id}`,
       languages: {

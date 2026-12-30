@@ -11,6 +11,8 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SearchModal from '@/components/LazySearchModal';
 import CommunityCallout from '@/components/CommunityCallout';
+import AuthorByline from '@/components/AuthorByline';
+import PreferredSourceButton from '@/components/PreferredSourceButton';
 import DocumentSlipModal from '@/components/LazyDocumentSlipModal';
 import {
   AlertTriangle,
@@ -469,6 +471,8 @@ export default function UjjwalaYojanaView({ scheme, initialLang }: UjjwalaYojana
                 ? 'पीएम उज्ज्वला योजना: मुफ्त कनेक्शन, पहली रिफिल और ₹300 सब्सिडी'
                 : 'PM Ujjwala Yojana: Deposit-Free Connection, First Refill and the ₹300 Subsidy'}
             </h1>
+
+            <AuthorByline lang={isHi ? 'hi' : 'en'} />
 
             <div className="space-y-3 text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
               {isHi ? (
@@ -1095,6 +1099,8 @@ export default function UjjwalaYojanaView({ scheme, initialLang }: UjjwalaYojana
                 : 'Dates and amounts were checked in December 2026. The subsidy runs on a yearly decision, so confirm the current refill limit with your distributor before you book.'}
             </p>
           </section>
+
+          <PreferredSourceButton lang={isHi ? 'hi' : 'en'} className="mb-6" />
 
           <CommunityCallout lang={isHi ? 'hi' : 'en'} variant="card" />
 

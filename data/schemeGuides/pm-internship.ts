@@ -2,8 +2,8 @@ import { SchemeGuide } from '@/types';
 
 export const PM_INTERNSHIP_GUIDE: SchemeGuide = {
   slug: 'pm-internship-scheme-youth-employment',
-  seoTitle_en: 'PM Internship 2026: ₹9,000 a Month, 18–25 Age',
-  seoTitle_hi: 'पीएम इंटर्नशिप 2026: ₹9,000 मासिक, आयु 18–25',
+  seoTitle_en: 'PM Internship: ₹9,000 a Month, 18–25 Age',
+  seoTitle_hi: 'पीएम इंटर्नशिप: ₹9,000 मासिक, आयु 18–25',
   metaDescription_en:
     'PM Internship Scheme pays ₹9,000 a month — ₹900 from the company and ₹8,100 by DBT — plus a ₹6,000 joining grant for 6 or 9 months, open to ages 18–25 with Class 10 or higher.',
   metaDescription_hi:

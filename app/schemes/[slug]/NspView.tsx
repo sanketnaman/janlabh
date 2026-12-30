@@ -11,6 +11,8 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SearchModal from '@/components/LazySearchModal';
 import CommunityCallout from '@/components/CommunityCallout';
+import AuthorByline from '@/components/AuthorByline';
+import PreferredSourceButton from '@/components/PreferredSourceButton';
 import DocumentSlipModal from '@/components/LazyDocumentSlipModal';
 import {
   AlertTriangle,
@@ -592,6 +594,8 @@ export default function NspView({ scheme, initialLang }: NspViewProps) {
                 : 'National Scholarship Portal: OTR, Last Date, Documents and Payment Status'}
             </h1>
 
+            <AuthorByline lang={isHi ? 'hi' : 'en'} />
+
             <div className="space-y-3 text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
               {isHi ? (
                 <>
@@ -1153,6 +1157,8 @@ export default function NspView({ scheme, initialLang }: NspViewProps) {
                 : 'Dates, rates and limits were checked in December 2026. Scheme-wise dates keep changing, so read your scheme’s card on the portal before applying.'}
             </p>
           </section>
+
+          <PreferredSourceButton lang={isHi ? 'hi' : 'en'} className="mb-6" />
 
           <CommunityCallout lang={isHi ? 'hi' : 'en'} variant="card" />
 

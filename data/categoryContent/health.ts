@@ -3,8 +3,8 @@ import { CategoryContent } from '@/types';
 export const HEALTH_CONTENT: CategoryContent = {
   h1_en: 'Health & Medical Cover Schemes',
   h1_hi: 'स्वास्थ्य और मुफ्त इलाज योजनाएं',
-  seoTitle_en: 'Health Schemes 2026: Ayushman ₹5 Lakh & 70+ Card',
-  seoTitle_hi: 'स्वास्थ्य योजना 2026: आयुष्मान ₹5 लाख व 70+ कार्ड',
+  seoTitle_en: 'Health Schemes: Ayushman ₹5 Lakh & 70+ Card',
+  seoTitle_hi: 'स्वास्थ्य योजना: आयुष्मान ₹5 लाख व 70+ कार्ड',
   metaDescription_en:
     'Ayushman Bharat ₹5 lakh cashless cover per family per year, the universal Ayushman card for citizens aged 70+, and PM Suraksha Bima ₹2 lakh accident cover for ₹20 a year.',
   metaDescription_hi:

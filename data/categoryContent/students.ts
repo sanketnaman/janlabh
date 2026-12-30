@@ -3,8 +3,8 @@ import { CategoryContent } from '@/types';
 export const STUDENTS_CONTENT: CategoryContent = {
   h1_en: 'Students & Higher Education Schemes',
   h1_hi: 'छात्र व उच्च शिक्षा योजनाएं',
-  seoTitle_en: 'Student Schemes 2026: Education Loan & Internship',
-  seoTitle_hi: 'छात्र योजना 2026: शिक्षा ऋण व इंटर्नशिप',
+  seoTitle_en: 'Student Schemes: Education Loan & Internship',
+  seoTitle_hi: 'छात्र योजना: शिक्षा ऋण व इंटर्नशिप',
   metaDescription_en:
     'Bihar Student Credit Card ₹4 lakh, Guruji Student Credit Card up to ₹15 lakh and PM Internship Scheme ₹5,000 monthly stipend — eligibility, documents, moratorium and repayment rules.',
   metaDescription_hi:

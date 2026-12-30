@@ -3,8 +3,8 @@ import { CategoryContent } from '@/types';
 export const PENSION_CONTENT: CategoryContent = {
   h1_en: 'Social Security & Pension Schemes',
   h1_hi: 'पेंशन व सामाजिक सुरक्षा योजनाएं',
-  seoTitle_en: 'Pension Schemes 2026: APY ₹5,000 & PM-SYM ₹3,000',
-  seoTitle_hi: 'पेंशन योजना 2026: एपीवाई ₹5,000 व पीएम-एसवाईएम',
+  seoTitle_en: 'Pension Schemes: APY ₹5,000 & PM-SYM ₹3,000',
+  seoTitle_hi: 'पेंशन योजना: एपीवाई ₹5,000 व पीएम-एसवाईएम',
   metaDescription_en:
     'Atal Pension Yojana guaranteed ₹1,000–₹5,000 pension, PM Shram Yogi Maan-dhan ₹3,000 pension for unorganised workers, plus ₹2 lakh life and accident cover for a few hundred rupees a year.',
   metaDescription_hi:

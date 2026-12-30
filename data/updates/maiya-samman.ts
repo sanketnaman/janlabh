@@ -3,8 +3,8 @@ import { UpdateArticle } from '@/types';
 export const MAIYA_SAMMAN_UPDATE: UpdateArticle = {
   id: 'jharkhand-maiya-samman-camp-update',
   slug: 'jharkhand-mukhyamantri-maiya-samman-yojana-review-camps',
-  title_en: 'Jharkhand Maiya Samman Yojana 2026: ₹2,500 Payment, Status & Bank Seeding',
-  title_hi: 'झारखंड मंईयां सम्मान योजना 2026: ₹2,500 भुगतान, स्टेटस व बैंक सीडिंग',
+  title_en: 'Jharkhand Maiya Samman Yojana: ₹2,500 Payment, Status & Bank Seeding',
+  title_hi: 'झारखंड मंईयां सम्मान योजना: ₹2,500 भुगतान, स्टेटस व बैंक सीडिंग',
   seoTitle_en: 'Jharkhand Maiya Samman Yojana: ₹2,500 Payment Status & Bank Seeding',
   seoTitle_hi: 'झारखंड मंईयां सम्मान योजना: ₹2,500 भुगतान स्टेटस व बैंक सीडिंग',
   metaDescription_en:

@@ -3,8 +3,8 @@ import { CategoryContent } from '@/types';
 export const FARMERS_CONTENT: CategoryContent = {
   h1_en: 'Farmers & Agriculture Government Schemes',
   h1_hi: 'किसान और कृषि कल्याण योजनाएं',
-  seoTitle_en: 'Farm Schemes 2026: PM-Kisan, KCC & Fasal Bima',
-  seoTitle_hi: 'किसान योजना 2026: पीएम किसान, KCC व फसल बीमा',
+  seoTitle_en: 'Farm Schemes: PM-Kisan, KCC & Fasal Bima',
+  seoTitle_hi: 'किसान योजना: पीएम किसान, KCC व फसल बीमा',
   metaDescription_en:
     'Compare PM-Kisan ₹6,000 income support, Kisan Credit Card loans up to ₹3 lakh at 4% effective interest, and PM Fasal Bima crop cover — eligibility, documents and official portals.',
   metaDescription_hi:

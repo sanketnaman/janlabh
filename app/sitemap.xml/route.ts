@@ -3,6 +3,7 @@ import { SCHEMES } from '@/data/schemes';
 import { STATES, CATEGORIES } from '@/data/categories';
 import { UPDATES } from '@/data/updates';
 import { ARTICLES } from '@/data/articles';
+import { isNoindexPath } from '@/lib/indexability';
 
 export const dynamic = 'force-static';
 
@@ -228,8 +229,11 @@ export async function GET() {
     });
   });
 
+  // Keep noindexed pages out of the sitemap (same list as meta robots)
+  const indexableEntries = entries.filter((e) => !isNoindexPath(new URL(e.loc).pathname));
+
   // Build XML string matching standard Sitemap 0.9 protocol (no XHTML namespace)
-  const xmlUrls = entries
+  const xmlUrls = indexableEntries
     .map((e) => {
       const imageXml = (e.images || [])
         .map((img) => `    <image:image>\n      <image:loc>${img}</image:loc>\n    </image:image>`)

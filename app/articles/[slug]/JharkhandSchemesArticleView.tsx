@@ -9,6 +9,8 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SearchModal from '@/components/LazySearchModal';
 import CommunityCallout from '@/components/CommunityCallout';
+import AuthorByline from '@/components/AuthorByline';
+import PreferredSourceButton from '@/components/PreferredSourceButton';
 import { ARTICLES } from '@/data/articles';
 import { formatArticleMetaDates } from '@/lib/utils';
 import { JHARKHAND_PAGE_COPY } from './jharkhandSchemesData';
@@ -216,6 +218,7 @@ export default function JharkhandSchemesArticleView({
             <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 dark:text-white leading-tight">
               {h1Text}
             </h1>
+            <AuthorByline lang={isHi ? 'hi' : 'en'} />
             <p className="text-xs sm:text-sm italic text-slate-500 dark:text-slate-400">
               {lastChecked}
             </p>
@@ -637,6 +640,8 @@ export default function JharkhandSchemesArticleView({
           )}
 
           {/* 10b. Community Channels */}
+          <PreferredSourceButton lang={isHi ? 'hi' : 'en'} className="mb-6" />
+
           <CommunityCallout lang={isHi ? 'hi' : 'en'} variant="card" />
 
           {/* 11. Sources block */}

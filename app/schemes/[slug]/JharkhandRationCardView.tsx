@@ -11,6 +11,8 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SearchModal from '@/components/LazySearchModal';
 import CommunityCallout from '@/components/CommunityCallout';
+import AuthorByline from '@/components/AuthorByline';
+import PreferredSourceButton from '@/components/PreferredSourceButton';
 import DocumentSlipModal from '@/components/LazyDocumentSlipModal';
 import {
   AlertTriangle,
@@ -576,6 +578,8 @@ export default function JharkhandRationCardView({ scheme, initialLang }: Jharkha
                 ? 'झारखंड राशन कार्ड (आहार झारखंड): स्टेटस चेक, Pending at BSO समाधान, 4 कार्ड के फायदे व डाउनलोड'
                 : 'Jharkhand Ration Card (Aahar & JSFSS): Status Check, Pending at BSO Fix, 4 Card Types & Download'}
             </h1>
+
+            <AuthorByline lang={isHi ? 'hi' : 'en'} />
 
             <div className="space-y-3 text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
               {isHi ? (
@@ -1262,6 +1266,8 @@ export default function JharkhandRationCardView({ scheme, initialLang }: Jharkha
               </div>
             </section>
           )}
+
+          <PreferredSourceButton lang={isHi ? 'hi' : 'en'} className="mb-6" />
 
           <CommunityCallout lang={initialLang || 'en'} />
         </div>

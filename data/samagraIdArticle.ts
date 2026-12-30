@@ -3,8 +3,8 @@ import { Article } from '@/types';
 export const SAMAGRA_ID_ARTICLE: Article = {
   id: 'samagra-id-download-print-search-ekyc-mp',
   slug: 'samagra-id-download-print-search-ekyc-mp',
-  title_en: 'Samagra ID (MP): Download, Print, Search & e-KYC — Full 2026 Guide',
-  title_hi: 'समग्र आईडी (MP): डाउनलोड, प्रिंट, सर्च और e-KYC — पूरी गाइड 2026',
+  title_en: 'Samagra ID (MP): Download, Print, Search & e-KYC — Full Guide',
+  title_hi: 'समग्र आईडी (MP): डाउनलोड, प्रिंट, सर्च और e-KYC — पूरी गाइड',
   seoTitle_en: 'Samagra ID MP: Download, Print & e-KYC Without Paying Anyone',
   seoTitle_hi: 'समग्र आईडी (MP): डाउनलोड, प्रिंट और e-KYC मुफ़्त — किसी को पैसे न दें',
   lastChecked_en: 'Last checked: December 24, 2026',

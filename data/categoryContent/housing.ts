@@ -3,8 +3,8 @@ import { CategoryContent } from '@/types';
 export const HOUSING_CONTENT: CategoryContent = {
   h1_en: 'Housing & Shelter (Awas) Schemes',
   h1_hi: 'आवास व पक्का मकान योजनाएं',
-  seoTitle_en: 'Housing Schemes 2026: PMAY Installment & List',
-  seoTitle_hi: 'आवास योजना 2026: पीएमएवाई किस्त व सूची',
+  seoTitle_en: 'Housing Schemes: PMAY Installment & List',
+  seoTitle_hi: 'आवास योजना: पीएमएवाई किस्त व सूची',
   metaDescription_en:
     'PM Awas Yojana Gramin ₹1.20 lakh assistance in instalments, PMAY Urban interest subsidy, Jharkhand Abua Awas ₹2 lakh and PM Surya Ghar rooftop solar subsidy — eligibility and list checks.',
   metaDescription_hi:

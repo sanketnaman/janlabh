@@ -12,10 +12,10 @@ export const metadata: Metadata = {
   title: CATEGORY_HUB.seoTitle_en,
   description: CATEGORY_HUB.metaDescription_en,
   robots: {
-    index: true,
+    index: false,
     follow: true,
     googleBot: {
-      index: true,
+      index: false,
       follow: true,
       'max-image-preview': 'large',
       'max-snippet': -1,

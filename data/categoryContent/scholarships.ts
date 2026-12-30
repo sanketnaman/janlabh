@@ -3,8 +3,8 @@ import { CategoryContent } from '@/types';
 export const SCHOLARSHIPS_CONTENT: CategoryContent = {
   h1_en: 'Scholarships (Pre & Post Matric) Schemes',
   h1_hi: 'छात्रवृत्ति (प्री व पोस्ट मैट्रिक) योजनाएं',
-  seoTitle_en: 'Scholarships 2026: NSP Last Date, OTR & Amounts',
-  seoTitle_hi: 'छात्रवृत्ति 2026: NSP अंतिम तिथि, OTR व राशि',
+  seoTitle_en: 'Scholarships: NSP Last Date, OTR & Amounts',
+  seoTitle_hi: 'छात्रवृत्ति: NSP अंतिम तिथि, OTR व राशि',
   metaDescription_en:
     'National Scholarship Portal 2026-27 timeline, 14-digit OTR registration, pre-matric and post-matric SC/ST/OBC amounts, income limits and the documents institutes reject.',
   metaDescription_hi:

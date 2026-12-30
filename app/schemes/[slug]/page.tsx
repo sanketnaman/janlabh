@@ -5,6 +5,7 @@ import { SCHEMES } from '@/data/schemes';
 import { toIstIsoDatetime } from '@/lib/utils';
 import SchemeDetailView from './SchemeDetailView';
 import { getSchemeGuide } from '@/data/schemeGuides';
+import { isNoindexPath, NOINDEX_ROBOTS } from '@/lib/indexability';
 
 interface SchemePageProps {
   params: Promise<{ slug: string }>;
@@ -47,6 +48,7 @@ export async function generateMetadata({ params }: SchemePageProps): Promise<Met
     title: pageTitle,
     description: pageDescription,
     keywords: guide ? guide.keywords : scheme.keywords,
+    ...(isNoindexPath(`/schemes/${scheme.slug}`) ? { robots: NOINDEX_ROBOTS } : {}),
     alternates: {
       canonical: `https://janlabh.in/schemes/${scheme.slug}`,
       languages: {

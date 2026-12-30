@@ -2,8 +2,8 @@ import { SchemeGuide } from '@/types';
 
 export const SURYA_GHAR_GUIDE: SchemeGuide = {
   slug: 'pm-surya-ghar-muft-bijli-yojana',
-  seoTitle_en: 'PM Surya Ghar 2026: ₹78,000 Solar Subsidy',
-  seoTitle_hi: 'पीएम सूर्य घर 2026: ₹78,000 सोलर सब्सिडी',
+  seoTitle_en: 'PM Surya Ghar: ₹78,000 Solar Subsidy',
+  seoTitle_hi: 'पीएम सूर्य घर: ₹78,000 सोलर सब्सिडी',
   metaDescription_en:
     'PM Surya Ghar gives ₹30,000 per kW for the first 2 kW and ₹18,000 for the third, capped at ₹78,000, plus up to 300 free units a month. Subsidy slabs, net metering and the application order.',
   metaDescription_hi:

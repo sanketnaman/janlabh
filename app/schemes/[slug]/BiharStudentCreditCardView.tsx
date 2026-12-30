@@ -11,6 +11,8 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SearchModal from '@/components/LazySearchModal';
 import CommunityCallout from '@/components/CommunityCallout';
+import AuthorByline from '@/components/AuthorByline';
+import PreferredSourceButton from '@/components/PreferredSourceButton';
 import DocumentSlipModal from '@/components/LazyDocumentSlipModal';
 import {
   CheckCircle2,
@@ -327,6 +329,8 @@ export default function BiharStudentCreditCardView({
             <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">
               {isHi ? scheme.title_hi : scheme.title_en}
             </h1>
+
+            <AuthorByline lang={isHi ? 'hi' : 'en'} onDark />
 
             <p className="text-xs sm:text-sm text-slate-300">
               {isHi
@@ -1135,6 +1139,8 @@ export default function BiharStudentCreditCardView({
           </section>
 
           {/* 13. Community Channel Alert Box */}
+          <PreferredSourceButton lang={isHi ? 'hi' : 'en'} className="mb-6" />
+
           <CommunityCallout lang={isHi ? 'hi' : 'en'} variant="card" />
 
           {/* 13. Related Schemes ("Read more" / "पूरा पढ़ें") */}

@@ -3,8 +3,8 @@ import { UpdateArticle } from '@/types';
 export const MAHTARI_VANDAN_UPDATE: UpdateArticle = {
   id: 'chhattisgarh-mahtari-vandan-yojana-installment-status',
   slug: 'chhattisgarh-mahtari-vandan-yojana-installment-status',
-  title_en: 'Chhattisgarh Mahtari Vandan 34th Installment 2026: ₹632.87 Crore to 67.42 Lakh Women',
-  title_hi: 'छत्तीसगढ़ महतारी वंदन 34वीं किस्त 2026: 67.42 लाख महिलाओं को ₹632.87 करोड़',
+  title_en: 'Chhattisgarh Mahtari Vandan 34th Installment: ₹632.87 Crore to 67.42 Lakh Women',
+  title_hi: 'छत्तीसगढ़ महतारी वंदन 34वीं किस्त: 67.42 लाख महिलाओं को ₹632.87 करोड़',
   seoTitle_en: 'Mahtari Vandan 34th Installment: ₹632.87 Cr to 67.42 Lakh Women',
   seoTitle_hi: 'महतारी वंदन 34वीं किस्त: 67.42 लाख महिलाओं को ₹632.87 करोड़',
   metaDescription_en:

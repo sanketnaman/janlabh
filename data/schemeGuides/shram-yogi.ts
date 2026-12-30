@@ -2,8 +2,8 @@ import { SchemeGuide } from '@/types';
 
 export const SHRAM_YOGI_GUIDE: SchemeGuide = {
   slug: 'pm-shram-yogi-maan-dhan-pension',
-  seoTitle_en: 'PM-SYM 2026: ₹3,000 Pension, ₹55 Monthly Start',
-  seoTitle_hi: 'पीएम-एसवाईएम 2026: ₹3,000 पेंशन, ₹55 मासिक',
+  seoTitle_en: 'PM-SYM: ₹3,000 Pension, ₹55 Monthly Start',
+  seoTitle_hi: 'पीएम-एसवाईएम: ₹3,000 पेंशन, ₹55 मासिक',
   metaDescription_en:
     'PM Shram Yogi Maan-dhan gives unorganised workers a ₹3,000 monthly pension from 60, with a matching government contribution, ₹55 to ₹200 monthly entry contribution and ₹1,500 family pension.',
   metaDescription_hi:

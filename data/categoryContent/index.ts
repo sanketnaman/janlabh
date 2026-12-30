@@ -26,8 +26,8 @@ export const CATEGORY_LAST_UPDATED = 'December 2026';
 export const CATEGORY_HUB = {
   h1_en: 'Government Scheme Categories: Farmers, Women & Students',
   h1_hi: 'सरकारी योजना श्रेणियां: किसान, महिला, छात्र व आवास',
-  seoTitle_en: 'Government Scheme Categories 2026: All 9 Sectors',
-  seoTitle_hi: 'सरकारी योजना श्रेणियां 2026: सभी 9 क्षेत्र',
+  seoTitle_en: 'Government Scheme Categories: All 9 Sectors',
+  seoTitle_hi: 'सरकारी योजना श्रेणियां: सभी 9 क्षेत्र',
   metaDescription_en:
     'Browse all nine government welfare categories — farmers, women, students, scholarships, health, housing, food and ration cards, pension and employment — with schemes, eligibility rules and official portals.',
   metaDescription_hi:

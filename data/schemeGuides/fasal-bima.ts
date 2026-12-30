@@ -2,8 +2,8 @@ import { SchemeGuide } from '@/types';
 
 export const FASAL_BIMA_GUIDE: SchemeGuide = {
   slug: 'pm-fasal-bima-yojana-crop-insurance',
-  seoTitle_en: 'PM Fasal Bima 2026: 2% Premium, Cut-off & Claim',
-  seoTitle_hi: 'फसल बीमा 2026: 2% प्रीमियम, तिथि व दावा',
+  seoTitle_en: 'PM Fasal Bima: 2% Premium, Cut-off & Claim',
+  seoTitle_hi: 'फसल बीमा: 2% प्रीमियम, तिथि व दावा',
   metaDescription_en:
     'PM Fasal Bima Yojana charges farmers at most 2% for kharif, 1.5% for rabi and 5% for commercial crops, with enrolment before the state cut-off and a 72-hour loss intimation to 14447.',
   metaDescription_hi:

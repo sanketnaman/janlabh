@@ -11,6 +11,8 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SearchModal from '@/components/LazySearchModal';
 import CommunityCallout from '@/components/CommunityCallout';
+import AuthorByline from '@/components/AuthorByline';
+import PreferredSourceButton from '@/components/PreferredSourceButton';
 import DocumentSlipModal from '@/components/LazyDocumentSlipModal';
 import {
   AlertTriangle,
@@ -546,6 +548,8 @@ export default function PmegpView({ scheme, initialLang }: PmegpViewProps) {
                 : 'PMEGP: 15% to 35% Subsidy on a Project Loan of up to ₹50 Lakh'}
             </h1>
 
+            <AuthorByline lang={isHi ? 'hi' : 'en'} />
+
             <div className="space-y-3 text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
               {isHi ? (
                 <>
@@ -1013,6 +1017,8 @@ export default function PmegpView({ scheme, initialLang }: PmegpViewProps) {
                 : 'Rates and limits were checked in December 2026. The central government revises PMEGP terms from time to time, so read the current guidelines on the portal before applying.'}
             </p>
           </section>
+
+          <PreferredSourceButton lang={isHi ? 'hi' : 'en'} className="mb-6" />
 
           <CommunityCallout lang={isHi ? 'hi' : 'en'} variant="card" />
 

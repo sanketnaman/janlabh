@@ -6,7 +6,7 @@ export const ATAL_KRISHAK_ARTICLE: Article = {
   title_en: 'Atal Krishak Samriddhi vs Samman Nidhi: Real Name, Portal and ₹6,000 Rule',
   title_hi: 'अटल कृषक समृद्धि बनाम सम्मान निधि: असली नाम, पोर्टल और ₹6,000 का नियम',
   seoTitle_en: 'Atal Krishak Samriddhi vs Samman Nidhi: Real Name, Portal and ₹6,000 Rule',
-  seoTitle_hi: 'अटल कृषक सम्मान निधि स्टेटस 2026: MKSN फुल फॉर्म, ₹6,000 या ₹4,000? असली पोर्टल',
+  seoTitle_hi: 'अटल कृषक सम्मान निधि स्टेटस: MKSN फुल फॉर्म, ₹6,000 या ₹4,000? असली पोर्टल',
   lastChecked_en: 'Last checked: December 25, 2026',
   lastChecked_hi: 'आखिरी बार जाँचा गया: 25 दिसंबर 2026',
   category: 'problem-solution',
